@@ -1,0 +1,24 @@
+{
+  "title": "\"memory\" parameter should be specified for Scikit-Learn Pipeline",
+  "type": "CODE_SMELL",
+  "status": "ready",
+  "remediation": {
+    "func": "Constant\/Issue",
+    "constantCost": "5min"
+  },
+  "tags": [
+    "scikit-learn",
+    "machine-learning"
+  ],
+  "defaultSeverity": "Minor",
+  "ruleSpecification": "RSPEC-6969",
+  "sqKey": "S6969",
+  "scope": "All",
+  "quickfix": "targeted",
+  "code": {
+    "impacts": {
+      "RELIABILITY": "LOW"
+    },
+    "attribute": "EFFICIENT"
+  }
+}

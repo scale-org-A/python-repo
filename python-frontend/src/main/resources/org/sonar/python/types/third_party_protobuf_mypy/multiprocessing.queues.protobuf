@@ -1,0 +1,117 @@
+
+multiprocessing.queues“
+Queuemultiprocessing.queues.Queue"queue.Queue*µ
+__init__%multiprocessing.queues.Queue.__init__"
+None*¶
+self«
+7multiprocessing.queues.Queue[multiprocessing.queues._T]R
+multiprocessing.queues._T"
+builtins.object"builtins.object"builtins.object"multiprocessing.queues.Queue*+
+maxsize
+builtins.int"builtins.int *
+ctx
+Any *¼
+get multiprocessing.queues.Queue.get"R
+multiprocessing.queues._T"
+builtins.object"builtins.object"builtins.object*¶
+self«
+7multiprocessing.queues.Queue[multiprocessing.queues._T]R
+multiprocessing.queues._T"
+builtins.object"builtins.object"builtins.object"multiprocessing.queues.Queue*+
+block
+builtins.bool"builtins.bool *Y
+timeoutJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None *Ï
+put multiprocessing.queues.Queue.put"
+None*¶
+self«
+7multiprocessing.queues.Queue[multiprocessing.queues._T]R
+multiprocessing.queues._T"
+builtins.object"builtins.object"builtins.object"multiprocessing.queues.Queue*[
+objR
+multiprocessing.queues._T"
+builtins.object"builtins.object"builtins.object*+
+block
+builtins.bool"builtins.bool *Y
+timeoutJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None *Õ
+
+put_nowait'multiprocessing.queues.Queue.put_nowait"
+None*¶
+self«
+7multiprocessing.queues.Queue[multiprocessing.queues._T]R
+multiprocessing.queues._T"
+builtins.object"builtins.object"builtins.object"multiprocessing.queues.Queue*[
+objR
+multiprocessing.queues._T"
+builtins.object"builtins.object"builtins.object*Â
+
+get_nowait'multiprocessing.queues.Queue.get_nowait"R
+multiprocessing.queues._T"
+builtins.object"builtins.object"builtins.object*¶
+self«
+7multiprocessing.queues.Queue[multiprocessing.queues._T]R
+multiprocessing.queues._T"
+builtins.object"builtins.object"builtins.object"multiprocessing.queues.Queue*î
+close"multiprocessing.queues.Queue.close"
+None*¶
+self«
+7multiprocessing.queues.Queue[multiprocessing.queues._T]R
+multiprocessing.queues._T"
+builtins.object"builtins.object"builtins.object"multiprocessing.queues.Queue*ú
+join_thread(multiprocessing.queues.Queue.join_thread"
+None*¶
+self«
+7multiprocessing.queues.Queue[multiprocessing.queues._T]R
+multiprocessing.queues._T"
+builtins.object"builtins.object"builtins.object"multiprocessing.queues.Queue*ˆ
+cancel_join_thread/multiprocessing.queues.Queue.cancel_join_thread"
+None*¶
+self«
+7multiprocessing.queues.Queue[multiprocessing.queues._T]R
+multiprocessing.queues._T"
+builtins.object"builtins.object"builtins.object"multiprocessing.queues.QueuePU
+JoinableQueue$multiprocessing.queues.JoinableQueue"multiprocessing.queues.QueuePŸ
+
+SimpleQueue"multiprocessing.queues.SimpleQueue"builtins.object*š
+__init__+multiprocessing.queues.SimpleQueue.__init__"
+None*Â
+self·
+=multiprocessing.queues.SimpleQueue[multiprocessing.queues._T]R
+multiprocessing.queues._T"
+builtins.object"builtins.object"builtins.object""multiprocessing.queues.SimpleQueue*
+ctx
+Any *–
+empty(multiprocessing.queues.SimpleQueue.empty"
+builtins.bool"builtins.bool*Â
+self·
+=multiprocessing.queues.SimpleQueue[multiprocessing.queues._T]R
+multiprocessing.queues._T"
+builtins.object"builtins.object"builtins.object""multiprocessing.queues.SimpleQueue*Æ
+get&multiprocessing.queues.SimpleQueue.get"R
+multiprocessing.queues._T"
+builtins.object"builtins.object"builtins.object*Â
+self·
+=multiprocessing.queues.SimpleQueue[multiprocessing.queues._T]R
+multiprocessing.queues._T"
+builtins.object"builtins.object"builtins.object""multiprocessing.queues.SimpleQueue*Ù
+put&multiprocessing.queues.SimpleQueue.put"
+None*Â
+self·
+=multiprocessing.queues.SimpleQueue[multiprocessing.queues._T]R
+multiprocessing.queues._T"
+builtins.object"builtins.object"builtins.object""multiprocessing.queues.SimpleQueue*[
+objR
+multiprocessing.queues._T"
+builtins.object"builtins.object"builtins.objectP*’
+__annotations__&multiprocessing.queues.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*u
+__all__multiprocessing.queues.__all__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list

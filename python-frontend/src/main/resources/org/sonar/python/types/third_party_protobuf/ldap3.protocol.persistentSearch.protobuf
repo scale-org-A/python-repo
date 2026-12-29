@@ -1,0 +1,27 @@
+
+ldap3.protocol.persistentSearchÄ
+PersistentSearchControl7ldap3.protocol.persistentSearch.PersistentSearchControl"pyasn1.type.univ.Sequencej38j39j310j311j312j313r¸
+componentTypeEldap3.protocol.persistentSearch.PersistentSearchControl.componentTypeD
+ pyasn1.type.namedtype.NamedTypes" pyasn1.type.namedtype.NamedTypes*38*39*310*311*312*313›
+
+ChangeType*ldap3.protocol.persistentSearch.ChangeType"pyasn1.type.univ.Enumeratedj38j39j310j311j312j313r§
+namedValues6ldap3.protocol.persistentSearch.ChangeType.namedValuesD
+ pyasn1.type.namedval.NamedValues" pyasn1.type.namedval.NamedValues*38*39*310*311*312*313Ù
+EntryChangeNotificationControl>ldap3.protocol.persistentSearch.EntryChangeNotificationControl"pyasn1.type.univ.Sequencej38j39j310j311j312j313r¿
+componentTypeLldap3.protocol.persistentSearch.EntryChangeNotificationControl.componentTypeD
+ pyasn1.type.namedtype.NamedTypes" pyasn1.type.namedtype.NamedTypes*38*39*310*311*312*313¯
+persistent_search_control9ldap3.protocol.persistentSearch.persistent_search_control"
+Any*
+change_types
+Any*2
+changes_only
+builtins.bool"builtins.bool *0
+
+return_ecs
+builtins.bool"builtins.bool *1
+criticality
+builtins.bool"builtins.bool z38z39z310z311z312z313*·
+__annotations__/ldap3.protocol.persistentSearch.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

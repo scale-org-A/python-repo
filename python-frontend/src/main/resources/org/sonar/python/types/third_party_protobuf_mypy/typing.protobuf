@@ -1,0 +1,2938 @@
+
+typing–C
+Matchre.Match"builtins.object*ø
+posre.Match.pos"
+builtins.int"builtins.int*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match0:builtins.property`*≈
+endposre.Match.endpos"
+builtins.int"builtins.int*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match0:builtins.property`*Û
+	lastindexre.Match.lastindex"D
+Union[builtins.int,None]
+builtins.int"builtins.int
+None*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match0:builtins.property`*Û
+	lastgroupre.Match.lastgroup"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match0:builtins.property`*Ô
+stringre.Match.string"F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match0:builtins.property`*ê
+rere.Match.re"o
+re.Pattern[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"
+re.Pattern*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match0:builtins.property`*í
+startre.Match.start"
+builtins.int"builtins.int*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match*d`
+ Union[builtins.int,builtins.str]
+builtins.int"builtins.int
+builtins.str"builtins.str *é
+endre.Match.end"
+builtins.int"builtins.int*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match*d`
+ Union[builtins.int,builtins.str]
+builtins.int"builtins.int
+builtins.str"builtins.str *‘
+spanre.Match.span"`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match*d`
+ Union[builtins.int,builtins.str]
+builtins.int"builtins.int
+builtins.str"builtins.str * 
+regsre.Match.regs"§
+0builtins.tuple[Tuple[builtins.int,builtins.int]]`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int"builtins.tuple*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match0:builtins.property`*Å
+__copy__re.Match.__copy__"k
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match*î
+__deepcopy__re.Match.__deepcopy__"k
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match*	
+Any2≥
+expandre.Match.expandƒ
+expandre.Match.expand"
+builtins.str"builtins.str*J
+self@
+re.Match[builtins.str]
+builtins.str"builtins.str"re.Match**
+template
+builtins.str"builtins.str0:typing.overloadXä
+expandre.Match.expand" 
+builtins.bytes"builtins.bytes*P
+selfF
+re.Match[builtins.bytes] 
+builtins.bytes"builtins.bytes"re.Match*Â
+template÷
+ñTypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]û
+ãUnion[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesÈ
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]“
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer0:typing.overloadX√
+expandre.Match.expand"F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match*T
+templateF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object0:typing.overloadX2√
+
+groupre.Match.group®
+groupre.Match.group"F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match*;7
+Literal[builtins.int]	
+builtins.int"builtins.int 0:typing.overloadXˆ
+groupre.Match.group"m
+Union[typing.AnyStr,Any]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object
+Any*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match*b`
+ Union[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int0:typing.overloadXÖ
+groupre.Match.group"©
+(builtins.tuple[Union[typing.AnyStr,Any]]m
+Union[typing.AnyStr,Any]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object
+Any"builtins.tuple*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match*b`
+ Union[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int*b`
+ Union[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int*l
+groups`
+ Union[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int0:typing.overloadX2 
+groupsre.Match.groups—
+groupsre.Match.groups"©
+(builtins.tuple[Union[typing.AnyStr,Any]]m
+Union[typing.AnyStr,Any]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object
+Any"builtins.tuple*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match0:typing.overloadX⁄
+groupsre.Match.groups"Â
+*builtins.tuple[Union[typing.AnyStr,re._T]]¶
+Union[typing.AnyStr,re._T]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object>
+re._T"
+builtins.object"builtins.object"builtins.object"builtins.tuple*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match*K
+default>
+re._T"
+builtins.object"builtins.object"builtins.object0:typing.overloadX2Æ
+	groupdictre.Match.groupdictÄ
+	groupdictre.Match.groupdict"“
+4builtins.dict[builtins.str,Union[typing.AnyStr,Any]]
+builtins.str"builtins.strm
+Union[typing.AnyStr,Any]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object
+Any"builtins.dict*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match0:typing.overloadXâ
+	groupdictre.Match.groupdict"é
+6builtins.dict[builtins.str,Union[typing.AnyStr,re._T]]
+builtins.str"builtins.str¶
+Union[typing.AnyStr,re._T]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object>
+re._T"
+builtins.object"builtins.object"builtins.object"builtins.dict*u
+selfk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match*K
+default>
+re._T"
+builtins.object"builtins.object"builtins.object0:typing.overloadX2Õ
+__getitem__re.Match.__getitem__™
+__getitem__re.Match.__getitem__"F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*mk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match*97
+Literal[builtins.int]	
+builtins.int"builtins.int0:typing.overloadX˙
+__getitem__re.Match.__getitem__"m
+Union[typing.AnyStr,Any]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object
+Any*mk
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match*b`
+ Union[builtins.int,builtins.str]
+builtins.int"builtins.int
+builtins.str"builtins.str0:typing.overloadX8P¬¢
+Pattern
+re.Pattern"builtins.object*…
+flagsre.Pattern.flags"
+builtins.int"builtins.int*y
+selfo
+re.Pattern[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"
+re.Pattern0:builtins.property`*Æ
+
+groupindexre.Pattern.groupindex"w
+)typing.Mapping[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int"typing.Mapping*y
+selfo
+re.Pattern[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"
+re.Pattern0:builtins.property`*À
+groupsre.Pattern.groups"
+builtins.int"builtins.int*y
+selfo
+re.Pattern[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"
+re.Pattern0:builtins.property`*˜
+patternre.Pattern.pattern"F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*y
+selfo
+re.Pattern[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"
+re.Pattern0:builtins.property`*ã
+__copy__re.Pattern.__copy__"o
+re.Pattern[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"
+re.Pattern*y
+selfo
+re.Pattern[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"
+re.Pattern*û
+__deepcopy__re.Pattern.__deepcopy__"o
+re.Pattern[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"
+re.Pattern*y
+selfo
+re.Pattern[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"
+re.Pattern*	
+Any2…
+searchre.Pattern.searchÛ
+searchre.Pattern.search"r
+"Union[re.Match[builtins.str],None]@
+re.Match[builtins.str]
+builtins.str"builtins.str"re.Match
+None*N
+selfD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.Pattern*(
+string
+builtins.str"builtins.str*'
+pos
+builtins.int"builtins.int **
+endpos
+builtins.int"builtins.int 0:typing.overloadXΩ	
+searchre.Pattern.search"z
+$Union[re.Match[builtins.bytes],None]F
+re.Match[builtins.bytes] 
+builtins.bytes"builtins.bytes"re.Match
+None*T
+selfJ
+re.Pattern[builtins.bytes] 
+builtins.bytes"builtins.bytes"
+re.Pattern*„
+string÷
+ñTypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]û
+ãUnion[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesÈ
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]“
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer*'
+pos
+builtins.int"builtins.int **
+endpos
+builtins.int"builtins.int 0:typing.overloadXı
+searchre.Pattern.search"û
+#Union[re.Match[typing.AnyStr],None]k
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match
+None*y
+selfo
+re.Pattern[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"
+re.Pattern*R
+stringF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*'
+pos
+builtins.int"builtins.int **
+endpos
+builtins.int"builtins.int 0:typing.overloadX2¡
+matchre.Pattern.matchÒ
+matchre.Pattern.match"r
+"Union[re.Match[builtins.str],None]@
+re.Match[builtins.str]
+builtins.str"builtins.str"re.Match
+None*N
+selfD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.Pattern*(
+string
+builtins.str"builtins.str*'
+pos
+builtins.int"builtins.int **
+endpos
+builtins.int"builtins.int 0:typing.overloadXª	
+matchre.Pattern.match"z
+$Union[re.Match[builtins.bytes],None]F
+re.Match[builtins.bytes] 
+builtins.bytes"builtins.bytes"re.Match
+None*T
+selfJ
+re.Pattern[builtins.bytes] 
+builtins.bytes"builtins.bytes"
+re.Pattern*„
+string÷
+ñTypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]û
+ãUnion[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesÈ
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]“
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer*'
+pos
+builtins.int"builtins.int **
+endpos
+builtins.int"builtins.int 0:typing.overloadXÛ
+matchre.Pattern.match"û
+#Union[re.Match[typing.AnyStr],None]k
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match
+None*y
+selfo
+re.Pattern[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"
+re.Pattern*R
+stringF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*'
+pos
+builtins.int"builtins.int **
+endpos
+builtins.int"builtins.int 0:typing.overloadX2·
+	fullmatchre.Pattern.fullmatch˘
+	fullmatchre.Pattern.fullmatch"r
+"Union[re.Match[builtins.str],None]@
+re.Match[builtins.str]
+builtins.str"builtins.str"re.Match
+None*N
+selfD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.Pattern*(
+string
+builtins.str"builtins.str*'
+pos
+builtins.int"builtins.int **
+endpos
+builtins.int"builtins.int 0:typing.overloadX√	
+	fullmatchre.Pattern.fullmatch"z
+$Union[re.Match[builtins.bytes],None]F
+re.Match[builtins.bytes] 
+builtins.bytes"builtins.bytes"re.Match
+None*T
+selfJ
+re.Pattern[builtins.bytes] 
+builtins.bytes"builtins.bytes"
+re.Pattern*„
+string÷
+ñTypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]û
+ãUnion[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesÈ
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]“
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer*'
+pos
+builtins.int"builtins.int **
+endpos
+builtins.int"builtins.int 0:typing.overloadX˚
+	fullmatchre.Pattern.fullmatch"û
+#Union[re.Match[typing.AnyStr],None]k
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match
+None*y
+selfo
+re.Pattern[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"
+re.Pattern*R
+stringF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*'
+pos
+builtins.int"builtins.int **
+endpos
+builtins.int"builtins.int 0:typing.overloadX2Ë
+splitre.Pattern.split”
+splitre.Pattern.split"{
+&builtins.list[Union[builtins.str,Any]]B
+Union[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.list*N
+selfD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.Pattern*(
+string
+builtins.str"builtins.str*,
+maxsplit
+builtins.int"builtins.int 0:typing.overloadXû	
+splitre.Pattern.split"É
+(builtins.list[Union[builtins.bytes,Any]]H
+Union[builtins.bytes,Any] 
+builtins.bytes"builtins.bytes
+Any"builtins.list*T
+selfJ
+re.Pattern[builtins.bytes] 
+builtins.bytes"builtins.bytes"
+re.Pattern*„
+string÷
+ñTypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]û
+ãUnion[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesÈ
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]“
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer*,
+maxsplit
+builtins.int"builtins.int 0:typing.overloadX’
+splitre.Pattern.split"ß
+'builtins.list[Union[typing.AnyStr,Any]]m
+Union[typing.AnyStr,Any]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object
+Any"builtins.list*y
+selfo
+re.Pattern[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"
+re.Pattern*R
+stringF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*,
+maxsplit
+builtins.int"builtins.int 0:typing.overloadX2ì
+findallre.Pattern.findallØ
+findallre.Pattern.findall",
+builtins.list[Any]
+Any"builtins.list*N
+selfD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.Pattern*(
+string
+builtins.str"builtins.str*'
+pos
+builtins.int"builtins.int **
+endpos
+builtins.int"builtins.int 0:typing.overloadXÒ
+findallre.Pattern.findall",
+builtins.list[Any]
+Any"builtins.list*T
+selfJ
+re.Pattern[builtins.bytes] 
+builtins.bytes"builtins.bytes"
+re.Pattern*„
+string÷
+ñTypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]û
+ãUnion[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesÈ
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]“
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer*'
+pos
+builtins.int"builtins.int **
+endpos
+builtins.int"builtins.int 0:typing.overloadXÕ
+findallre.Pattern.findall"u
+builtins.list[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"builtins.list*y
+selfo
+re.Pattern[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"
+re.Pattern*R
+stringF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*'
+pos
+builtins.int"builtins.int **
+endpos
+builtins.int"builtins.int 0:typing.overloadX2¯
+finditerre.Pattern.finditerÅ
+finditerre.Pattern.finditer"|
+'typing.Iterator[re.Match[builtins.str]]@
+re.Match[builtins.str]
+builtins.str"builtins.str"re.Match"typing.Iterator*N
+selfD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.Pattern*(
+string
+builtins.str"builtins.str*'
+pos
+builtins.int"builtins.int **
+endpos
+builtins.int"builtins.int 0:typing.overloadXÃ	
+finditerre.Pattern.finditer"Ñ
+)typing.Iterator[re.Match[builtins.bytes]]F
+re.Match[builtins.bytes] 
+builtins.bytes"builtins.bytes"re.Match"typing.Iterator*T
+selfJ
+re.Pattern[builtins.bytes] 
+builtins.bytes"builtins.bytes"
+re.Pattern*„
+string÷
+ñTypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]û
+ãUnion[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesÈ
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]“
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer*'
+pos
+builtins.int"builtins.int **
+endpos
+builtins.int"builtins.int 0:typing.overloadXÉ
+finditerre.Pattern.finditer"®
+(typing.Iterator[re.Match[typing.AnyStr]]k
+re.Match[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"re.Match"typing.Iterator*y
+selfo
+re.Pattern[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"
+re.Pattern*R
+stringF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*'
+pos
+builtins.int"builtins.int **
+endpos
+builtins.int"builtins.int 0:typing.overloadX2´
+subre.Pattern.subù
+subre.Pattern.sub"
+builtins.str"builtins.str*N
+selfD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.Pattern*≠
+repl¢
+3Union[builtins.str,CallableType[builtins.function]]
+builtins.str"builtins.strK
+CallableType[builtins.function]&
+builtins.function"builtins.function*(
+string
+builtins.str"builtins.str*)
+count
+builtins.int"builtins.int 0:typing.overloadX©
+subre.Pattern.sub" 
+builtins.bytes"builtins.bytes*T
+selfJ
+re.Pattern[builtins.bytes] 
+builtins.bytes"builtins.bytes"
+re.Pattern*Û
+replË
+ΩUnion[TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],CallableType[builtins.function]]÷
+ñTypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]û
+ãUnion[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesÈ
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]“
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBufferK
+CallableType[builtins.function]&
+builtins.function"builtins.function*„
+string÷
+ñTypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]û
+ãUnion[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesÈ
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]“
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer*)
+count
+builtins.int"builtins.int 0:typing.overloadX«
+subre.Pattern.sub"F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*y
+selfo
+re.Pattern[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"
+re.Pattern*ÿ
+replÕ
+4Union[typing.AnyStr,CallableType[builtins.function]]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.objectK
+CallableType[builtins.function]&
+builtins.function"builtins.function*R
+stringF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*)
+count
+builtins.int"builtins.int 0:typing.overloadX2É
+subnre.Pattern.subn„
+subnre.Pattern.subn"`
+ Tuple[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int*N
+selfD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.Pattern*≠
+repl¢
+3Union[builtins.str,CallableType[builtins.function]]
+builtins.str"builtins.strK
+CallableType[builtins.function]&
+builtins.function"builtins.function*(
+string
+builtins.str"builtins.str*)
+count
+builtins.int"builtins.int 0:typing.overloadXÒ
+subnre.Pattern.subn"f
+"Tuple[builtins.bytes,builtins.int] 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int*T
+selfJ
+re.Pattern[builtins.bytes] 
+builtins.bytes"builtins.bytes"
+re.Pattern*Û
+replË
+ΩUnion[TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],CallableType[builtins.function]]÷
+ñTypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]û
+ãUnion[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesÈ
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]“
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBufferK
+CallableType[builtins.function]&
+builtins.function"builtins.function*„
+string÷
+ñTypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]û
+ãUnion[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesÈ
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]“
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer*)
+count
+builtins.int"builtins.int 0:typing.overloadXè
+subnre.Pattern.subn"ã
+!Tuple[typing.AnyStr,builtins.int]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object
+builtins.int"builtins.int*y
+selfo
+re.Pattern[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"
+re.Pattern*ÿ
+replÕ
+4Union[typing.AnyStr,CallableType[builtins.function]]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.objectK
+CallableType[builtins.function]&
+builtins.function"builtins.function*R
+stringF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*)
+count
+builtins.int"builtins.int 0:typing.overloadX8Pó
+
+_ParamSpectyping_extensions.ParamSpec"builtins.object*Ü
+__init__$typing_extensions.ParamSpec.__init__"
+None*D
+self:
+typing_extensions.ParamSpec"typing_extensions.ParamSpec*&
+name
+builtins.str"builtins.str*y
+boundl
+"Union[None,Type[Any],builtins.str]
+None
+	Type[Any]
+Any"type
+builtins.str"builtins.str *3
+contravariant
+builtins.bool"builtins.bool */
+	covariant
+builtins.bool"builtins.bool *{
+defaultl
+"Union[Type[Any],builtins.str,None]
+	Type[Any]
+Any"type
+builtins.str"builtins.str
+None *…
+args typing_extensions.ParamSpec.args"B
+typing_extensions.ParamSpecArgs"typing_extensions.ParamSpecArgs*D
+self:
+typing_extensions.ParamSpec"typing_extensions.ParamSpec0:builtins.property`*—
+kwargs"typing_extensions.ParamSpec.kwargs"F
+!typing_extensions.ParamSpecKwargs"!typing_extensions.ParamSpecKwargs*D
+self:
+typing_extensions.ParamSpec"typing_extensions.ParamSpec0:builtins.property`8ru
+	__bound__%typing_extensions.ParamSpec.__bound__A
+Union[Type[Any],None]
+	Type[Any]
+Any"type
+NonerZ
+__covariant__)typing_extensions.ParamSpec.__covariant__
+builtins.bool"builtins.boolrb
+__contravariant__-typing_extensions.ParamSpec.__contravariant__
+builtins.bool"builtins.boolry
+__default__'typing_extensions.ParamSpec.__default__A
+Union[Type[Any],None]
+	Type[Any]
+Any"type
+NoneΩ
+TypeVartyping.TypeVar"builtins.object*∂
+__init__typing.TypeVar.__init__"
+None**
+self 
+typing.TypeVar"typing.TypeVar*&
+name
+builtins.str"builtins.str*
+constraints
+Any*3
+bound&
+Union[Any,None]
+Any
+None */
+	covariant
+builtins.bool"builtins.bool *3
+contravariant
+builtins.bool"builtins.bool 8rM
+	__bound__typing.TypeVar.__bound__&
+Union[Any,None]
+Any
+Nonera
+__constraints__typing.TypeVar.__constraints__.
+builtins.tuple[Any]
+Any"builtins.tuplerM
+__covariant__typing.TypeVar.__covariant__
+builtins.bool"builtins.boolrU
+__contravariant__ typing.TypeVar.__contravariant__
+builtins.bool"builtins.boolƒ
+_SpecialFormtyping._SpecialForm"builtins.object*ã
+__getitem__typing._SpecialForm.__getitem__""
+builtins.object"builtins.object*,*
+typing._SpecialForm"typing._SpecialForm*	
+Any8à
+_Aliastyping._Alias"builtins.object*^
+__getitem__typing._Alias.__getitem__"
+Any* 
+typing._Alias"typing._Alias*	
+Any2
+_ProtocolMetatyping._ProtocolMeta"abc.ABCMetaœ
+SupportsInttyping.SupportsInt"builtins.object*á
+__int__typing.SupportsInt.__int__"
+builtins.int"builtins.int**(
+typing.SupportsInt"typing.SupportsInt0:abc.abstractmethod@8@Xbabc.ABCMeta·
+SupportsFloattyping.SupportsFloat"builtins.object*ï
+	__float__typing.SupportsFloat.__float__" 
+builtins.float"builtins.float*.,
+typing.SupportsFloat"typing.SupportsFloat0:abc.abstractmethod@8@Xbabc.ABCMetaÛ
+SupportsComplextyping.SupportsComplex"builtins.object*£
+__complex__"typing.SupportsComplex.__complex__"$
+builtins.complex"builtins.complex*20
+typing.SupportsComplex"typing.SupportsComplex0:abc.abstractmethod@8@Xbabc.ABCMetaÈ
+SupportsBytestyping.SupportsBytes"builtins.object*ù
+	__bytes__typing.SupportsBytes.__bytes__" 
+builtins.bytes"builtins.bytes*6
+self,
+typing.SupportsBytes"typing.SupportsBytes0:abc.abstractmethod@8@Xbabc.ABCMetaÂ
+SupportsIndextyping.SupportsIndex"builtins.object*ô
+	__index__typing.SupportsIndex.__index__"
+builtins.int"builtins.int*6
+self,
+typing.SupportsIndex"typing.SupportsIndex0:abc.abstractmethod@8@Xbabc.ABCMeta¿
+SupportsAbstyping.SupportsAbs"builtins.object*Ö
+__abs__typing.SupportsAbs.__abs__"E
+typing._T_co"
+builtins.object"builtins.object"builtins.object*}
+ typing.SupportsAbs[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.SupportsAbs0:abc.abstractmethod@8PXø
+SupportsRoundtyping.SupportsRound"builtins.object2Ä
+	__round__typing.SupportsRound.__round__É
+	__round__typing.SupportsRound.__round__"
+builtins.int"builtins.int*å
+selfÅ
+"typing.SupportsRound[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.SupportsRound0:typing.overload:abc.abstractmethod@XÃ
+	__round__typing.SupportsRound.__round__"E
+typing._T_co"
+builtins.object"builtins.object"builtins.object*å
+selfÅ
+"typing.SupportsRound[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.SupportsRound*
+builtins.int"builtins.int0:typing.overload:abc.abstractmethod@X8PX∞
+Sizedtyping.Sized"builtins.object*u
+__len__typing.Sized.__len__"
+builtins.int"builtins.int*
+typing.Sized"typing.Sized0:abc.abstractmethod@8@Xbabc.ABCMeta 
+Hashabletyping.Hashable"builtins.object*à
+__hash__typing.Hashable.__hash__"
+builtins.int"builtins.int*,
+self"
+typing.Hashable"typing.Hashable0:abc.abstractmethod@8@Xbabc.ABCMetaÂ
+Iterabletyping.Iterable"builtins.object*∞
+__iter__typing.Iterable.__iter__"w
+typing.Iterator[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Iterator*yw
+typing.Iterable[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Iterable0:abc.abstractmethod@8PX◊
+Iteratortyping.Iterator"typing.Iterable*á
+__next__typing.Iterator.__next__"E
+typing._T_co"
+builtins.object"builtins.object"builtins.object*Å
+selfw
+typing.Iterator[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Iterator0:abc.abstractmethod@*ò
+__iter__typing.Iterator.__iter__"w
+typing.Iterator[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Iterator*yw
+typing.Iterator[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Iterator8PX˜
+
+Reversibletyping.Reversible"typing.Iterable*æ
+__reversed__typing.Reversible.__reversed__"w
+typing.Iterator[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Iterator*}{
+typing.Reversible[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Reversible0:abc.abstractmethod@8PX≤(
+	Generatortyping.Generator"typing.Iterator*£
+__next__typing.Generator.__next__"E
+typing._T_co"
+builtins.object"builtins.object"builtins.object*¥
+self©
+<typing.Generator[typing._T_co,typing._T_contra,typing._V_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.objectE
+typing._V_co"
+builtins.object"builtins.object"builtins.object"typing.Generator*Ä
+sendtyping.Generator.send"E
+typing._T_co"
+builtins.object"builtins.object"builtins.object*¥
+self©
+<typing.Generator[typing._T_co,typing._T_contra,typing._V_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.objectE
+typing._V_co"
+builtins.object"builtins.object"builtins.object"typing.Generator*KI
+typing._T_contra"
+builtins.object"builtins.object"builtins.object0:abc.abstractmethod@*‡
+closetyping.Generator.close"
+None*¥
+self©
+<typing.Generator[typing._T_co,typing._T_contra,typing._V_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.objectE
+typing._V_co"
+builtins.object"builtins.object"builtins.object"typing.Generator*Ä
+__iter__typing.Generator.__iter__"©
+<typing.Generator[typing._T_co,typing._T_contra,typing._V_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.objectE
+typing._V_co"
+builtins.object"builtins.object"builtins.object"typing.Generator*¨©
+<typing.Generator[typing._T_co,typing._T_contra,typing._V_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.objectE
+typing._V_co"
+builtins.object"builtins.object"builtins.object"typing.Generator*ì
+gi_codetyping.Generator.gi_code" 
+types.CodeType"types.CodeType*¥
+self©
+<typing.Generator[typing._T_co,typing._T_contra,typing._V_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.objectE
+typing._V_co"
+builtins.object"builtins.object"builtins.object"typing.Generator0:builtins.property`*ó
+gi_frametyping.Generator.gi_frame""
+types.FrameType"types.FrameType*¥
+self©
+<typing.Generator[typing._T_co,typing._T_contra,typing._V_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.objectE
+typing._V_co"
+builtins.object"builtins.object"builtins.object"typing.Generator0:builtins.property`*ó
+
+gi_runningtyping.Generator.gi_running"
+builtins.bool"builtins.bool*¥
+self©
+<typing.Generator[typing._T_co,typing._T_contra,typing._V_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.objectE
+typing._V_co"
+builtins.object"builtins.object"builtins.object"typing.Generator0:builtins.property`*É
+gi_yieldfromtyping.Generator.gi_yieldfrom"Ö
+)Union[typing.Generator[Any,Any,Any],None]L
+typing.Generator[Any,Any,Any]
+Any
+Any
+Any"typing.Generator
+None*¥
+self©
+<typing.Generator[typing._T_co,typing._T_contra,typing._V_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.objectE
+typing._V_co"
+builtins.object"builtins.object"builtins.object"typing.Generator0:builtins.property`2†
+throwtyping.Generator.throwí
+throwtyping.Generator.throw"E
+typing._T_co"
+builtins.object"builtins.object"builtins.object*¥
+self©
+<typing.Generator[typing._T_co,typing._T_contra,typing._V_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.objectE
+typing._V_co"
+builtins.object"builtins.object"builtins.object"typing.Generator*ZX
+Type[builtins.BaseException]0
+builtins.BaseException"builtins.BaseException"type*åá
+-Union[builtins.BaseException,builtins.object]0
+builtins.BaseException"builtins.BaseException"
+builtins.object"builtins.object *]Y
+Union[types.TracebackType,None]*
+types.TracebackType"types.TracebackType
+None 0:typing.overload:abc.abstractmethod@XÈ
+throwtyping.Generator.throw"E
+typing._T_co"
+builtins.object"builtins.object"builtins.object*¥
+self©
+<typing.Generator[typing._T_co,typing._T_contra,typing._V_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.objectE
+typing._V_co"
+builtins.object"builtins.object"builtins.object"typing.Generator*20
+builtins.BaseException"builtins.BaseException*
+None *]Y
+Union[types.TracebackType,None]*
+types.TracebackType"types.TracebackType
+None 0:typing.overload:abc.abstractmethod@XPî
+	Awaitabletyping.Awaitable"builtins.object*›
+	__await__typing.Awaitable.__await__"ï
+'typing.Generator[Any,None,typing._T_co]
+Any
+NoneE
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Generator*É
+selfy
+typing.Awaitable[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Awaitable0:abc.abstractmethod@8PXá 
+	Coroutinetyping.Coroutine"typing.Awaitable*õ
+cr_awaittyping.Coroutine.cr_await"&
+Union[Any,None]
+Any
+None*¥
+self©
+<typing.Coroutine[typing._T_co,typing._T_contra,typing._V_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.objectE
+typing._V_co"
+builtins.object"builtins.object"builtins.object"typing.Coroutine0:builtins.property`*ì
+cr_codetyping.Coroutine.cr_code" 
+types.CodeType"types.CodeType*¥
+self©
+<typing.Coroutine[typing._T_co,typing._T_contra,typing._V_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.objectE
+typing._V_co"
+builtins.object"builtins.object"builtins.object"typing.Coroutine0:builtins.property`*ó
+cr_frametyping.Coroutine.cr_frame""
+types.FrameType"types.FrameType*¥
+self©
+<typing.Coroutine[typing._T_co,typing._T_contra,typing._V_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.objectE
+typing._V_co"
+builtins.object"builtins.object"builtins.object"typing.Coroutine0:builtins.property`*ó
+
+cr_runningtyping.Coroutine.cr_running"
+builtins.bool"builtins.bool*¥
+self©
+<typing.Coroutine[typing._T_co,typing._T_contra,typing._V_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.objectE
+typing._V_co"
+builtins.object"builtins.object"builtins.object"typing.Coroutine0:builtins.property`*Ä
+sendtyping.Coroutine.send"E
+typing._T_co"
+builtins.object"builtins.object"builtins.object*¥
+self©
+<typing.Coroutine[typing._T_co,typing._T_contra,typing._V_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.objectE
+typing._V_co"
+builtins.object"builtins.object"builtins.object"typing.Coroutine*KI
+typing._T_contra"
+builtins.object"builtins.object"builtins.object0:abc.abstractmethod@*¯
+closetyping.Coroutine.close"
+None*¥
+self©
+<typing.Coroutine[typing._T_co,typing._T_contra,typing._V_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.objectE
+typing._V_co"
+builtins.object"builtins.object"builtins.object"typing.Coroutine0:abc.abstractmethod@2†
+throwtyping.Coroutine.throwí
+throwtyping.Coroutine.throw"E
+typing._T_co"
+builtins.object"builtins.object"builtins.object*¥
+self©
+<typing.Coroutine[typing._T_co,typing._T_contra,typing._V_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.objectE
+typing._V_co"
+builtins.object"builtins.object"builtins.object"typing.Coroutine*ZX
+Type[builtins.BaseException]0
+builtins.BaseException"builtins.BaseException"type*åá
+-Union[builtins.BaseException,builtins.object]0
+builtins.BaseException"builtins.BaseException"
+builtins.object"builtins.object *]Y
+Union[types.TracebackType,None]*
+types.TracebackType"types.TracebackType
+None 0:typing.overload:abc.abstractmethod@XÈ
+throwtyping.Coroutine.throw"E
+typing._T_co"
+builtins.object"builtins.object"builtins.object*¥
+self©
+<typing.Coroutine[typing._T_co,typing._T_contra,typing._V_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.objectE
+typing._V_co"
+builtins.object"builtins.object"builtins.object"typing.Coroutine*20
+builtins.BaseException"builtins.BaseException*
+None *]Y
+Union[types.TracebackType,None]*
+types.TracebackType"types.TracebackType
+None 0:typing.overload:abc.abstractmethod@XPrK
+__qualname__typing.Coroutine.__qualname__
+builtins.str"builtins.strf
+AwaitableGeneratortyping.AwaitableGenerator"typing.Awaitable"typing.Generator8@Pbabc.ABCMetaï
+AsyncIterabletyping.AsyncIterable"builtins.object*÷
+	__aiter__typing.AsyncIterable.__aiter__"Å
+"typing.AsyncIterator[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.AsyncIterator*å
+selfÅ
+"typing.AsyncIterable[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.AsyncIterable0:abc.abstractmethod@8PX“
+AsyncIteratortyping.AsyncIterator"typing.AsyncIterable*Õ
+	__anext__typing.AsyncIterator.__anext__"y
+typing.Awaitable[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Awaitable*å
+selfÅ
+"typing.AsyncIterator[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.AsyncIterator0:abc.abstractmethod@*æ
+	__aiter__typing.AsyncIterator.__aiter__"Å
+"typing.AsyncIterator[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.AsyncIterator*å
+selfÅ
+"typing.AsyncIterator[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.AsyncIterator8PX◊
+AsyncGeneratortyping.AsyncGenerator"typing.AsyncIterator*î
+	__anext__typing.AsyncGenerator.__anext__"y
+typing.Awaitable[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Awaitable*Í
+selfﬂ
+4typing.AsyncGenerator[typing._T_co,typing._T_contra]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.object"typing.AsyncGenerator*Ò
+asendtyping.AsyncGenerator.asend"y
+typing.Awaitable[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Awaitable*Í
+selfﬂ
+4typing.AsyncGenerator[typing._T_co,typing._T_contra]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.object"typing.AsyncGenerator*KI
+typing._T_contra"
+builtins.object"builtins.object"builtins.object0:abc.abstractmethod@*…
+aclosetyping.AsyncGenerator.aclose"4
+typing.Awaitable[None]
+None"typing.Awaitable*Í
+selfﬂ
+4typing.AsyncGenerator[typing._T_co,typing._T_contra]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.object"typing.AsyncGenerator*∑
+ag_awaittyping.AsyncGenerator.ag_await"
+Any*Í
+selfﬂ
+4typing.AsyncGenerator[typing._T_co,typing._T_contra]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.object"typing.AsyncGenerator0:builtins.property`*Œ
+ag_codetyping.AsyncGenerator.ag_code" 
+types.CodeType"types.CodeType*Í
+selfﬂ
+4typing.AsyncGenerator[typing._T_co,typing._T_contra]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.object"typing.AsyncGenerator0:builtins.property`*“
+ag_frametyping.AsyncGenerator.ag_frame""
+types.FrameType"types.FrameType*Í
+selfﬂ
+4typing.AsyncGenerator[typing._T_co,typing._T_contra]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.object"typing.AsyncGenerator0:builtins.property`*“
+
+ag_running typing.AsyncGenerator.ag_running"
+builtins.bool"builtins.bool*Í
+selfﬂ
+4typing.AsyncGenerator[typing._T_co,typing._T_contra]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.object"typing.AsyncGenerator0:builtins.property`2â
+athrowtyping.AsyncGenerator.athrowÉ
+athrowtyping.AsyncGenerator.athrow"y
+typing.Awaitable[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Awaitable*Í
+selfﬂ
+4typing.AsyncGenerator[typing._T_co,typing._T_contra]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.object"typing.AsyncGenerator*ZX
+Type[builtins.BaseException]0
+builtins.BaseException"builtins.BaseException"type*åá
+-Union[builtins.BaseException,builtins.object]0
+builtins.BaseException"builtins.BaseException"
+builtins.object"builtins.object *]Y
+Union[types.TracebackType,None]*
+types.TracebackType"types.TracebackType
+None 0:typing.overload:abc.abstractmethod@X⁄
+athrowtyping.AsyncGenerator.athrow"y
+typing.Awaitable[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Awaitable*Í
+selfﬂ
+4typing.AsyncGenerator[typing._T_co,typing._T_contra]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectI
+typing._T_contra"
+builtins.object"builtins.object"builtins.object"typing.AsyncGenerator*20
+builtins.BaseException"builtins.BaseException*
+None *]Y
+Union[types.TracebackType,None]*
+types.TracebackType"types.TracebackType
+None 0:typing.overload:abc.abstractmethod@XPø
+	Containertyping.Container"builtins.object*à
+__contains__typing.Container.__contains__"
+builtins.bool"builtins.bool*{y
+typing.Container[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Container*$"
+builtins.object"builtins.object0:abc.abstractmethod@8PX§
+
+Collectiontyping.Collection"typing.Iterable"typing.Container*Ÿ
+__len__typing.Collection.__len__"
+builtins.int"builtins.int*}{
+typing.Collection[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Collection0:abc.abstractmethod@8PXÀ
+Sequencetyping.Sequence"typing.Collection"typing.Reversible*©
+indextyping.Sequence.index"
+builtins.int"builtins.int*Å
+selfw
+typing.Sequence[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Sequence*
+value
+Any*)
+start
+builtins.int"builtins.int *(
+stop
+builtins.int"builtins.int *‘
+counttyping.Sequence.count"
+builtins.int"builtins.int*Å
+selfw
+typing.Sequence[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Sequence*
+value
+Any*Ì
+__contains__typing.Sequence.__contains__"
+builtins.bool"builtins.bool*yw
+typing.Sequence[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Sequence*$"
+builtins.object"builtins.object*ò
+__iter__typing.Sequence.__iter__"w
+typing.Iterator[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Iterator*yw
+typing.Sequence[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Sequence*†
+__reversed__typing.Sequence.__reversed__"w
+typing.Iterator[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Iterator*yw
+typing.Sequence[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Sequence2‘
+__getitem__typing.Sequence.__getitem__∑
+__getitem__typing.Sequence.__getitem__"E
+typing._T_co"
+builtins.object"builtins.object"builtins.object*yw
+typing.Sequence[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Sequence*
+builtins.int"builtins.int0:typing.overload:abc.abstractmethod@XÌ
+__getitem__typing.Sequence.__getitem__"w
+typing.Sequence[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Sequence*yw
+typing.Sequence[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.Sequence*" 
+builtins.slice"builtins.slice0:typing.overload:abc.abstractmethod@XPÜ$
+MutableSequencetyping.MutableSequence"typing.Sequence*Õ
+inserttyping.MutableSequence.insert"
+None*â
+self
+!typing.MutableSequence[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSequence*'
+index
+builtins.int"builtins.int*M
+valueB
+	typing._T"
+builtins.object"builtins.object"builtins.object0:abc.abstractmethod@*å
+appendtyping.MutableSequence.append"
+None*â
+self
+!typing.MutableSequence[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSequence*M
+valueB
+	typing._T"
+builtins.object"builtins.object"builtins.object*ª
+cleartyping.MutableSequence.clear"
+None*â
+self
+!typing.MutableSequence[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSequence*º
+extendtyping.MutableSequence.extend"
+None*â
+self
+!typing.MutableSequence[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSequence*}
+valuesq
+typing.Iterable[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.Iterable*ø
+reversetyping.MutableSequence.reverse"
+None*â
+self
+!typing.MutableSequence[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSequence*ú
+poptyping.MutableSequence.pop"B
+	typing._T"
+builtins.object"builtins.object"builtins.object*â
+self
+!typing.MutableSequence[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSequence*)
+index
+builtins.int"builtins.int *å
+removetyping.MutableSequence.remove"
+None*â
+self
+!typing.MutableSequence[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSequence*M
+valueB
+	typing._T"
+builtins.object"builtins.object"builtins.object*ô
+__iadd__typing.MutableSequence.__iadd__"∏
+typing.MutableSequence.Self
+!typing.MutableSequence[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSequence"typing.MutableSequence*ª∏
+typing.MutableSequence.Self
+!typing.MutableSequence[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSequence"typing.MutableSequence*sq
+typing.Iterable[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.Iterable2Ä
+__getitem__"typing.MutableSequence.__getitem__ƒ
+__getitem__"typing.MutableSequence.__getitem__"B
+	typing._T"
+builtins.object"builtins.object"builtins.object*Å
+!typing.MutableSequence[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSequence*
+builtins.int"builtins.int0:typing.overload:abc.abstractmethod@XÖ
+__getitem__"typing.MutableSequence.__getitem__"
+!typing.MutableSequence[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSequence*Å
+!typing.MutableSequence[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSequence*" 
+builtins.slice"builtins.slice0:typing.overload:abc.abstractmethod@X2ä
+__setitem__"typing.MutableSequence.__setitem__–
+__setitem__"typing.MutableSequence.__setitem__"
+None*Å
+!typing.MutableSequence[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSequence*
+builtins.int"builtins.int*DB
+	typing._T"
+builtins.object"builtins.object"builtins.object0:typing.overload:abc.abstractmethod@XÉ
+__setitem__"typing.MutableSequence.__setitem__"
+None*Å
+!typing.MutableSequence[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSequence*" 
+builtins.slice"builtins.slice*sq
+typing.Iterable[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.Iterable0:typing.overload:abc.abstractmethod@X2œ
+__delitem__"typing.MutableSequence.__delitem__ä
+__delitem__"typing.MutableSequence.__delitem__"
+None*Å
+!typing.MutableSequence[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSequence*
+builtins.int"builtins.int0:typing.overload:abc.abstractmethod@Xé
+__delitem__"typing.MutableSequence.__delitem__"
+None*Å
+!typing.MutableSequence[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSequence*" 
+builtins.slice"builtins.slice0:typing.overload:abc.abstractmethod@XP®
+AbstractSettyping.AbstractSet"typing.Collection*é
+__contains__typing.AbstractSet.__contains__"
+builtins.bool"builtins.bool*}
+ typing.AbstractSet[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.AbstractSet*$"
+builtins.object"builtins.object0:abc.abstractmethod@*…
+_hashtyping.AbstractSet._hash"
+builtins.int"builtins.int*á
+self}
+ typing.AbstractSet[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.AbstractSet*˛
+__le__typing.AbstractSet.__le__"
+builtins.bool"builtins.bool*}
+ typing.AbstractSet[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.AbstractSet*86
+typing.AbstractSet[Any]
+Any"typing.AbstractSet*˛
+__lt__typing.AbstractSet.__lt__"
+builtins.bool"builtins.bool*}
+ typing.AbstractSet[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.AbstractSet*86
+typing.AbstractSet[Any]
+Any"typing.AbstractSet*˛
+__gt__typing.AbstractSet.__gt__"
+builtins.bool"builtins.bool*}
+ typing.AbstractSet[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.AbstractSet*86
+typing.AbstractSet[Any]
+Any"typing.AbstractSet*˛
+__ge__typing.AbstractSet.__ge__"
+builtins.bool"builtins.bool*}
+ typing.AbstractSet[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.AbstractSet*86
+typing.AbstractSet[Any]
+Any"typing.AbstractSet*ﬂ
+__and__typing.AbstractSet.__and__"}
+ typing.AbstractSet[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.AbstractSet*}
+ typing.AbstractSet[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.AbstractSet*86
+typing.AbstractSet[Any]
+Any"typing.AbstractSet*ò
+__or__typing.AbstractSet.__or__"ˆ
+1typing.AbstractSet[Union[typing._T_co,typing._T]]¨
+Union[typing._T_co,typing._T]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectB
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.AbstractSet*}
+ typing.AbstractSet[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.AbstractSet*yw
+typing.AbstractSet[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.AbstractSet*ﬂ
+__sub__typing.AbstractSet.__sub__"}
+ typing.AbstractSet[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.AbstractSet*}
+ typing.AbstractSet[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.AbstractSet*86
+typing.AbstractSet[Any]
+Any"typing.AbstractSet*ö
+__xor__typing.AbstractSet.__xor__"ˆ
+1typing.AbstractSet[Union[typing._T_co,typing._T]]¨
+Union[typing._T_co,typing._T]E
+typing._T_co"
+builtins.object"builtins.object"builtins.objectB
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.AbstractSet*}
+ typing.AbstractSet[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.AbstractSet*yw
+typing.AbstractSet[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.AbstractSet*í
+
+isdisjointtyping.AbstractSet.isdisjoint"
+builtins.bool"builtins.bool*á
+self}
+ typing.AbstractSet[typing._T_co]E
+typing._T_co"
+builtins.object"builtins.object"builtins.object"typing.AbstractSet*;
+other0
+typing.Iterable[Any]
+Any"typing.IterableP¿
+
+MutableSettyping.MutableSet"typing.AbstractSet*é
+addtyping.MutableSet.add"
+None*
+selfu
+typing.MutableSet[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSet*M
+valueB
+	typing._T"
+builtins.object"builtins.object"builtins.object0:abc.abstractmethod@*ñ
+discardtyping.MutableSet.discard"
+None*
+selfu
+typing.MutableSet[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSet*M
+valueB
+	typing._T"
+builtins.object"builtins.object"builtins.object0:abc.abstractmethod@*´
+cleartyping.MutableSet.clear"
+None*
+selfu
+typing.MutableSet[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSet*·
+poptyping.MutableSet.pop"B
+	typing._T"
+builtins.object"builtins.object"builtins.object*
+selfu
+typing.MutableSet[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSet*¸
+removetyping.MutableSet.remove"
+None*
+selfu
+typing.MutableSet[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSet*M
+valueB
+	typing._T"
+builtins.object"builtins.object"builtins.object*
+__ior__typing.MutableSet.__ior__"§
+typing.MutableSet.Selfu
+typing.MutableSet[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSet"typing.MutableSet*ß§
+typing.MutableSet.Selfu
+typing.MutableSet[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSet"typing.MutableSet*yw
+typing.AbstractSet[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.AbstractSet*±
+__iand__typing.MutableSet.__iand__"§
+typing.MutableSet.Selfu
+typing.MutableSet[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSet"typing.MutableSet*ß§
+typing.MutableSet.Selfu
+typing.MutableSet[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSet"typing.MutableSet*86
+typing.AbstractSet[Any]
+Any"typing.AbstractSet*Ú
+__ixor__typing.MutableSet.__ixor__"§
+typing.MutableSet.Selfu
+typing.MutableSet[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSet"typing.MutableSet*ß§
+typing.MutableSet.Selfu
+typing.MutableSet[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSet"typing.MutableSet*yw
+typing.AbstractSet[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.AbstractSet*±
+__isub__typing.MutableSet.__isub__"§
+typing.MutableSet.Selfu
+typing.MutableSet[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSet"typing.MutableSet*ß§
+typing.MutableSet.Selfu
+typing.MutableSet[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSet"typing.MutableSet*86
+typing.AbstractSet[Any]
+Any"typing.AbstractSetP“
+MappingViewtyping.MappingView"typing.Sized*Ø
+__init__typing.MappingView.__init__"
+None*2
+self(
+typing.MappingView"typing.MappingView*H
+mapping;
+typing.Mapping[Any,Any]
+Any
+Any"typing.Mapping*o
+__len__typing.MappingView.__len__"
+builtins.int"builtins.int**(
+typing.MappingView"typing.MappingViewù7
+	ItemsViewtyping.ItemsView"typing.MappingView"typing.AbstractSet*Ï
+__init__typing.ItemsView.__init__"
+None*‹
+self—
+-typing.ItemsView[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.ItemsView*€
+mappingÕ
++typing.Mapping[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.Mapping*™
+__and__typing.ItemsView.__and__"˘
+0builtins.set[Tuple[typing._KT_co,typing._VT_co]]∂
+"Tuple[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"builtins.set*‘—
+-typing.ItemsView[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.ItemsView*20
+typing.Iterable[Any]
+Any"typing.Iterable*ﬁ
+__rand__typing.ItemsView.__rand__"k
+builtins.set[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"builtins.set*‘—
+-typing.ItemsView[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.ItemsView*sq
+typing.Iterable[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.Iterable* 
+__contains__typing.ItemsView.__contains__"
+builtins.bool"builtins.bool*‘—
+-typing.ItemsView[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.ItemsView*$"
+builtins.object"builtins.object*˛
+__iter__typing.ItemsView.__iter__"ˇ
+3typing.Iterator[Tuple[typing._KT_co,typing._VT_co]]∂
+"Tuple[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.Iterator*‘—
+-typing.ItemsView[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.ItemsView*Ü
+__reversed__typing.ItemsView.__reversed__"ˇ
+3typing.Iterator[Tuple[typing._KT_co,typing._VT_co]]∂
+"Tuple[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.Iterator*‘—
+-typing.ItemsView[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.ItemsView*¯
+__or__typing.ItemsView.__or__"à
+Abuiltins.set[Union[Tuple[typing._KT_co,typing._VT_co],typing._T]]¥
+3Union[Tuple[typing._KT_co,typing._VT_co],typing._T]∂
+"Tuple[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.objectB
+	typing._T"
+builtins.object"builtins.object"builtins.object"builtins.set*‘—
+-typing.ItemsView[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.ItemsView*sq
+typing.Iterable[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.Iterable*˙
+__ror__typing.ItemsView.__ror__"à
+Abuiltins.set[Union[Tuple[typing._KT_co,typing._VT_co],typing._T]]¥
+3Union[Tuple[typing._KT_co,typing._VT_co],typing._T]∂
+"Tuple[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.objectB
+	typing._T"
+builtins.object"builtins.object"builtins.object"builtins.set*‘—
+-typing.ItemsView[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.ItemsView*sq
+typing.Iterable[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.Iterable*™
+__sub__typing.ItemsView.__sub__"˘
+0builtins.set[Tuple[typing._KT_co,typing._VT_co]]∂
+"Tuple[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"builtins.set*‘—
+-typing.ItemsView[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.ItemsView*20
+typing.Iterable[Any]
+Any"typing.Iterable*ﬁ
+__rsub__typing.ItemsView.__rsub__"k
+builtins.set[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"builtins.set*‘—
+-typing.ItemsView[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.ItemsView*sq
+typing.Iterable[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.Iterable*˙
+__xor__typing.ItemsView.__xor__"à
+Abuiltins.set[Union[Tuple[typing._KT_co,typing._VT_co],typing._T]]¥
+3Union[Tuple[typing._KT_co,typing._VT_co],typing._T]∂
+"Tuple[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.objectB
+	typing._T"
+builtins.object"builtins.object"builtins.object"builtins.set*‘—
+-typing.ItemsView[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.ItemsView*sq
+typing.Iterable[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.Iterable*¸
+__rxor__typing.ItemsView.__rxor__"à
+Abuiltins.set[Union[Tuple[typing._KT_co,typing._VT_co],typing._T]]¥
+3Union[Tuple[typing._KT_co,typing._VT_co],typing._T]∂
+"Tuple[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.objectB
+	typing._T"
+builtins.object"builtins.object"builtins.object"builtins.set*‘—
+-typing.ItemsView[typing._KT_co,typing._VT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.ItemsView*sq
+typing.Iterable[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.IterablePá%
+KeysViewtyping.KeysView"typing.MappingView"typing.AbstractSet*…
+__init__typing.KeysView.__init__"
+None*É
+selfy
+typing.KeysView[typing._KT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.object"typing.KeysView*í
+mappingÑ
+!typing.Mapping[typing._KT_co,Any]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.object
+Any"typing.Mapping*»
+__and__typing.KeysView.__and__"s
+builtins.set[typing._KT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.object"builtins.set*{y
+typing.KeysView[typing._KT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.object"typing.KeysView*20
+typing.Iterable[Any]
+Any"typing.Iterable*É
+__rand__typing.KeysView.__rand__"k
+builtins.set[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"builtins.set*{y
+typing.KeysView[typing._KT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.object"typing.KeysView*sq
+typing.Iterable[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.Iterable*Ô
+__contains__typing.KeysView.__contains__"
+builtins.bool"builtins.bool*{y
+typing.KeysView[typing._KT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.object"typing.KeysView*$"
+builtins.object"builtins.object*ú
+__iter__typing.KeysView.__iter__"y
+typing.Iterator[typing._KT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.object"typing.Iterator*{y
+typing.KeysView[typing._KT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.object"typing.KeysView*§
+__reversed__typing.KeysView.__reversed__"y
+typing.Iterator[typing._KT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.object"typing.Iterator*{y
+typing.KeysView[typing._KT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.object"typing.KeysView*Ç
+__or__typing.KeysView.__or__"Ì
+,builtins.set[Union[typing._KT_co,typing._T]]Æ
+Union[typing._KT_co,typing._T]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectB
+	typing._T"
+builtins.object"builtins.object"builtins.object"builtins.set*{y
+typing.KeysView[typing._KT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.object"typing.KeysView*sq
+typing.Iterable[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.Iterable*Ñ
+__ror__typing.KeysView.__ror__"Ì
+,builtins.set[Union[typing._KT_co,typing._T]]Æ
+Union[typing._KT_co,typing._T]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectB
+	typing._T"
+builtins.object"builtins.object"builtins.object"builtins.set*{y
+typing.KeysView[typing._KT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.object"typing.KeysView*sq
+typing.Iterable[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.Iterable*»
+__sub__typing.KeysView.__sub__"s
+builtins.set[typing._KT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.object"builtins.set*{y
+typing.KeysView[typing._KT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.object"typing.KeysView*20
+typing.Iterable[Any]
+Any"typing.Iterable*É
+__rsub__typing.KeysView.__rsub__"k
+builtins.set[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"builtins.set*{y
+typing.KeysView[typing._KT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.object"typing.KeysView*sq
+typing.Iterable[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.Iterable*Ñ
+__xor__typing.KeysView.__xor__"Ì
+,builtins.set[Union[typing._KT_co,typing._T]]Æ
+Union[typing._KT_co,typing._T]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectB
+	typing._T"
+builtins.object"builtins.object"builtins.object"builtins.set*{y
+typing.KeysView[typing._KT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.object"typing.KeysView*sq
+typing.Iterable[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.Iterable*Ü
+__rxor__typing.KeysView.__rxor__"Ì
+,builtins.set[Union[typing._KT_co,typing._T]]Æ
+Union[typing._KT_co,typing._T]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.objectB
+	typing._T"
+builtins.object"builtins.object"builtins.object"builtins.set*{y
+typing.KeysView[typing._KT_co]F
+typing._KT_co"
+builtins.object"builtins.object"builtins.object"typing.KeysView*sq
+typing.Iterable[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"typing.IterableP‰	
+
+ValuesViewtyping.ValuesView"typing.MappingView"typing.Collection*œ
+__init__typing.ValuesView.__init__"
+None*á
+self}
+ typing.ValuesView[typing._VT_co]F
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.ValuesView*í
+mappingÑ
+!typing.Mapping[Any,typing._VT_co]
+AnyF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.Mapping*ı
+__contains__typing.ValuesView.__contains__"
+builtins.bool"builtins.bool*}
+ typing.ValuesView[typing._VT_co]F
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.ValuesView*$"
+builtins.object"builtins.object*¢
+__iter__typing.ValuesView.__iter__"y
+typing.Iterator[typing._VT_co]F
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.Iterator*}
+ typing.ValuesView[typing._VT_co]F
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.ValuesView*™
+__reversed__typing.ValuesView.__reversed__"y
+typing.Iterator[typing._VT_co]F
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.Iterator*}
+ typing.ValuesView[typing._VT_co]F
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.ValuesViewP«
+Mappingtyping.Mapping"typing.Collection*ù
+__getitem__typing.Mapping.__getitem__"F
+typing._VT_co"
+builtins.object"builtins.object"builtins.object* «
+(typing.Mapping[typing._KT,typing._VT_co]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.Mapping*EC
+
+typing._KT"
+builtins.object"builtins.object"builtins.object0:abc.abstractmethod@*¿
+itemstyping.Mapping.items"À
+*typing.ItemsView[typing._KT,typing._VT_co]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.ItemsView*“
+self«
+(typing.Mapping[typing._KT,typing._VT_co]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.Mapping*Â
+keystyping.Mapping.keys"s
+typing.KeysView[typing._KT]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.object"typing.KeysView*“
+self«
+(typing.Mapping[typing._KT,typing._VT_co]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.Mapping*Û
+valuestyping.Mapping.values"}
+ typing.ValuesView[typing._VT_co]F
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.ValuesView*“
+self«
+(typing.Mapping[typing._KT,typing._VT_co]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.Mapping*æ
+__contains__typing.Mapping.__contains__"
+builtins.bool"builtins.bool* «
+(typing.Mapping[typing._KT,typing._VT_co]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.Mapping*$"
+builtins.object"builtins.object2î	
+gettyping.Mapping.getª
+gettyping.Mapping.get"o
+Union[typing._VT_co,None]F
+typing._VT_co"
+builtins.object"builtins.object"builtins.object
+None*“
+self«
+(typing.Mapping[typing._KT,typing._VT_co]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.Mapping*EC
+
+typing._KT"
+builtins.object"builtins.object"builtins.object0:typing.overloadX∫
+gettyping.Mapping.get"Æ
+Union[typing._VT_co,typing._T]F
+typing._VT_co"
+builtins.object"builtins.object"builtins.objectB
+	typing._T"
+builtins.object"builtins.object"builtins.object*“
+self«
+(typing.Mapping[typing._KT,typing._VT_co]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectF
+typing._VT_co"
+builtins.object"builtins.object"builtins.object"typing.Mapping*EC
+
+typing._KT"
+builtins.object"builtins.object"builtins.object*º
+defaultÆ
+Union[typing._VT_co,typing._T]F
+typing._VT_co"
+builtins.object"builtins.object"builtins.objectB
+	typing._T"
+builtins.object"builtins.object"builtins.object0:typing.overloadXP…*
+MutableMappingtyping.MutableMapping"typing.Mapping*µ
+__setitem__!typing.MutableMapping.__setitem__"
+None*“œ
+,typing.MutableMapping[typing._KT,typing._VT]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectC
+
+typing._VT"
+builtins.object"builtins.object"builtins.object"typing.MutableMapping*EC
+
+typing._KT"
+builtins.object"builtins.object"builtins.object*EC
+
+typing._VT"
+builtins.object"builtins.object"builtins.object0:abc.abstractmethod@*Ó
+__delitem__!typing.MutableMapping.__delitem__"
+None*“œ
+,typing.MutableMapping[typing._KT,typing._VT]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectC
+
+typing._VT"
+builtins.object"builtins.object"builtins.object"typing.MutableMapping*EC
+
+typing._KT"
+builtins.object"builtins.object"builtins.object0:abc.abstractmethod@*ã
+cleartyping.MutableMapping.clear"
+None*⁄
+selfœ
+,typing.MutableMapping[typing._KT,typing._VT]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectC
+
+typing._VT"
+builtins.object"builtins.object"builtins.object"typing.MutableMapping*≤
+popitemtyping.MutableMapping.popitem"™
+Tuple[typing._KT,typing._VT]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectC
+
+typing._VT"
+builtins.object"builtins.object"builtins.object*⁄
+selfœ
+,typing.MutableMapping[typing._KT,typing._VT]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectC
+
+typing._VT"
+builtins.object"builtins.object"builtins.object"typing.MutableMapping2Å	
+poptyping.MutableMapping.popû
+poptyping.MutableMapping.pop"C
+
+typing._VT"
+builtins.object"builtins.object"builtins.object*⁄
+selfœ
+,typing.MutableMapping[typing._KT,typing._VT]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectC
+
+typing._VT"
+builtins.object"builtins.object"builtins.object"typing.MutableMapping*EC
+
+typing._KT"
+builtins.object"builtins.object"builtins.object0:typing.overloadXΩ
+poptyping.MutableMapping.pop"®
+Union[typing._VT,typing._T]C
+
+typing._VT"
+builtins.object"builtins.object"builtins.objectB
+	typing._T"
+builtins.object"builtins.object"builtins.object*⁄
+selfœ
+,typing.MutableMapping[typing._KT,typing._VT]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectC
+
+typing._VT"
+builtins.object"builtins.object"builtins.object"typing.MutableMapping*EC
+
+typing._KT"
+builtins.object"builtins.object"builtins.object*∂
+default®
+Union[typing._VT,typing._T]C
+
+typing._VT"
+builtins.object"builtins.object"builtins.objectB
+	typing._T"
+builtins.object"builtins.object"builtins.object0:typing.overloadX2¥
+
+setdefault typing.MutableMapping.setdefaultç
+
+setdefault typing.MutableMapping.setdefault"g
+Union[typing._T,None]B
+	typing._T"
+builtins.object"builtins.object"builtins.object
+None*â
+self˛
+7typing.MutableMapping[typing._KT,Union[typing._T,None]]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectg
+Union[typing._T,None]B
+	typing._T"
+builtins.object"builtins.object"builtins.object
+None"typing.MutableMapping*EC
+
+typing._KT"
+builtins.object"builtins.object"builtins.object*
+None 0:typing.overloadXÛ
+
+setdefault typing.MutableMapping.setdefault"C
+
+typing._VT"
+builtins.object"builtins.object"builtins.object*⁄
+selfœ
+,typing.MutableMapping[typing._KT,typing._VT]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectC
+
+typing._VT"
+builtins.object"builtins.object"builtins.object"typing.MutableMapping*EC
+
+typing._KT"
+builtins.object"builtins.object"builtins.object*EC
+
+typing._VT"
+builtins.object"builtins.object"builtins.object0:typing.overloadX2Ê
+updatetyping.MutableMapping.updateﬁ
+updatetyping.MutableMapping.update"
+None*⁄
+selfœ
+,typing.MutableMapping[typing._KT,typing._VT]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectC
+
+typing._VT"
+builtins.object"builtins.object"builtins.object"typing.MutableMapping*ËÂ
+7_typeshed.SupportsKeysAndGetItem[typing._KT,typing._VT]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectC
+
+typing._VT"
+builtins.object"builtins.object"builtins.object" _typeshed.SupportsKeysAndGetItem*O
+kwargsC
+
+typing._VT"
+builtins.object"builtins.object"builtins.object0:typing.overloadXÊ
+updatetyping.MutableMapping.update"
+None*⁄
+selfœ
+,typing.MutableMapping[typing._KT,typing._VT]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectC
+
+typing._VT"
+builtins.object"builtins.object"builtins.object"typing.MutableMapping*Ì
+-typing.Iterable[Tuple[typing._KT,typing._VT]]™
+Tuple[typing._KT,typing._VT]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectC
+
+typing._VT"
+builtins.object"builtins.object"builtins.object"typing.Iterable*O
+kwargsC
+
+typing._VT"
+builtins.object"builtins.object"builtins.object0:typing.overloadXÛ
+updatetyping.MutableMapping.update"
+None*⁄
+selfœ
+,typing.MutableMapping[typing._KT,typing._VT]C
+
+typing._KT"
+builtins.object"builtins.object"builtins.objectC
+
+typing._VT"
+builtins.object"builtins.object"builtins.object"typing.MutableMapping*O
+kwargsC
+
+typing._VT"
+builtins.object"builtins.object"builtins.object0:typing.overloadXPàB
+IO	typing.IO"typing.Iterator*ƒ
+modetyping.IO.mode"
+builtins.str"builtins.str*w
+selfm
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO0:builtins.property`*ƒ
+nametyping.IO.name"
+builtins.str"builtins.str*w
+selfm
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO0:builtins.property`*≥
+closetyping.IO.close"
+None*w
+selfm
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO0:abc.abstractmethod@* 
+closedtyping.IO.closed"
+builtins.bool"builtins.bool*w
+selfm
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO0:builtins.property`*…
+filenotyping.IO.fileno"
+builtins.int"builtins.int*w
+selfm
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO0:abc.abstractmethod@*≥
+flushtyping.IO.flush"
+None*w
+selfm
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO0:abc.abstractmethod@*À
+isattytyping.IO.isatty"
+builtins.bool"builtins.bool*w
+selfm
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO0:abc.abstractmethod@*ë
+readtyping.IO.read"F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*w
+selfm
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO* 
+builtins.int"builtins.int 0:abc.abstractmethod@*œ
+readabletyping.IO.readable"
+builtins.bool"builtins.bool*w
+selfm
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO0:abc.abstractmethod@*ô
+readlinetyping.IO.readline"F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*w
+selfm
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO* 
+builtins.int"builtins.int 0:abc.abstractmethod@* 
+	readlinestyping.IO.readlines"u
+builtins.list[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"builtins.list*w
+selfm
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO* 
+builtins.int"builtins.int 0:abc.abstractmethod@*á
+seektyping.IO.seek"
+builtins.int"builtins.int*w
+selfm
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO*
+builtins.int"builtins.int* 
+builtins.int"builtins.int 0:abc.abstractmethod@*œ
+seekabletyping.IO.seekable"
+builtins.bool"builtins.bool*w
+selfm
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO0:abc.abstractmethod@*≈
+telltyping.IO.tell"
+builtins.int"builtins.int*w
+selfm
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO0:abc.abstractmethod@*ó
+truncatetyping.IO.truncate"
+builtins.int"builtins.int*w
+selfm
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO*HD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None 0:abc.abstractmethod@*œ
+writabletyping.IO.writable"
+builtins.bool"builtins.bool*w
+selfm
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO0:abc.abstractmethod@*˜
+__next__typing.IO.__next__"F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*w
+selfm
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO0:abc.abstractmethod@*¢
+__iter__typing.IO.__iter__"y
+typing.Iterator[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"typing.Iterator*om
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO0:abc.abstractmethod@*ò
+	__enter__typing.IO.__enter__"m
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO*om
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO0:abc.abstractmethod@*ä
+__exit__typing.IO.__exit__"
+None*om
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO*ìê
+(Union[Type[builtins.BaseException],None]X
+Type[builtins.BaseException]0
+builtins.BaseException"builtins.BaseException"type
+None*db
+"Union[builtins.BaseException,None]0
+builtins.BaseException"builtins.BaseException
+None*[Y
+Union[types.TracebackType,None]*
+types.TracebackType"types.TracebackType
+None0:abc.abstractmethod@2•
+writetyping.IO.writeœ
+writetyping.IO.write"
+builtins.int"builtins.int*L
+selfB
+typing.IO[builtins.str]
+builtins.str"builtins.str"	typing.IO*
+builtins.str"builtins.str0:abc.abstractmethod:typing.overload@Xë
+writetyping.IO.write"
+builtins.int"builtins.int*R
+selfH
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO*Ÿ÷
+ñTypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]û
+ãUnion[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesÈ
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]“
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer0:abc.abstractmethod:typing.overload@X§
+writetyping.IO.write"
+builtins.int"builtins.int*w
+selfm
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO*HF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object0:abc.abstractmethod:typing.overload@X2¥
+
+writelinestyping.IO.writelines˜
+
+writelinestyping.IO.writelines"
+None*L
+selfB
+typing.IO[builtins.str]
+builtins.str"builtins.str"	typing.IO*PN
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable0:abc.abstractmethod:typing.overload@X≈	
+
+writelinestyping.IO.writelines"
+None*R
+selfH
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO*óî
+ßtyping.Iterable[TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]]÷
+ñTypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]û
+ãUnion[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesÈ
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]“
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer"typing.Iterable0:abc.abstractmethod:typing.overload@XÕ
+
+writelinestyping.IO.writelines"
+None*w
+selfm
+typing.IO[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"	typing.IO*{y
+typing.Iterable[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"typing.Iterable0:abc.abstractmethod:typing.overload@XP±
+BinaryIOtyping.BinaryIO"	typing.IO*à
+	__enter__typing.BinaryIO.__enter__""
+typing.BinaryIO"typing.BinaryIO*$"
+typing.BinaryIO"typing.BinaryIO0:abc.abstractmethod@“
+TextIOtyping.TextIO"	typing.IO*É
+buffertyping.TextIO.buffer""
+typing.BinaryIO"typing.BinaryIO*(
+self
+typing.TextIO"typing.TextIO0:builtins.property`*Å
+encodingtyping.TextIO.encoding"
+builtins.str"builtins.str*(
+self
+typing.TextIO"typing.TextIO0:builtins.property`*•
+errorstyping.TextIO.errors"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*(
+self
+typing.TextIO"typing.TextIO0:builtins.property`*ç
+line_bufferingtyping.TextIO.line_buffering"
+builtins.int"builtins.int*(
+self
+typing.TextIO"typing.TextIO0:builtins.property`*l
+newlinestyping.TextIO.newlines"
+Any*(
+self
+typing.TextIO"typing.TextIO0:builtins.property`*~
+	__enter__typing.TextIO.__enter__"
+typing.TextIO"typing.TextIO* 
+typing.TextIO"typing.TextIO0:abc.abstractmethod@?
+
+ByteStringtyping.ByteString"typing.Sequence@babc.ABCMeta•
+
+NamedTupletyping.NamedTuple"builtins.tuple*¶
+_maketyping.NamedTuple._make"B
+	typing._T"
+builtins.object"builtins.object"builtins.object*f
+cls]
+Type[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"type*>
+iterable0
+typing.Iterable[Any]
+Any"typing.Iterable0:builtins.classmethodp*Ø
+_asdicttyping.NamedTuple._asdict"W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*0
+self&
+typing.NamedTuple"typing.NamedTuple*Û
+_replacetyping.NamedTuple._replace"U
+typing.NamedTuple.Self&
+typing.NamedTuple"typing.NamedTuple"typing.NamedTuple*_
+selfU
+typing.NamedTuple.Self&
+typing.NamedTuple"typing.NamedTuple"typing.NamedTuple*
+kwargs
+Any2Ø
+__init__typing.NamedTuple.__init__≥
+__init__typing.NamedTuple.__init__"
+None*0
+self&
+typing.NamedTuple"typing.NamedTuple**
+typename
+builtins.str"builtins.str*ç
+fields
+(typing.Iterable[Tuple[builtins.str,Any]]B
+Tuple[builtins.str,Any]
+builtins.str"builtins.str
+Any"typing.Iterable 0:typing.overloadX–
+__init__typing.NamedTuple.__init__"
+None*0
+self&
+typing.NamedTuple"typing.NamedTuple**
+typename
+builtins.str"builtins.str*
+fields
+None *
+kwargs
+Any0:typing.overloadXr®
+_field_typestyping.NamedTuple._field_typesx
+)builtins.dict[builtins.str,builtins.type]
+builtins.str"builtins.str
+builtins.type"builtins.type"builtins.dictrç
+_field_defaults!typing.NamedTuple._field_defaultsW
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dictrr
+_fieldstyping.NamedTuple._fieldsL
+builtins.tuple[builtins.str]
+builtins.str"builtins.str"builtins.tuplerB
+_sourcetyping.NamedTuple._source
+builtins.str"builtins.strî
+
+_TypedDicttyping._TypedDict"typing.Mapping*÷
+copytyping._TypedDict.copy"U
+typing._TypedDict.Self&
+typing._TypedDict"typing._TypedDict"typing._TypedDict*_
+selfU
+typing._TypedDict.Self&
+typing._TypedDict"typing._TypedDict"typing._TypedDict*∆
+
+setdefaulttyping._TypedDict.setdefault""
+builtins.object"builtins.object*0
+self&
+typing._TypedDict"typing._TypedDict*
+k
+NoReturn
+*/
+default"
+builtins.object"builtins.object*⁄
+poptyping._TypedDict.pop""
+builtins.object"builtins.object*0
+self&
+typing._TypedDict"typing._TypedDict*
+k
+NoReturn
+*Q
+defaultB
+	typing._T"
+builtins.object"builtins.object"builtins.object *¿
+updatetyping._TypedDict.update"
+None*L
+selfB
+	typing._T"
+builtins.object"builtins.object"builtins.object*DB
+	typing._T"
+builtins.object"builtins.object"builtins.object*p
+__delitem__typing._TypedDict.__delitem__"
+None*(&
+typing._TypedDict"typing._TypedDict*
+NoReturn
+*Ô
+itemstyping._TypedDict.items"ö
+9_collections_abc.dict_items[builtins.str,builtins.object]
+builtins.str"builtins.str"
+builtins.object"builtins.object"_collections_abc.dict_items*0
+self&
+typing._TypedDict"typing._TypedDict*Î
+keystyping._TypedDict.keys"ò
+8_collections_abc.dict_keys[builtins.str,builtins.object]
+builtins.str"builtins.str"
+builtins.object"builtins.object"_collections_abc.dict_keys*0
+self&
+typing._TypedDict"typing._TypedDict*Û
+valuestyping._TypedDict.values"ú
+:_collections_abc.dict_values[builtins.str,builtins.object]
+builtins.str"builtins.str"
+builtins.object"builtins.object"_collections_abc.dict_values*0
+self&
+typing._TypedDict"typing._TypedDict8@babc.ABCMetarH
+	__total__typing._TypedDict.__total__
+builtins.bool"builtins.boolÓ
+
+ForwardReftyping.ForwardRef"builtins.object*º
+__init__typing.ForwardRef.__init__"
+None*0
+self&
+typing.ForwardRef"typing.ForwardRef*%
+arg
+builtins.str"builtins.str*1
+is_argument
+builtins.bool"builtins.bool *…
+	_evaluatetyping.ForwardRef._evaluate"&
+Union[Any,None]
+Any
+None*0
+self&
+typing.ForwardRef"typing.ForwardRef*°
+globalnsí
++Union[builtins.dict[builtins.str,Any],None]W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict
+None*†
+localnsí
++Union[builtins.dict[builtins.str,Any],None]W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict
+None*í
+__eq__typing.ForwardRef.__eq__"
+builtins.bool"builtins.bool*(&
+typing.ForwardRef"typing.ForwardRef*$"
+builtins.object"builtins.object8rR
+__forward_arg__!typing.ForwardRef.__forward_arg__
+builtins.str"builtins.strrX
+__forward_code__"typing.ForwardRef.__forward_code__ 
+types.CodeType"types.CodeTyper`
+__forward_evaluated__'typing.ForwardRef.__forward_evaluated__
+builtins.bool"builtins.boolr`
+__forward_value__#typing.ForwardRef.__forward_value__&
+Union[Any,None]
+Any
+Nonerd
+__forward_is_argument__)typing.ForwardRef.__forward_is_argument__
+builtins.bool"builtins.boolr^
+__forward_is_class__&typing.ForwardRef.__forward_is_class__
+builtins.bool"builtins.boolrb
+__forward_module__$typing.ForwardRef.__forward_module__&
+Union[Any,None]
+Any
+Noneˆ
+_finaltyping_extensions.final"e
+typing_extensions._FK
+CallableType[builtins.function]&
+builtins.function"builtins.function*l
+fe
+typing_extensions._FK
+CallableType[builtins.function]&
+builtins.function"builtins.functionÚ
+type_check_onlytyping.type_check_only"Z
+	typing._FK
+CallableType[builtins.function]&
+builtins.function"builtins.function*k
+func_or_clsZ
+	typing._FK
+CallableType[builtins.function]&
+builtins.function"builtins.function›
+overloadtyping.overload"Z
+	typing._FK
+CallableType[builtins.function]&
+builtins.function"builtins.function*d
+funcZ
+	typing._FK
+CallableType[builtins.function]&
+builtins.function"builtins.function§
+finaltyping.final"B
+	typing._T"
+builtins.object"builtins.object"builtins.object*I
+fB
+	typing._T"
+builtins.object"builtins.object"builtins.object[
+NewTypetyping.NewType"
+Any*&
+name
+builtins.str"builtins.str*
+tp
+AnyÊ
+no_type_checktyping.no_type_check"Z
+	typing._FK
+CallableType[builtins.function]&
+builtins.function"builtins.function*c
+argZ
+	typing._FK
+CallableType[builtins.function]&
+builtins.function"builtins.function‚
+no_type_check_decoratortyping.no_type_check_decorator"K
+CallableType[builtins.function]&
+builtins.function"builtins.function*Z
+	decoratorK
+CallableType[builtins.function]&
+builtins.function"builtins.functionÏ
+runtime_checkabletyping.runtime_checkable"Y
+
+typing._TCC
+Type[builtins.object]"
+builtins.object"builtins.object"type"type*b
+clsY
+
+typing._TCC
+Type[builtins.object]"
+builtins.object"builtins.object"type"typeã
+get_type_hintstyping.get_type_hints"W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*Ω
+obj≥
+ﬂTypeAlias[Union[builtins.object,CallableType[builtins.function],types.FunctionType,types.BuiltinFunctionType,types.MethodType,types.ModuleType,types.WrapperDescriptorType,types.MethodWrapperType,types.MethodDescriptorType]]¢
+‘Union[builtins.object,CallableType[builtins.function],types.FunctionType,types.BuiltinFunctionType,types.MethodType,types.ModuleType,types.WrapperDescriptorType,types.MethodWrapperType,types.MethodDescriptorType]"
+builtins.object"builtins.objectK
+CallableType[builtins.function]&
+builtins.function"builtins.function(
+types.FunctionType"types.FunctionType6
+types.BuiltinFunctionType"types.BuiltinFunctionType$
+types.MethodType"types.MethodType$
+types.ModuleType"types.ModuleType:
+types.WrapperDescriptorType"types.WrapperDescriptorType2
+types.MethodWrapperType"types.MethodWrapperType8
+types.MethodDescriptorType"types.MethodDescriptorType"(typing._get_type_hints_obj_allowed_types*£
+globalnsí
++Union[builtins.dict[builtins.str,Any],None]W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict
+None *¢
+localnsí
++Union[builtins.dict[builtins.str,Any],None]W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict
+None \
+get_argstyping.get_args".
+builtins.tuple[Any]
+Any"builtins.tuple*
+tp
+AnyX
+
+get_origintyping.get_origin"&
+Union[Any,None]
+Any
+None*
+tp
+Anyj
+
+_type_reprtyping._type_repr"
+builtins.str"builtins.str*+
+obj"
+builtins.object"builtins.object"⁄
+casttyping.castÊ
+casttyping.cast"B
+	typing._T"
+builtins.object"builtins.object"builtins.object*f
+typ]
+Type[typing._T]B
+	typing._T"
+builtins.object"builtins.object"builtins.object"type*
+val
+Any0:typing.overloadXj
+casttyping.cast"
+Any*%
+typ
+builtins.str"builtins.str*
+val
+Any0:typing.overloadXp
+casttyping.cast"
+Any*+
+typ"
+builtins.object"builtins.object*
+val
+Any0:typing.overloadX*(
+typing_extensionstyping_extensions *c
+_Nevertyping_extensions.Never@
+typing_extensions._SpecialForm"typing_extensions._SpecialForm*e
+__all__typing.__all__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*5
+Any
+typing.Any"
+builtins.object"builtins.object*?
+_promotetyping._promote"
+builtins.object"builtins.object*A
+Uniontyping.Union*
+typing._SpecialForm"typing._SpecialForm*E
+Generictyping.Generic*
+typing._SpecialForm"typing._SpecialForm*G
+Protocoltyping.Protocol*
+typing._SpecialForm"typing._SpecialForm*G
+Callabletyping.Callable*
+typing._SpecialForm"typing._SpecialForm*?
+Typetyping.Type*
+typing._SpecialForm"typing._SpecialForm*G
+NoReturntyping.NoReturn*
+typing._SpecialForm"typing._SpecialForm*G
+ClassVartyping.ClassVar*
+typing._SpecialForm"typing._SpecialForm*G
+Optionaltyping.Optional*
+typing._SpecialForm"typing._SpecialForm*A
+Tupletyping.Tuple*
+typing._SpecialForm"typing._SpecialForm*A
+Finaltyping.Final*
+typing._SpecialForm"typing._SpecialForm*E
+Literaltyping.Literal*
+typing._SpecialForm"typing._SpecialForm*A
+	TypedDicttyping.TypedDict"
+builtins.object"builtins.object*E
+TYPE_CHECKINGtyping.TYPE_CHECKING
+builtins.bool"builtins.bool*Ç
+__annotations__typing.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict

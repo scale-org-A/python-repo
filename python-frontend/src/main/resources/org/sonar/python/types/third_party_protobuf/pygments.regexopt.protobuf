@@ -1,0 +1,24 @@
+
+pygments.regexoptW
+make_charsetpygments.regexopt.make_charset*
+lettersz38z39z310z311z312z313m
+regex_opt_inner!pygments.regexopt.regex_opt_inner*
+strings*
+
+open_parenz38z39z310z311z312z313»
+	regex_optpygments.regexopt.regex_opt"
+Any*
+strings
+Any**
+prefix
+builtins.str"builtins.str **
+suffix
+builtins.str"builtins.str z38z39z310z311z312z313*©
+__annotations__!pygments.regexopt.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*M
+	CS_ESCAPEpygments.regexopt.CS_ESCAPE
+Any*38*39*310*311*312*313*U
+FIRST_ELEMENTpygments.regexopt.FIRST_ELEMENT
+Any*38*39*310*311*312*313

@@ -1,0 +1,64 @@
+
+xml.etree.ElementIncludeq
+FatalIncludeError*xml.etree.ElementInclude.FatalIncludeError"builtins.SyntaxErrorj38j39j310j311j312j313™
+LimitedRecursiveIncludeError5xml.etree.ElementInclude.LimitedRecursiveIncludeError"*xml.etree.ElementInclude.FatalIncludeErrorj39j310j311j312j313ô
+default_loader'xml.etree.ElementInclude.default_loader"“
+1Union[builtins.str,xml.etree.ElementTree.Element]
+builtins.str"builtins.str>
+xml.etree.ElementTree.Element"xml.etree.ElementTree.Element*‡
+hrefü
+‚TypeAlias[Union[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]]Ò
+wUnion[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]
+builtins.int"builtins.int¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"_typeshed.FileDescriptorOrPath*'
+parse
+builtins.str"builtins.str*T
+encodingD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None z38z39z310z311z312z313›
+include xml.etree.ElementInclude.include"
+None*H
+elem>
+xml.etree.ElementTree.Element"xml.etree.ElementTree.Element*•
+loader†
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None z38Ü
+include xml.etree.ElementInclude.include"
+None*H
+elem>
+xml.etree.ElementTree.Element"xml.etree.ElementTree.Element*•
+loader†
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None *T
+base_urlD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *U
+	max_depthD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None z39z310z311z312z313*°
+__annotations__(xml.etree.ElementInclude.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*g
+XINCLUDE!xml.etree.ElementInclude.XINCLUDE
+builtins.str"builtins.str*38*39*310*311*312*313*w
+XINCLUDE_INCLUDE)xml.etree.ElementInclude.XINCLUDE_INCLUDE
+builtins.str"builtins.str*38*39*310*311*312*313*y
+XINCLUDE_FALLBACK*xml.etree.ElementInclude.XINCLUDE_FALLBACK
+builtins.str"builtins.str*38*39*310*311*312*313*‰
+DEFAULT_MAX_INCLUSION_DEPTH4xml.etree.ElementInclude.DEFAULT_MAX_INCLUSION_DEPTH
+builtins.int"builtins.int*39*310*311*312*313

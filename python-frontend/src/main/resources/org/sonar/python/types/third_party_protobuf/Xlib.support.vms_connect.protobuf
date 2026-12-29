@@ -1,0 +1,81 @@
+
+Xlib.support.vms_connectê
+get_display$Xlib.support.vms_connect.get_display"Å
+?Tuple[builtins.str,None,builtins.str,builtins.int,builtins.int]
+builtins.str"builtins.str
+None
+builtins.str"builtins.str
+builtins.int"builtins.int
+builtins.int"builtins.int*Q
+displayD
+Union[builtins.str,None]
+builtins.str"builtins.str
+Nonez38z39z310z311z312z313ý
+
+get_socket#Xlib.support.vms_connect.get_socket"
+socket.socket"socket.socket*Ù
+
+dnameÍ
+
+ÉTypeAlias[Union[builtins.tuple[Any],builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]]]ê
+¾Union[builtins.tuple[Any],builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]].
+builtins.tuple[Any]
+Any"builtins.tuple
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]ž
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer"_socket._Address*0
+protocol"
+builtins.object"builtins.object*Ø
+
+hostÍ
+
+ÉTypeAlias[Union[builtins.tuple[Any],builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]]]ê
+¾Union[builtins.tuple[Any],builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]].
+builtins.tuple[Any]
+Any"builtins.tuple
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]ž
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer"_socket._Address*%
+dno
+builtins.int"builtins.intz38z39z310z311z312z313ã
+get_auth!Xlib.support.vms_connect.get_auth"`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*,
+sock"
+builtins.object"builtins.object*-
+dname"
+builtins.object"builtins.object*,
+host"
+builtins.object"builtins.object*+
+dno"
+builtins.object"builtins.objectz38z39z310z311z312z313*°
+__annotations__(Xlib.support.vms_connect.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*“
+
+display_re#Xlib.support.vms_connect.display_reD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.Pattern*38*39*310*311*312*313

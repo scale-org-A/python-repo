@@ -1,0 +1,184 @@
+
+parsimonious
+
+BadGrammar"parsimonious.exceptions.BadGrammar"parsimonious.utils.StrAndRepr"builtins.Exceptionj38j39j310j311j312j313„
+IncompleteParseError,parsimonious.exceptions.IncompleteParseError""parsimonious.exceptions.ParseErrorj38j39j310j311j312j313Ï
+
+
+ParseError"parsimonious.exceptions.ParseError"parsimonious.utils.StrAndRepr"builtins.Exception*›
+__init__+parsimonious.exceptions.ParseError.__init__"
+None*R
+selfH
+"parsimonious.exceptions.ParseError""parsimonious.exceptions.ParseError*&
+text
+builtins.str"builtins.str*'
+pos
+builtins.int"builtins.int *–
+expr‰
+/Union[parsimonious.expressions.Expression,None]J
+#parsimonious.expressions.Expression"#parsimonious.expressions.Expression
+None z38z39z310z311z312z313*½
+line'parsimonious.exceptions.ParseError.line"
+builtins.int"builtins.int*R
+selfH
+"parsimonious.exceptions.ParseError""parsimonious.exceptions.ParseErrorz38z39z310z311z312z313*Á
+column)parsimonious.exceptions.ParseError.column"
+builtins.int"builtins.int*R
+selfH
+"parsimonious.exceptions.ParseError""parsimonious.exceptions.ParseErrorz38z39z310z311z312z313j38j39j310j311j312j313ri
+text'parsimonious.exceptions.ParseError.text
+builtins.str"builtins.str*38*39*310*311*312*313rg
+pos&parsimonious.exceptions.ParseError.pos
+builtins.int"builtins.int*38*39*310*311*312*313r×
+expr'parsimonious.exceptions.ParseError.expr‰
+/Union[parsimonious.expressions.Expression,None]J
+#parsimonious.expressions.Expression"#parsimonious.expressions.Expression
+None*38*39*310*311*312*313«
+UndefinedLabel&parsimonious.exceptions.UndefinedLabel""parsimonious.exceptions.BadGrammar*’
+__init__/parsimonious.exceptions.UndefinedLabel.__init__"
+None*Z
+selfP
+&parsimonious.exceptions.UndefinedLabel"&parsimonious.exceptions.UndefinedLabel*S
+labelH
+"parsimonious.grammar.LazyReference""parsimonious.grammar.LazyReferencez38z39z310z311z312z313j38j39j310j311j312j313r›
+label,parsimonious.exceptions.UndefinedLabel.labelH
+"parsimonious.grammar.LazyReference""parsimonious.grammar.LazyReference*38*39*310*311*312*313·
+Grammarparsimonious.grammar.Grammar"collections.OrderedDict*’
+__init__%parsimonious.grammar.Grammar.__init__"
+None*F
+self<
+parsimonious.grammar.Grammar"parsimonious.grammar.Grammar*)
+rules
+builtins.str"builtins.str *Å
+
+more_rules´
+|Union[parsimonious.expressions.Expression,TypeAlias[Union[CallableType[builtins.function],CallableType[builtins.function]]]]J
+#parsimonious.expressions.Expression"#parsimonious.expressions.Expressionå
+QTypeAlias[Union[CallableType[builtins.function],CallableType[builtins.function]]]ä
+FUnion[CallableType[builtins.function],CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"'parsimonious.expressions._CALLABLE_TYPEz38z39z310z311z312z313*þ
+default$parsimonious.grammar.Grammar.default"<
+parsimonious.grammar.Grammar"parsimonious.grammar.Grammar*F
+self<
+parsimonious.grammar.Grammar"parsimonious.grammar.Grammar*+
+	rule_name
+builtins.str"builtins.strz38z39z310z311z312z313*”
+parse"parsimonious.grammar.Grammar.parse"2
+parsimonious.nodes.Node"parsimonious.nodes.Node*F
+self<
+parsimonious.grammar.Grammar"parsimonious.grammar.Grammar*&
+text
+builtins.str"builtins.str*'
+pos
+builtins.int"builtins.int z38z39z310z311z312z313*”
+match"parsimonious.grammar.Grammar.match"2
+parsimonious.nodes.Node"parsimonious.nodes.Node*F
+self<
+parsimonious.grammar.Grammar"parsimonious.grammar.Grammar*&
+text
+builtins.str"builtins.str*'
+pos
+builtins.int"builtins.int z38z39z310z311z312z313j38j39j310j311j312j313r”
+default_rule)parsimonious.grammar.Grammar.default_rule¼
+9Union[parsimonious.expressions.Expression,TypeAlias[Any]]J
+#parsimonious.expressions.Expression"#parsimonious.expressions.Expression1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313k
+TokenGrammar!parsimonious.grammar.TokenGrammar"parsimonious.grammar.Grammarj38j39j310j311j312j313ò
+NodeVisitorparsimonious.nodes.NodeVisitor"builtins.object*­
+visit$parsimonious.nodes.NodeVisitor.visit"Y
+ parsimonious.nodes._VisitResultT"
+builtins.object"builtins.object"builtins.object*È
+self½
+@parsimonious.nodes.NodeVisitor[parsimonious.nodes._VisitResultT]Y
+ parsimonious.nodes._VisitResultT"
+builtins.object"builtins.object"builtins.object"parsimonious.nodes.NodeVisitor*<
+node2
+parsimonious.nodes.Node"parsimonious.nodes.Nodez38z39z310z311z312z313*Ý
+generic_visit,parsimonious.nodes.NodeVisitor.generic_visit"1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*È
+self½
+@parsimonious.nodes.NodeVisitor[parsimonious.nodes._VisitResultT]Y
+ parsimonious.nodes._VisitResultT"
+builtins.object"builtins.object"builtins.object"parsimonious.nodes.NodeVisitor*<
+node2
+parsimonious.nodes.Node"parsimonious.nodes.Node*F
+visited_children0
+typing.Sequence[Any]
+Any"typing.Sequencez38z39z310z311z312z313*À
+parse$parsimonious.nodes.NodeVisitor.parse"Y
+ parsimonious.nodes._VisitResultT"
+builtins.object"builtins.object"builtins.object*È
+self½
+@parsimonious.nodes.NodeVisitor[parsimonious.nodes._VisitResultT]Y
+ parsimonious.nodes._VisitResultT"
+builtins.object"builtins.object"builtins.object"parsimonious.nodes.NodeVisitor*&
+text
+builtins.str"builtins.str*'
+pos
+builtins.int"builtins.int z38z39z310z311z312z313*À
+match$parsimonious.nodes.NodeVisitor.match"Y
+ parsimonious.nodes._VisitResultT"
+builtins.object"builtins.object"builtins.object*È
+self½
+@parsimonious.nodes.NodeVisitor[parsimonious.nodes._VisitResultT]Y
+ parsimonious.nodes._VisitResultT"
+builtins.object"builtins.object"builtins.object"parsimonious.nodes.NodeVisitor*&
+text
+builtins.str"builtins.str*'
+pos
+builtins.int"builtins.int z38z39z310z311z312z313*Ö
+
+lift_child)parsimonious.nodes.NodeVisitor.lift_child"S
+parsimonious.nodes._ChildT"
+builtins.object"builtins.object"builtins.object*È
+self½
+@parsimonious.nodes.NodeVisitor[parsimonious.nodes._VisitResultT]Y
+ parsimonious.nodes._VisitResultT"
+builtins.object"builtins.object"builtins.object"parsimonious.nodes.NodeVisitor*<
+node2
+parsimonious.nodes.Node"parsimonious.nodes.Node*¢
+children“
++typing.Sequence[parsimonious.nodes._ChildT]S
+parsimonious.nodes._ChildT"
+builtins.object"builtins.object"builtins.object"typing.Sequencez38z39z310z311z312z313@Pb$parsimonious.nodes.RuleDecoratorMetaj38j39j310j311j312j313r÷
+grammar&parsimonious.nodes.NodeVisitor.grammar§
+2Union[parsimonious.grammar.Grammar,TypeAlias[Any]]<
+parsimonious.grammar.Grammar"parsimonious.grammar.Grammar1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313r‚
+unwrapped_exceptions3parsimonious.nodes.NodeVisitor.unwrapped_exceptions˜
+,builtins.tuple[Type[builtins.BaseException]]X
+Type[builtins.BaseException]0
+builtins.BaseException"builtins.BaseException"type"builtins.tuple*38*39*310*311*312*313Ð
+VisitationError'parsimonious.exceptions.VisitationError"builtins.Exception*¢
+__init__0parsimonious.exceptions.VisitationError.__init__"
+None*\
+selfR
+'parsimonious.exceptions.VisitationError"'parsimonious.exceptions.VisitationError*9
+exc0
+builtins.BaseException"builtins.BaseException*g
+	exc_classX
+Type[builtins.BaseException]0
+builtins.BaseException"builtins.BaseException"type*<
+node2
+parsimonious.nodes.Node"parsimonious.nodes.Nodez38z39z310z311z312z313j38j39j310j311j312j313r¾
+original_class6parsimonious.exceptions.VisitationError.original_classX
+Type[builtins.BaseException]0
+builtins.BaseException"builtins.BaseException"type*38*39*310*311*312*313·
+ruleparsimonious.nodes.rule"K
+CallableType[builtins.function]&
+builtins.function"builtins.function*-
+rule_string
+builtins.str"builtins.strz38z39z310z311z312z313*‰
+__path__parsimonious.__path__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313*¤
+__annotations__parsimonious.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

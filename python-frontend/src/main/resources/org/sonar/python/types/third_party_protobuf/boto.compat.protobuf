@@ -1,0 +1,30 @@
+
+boto.compatÀ
+encodebytesbase64.encodebytes" 
+builtins.bytes"builtins.bytes*Þ
+sÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]ž
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBufferz38z39z310z311z312z313*£
+__annotations__boto.compat.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*I
+
+expanduserboto.compat.expanduser
+Any*38*39*310*311*312*313*G
+	long_typeboto.compat.long_type
+Any*38*39*310*311*312*313*K
+unquote_strboto.compat.unquote_str
+Any*38*39*310*311*312*313*O
+parse_qs_safeboto.compat.parse_qs_safe
+Any*38*39*310*311*312*313

@@ -1,0 +1,71 @@
+
+multiprocessing.spawnÉ
+set_executable$multiprocessing.spawn.set_executable"
+None*%
+exe
+builtins.str"builtins.strz38z39z310z311z312z313p
+get_executable$multiprocessing.spawn.get_executable"
+builtins.str"builtins.strz38z39z310z311z312z313ƒ
+
+is_forking multiprocessing.spawn.is_forking"
+builtins.bool"builtins.bool*X
+argvN
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequencez38z39z310z311z312z313\
+freeze_support$multiprocessing.spawn.freeze_support"
+Nonez38z39z310z311z312z313µ
+get_command_line&multiprocessing.spawn.get_command_line"J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*
+kwds
+Anyz38z39z310z311z312z313≥
+
+spawn_main multiprocessing.spawn.spawn_main"
+None*-
+pipe_handle
+builtins.int"builtins.int*V
+
+parent_pidD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *V
+
+tracker_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None z38z39z310z311z312z313o
+_mainmultiprocessing.spawn._main"
+Any*$
+fd
+builtins.int"builtins.intz38z39z310z311z312z313ﬂ
+get_preparation_data*multiprocessing.spawn.get_preparation_data"W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*&
+name
+builtins.str"builtins.strz38z39z310z311z312z313≥
+preparemultiprocessing.spawn.prepare"
+None*c
+dataY
+ typing.Mapping[builtins.str,Any]
+builtins.str"builtins.str
+Any"typing.Mappingz38z39z310z311z312z313ç
+import_main_path&multiprocessing.spawn.import_main_path"
+None*+
+	main_path
+builtins.str"builtins.strz38z39z310z311z312z313*≠
+__annotations__%multiprocessing.spawn.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*ê
+__all__multiprocessing.spawn.__all__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313*b
+WINEXEmultiprocessing.spawn.WINEXE
+builtins.bool"builtins.bool*38*39*310*311*312*313*j
+
+WINSERVICE multiprocessing.spawn.WINSERVICE
+builtins.bool"builtins.bool*38*39*310*311*312*313*Æ
+old_main_modules&multiprocessing.spawn.old_main_modulesV
+builtins.list[types.ModuleType]$
+types.ModuleType"types.ModuleType"builtins.list*38*39*310*311*312*313

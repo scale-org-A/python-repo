@@ -1,0 +1,121 @@
+
+sqlalchemy.util.deprecationsZ
+	decorator%sqlalchemy.util.langhelpers.decorator*
+
+targetz38z39z310z311z312z313å
+inject_docstring_text1sqlalchemy.util.langhelpers.inject_docstring_text*
+doctext*
+
+injecttext*
+posz38z39z310z311z312z313~
+inject_param_text-sqlalchemy.util.langhelpers.inject_param_text*
+doctext*
+inject_paramsz38z39z310z311z312z313¶
+warn_deprecated,sqlalchemy.util.deprecations.warn_deprecated"
+None*
+msg
+Any*
+version
+Any*.
+
+stacklevel
+builtins.int"builtins.int *g
+code[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313…
+warn_deprecated_limited4sqlalchemy.util.deprecations.warn_deprecated_limited"
+None*
+msg
+Any*
+args
+Any*
+version
+Any*.
+
+stacklevel
+builtins.int"builtins.int *g
+code[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313ñ
+warn_deprecated_20/sqlalchemy.util.deprecations.warn_deprecated_20"
+None*
+msg
+Any*.
+
+stacklevel
+builtins.int"builtins.int *g
+code[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313ø
+deprecated_cls+sqlalchemy.util.deprecations.deprecated_cls"
+Any*
+version
+Any*
+message
+Any*/
+constructor
+builtins.str"builtins.str z38z39z310z311z312z313’
+deprecated_20_cls.sqlalchemy.util.deprecations.deprecated_20_cls"
+Any*
+clsname
+Any*n
+alternative[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None */
+constructor
+builtins.str"builtins.str *4
+becomes_legacy
+builtins.bool"builtins.bool z38z39z310z311z312z313√
+
+deprecated'sqlalchemy.util.deprecations.deprecated"
+Any*
+version
+Any*j
+message[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *B
+add_deprecation_to_docstring
+builtins.bool"builtins.bool *j
+warning[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *5
+enable_warnings
+builtins.bool"builtins.bool z38z39z310z311z312z313b
+moved_20%sqlalchemy.util.deprecations.moved_20*
+message*
+kwz38z39z310z311z312z313Æ
+deprecated_20*sqlalchemy.util.deprecations.deprecated_20"
+Any*
+api_name
+Any*n
+alternative[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *4
+becomes_legacy
+builtins.bool"builtins.bool *
+kw
+Anyz38z39z310z311z312z313j
+deprecated_params.sqlalchemy.util.deprecations.deprecated_params*	
+specsz38z39z310z311z312z313*¥
+__annotations__,sqlalchemy.util.deprecations.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*Å
+SQLALCHEMY_WARN_20/sqlalchemy.util.deprecations.SQLALCHEMY_WARN_20
+builtins.bool"builtins.bool*38*39*310*311*312*313*Ö
+SILENCE_UBER_WARNING1sqlalchemy.util.deprecations.SILENCE_UBER_WARNING
+builtins.bool"builtins.bool*38*39*310*311*312*313

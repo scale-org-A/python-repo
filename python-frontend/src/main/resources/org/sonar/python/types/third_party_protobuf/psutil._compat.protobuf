@@ -1,0 +1,167 @@
+
+psutil._compat]
+ChildProcessErrorbuiltins.ChildProcessError"builtins.OSErrorj38j39j310j311j312j313Y
+FileExistsErrorbuiltins.FileExistsError"builtins.OSErrorj38j39j310j311j312j313]
+FileNotFoundErrorbuiltins.FileNotFoundError"builtins.OSErrorj38j39j310j311j312j313[
+InterruptedErrorbuiltins.InterruptedError"builtins.OSErrorj38j39j310j311j312j313Y
+PermissionErrorbuiltins.PermissionError"builtins.OSErrorj38j39j310j311j312j313_
+ProcessLookupErrorbuiltins.ProcessLookupError"builtins.OSErrorj38j39j310j311j312j313ˆ
+rangebuiltins.range"typing.Sequence*š
+startbuiltins.range.start"
+builtins.int"builtins.int**
+self 
+builtins.range"builtins.range0:builtins.property`z38z39z310z311z312z313*˜
+stopbuiltins.range.stop"
+builtins.int"builtins.int**
+self 
+builtins.range"builtins.range0:builtins.property`z38z39z310z311z312z313*˜
+stepbuiltins.range.step"
+builtins.int"builtins.int**
+self 
+builtins.range"builtins.range0:builtins.property`z38z39z310z311z312z313*£
+countbuiltins.range.count"
+builtins.int"builtins.int**
+self 
+builtins.range"builtins.range*
+builtins.int"builtins.intz38z39z310z311z312z313*£
+indexbuiltins.range.index"
+builtins.int"builtins.int**
+self 
+builtins.range"builtins.range*
+builtins.int"builtins.intz38z39z310z311z312z313*
+__len__builtins.range.__len__"
+builtins.int"builtins.int*" 
+builtins.range"builtins.rangez38z39z310z311z312z313*±
+__contains__builtins.range.__contains__"
+builtins.bool"builtins.bool*" 
+builtins.range"builtins.range*$"
+builtins.object"builtins.objectz38z39z310z311z312z313*³
+__iter__builtins.range.__iter__"N
+typing.Iterator[builtins.int]
+builtins.int"builtins.int"typing.Iterator*" 
+builtins.range"builtins.rangez38z39z310z311z312z313*»
+__reversed__builtins.range.__reversed__"N
+typing.Iterator[builtins.int]
+builtins.int"builtins.int"typing.Iterator*" 
+builtins.range"builtins.rangez38z39z310z311z312z3132»
+__init__builtins.range.__init__´
+__init__builtins.range.__init__"
+None**
+self 
+builtins.range"builtins.range*DB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex0:typing.overloadXÂ
+__init__builtins.range.__init__"
+None**
+self 
+builtins.range"builtins.range*DB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex*DB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex*FB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex 0:typing.overloadX"38"39"310"311"312"3132¹
+__getitem__builtins.range.__getitem__Æ
+__getitem__builtins.range.__getitem__"
+builtins.int"builtins.int*" 
+builtins.range"builtins.range*DB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex0:typing.overloadX¨
+__getitem__builtins.range.__getitem__" 
+builtins.range"builtins.range*" 
+builtins.range"builtins.range*" 
+builtins.slice"builtins.slice0:typing.overloadX"38"39"310"311"312"3138j38j39j310j311j312j313ø
+superbuiltins.super"builtins.object2±
+__init__builtins.super.__init__„
+__init__builtins.super.__init__"
+None**
+self 
+builtins.super"builtins.super*	
+Any*	
+Any0:typing.overloadXy
+__init__builtins.super.__init__"
+None**
+self 
+builtins.super"builtins.super*	
+Any0:typing.overloadXn
+__init__builtins.super.__init__"
+None**
+self 
+builtins.super"builtins.super0:typing.overloadX"38"39"310"311"312"313j38j39j310j311j312j313g
+redirect_stderrcontextlib.redirect_stderr"contextlib._RedirectStreamPj38j39j310j311j312j313á
+get_terminal_sizeshutil.get_terminal_size"£
++TypeAlias[Tuple[builtins.int,builtins.int]]`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int"os.terminal_size*p
+fallback`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int z38z39z310z311z312z3138
+upsutil._compat.u*
+sz38z39z310z311z312z3138
+bpsutil._compat.b*
+sz38z39z310z311z312z313"–
+	lru_cachefunctools.lru_cache„
+	lru_cachefunctools.lru_cache"K
+CallableType[builtins.function]&
+builtins.function"builtins.function*S
+maxsizeD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *+
+typed
+builtins.bool"builtins.bool 0:typing.overloadXÐ
+	lru_cachefunctools.lru_cache"‘
+*functools._lru_cache_wrapper[functools._T]E
+functools._T"
+builtins.object"builtins.object"builtins.object"functools._lru_cache_wrapper*X
+maxsizeK
+CallableType[builtins.function]&
+builtins.function"builtins.function*+
+typed
+builtins.bool"builtins.bool 0:typing.overloadX"38"39"310"311"312"313"¶
+whichshutil.whichæ
+whichshutil.which"†
+)Union[builtins.str,shutil._StrPathT,None]
+builtins.str"builtins.str®
+shutil._StrPathT—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike
+None*¸
+cmd®
+shutil._StrPathT—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike*(
+mode
+builtins.int"builtins.int *Ë
+path¾
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]é
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None 0:typing.overloadX™
+whichshutil.which"J
+Union[builtins.bytes,None] 
+builtins.bytes"builtins.bytes
+None*)
+cmd 
+builtins.bytes"builtins.bytes*(
+mode
+builtins.int"builtins.int *Ë
+path¾
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]é
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None 0:typing.overloadX"38"39"310"311"312"313*¦
+__annotations__psutil._compat.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*q
+PY3psutil._compat.PY3:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool*38*39*310*311*312*313

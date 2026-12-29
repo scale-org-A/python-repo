@@ -1,0 +1,172 @@
+
+oauthlib.oauth1.rfc5849î
+Clientoauthlib.oauth1.rfc5849.Client"builtins.object*È
+register_signature_method8oauthlib.oauth1.rfc5849.Client.register_signature_method"
+None*y
+clsp
+$Type[oauthlib.oauth1.rfc5849.Client]@
+oauthlib.oauth1.rfc5849.Client"oauthlib.oauth1.rfc5849.Client"type*
+method_name
+Any*
+method_callback
+Any0:builtins.classmethodpz38z39z310z311z312z313*ˆ
+__init__'oauthlib.oauth1.rfc5849.Client.__init__"
+None*J
+self@
+oauthlib.oauth1.rfc5849.Client"oauthlib.oauth1.rfc5849.Client*
+
+client_key
+Any*p
+client_secret[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *u
+resource_owner_key[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *x
+resource_owner_secret[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *o
+callback_uri[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *
+signature_method
+Any *
+signature_type
+Any *j
+rsa_key[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *k
+verifier[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *h
+realm[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *,
+encoding
+builtins.str"builtins.str *k
+decoding[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *h
+nonce[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *l
+	timestamp[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*|
+get_oauth_signature2oauthlib.oauth1.rfc5849.Client.get_oauth_signature*
+self*
+requestz38z39z310z311z312z313*v
+get_oauth_params/oauthlib.oauth1.rfc5849.Client.get_oauth_params*
+self*
+requestz38z39z310z311z312z313*ž
+sign#oauthlib.oauth1.rfc5849.Client.sign"
+Any*J
+self@
+oauthlib.oauth1.rfc5849.Client"oauthlib.oauth1.rfc5849.Client*
+uri
+Any*/
+http_method
+builtins.str"builtins.str *g
+body[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *j
+headers[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *h
+realm[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313j38j39j310j311j312j313rj
+SIGNATURE_METHODS0oauthlib.oauth1.rfc5849.Client.SIGNATURE_METHODS
+Any*38*39*310*311*312*313r\
+
+client_key)oauthlib.oauth1.rfc5849.Client.client_key
+Any*38*39*310*311*312*313rb
+client_secret,oauthlib.oauth1.rfc5849.Client.client_secret
+Any*38*39*310*311*312*313rl
+resource_owner_key1oauthlib.oauth1.rfc5849.Client.resource_owner_key
+Any*38*39*310*311*312*313rr
+resource_owner_secret4oauthlib.oauth1.rfc5849.Client.resource_owner_secret
+Any*38*39*310*311*312*313rh
+signature_method/oauthlib.oauth1.rfc5849.Client.signature_method
+Any*38*39*310*311*312*313rd
+signature_type-oauthlib.oauth1.rfc5849.Client.signature_type
+Any*38*39*310*311*312*313r`
+callback_uri+oauthlib.oauth1.rfc5849.Client.callback_uri
+Any*38*39*310*311*312*313rV
+rsa_key&oauthlib.oauth1.rfc5849.Client.rsa_key
+Any*38*39*310*311*312*313rX
+verifier'oauthlib.oauth1.rfc5849.Client.verifier
+Any*38*39*310*311*312*313rR
+realm$oauthlib.oauth1.rfc5849.Client.realm
+Any*38*39*310*311*312*313rX
+encoding'oauthlib.oauth1.rfc5849.Client.encoding
+Any*38*39*310*311*312*313rX
+decoding'oauthlib.oauth1.rfc5849.Client.decoding
+Any*38*39*310*311*312*313rR
+nonce$oauthlib.oauth1.rfc5849.Client.nonce
+Any*38*39*310*311*312*313rZ
+	timestamp(oauthlib.oauth1.rfc5849.Client.timestamp
+Any*38*39*310*311*312*313*”
+__path__ oauthlib.oauth1.rfc5849.__path__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313*¯
+__annotations__'oauthlib.oauth1.rfc5849.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*G
+logoauthlib.oauth1.rfc5849.log
+Any*38*39*310*311*312*313*|
+SIGNATURE_HMAC_SHA1+oauthlib.oauth1.rfc5849.SIGNATURE_HMAC_SHA1
+builtins.str"builtins.str*38*39*310*311*312*313*€
+SIGNATURE_HMAC_SHA256-oauthlib.oauth1.rfc5849.SIGNATURE_HMAC_SHA256
+builtins.str"builtins.str*38*39*310*311*312*313*€
+SIGNATURE_HMAC_SHA512-oauthlib.oauth1.rfc5849.SIGNATURE_HMAC_SHA512
+builtins.str"builtins.str*38*39*310*311*312*313*r
+SIGNATURE_HMAC&oauthlib.oauth1.rfc5849.SIGNATURE_HMAC
+builtins.str"builtins.str*38*39*310*311*312*313*z
+SIGNATURE_RSA_SHA1*oauthlib.oauth1.rfc5849.SIGNATURE_RSA_SHA1
+builtins.str"builtins.str*38*39*310*311*312*313*~
+SIGNATURE_RSA_SHA256,oauthlib.oauth1.rfc5849.SIGNATURE_RSA_SHA256
+builtins.str"builtins.str*38*39*310*311*312*313*~
+SIGNATURE_RSA_SHA512,oauthlib.oauth1.rfc5849.SIGNATURE_RSA_SHA512
+builtins.str"builtins.str*38*39*310*311*312*313*p
+SIGNATURE_RSA%oauthlib.oauth1.rfc5849.SIGNATURE_RSA
+builtins.str"builtins.str*38*39*310*311*312*313*|
+SIGNATURE_PLAINTEXT+oauthlib.oauth1.rfc5849.SIGNATURE_PLAINTEXT
+builtins.str"builtins.str*38*39*310*311*312*313*c
+SIGNATURE_METHODS)oauthlib.oauth1.rfc5849.SIGNATURE_METHODS
+Any*38*39*310*311*312*313*Š
+SIGNATURE_TYPE_AUTH_HEADER2oauthlib.oauth1.rfc5849.SIGNATURE_TYPE_AUTH_HEADER
+builtins.str"builtins.str*38*39*310*311*312*313*~
+SIGNATURE_TYPE_QUERY,oauthlib.oauth1.rfc5849.SIGNATURE_TYPE_QUERY
+builtins.str"builtins.str*38*39*310*311*312*313*|
+SIGNATURE_TYPE_BODY+oauthlib.oauth1.rfc5849.SIGNATURE_TYPE_BODY
+builtins.str"builtins.str*38*39*310*311*312*313*Ž
+CONTENT_TYPE_FORM_URLENCODED4oauthlib.oauth1.rfc5849.CONTENT_TYPE_FORM_URLENCODED
+builtins.str"builtins.str*38*39*310*311*312*313

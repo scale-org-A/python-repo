@@ -1,0 +1,58 @@
+
+PIL.ImImagePluginÆ
+ImImageFilePIL.ImImagePlugin.ImImageFile"PIL.ImageFile.ImageFile*o
+n_frames&PIL.ImImagePlugin.ImImageFile.n_frames*
+self0:builtins.property`z38z39z310z311z312z313*u
+is_animated)PIL.ImImagePlugin.ImImageFile.is_animated*
+self0:builtins.property`z38z39z310z311z312z313*®
+seek"PIL.ImImagePlugin.ImImageFile.seek"
+None*H
+self>
+PIL.ImImagePlugin.ImImageFile"PIL.ImImagePlugin.ImImageFile*
+frame
+Anyz38z39z310z311z312z313*P
+tell"PIL.ImImagePlugin.ImImageFile.tell*
+selfz38z39z310z311z312z313j38j39j310j311j312j313rƒ
+format$PIL.ImImagePlugin.ImImageFile.format7
+Literal[builtins.str]	
+builtins.str"builtins.str*38*39*310*311*312*313r€
+format_description0PIL.ImImagePlugin.ImImageFile.format_description
+builtins.str"builtins.str*38*39*310*311*312*313rQ
+frame#PIL.ImImagePlugin.ImImageFile.frame
+Any*38*39*310*311*312*313rK
+fp PIL.ImImagePlugin.ImImageFile.fp
+Any*38*39*310*311*312*313rO
+tile"PIL.ImImagePlugin.ImImageFile.tile
+Any*38*39*310*311*312*313E
+numberPIL.ImImagePlugin.number*
+sz38z39z310z311z312z313*©
+__annotations__!PIL.ImImagePlugin.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*^
+COMMENTPIL.ImImagePlugin.COMMENT
+builtins.str"builtins.str*38*39*310*311*312*313*X
+DATEPIL.ImImagePlugin.DATE
+builtins.str"builtins.str*38*39*310*311*312*313*b
+	EQUIPMENTPIL.ImImagePlugin.EQUIPMENT
+builtins.str"builtins.str*38*39*310*311*312*313*\
+FRAMESPIL.ImImagePlugin.FRAMES
+builtins.str"builtins.str*38*39*310*311*312*313*V
+LUTPIL.ImImagePlugin.LUT
+builtins.str"builtins.str*38*39*310*311*312*313*X
+NAMEPIL.ImImagePlugin.NAME
+builtins.str"builtins.str*38*39*310*311*312*313*Z
+SCALEPIL.ImImagePlugin.SCALE
+builtins.str"builtins.str*38*39*310*311*312*313*X
+SIZEPIL.ImImagePlugin.SIZE
+builtins.str"builtins.str*38*39*310*311*312*313*X
+MODEPIL.ImImagePlugin.MODE
+builtins.str"builtins.str*38*39*310*311*312*313*C
+TAGSPIL.ImImagePlugin.TAGS
+Any*38*39*310*311*312*313*C
+OPENPIL.ImImagePlugin.OPEN
+Any*38*39*310*311*312*313*E
+splitPIL.ImImagePlugin.split
+Any*38*39*310*311*312*313*C
+SAVEPIL.ImImagePlugin.SAVE
+Any*38*39*310*311*312*313

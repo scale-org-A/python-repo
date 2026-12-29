@@ -1,0 +1,15 @@
+
+requests.hooks-
+default_hooksrequests.hooks.default_hooks\
+dispatch_hookrequests.hooks.dispatch_hook*
+key*	
+hooks*
+	hook_data*
+
+kwargs*Š
+__annotations__requests.hooks.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*&
+HOOKSrequests.hooks.HOOKS
+Any

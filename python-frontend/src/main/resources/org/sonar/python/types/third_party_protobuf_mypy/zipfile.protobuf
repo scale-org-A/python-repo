@@ -1,0 +1,721 @@
+
+zipfile4
+
+BadZipFilezipfile.BadZipFile"builtins.Exception8
+LargeZipFilezipfile.LargeZipFile"builtins.ExceptionÀ
+
+_ZipStreamzipfile._ZipStream"builtins.object*ï
+readzipfile._ZipStream.read" 
+builtins.bytes"builtins.bytes*2
+self(
+zipfile._ZipStream"zipfile._ZipStream*
+builtins.int"builtins.intXÙ
+_SupportsReadSeekTellzipfile._SupportsReadSeekTell"builtins.object*∏
+read"zipfile._SupportsReadSeekTell.read" 
+builtins.bytes"builtins.bytes*H
+self>
+zipfile._SupportsReadSeekTell"zipfile._SupportsReadSeekTell* 
+builtins.int"builtins.int *ÿ
+seek"zipfile._SupportsReadSeekTell.seek""
+builtins.object"builtins.object*H
+self>
+zipfile._SupportsReadSeekTell"zipfile._SupportsReadSeekTell*
+builtins.int"builtins.int*
+builtins.int"builtins.int*í
+tell"zipfile._SupportsReadSeekTell.tell"
+builtins.int"builtins.int*H
+self>
+zipfile._SupportsReadSeekTell"zipfile._SupportsReadSeekTellX⁄
+_ClosableZipStreamzipfile._ClosableZipStream"zipfile._ZipStream*ë
+close zipfile._ClosableZipStream.close""
+builtins.object"builtins.object*B
+self8
+zipfile._ClosableZipStream"zipfile._ClosableZipStreamX˜
+
+ZipExtFilezipfile.ZipExtFile"io.BufferedIOBase*ƒ
+readzipfile.ZipExtFile.read" 
+builtins.bytes"builtins.bytes*2
+self(
+zipfile.ZipExtFile"zipfile.ZipExtFile*M
+nD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *®
+readlinezipfile.ZipExtFile.readline" 
+builtins.bytes"builtins.bytes*2
+self(
+zipfile.ZipExtFile"zipfile.ZipExtFile*)
+limit
+builtins.int"builtins.int *ú
+peekzipfile.ZipExtFile.peek" 
+builtins.bytes"builtins.bytes*2
+self(
+zipfile.ZipExtFile"zipfile.ZipExtFile*%
+n
+builtins.int"builtins.int *ƒ
+read1zipfile.ZipExtFile.read1" 
+builtins.bytes"builtins.bytes*2
+self(
+zipfile.ZipExtFile"zipfile.ZipExtFile*K
+nD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None*«
+seekzipfile.ZipExtFile.seek"
+builtins.int"builtins.int*2
+self(
+zipfile.ZipExtFile"zipfile.ZipExtFile*(
+offset
+builtins.int"builtins.int**
+whence
+builtins.int"builtins.int 2û
+__init__zipfile.ZipExtFile.__init__®
+__init__zipfile.ZipExtFile.__init__"
+None*2
+self(
+zipfile.ZipExtFile"zipfile.ZipExtFile*E
+fileobj8
+zipfile._ClosableZipStream"zipfile._ClosableZipStream*è
+modeÑ
+=TypeAlias[Union[Literal[builtins.str],Literal[builtins.str]]]®
+2Union[Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"zipfile._ReadWriteMode*/
+zipinfo"
+zipfile.ZipInfo"zipfile.ZipInfo*S
+pwdJ
+Union[builtins.bytes,None] 
+builtins.bytes"builtins.bytes
+None*M
+close_fileobj:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool0:typing.overloadX™
+__init__zipfile.ZipExtFile.__init__"
+None*2
+self(
+zipfile.ZipExtFile"zipfile.ZipExtFile*E
+fileobj8
+zipfile._ClosableZipStream"zipfile._ClosableZipStream*è
+modeÑ
+=TypeAlias[Union[Literal[builtins.str],Literal[builtins.str]]]®
+2Union[Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"zipfile._ReadWriteMode*/
+zipinfo"
+zipfile.ZipInfo"zipfile.ZipInfo*U
+pwdJ
+Union[builtins.bytes,None] 
+builtins.bytes"builtins.bytes
+None *M
+close_fileobj:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool0:typing.overloadXú
+__init__zipfile.ZipExtFile.__init__"
+None*2
+self(
+zipfile.ZipExtFile"zipfile.ZipExtFile*5
+fileobj(
+zipfile._ZipStream"zipfile._ZipStream*è
+modeÑ
+=TypeAlias[Union[Literal[builtins.str],Literal[builtins.str]]]®
+2Union[Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"zipfile._ReadWriteMode*/
+zipinfo"
+zipfile.ZipInfo"zipfile.ZipInfo*U
+pwdJ
+Union[builtins.bytes,None] 
+builtins.bytes"builtins.bytes
+None *O
+close_fileobj:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool 0:typing.overloadXr?
+MAX_Nzipfile.ZipExtFile.MAX_N
+builtins.int"builtins.intrO
+MIN_READ_SIZE zipfile.ZipExtFile.MIN_READ_SIZE
+builtins.int"builtins.intrO
+MAX_SEEK_READ zipfile.ZipExtFile.MAX_SEEK_READ
+builtins.int"builtins.intr≥
+newlineszipfile.ZipExtFile.newlinesâ
+)Union[builtins.list[builtins.bytes],None]P
+builtins.list[builtins.bytes] 
+builtins.bytes"builtins.bytes"builtins.list
+Noner¶
+modezipfile.ZipExtFile.modeÑ
+=TypeAlias[Union[Literal[builtins.str],Literal[builtins.str]]]®
+2Union[Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"zipfile._ReadWriteModer=
+namezipfile.ZipExtFile.name
+builtins.str"builtins.str¿
+_Writerzipfile._Writer"builtins.object*ê
+writezipfile._Writer.write""
+builtins.object"builtins.object*,
+self"
+zipfile._Writer"zipfile._Writer*
+builtins.str"builtins.strX´J
+ZipFilezipfile.ZipFile"builtins.object*–	
+__init__zipfile.ZipFile.__init__"
+None*,
+self"
+zipfile.ZipFile"zipfile.ZipFile*û
+fileì
+YUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],typing.IO[builtins.bytes]]È
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]ó
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPathH
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO*Ÿ
+modeÃ
+iTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]∆
+^Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"zipfile._ZipFileMode */
+compression
+builtins.int"builtins.int *0
+
+allowZip64
+builtins.bool"builtins.bool *Y
+compresslevelD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *7
+strict_timestamps
+builtins.bool"builtins.bool *∆
+	__enter__zipfile.ZipFile.__enter__"M
+zipfile.ZipFile.Self"
+zipfile.ZipFile"zipfile.ZipFile"zipfile.ZipFile*OM
+zipfile.ZipFile.Self"
+zipfile.ZipFile"zipfile.ZipFile"zipfile.ZipFile*≠
+__exit__zipfile.ZipFile.__exit__"
+None*$"
+zipfile.ZipFile"zipfile.ZipFile*ìê
+(Union[Type[builtins.BaseException],None]X
+Type[builtins.BaseException]0
+builtins.BaseException"builtins.BaseException"type
+None*db
+"Union[builtins.BaseException,None]0
+builtins.BaseException"builtins.BaseException
+None*[Y
+Union[types.TracebackType,None]*
+types.TracebackType"types.TracebackType
+None*V
+closezipfile.ZipFile.close"
+None*,
+self"
+zipfile.ZipFile"zipfile.ZipFile*ú
+getinfozipfile.ZipFile.getinfo""
+zipfile.ZipInfo"zipfile.ZipInfo*,
+self"
+zipfile.ZipFile"zipfile.ZipFile*&
+name
+builtins.str"builtins.str*ß
+infolistzipfile.ZipFile.infolist"S
+builtins.list[zipfile.ZipInfo]"
+zipfile.ZipInfo"zipfile.ZipInfo"builtins.list*,
+self"
+zipfile.ZipFile"zipfile.ZipFile*û
+namelistzipfile.ZipFile.namelist"J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*,
+self"
+zipfile.ZipFile"zipfile.ZipFile*ß
+openzipfile.ZipFile.open"H
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO*,
+self"
+zipfile.ZipFile"zipfile.ZipFile*s
+namei
+#Union[builtins.str,zipfile.ZipInfo]
+builtins.str"builtins.str"
+zipfile.ZipInfo"zipfile.ZipInfo*ë
+modeÑ
+=TypeAlias[Union[Literal[builtins.str],Literal[builtins.str]]]®
+2Union[Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"zipfile._ReadWriteMode *U
+pwdJ
+Union[builtins.bytes,None] 
+builtins.bytes"builtins.bytes
+None *1
+force_zip64
+builtins.bool"builtins.bool *ä
+extractzipfile.ZipFile.extract"
+builtins.str"builtins.str*,
+self"
+zipfile.ZipFile"zipfile.ZipFile*u
+memberi
+#Union[builtins.str,zipfile.ZipInfo]
+builtins.str"builtins.str"
+zipfile.ZipInfo"zipfile.ZipInfo*À
+pathæ
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]È
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]ó
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None *U
+pwdJ
+Union[builtins.bytes,None] 
+builtins.bytes"builtins.bytes
+None *õ
+
+extractallzipfile.ZipFile.extractall"
+None*,
+self"
+zipfile.ZipFile"zipfile.ZipFile*À
+pathæ
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]È
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]ó
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None *ì
+membersÉ
+@Union[typing.Iterable[Union[builtins.str,zipfile.ZipInfo]],None]≤
+4typing.Iterable[Union[builtins.str,zipfile.ZipInfo]]i
+#Union[builtins.str,zipfile.ZipInfo]
+builtins.str"builtins.str"
+zipfile.ZipInfo"zipfile.ZipInfo"typing.Iterable
+None *U
+pwdJ
+Union[builtins.bytes,None] 
+builtins.bytes"builtins.bytes
+None *∑
+printdirzipfile.ZipFile.printdir"
+None*,
+self"
+zipfile.ZipFile"zipfile.ZipFile*Y
+fileM
+Union[zipfile._Writer,None]"
+zipfile._Writer"zipfile._Writer
+None *ç
+setpasswordzipfile.ZipFile.setpassword"
+None*,
+self"
+zipfile.ZipFile"zipfile.ZipFile*)
+pwd 
+builtins.bytes"builtins.bytes*∏
+readzipfile.ZipFile.read" 
+builtins.bytes"builtins.bytes*,
+self"
+zipfile.ZipFile"zipfile.ZipFile*s
+namei
+#Union[builtins.str,zipfile.ZipInfo]
+builtins.str"builtins.str"
+zipfile.ZipInfo"zipfile.ZipInfo*U
+pwdJ
+Union[builtins.bytes,None] 
+builtins.bytes"builtins.bytes
+None *ñ
+testzipzipfile.ZipFile.testzip"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*,
+self"
+zipfile.ZipFile"zipfile.ZipFile*ÿ
+writezipfile.ZipFile.write"
+None*,
+self"
+zipfile.ZipFile"zipfile.ZipFile*¯
+filenameÈ
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]ó
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath*Œ
+arcnameæ
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]È
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]ó
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None *Y
+compress_typeD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *Y
+compresslevelD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *ï
+writestrzipfile.ZipFile.writestr"
+None*,
+self"
+zipfile.ZipFile"zipfile.ZipFile*
+zinfo_or_arcnamei
+#Union[builtins.str,zipfile.ZipInfo]
+builtins.str"builtins.str"
+zipfile.ZipInfo"zipfile.ZipInfo*ˇ	
+dataÙ	
+µUnion[TypeAlias[TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]],builtins.str]ô
+°TypeAlias[TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]]÷
+ñTypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]û
+ãUnion[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesÈ
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]“
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer"_typeshed._BufferWithLen
+builtins.str"builtins.str*Y
+compress_typeD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *Y
+compresslevelD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None rj
+filenamezipfile.ZipFile.filenameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+Noner<
+debugzipfile.ZipFile.debug
+builtins.int"builtins.intrD
+commentzipfile.ZipFile.comment 
+builtins.bytes"builtins.bytesry
+filelistzipfile.ZipFile.filelistS
+builtins.list[zipfile.ZipInfo]"
+zipfile.ZipInfo"zipfile.ZipInfo"builtins.listró
+fpzipfile.ZipFile.fp}
+%Union[typing.IO[builtins.bytes],None]H
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO
+Noner®
+
+NameToInfozipfile.ZipFile.NameToInfo~
++builtins.dict[builtins.str,zipfile.ZipInfo]
+builtins.str"builtins.str"
+zipfile.ZipInfo"zipfile.ZipInfo"builtins.dictrD
+	start_dirzipfile.ZipFile.start_dir
+builtins.int"builtins.intrH
+compressionzipfile.ZipFile.compression
+builtins.int"builtins.intrt
+compresslevelzipfile.ZipFile.compresslevelD
+Union[builtins.int,None]
+builtins.int"builtins.int
+NonerÎ
+modezipfile.ZipFile.modeÃ
+iTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]∆
+^Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"zipfile._ZipFileModerf
+pwdzipfile.ZipFile.pwdJ
+Union[builtins.bytes,None] 
+builtins.bytes"builtins.bytes
+NoneÅ
+
+	PyZipFilezipfile.PyZipFile"zipfile.ZipFile*ˆ
+__init__zipfile.PyZipFile.__init__"
+None*0
+self&
+zipfile.PyZipFile"zipfile.PyZipFile*§
+fileô
+-Union[builtins.str,typing.IO[builtins.bytes]]
+builtins.str"builtins.strH
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO*Ÿ
+modeÃ
+iTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]∆
+^Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"zipfile._ZipFileMode */
+compression
+builtins.int"builtins.int *0
+
+allowZip64
+builtins.bool"builtins.bool *,
+optimize
+builtins.int"builtins.int *÷
+writepyzipfile.PyZipFile.writepy"
+None*0
+self&
+zipfile.PyZipFile"zipfile.PyZipFile**
+pathname
+builtins.str"builtins.str*,
+basename
+builtins.str"builtins.str *ô
+
+filterfuncÜ
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None µ
+ZipInfozipfile.ZipInfo"builtins.object*•
+__init__zipfile.ZipInfo.__init__"
+None*,
+self"
+zipfile.ZipInfo"zipfile.ZipInfo*,
+filename
+builtins.str"builtins.str *ò
+	date_timeÜ
+_TypeAlias[Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]]å
+TTuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int"zipfile._DateTuple *í
+	from_filezipfile.ZipInfo.from_file"M
+zipfile.ZipInfo.Self"
+zipfile.ZipInfo"zipfile.ZipInfo"zipfile.ZipInfo*|
+clss
+Type[zipfile.ZipInfo.Self]M
+zipfile.ZipInfo.Self"
+zipfile.ZipInfo"zipfile.ZipInfo"zipfile.ZipInfo"type*¯
+filenameÈ
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]ó
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath*Œ
+arcnameæ
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]È
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]ó
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None *7
+strict_timestamps
+builtins.bool"builtins.bool 0:builtins.classmethodp*n
+is_dirzipfile.ZipInfo.is_dir"
+builtins.bool"builtins.bool*,
+self"
+zipfile.ZipInfo"zipfile.ZipInfo*Œ
+
+FileHeaderzipfile.ZipInfo.FileHeader" 
+builtins.bytes"builtins.bytes*,
+self"
+zipfile.ZipInfo"zipfile.ZipInfo*T
+zip64G
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None rB
+filenamezipfile.ZipInfo.filename
+builtins.str"builtins.strrØ
+	date_timezipfile.ZipInfo.date_timeÜ
+_TypeAlias[Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]]å
+TTuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int"zipfile._DateTuplerL
+compress_typezipfile.ZipInfo.compress_type
+builtins.int"builtins.intrD
+commentzipfile.ZipInfo.comment 
+builtins.bytes"builtins.bytesr@
+extrazipfile.ZipInfo.extra 
+builtins.bytes"builtins.bytesrL
+create_systemzipfile.ZipInfo.create_system
+builtins.int"builtins.intrN
+create_versionzipfile.ZipInfo.create_version
+builtins.int"builtins.intrP
+extract_versionzipfile.ZipInfo.extract_version
+builtins.int"builtins.intrB
+reservedzipfile.ZipInfo.reserved
+builtins.int"builtins.intrD
+	flag_bitszipfile.ZipInfo.flag_bits
+builtins.int"builtins.intr>
+volumezipfile.ZipInfo.volume
+builtins.int"builtins.intrL
+internal_attrzipfile.ZipInfo.internal_attr
+builtins.int"builtins.intrL
+external_attrzipfile.ZipInfo.external_attr
+builtins.int"builtins.intrL
+header_offsetzipfile.ZipInfo.header_offset
+builtins.int"builtins.intr8
+CRCzipfile.ZipInfo.CRC
+builtins.int"builtins.intrL
+compress_sizezipfile.ZipInfo.compress_size
+builtins.int"builtins.intrD
+	file_sizezipfile.ZipInfo.file_size
+builtins.int"builtins.intrL
+orig_filenamezipfile.ZipInfo.orig_filename
+builtins.str"builtins.strú
+_PathOpenProtocolzipfile._PathOpenProtocol"builtins.object*ÿ
+__call__"zipfile._PathOpenProtocol.__call__"H
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO*@
+self6
+zipfile._PathOpenProtocol"zipfile._PathOpenProtocol*ë
+modeÑ
+=TypeAlias[Union[Literal[builtins.str],Literal[builtins.str]]]®
+2Union[Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"zipfile._ReadWriteMode *U
+pwdJ
+Union[builtins.bytes,None] 
+builtins.bytes"builtins.bytes
+None *1
+force_zip64
+builtins.bool"builtins.bool X˘
+Pathzipfile.Path"builtins.object*v
+namezipfile.Path.name"
+builtins.str"builtins.str*&
+self
+zipfile.Path"zipfile.Path0:builtins.property`*§
+parentzipfile.Path.parent"F
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike*&
+self
+zipfile.Path"zipfile.Path0:builtins.property`*–
+__init__zipfile.Path.__init__"
+None*&
+self
+zipfile.Path"zipfile.Path*“
+root«
+iUnion[zipfile.ZipFile,TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],typing.IO[builtins.bytes]]"
+zipfile.ZipFile"zipfile.ZipFileÈ
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]ó
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPathH
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO*&
+at
+builtins.str"builtins.str *ê
+openzipfile.Path.open"6
+zipfile._PathOpenProtocol"zipfile._PathOpenProtocol*&
+self
+zipfile.Path"zipfile.Path0:builtins.property`*ó
+iterdirzipfile.Path.iterdir"N
+typing.Iterator[zipfile.Path]
+zipfile.Path"zipfile.Path"typing.Iterator*&
+self
+zipfile.Path"zipfile.Path*e
+is_dirzipfile.Path.is_dir"
+builtins.bool"builtins.bool*&
+self
+zipfile.Path"zipfile.Path*g
+is_filezipfile.Path.is_file"
+builtins.bool"builtins.bool*&
+self
+zipfile.Path"zipfile.Path*e
+existszipfile.Path.exists"
+builtins.bool"builtins.bool*&
+self
+zipfile.Path"zipfile.Path*”
+	read_textzipfile.Path.read_text"
+builtins.str"builtins.str*&
+self
+zipfile.Path"zipfile.Path*T
+encodingD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *R
+errorsD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *S
+newlineD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *4
+line_buffering
+builtins.bool"builtins.bool *3
+write_through
+builtins.bool"builtins.bool *o
+
+read_byteszipfile.Path.read_bytes" 
+builtins.bytes"builtins.bytes*&
+self
+zipfile.Path"zipfile.Path*›
+joinpathzipfile.Path.joinpath"
+zipfile.Path"zipfile.Path*&
+self
+zipfile.Path"zipfile.Path*Û
+addÈ
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]ó
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath*‘
+__truediv__zipfile.Path.__truediv__"
+zipfile.Path"zipfile.Path*
+zipfile.Path"zipfile.Path*ÏÈ
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]ó
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPathÿ
+
+is_zipfilezipfile.is_zipfile"
+builtins.bool"builtins.bool*ï
+filenameÜ
+àUnion[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]],zipfile._SupportsReadSeekTell]∂
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]≤
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath>
+zipfile._SupportsReadSeekTell"zipfile._SupportsReadSeekTell*É
+__annotations__zipfile.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*f
+__all__zipfile.__all__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*>
+
+ZIP_STOREDzipfile.ZIP_STORED
+builtins.int"builtins.int*B
+ZIP_DEFLATEDzipfile.ZIP_DEFLATED
+builtins.int"builtins.int*@
+ZIP64_LIMITzipfile.ZIP64_LIMIT
+builtins.int"builtins.int*P
+ZIP_FILECOUNT_LIMITzipfile.ZIP_FILECOUNT_LIMIT
+builtins.int"builtins.int*H
+ZIP_MAX_COMMENTzipfile.ZIP_MAX_COMMENT
+builtins.int"builtins.int*<
+	ZIP_BZIP2zipfile.ZIP_BZIP2
+builtins.int"builtins.int*:
+ZIP_LZMAzipfile.ZIP_LZMA
+builtins.int"builtins.int

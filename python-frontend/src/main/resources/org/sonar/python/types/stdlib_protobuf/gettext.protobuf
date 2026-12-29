@@ -1,0 +1,582 @@
+
+gettext
+_TranslationsReadergettext._TranslationsReader"builtins.object*¬
+read gettext._TranslationsReader.read" 
+builtins.bytes"builtins.bytes*D
+self:
+gettext._TranslationsReader"gettext._TranslationsReaderz38z39z310z311z312z313Xj38j39j310j311j312j313Õ
+NullTranslationsgettext.NullTranslations"builtins.object*
+__init__!gettext.NullTranslations.__init__"
+None*>
+self4
+gettext.NullTranslations"gettext.NullTranslations*{
+fpq
+'Union[gettext._TranslationsReader,None]:
+gettext._TranslationsReader"gettext._TranslationsReader
+None z38z39z310z311z312z313*Ó
+_parsegettext.NullTranslations._parse"
+None*>
+self4
+gettext.NullTranslations"gettext.NullTranslations*B
+fp:
+gettext._TranslationsReader"gettext._TranslationsReaderz38z39z310z311z312z313*ß
+add_fallback%gettext.NullTranslations.add_fallback"
+None*>
+self4
+gettext.NullTranslations"gettext.NullTranslations*B
+fallback4
+gettext.NullTranslations"gettext.NullTranslationsz38z39z310z311z312z313*Ð
+gettext gettext.NullTranslations.gettext"
+builtins.str"builtins.str*>
+self4
+gettext.NullTranslations"gettext.NullTranslations*)
+message
+builtins.str"builtins.strz38z39z310z311z312z313* 
+ngettext!gettext.NullTranslations.ngettext"
+builtins.str"builtins.str*>
+self4
+gettext.NullTranslations"gettext.NullTranslations*(
+msgid1
+builtins.str"builtins.str*(
+msgid2
+builtins.str"builtins.str*#
+n
+builtins.int"builtins.intz38z39z310z311z312z313*ý
+pgettext!gettext.NullTranslations.pgettext"
+builtins.str"builtins.str*>
+self4
+gettext.NullTranslations"gettext.NullTranslations*)
+context
+builtins.str"builtins.str*)
+message
+builtins.str"builtins.strz38z39z310z311z312z313*Í
+	npgettext"gettext.NullTranslations.npgettext"
+builtins.str"builtins.str*>
+self4
+gettext.NullTranslations"gettext.NullTranslations*)
+context
+builtins.str"builtins.str*(
+msgid1
+builtins.str"builtins.str*(
+msgid2
+builtins.str"builtins.str*#
+n
+builtins.int"builtins.intz38z39z310z311z312z313*ø
+infogettext.NullTranslations.info"u
+(builtins.dict[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"builtins.dict*>
+self4
+gettext.NullTranslations"gettext.NullTranslationsz38z39z310z311z312z313*Í
+charset gettext.NullTranslations.charset"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*>
+self4
+gettext.NullTranslations"gettext.NullTranslationsz38z39z310z311z312z313*Ì
+output_charset'gettext.NullTranslations.output_charset"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*>
+self4
+gettext.NullTranslations"gettext.NullTranslationsz38z39z310*Ã
+set_output_charset+gettext.NullTranslations.set_output_charset"
+None*>
+self4
+gettext.NullTranslations"gettext.NullTranslations*)
+charset
+builtins.str"builtins.strz38z39z310*Ã
+lgettext!gettext.NullTranslations.lgettext"
+builtins.str"builtins.str*>
+self4
+gettext.NullTranslations"gettext.NullTranslations*)
+message
+builtins.str"builtins.strz38z39z310*“
+	lngettext"gettext.NullTranslations.lngettext"
+builtins.str"builtins.str*>
+self4
+gettext.NullTranslations"gettext.NullTranslations*(
+msgid1
+builtins.str"builtins.str*(
+msgid2
+builtins.str"builtins.str*#
+n
+builtins.int"builtins.intz38z39z310*¬
+install gettext.NullTranslations.install"
+None*>
+self4
+gettext.NullTranslations"gettext.NullTranslations*˜
+namesŠ
+*Union[typing.Container[builtins.str],None]P
+typing.Container[builtins.str]
+builtins.str"builtins.str"typing.Container
+None z38z39z310z311z312z313j38j39j310j311j312j313±
+GNUTranslationsgettext.GNUTranslations"gettext.NullTranslationsj38j39j310j311j312j313rf
+LE_MAGIC gettext.GNUTranslations.LE_MAGIC
+builtins.int"builtins.int*38*39*310*311*312*313rf
+BE_MAGIC gettext.GNUTranslations.BE_MAGIC
+builtins.int"builtins.int*38*39*310*311*312*313rd
+CONTEXTgettext.GNUTranslations.CONTEXT
+builtins.str"builtins.str*38*39*310*311*312*313r˜
+VERSIONS gettext.GNUTranslations.VERSIONSN
+typing.Sequence[builtins.int]
+builtins.int"builtins.int"typing.Sequence*38*39*310*311*312*313ž
+installgettext.install"
+None*(
+domain
+builtins.str"builtins.str*Ð
+	localedir¾
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]é
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None *S
+codesetD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *˜
+namesŠ
+*Union[typing.Container[builtins.str],None]P
+typing.Container[builtins.str]
+builtins.str"builtins.str"typing.Container
+None z38z39z310Ë
+installgettext.install"
+None*(
+domain
+builtins.str"builtins.str*Ð
+	localedir¾
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]é
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None *˜
+namesŠ
+*Union[typing.Container[builtins.str],None]P
+typing.Container[builtins.str]
+builtins.str"builtins.str"typing.Container
+None z311z312z313®
+
+textdomaingettext.textdomain"
+builtins.str"builtins.str*R
+domainD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None z38z39z310z311z312z313ß
+bindtextdomaingettext.bindtextdomain"
+builtins.str"builtins.str*(
+domain
+builtins.str"builtins.str*Ð
+	localedir¾
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]é
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None z38z39z310z311z312z313«
+dgettextgettext.dgettext"
+builtins.str"builtins.str*(
+domain
+builtins.str"builtins.str*)
+message
+builtins.str"builtins.strz38z39z310z311z312z313û
+	dngettextgettext.dngettext"
+builtins.str"builtins.str*(
+domain
+builtins.str"builtins.str*(
+msgid1
+builtins.str"builtins.str*(
+msgid2
+builtins.str"builtins.str*#
+n
+builtins.int"builtins.intz38z39z310z311z312z313
+gettextgettext.gettext"
+builtins.str"builtins.str*)
+message
+builtins.str"builtins.strz38z39z310z311z312z313Ï
+ngettextgettext.ngettext"
+builtins.str"builtins.str*(
+msgid1
+builtins.str"builtins.str*(
+msgid2
+builtins.str"builtins.str*#
+n
+builtins.int"builtins.intz38z39z310z311z312z313¬
+pgettextgettext.pgettext"
+builtins.str"builtins.str*)
+context
+builtins.str"builtins.str*)
+message
+builtins.str"builtins.strz38z39z310z311z312z313Ø
+	dpgettextgettext.dpgettext"
+builtins.str"builtins.str*(
+domain
+builtins.str"builtins.str*)
+context
+builtins.str"builtins.str*)
+message
+builtins.str"builtins.strz38z39z310z311z312z313ü
+	npgettextgettext.npgettext"
+builtins.str"builtins.str*)
+context
+builtins.str"builtins.str*(
+msgid1
+builtins.str"builtins.str*(
+msgid2
+builtins.str"builtins.str*#
+n
+builtins.int"builtins.intz38z39z310z311z312z313¨
+
+dnpgettextgettext.dnpgettext"
+builtins.str"builtins.str*(
+domain
+builtins.str"builtins.str*)
+context
+builtins.str"builtins.str*(
+msgid1
+builtins.str"builtins.str*(
+msgid2
+builtins.str"builtins.str*#
+n
+builtins.int"builtins.intz38z39z310z311z312z313r
+lgettextgettext.lgettext"
+builtins.str"builtins.str*)
+message
+builtins.str"builtins.strz38z39z310ž
+	ldgettextgettext.ldgettext"
+builtins.str"builtins.str*(
+domain
+builtins.str"builtins.str*)
+message
+builtins.str"builtins.strz38z39z310Â
+	lngettextgettext.lngettext"
+builtins.str"builtins.str*(
+msgid1
+builtins.str"builtins.str*(
+msgid2
+builtins.str"builtins.str*#
+n
+builtins.int"builtins.intz38z39z310î
+
+ldngettextgettext.ldngettext"
+builtins.str"builtins.str*(
+domain
+builtins.str"builtins.str*(
+msgid1
+builtins.str"builtins.str*(
+msgid2
+builtins.str"builtins.str*#
+n
+builtins.int"builtins.intz38z39z310ä
+bind_textdomain_codesetgettext.bind_textdomain_codeset"
+builtins.str"builtins.str*(
+domain
+builtins.str"builtins.str*S
+codesetD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None z38z39z310"£
+findgettext.findÏ
+findgettext.find"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*(
+domain
+builtins.str"builtins.str*Ð
+	localedir¾
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]é
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None *™
+	languages‡
+)Union[typing.Iterable[builtins.str],None]N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable
+None *E
+all:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool 0:typing.overloadXÓ
+findgettext.find"J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*(
+domain
+builtins.str"builtins.str*Ð
+	localedir¾
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]é
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None *™
+	languages‡
+)Union[typing.Iterable[builtins.str],None]N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable
+None *C
+all:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool0:typing.overloadXÏ
+findgettext.find"J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*(
+domain
+builtins.str"builtins.str*Î
+	localedir¾
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]é
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None*—
+	languages‡
+)Union[typing.Iterable[builtins.str],None]N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable
+None*C
+all:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool0:typing.overloadXö
+findgettext.find"
+Any*(
+domain
+builtins.str"builtins.str*Ð
+	localedir¾
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]é
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None *™
+	languages‡
+)Union[typing.Iterable[builtins.str],None]N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable
+None *)
+all
+builtins.bool"builtins.bool 0:typing.overloadX"38"39"310"311"312"313"‹
+translationgettext.translation½
+translationgettext.translation"2
+gettext.GNUTranslations"gettext.GNUTranslations*(
+domain
+builtins.str"builtins.str*Ð
+	localedir¾
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]é
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None *™
+	languages‡
+)Union[typing.Iterable[builtins.str],None]N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable
+None *
+class_
+None *J
+fallback:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool *S
+codesetD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadXº
+translationgettext.translation"n
+gettext._NullTranslationsT4
+gettext.NullTranslations"gettext.NullTranslations"gettext.NullTranslations*(
+domain
+builtins.str"builtins.str*Ð
+	localedir¾
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]é
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None *™
+	languages‡
+)Union[typing.Iterable[builtins.str],None]N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable
+None *W
+class_K
+CallableType[builtins.function]&
+builtins.function"builtins.function*J
+fallback:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool *S
+codesetD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadX¶
+translationgettext.translation"n
+gettext._NullTranslationsT4
+gettext.NullTranslations"gettext.NullTranslations"gettext.NullTranslations*(
+domain
+builtins.str"builtins.str*Î
+	localedir¾
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]é
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None*—
+	languages‡
+)Union[typing.Iterable[builtins.str],None]N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable
+None*W
+class_K
+CallableType[builtins.function]&
+builtins.function"builtins.function*J
+fallback:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool *S
+codesetD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadX£
+translationgettext.translation"4
+gettext.NullTranslations"gettext.NullTranslations*(
+domain
+builtins.str"builtins.str*Ð
+	localedir¾
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]é
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None *™
+	languages‡
+)Union[typing.Iterable[builtins.str],None]N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable
+None *•
+class_†
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None *.
+fallback
+builtins.bool"builtins.bool *S
+codesetD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadX"38"39"310"¹
+translationgettext.translationè
+translationgettext.translation"2
+gettext.GNUTranslations"gettext.GNUTranslations*(
+domain
+builtins.str"builtins.str*Ð
+	localedir¾
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]é
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None *™
+	languages‡
+)Union[typing.Iterable[builtins.str],None]N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable
+None *
+class_
+None *J
+fallback:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool 0:typing.overloadXå
+translationgettext.translation"n
+gettext._NullTranslationsT4
+gettext.NullTranslations"gettext.NullTranslations"gettext.NullTranslations*(
+domain
+builtins.str"builtins.str*Ð
+	localedir¾
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]é
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None *™
+	languages‡
+)Union[typing.Iterable[builtins.str],None]N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable
+None *W
+class_K
+CallableType[builtins.function]&
+builtins.function"builtins.function*J
+fallback:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool 0:typing.overloadXá
+translationgettext.translation"n
+gettext._NullTranslationsT4
+gettext.NullTranslations"gettext.NullTranslations"gettext.NullTranslations*(
+domain
+builtins.str"builtins.str*Î
+	localedir¾
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]é
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None*—
+	languages‡
+)Union[typing.Iterable[builtins.str],None]N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable
+None*W
+class_K
+CallableType[builtins.function]&
+builtins.function"builtins.function*J
+fallback:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool 0:typing.overloadXÎ
+translationgettext.translation"4
+gettext.NullTranslations"gettext.NullTranslations*(
+domain
+builtins.str"builtins.str*Ð
+	localedir¾
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]é
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None *™
+	languages‡
+)Union[typing.Iterable[builtins.str],None]N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable
+None *•
+class_†
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None *.
+fallback
+builtins.bool"builtins.bool 0:typing.overloadX"311"312"313*Ÿ
+__annotations__gettext.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*‚
+__all__gettext.__all__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313*–
+Cataloggettext.Catalog^
+CallableType[builtins.function]&
+builtins.function"builtins.function"builtins.function*38*39*310*311*312*313

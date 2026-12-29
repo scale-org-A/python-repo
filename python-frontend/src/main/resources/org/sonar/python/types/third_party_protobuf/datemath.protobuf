@@ -1,0 +1,61 @@
+
+datemathg
+DateMathException"datemath.helpers.DateMathException"builtins.Exceptionj38j39j310j311j312j313Ð
+parsedatemath.helpers.parse"
+Any*,
+
+expression
+builtins.str"builtins.str*1
+now&
+Union[Any,None]
+Any
+None *&
+tz
+builtins.str"builtins.str *P
+typeD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None */
+	roundDown
+builtins.bool"builtins.bool z38z39z310z311z312z313¼
+dmdatemath.dm"
+Any*&
+expr
+builtins.str"builtins.str*1
+now&
+Union[Any,None]
+Any
+None *&
+tz
+builtins.str"builtins.str *P
+typeD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None */
+	roundDown
+builtins.bool"builtins.bool z38z39z310z311z312z313ç
+datemathdatemath.datemath"&
+datetime.datetime"datetime.datetime*&
+expr
+builtins.str"builtins.str*1
+now&
+Union[Any,None]
+Any
+None *&
+tz
+builtins.str"builtins.str *P
+typeD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None */
+	roundDown
+builtins.bool"builtins.bool z38z39z310z311z312z313*…
+__path__datemath.__path__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313* 
+__annotations__datemath.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*<
+arrowdatemath.arrow
+Any*38*39*310*311*312*313

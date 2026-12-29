@@ -1,0 +1,33 @@
+
+pymysql.charset¬
+Charsetpymysql.charset.Charset"builtins.object*ƒ
+__init__ pymysql.charset.Charset.__init__*
+self*
+id*
+name*
+	collation*
+
+is_defaultz38z39z310z311z312z313j38j39j310j311j312j313rU
+
+is_default"pymysql.charset.Charset.is_default
+Any*38*39*310*311*312*313×
+Charsetspymysql.charset.Charsets"builtins.object*P
+addpymysql.charset.Charsets.add*
+self*
+cz38z39z310z311z312z313*U
+by_idpymysql.charset.Charsets.by_id*
+self*
+idz38z39z310z311z312z313*[
+by_name pymysql.charset.Charsets.by_name*
+self*
+namez38z39z310z311z312z313j38j39j310j311j312j313X
+charset_by_namepymysql.charset.charset_by_name*
+namez38z39z310z311z312z313R
+charset_by_idpymysql.charset.charset_by_id*
+idz38z39z310z311z312z313*§
+__annotations__pymysql.charset.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*I
+MBLENGTHpymysql.charset.MBLENGTH
+Any*38*39*310*311*312*313

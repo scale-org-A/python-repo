@@ -1,0 +1,17 @@
+
+flask.logging‚
+has_level_handlerflask.logging.has_level_handler"
+builtins.bool"builtins.bool*,
+logger 
+logging.Logger"logging.Logger{
+create_loggerflask.logging.create_logger" 
+logging.Logger"logging.Logger*+
+app"
+flask.app.Flask"flask.app.Flask*‰
+__annotations__flask.logging.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*
+ttyping *9
+default_handlerflask.logging.default_handler
+Any

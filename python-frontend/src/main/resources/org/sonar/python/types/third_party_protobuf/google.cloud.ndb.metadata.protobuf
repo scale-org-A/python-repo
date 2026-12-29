@@ -1,0 +1,124 @@
+
+google.cloud.ndb.metadata„
+_BaseMetadata'google.cloud.ndb.metadata._BaseMetadata"google.cloud.ndb.model.Model*u
+__new__/google.cloud.ndb.metadata._BaseMetadata.__new__*
+cls*
+args*
+
+kwargsz38z39z310z311z312z313j38j39j310j311j312j313rx
+	KIND_NAME1google.cloud.ndb.metadata._BaseMetadata.KIND_NAME
+builtins.str"builtins.str*38*39*310*311*312*313¶
+	Namespace#google.cloud.ndb.metadata.Namespace"'google.cloud.ndb.metadata._BaseMetadata*Å
+namespace_name2google.cloud.ndb.metadata.Namespace.namespace_name*
+self0:builtins.property`z38z39z310z311z312z313*ò
+key_for_namespace5google.cloud.ndb.metadata.Namespace.key_for_namespace*
+cls*
+	namespace0:builtins.classmethodpz38z39z310z311z312z313*ê
+key_to_namespace4google.cloud.ndb.metadata.Namespace.key_to_namespace*
+cls*
+key0:builtins.classmethodpz38z39z310z311z312z313j38j39j310j311j312j313rt
+	KIND_NAME-google.cloud.ndb.metadata.Namespace.KIND_NAME
+builtins.str"builtins.str*38*39*310*311*312*313rÜ
+EMPTY_NAMESPACE_ID6google.cloud.ndb.metadata.Namespace.EMPTY_NAMESPACE_ID
+builtins.int"builtins.int*38*39*310*311*312*313€
+Kindgoogle.cloud.ndb.metadata.Kind"'google.cloud.ndb.metadata._BaseMetadata*r
+	kind_name(google.cloud.ndb.metadata.Kind.kind_name*
+self0:builtins.property`z38z39z310z311z312z313*Ñ
+key_for_kind+google.cloud.ndb.metadata.Kind.key_for_kind*
+cls*
+kind0:builtins.classmethodpz38z39z310z311z312z313*Å
+key_to_kind*google.cloud.ndb.metadata.Kind.key_to_kind*
+cls*
+key0:builtins.classmethodpz38z39z310z311z312z313j38j39j310j311j312j313ro
+	KIND_NAME(google.cloud.ndb.metadata.Kind.KIND_NAME
+builtins.str"builtins.str*38*39*310*311*312*313†	
+Property"google.cloud.ndb.metadata.Property"'google.cloud.ndb.metadata._BaseMetadata*~
+property_name0google.cloud.ndb.metadata.Property.property_name*
+self0:builtins.property`z38z39z310z311z312z313*v
+	kind_name,google.cloud.ndb.metadata.Property.kind_name*
+self0:builtins.property`z38z39z310z311z312z313*à
+key_for_kind/google.cloud.ndb.metadata.Property.key_for_kind*
+cls*
+kind0:builtins.classmethodpz38z39z310z311z312z313*û
+key_for_property3google.cloud.ndb.metadata.Property.key_for_property*
+cls*
+kind*
+property0:builtins.classmethodpz38z39z310z311z312z313*Ö
+key_to_kind.google.cloud.ndb.metadata.Property.key_to_kind*
+cls*
+key0:builtins.classmethodpz38z39z310z311z312z313*ç
+key_to_property2google.cloud.ndb.metadata.Property.key_to_property*
+cls*
+key0:builtins.classmethodpz38z39z310z311z312z313j38j39j310j311j312j313rs
+	KIND_NAME,google.cloud.ndb.metadata.Property.KIND_NAME
+builtins.str"builtins.str*38*39*310*311*312*313rz
+property_representation:google.cloud.ndb.metadata.Property.property_representation
+Any*38*39*310*311*312*313÷
+EntityGroup%google.cloud.ndb.metadata.EntityGroup"builtins.object*s
+__new__-google.cloud.ndb.metadata.EntityGroup.__new__*
+cls*
+args*
+
+kwargsz38z39z310z311z312z313j38j39j310j311j312j313ú
+get_entity_group_version2google.cloud.ndb.metadata.get_entity_group_version"
+None*
+args
+Any*
+kwargs
+Anyz38z39z310z311z312z313ß
+	get_kinds#google.cloud.ndb.metadata.get_kinds"
+Any*h
+start[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *f
+end[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313±
+get_namespaces(google.cloud.ndb.metadata.get_namespaces"
+Any*h
+start[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *f
+end[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313‘
+get_properties_of_kind0google.cloud.ndb.metadata.get_properties_of_kind"
+Any*
+kind
+Any*h
+start[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *f
+end[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313ﬁ
+get_representations_of_kind5google.cloud.ndb.metadata.get_representations_of_kind"
+Any*
+kind
+Any*h
+start[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *f
+end[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*±
+__annotations__)google.cloud.ndb.metadata.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

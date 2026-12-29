@@ -1,0 +1,243 @@
+
+%tensorflow.core.framework.api_def_pb2ÌQ
+ApiDef,tensorflow.core.framework.api_def_pb2.ApiDef"builtins.object*Â
+endpoint5tensorflow.core.framework.api_def_pb2.ApiDef.endpoint"
+Any*f
+self\
+,tensorflow.core.framework.api_def_pb2.ApiDef",tensorflow.core.framework.api_def_pb2.ApiDef0:builtins.property`z38z39z310z311z312z313*·
+in_arg3tensorflow.core.framework.api_def_pb2.ApiDef.in_arg"
+Any*f
+self\
+,tensorflow.core.framework.api_def_pb2.ApiDef",tensorflow.core.framework.api_def_pb2.ApiDef0:builtins.property`z38z39z310z311z312z313*„
+out_arg4tensorflow.core.framework.api_def_pb2.ApiDef.out_arg"
+Any*f
+self\
+,tensorflow.core.framework.api_def_pb2.ApiDef",tensorflow.core.framework.api_def_pb2.ApiDef0:builtins.property`z38z39z310z311z312z313*Á
+	arg_order6tensorflow.core.framework.api_def_pb2.ApiDef.arg_order"
+Any*f
+self\
+,tensorflow.core.framework.api_def_pb2.ApiDef",tensorflow.core.framework.api_def_pb2.ApiDef0:builtins.property`z38z39z310z311z312z313*›
+attr1tensorflow.core.framework.api_def_pb2.ApiDef.attr"
+Any*f
+self\
+,tensorflow.core.framework.api_def_pb2.ApiDef",tensorflow.core.framework.api_def_pb2.ApiDef0:builtins.property`z38z39z310z311z312z313*¥
+__init__5tensorflow.core.framework.api_def_pb2.ApiDef.__init__"
+None*f
+self\
+,tensorflow.core.framework.api_def_pb2.ApiDef",tensorflow.core.framework.api_def_pb2.ApiDef*Y
+graph_op_nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *_
+deprecation_messageD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *_
+deprecation_versionD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *˙
+
+visibilityÁ
+NUnion[tensorflow.core.framework.api_def_pb2.ApiDef._Visibility.ValueType,None]à
+Btensorflow.core.framework.api_def_pb2.ApiDef._Visibility.ValueType"Btensorflow.core.framework.api_def_pb2.ApiDef._Visibility.ValueType
+None *Ω
+endpoint¨
+RUnion[typing.Iterable[tensorflow.core.framework.api_def_pb2.ApiDef.Endpoint],None]…
+Ftyping.Iterable[tensorflow.core.framework.api_def_pb2.ApiDef.Endpoint]n
+5tensorflow.core.framework.api_def_pb2.ApiDef.Endpoint"5tensorflow.core.framework.api_def_pb2.ApiDef.Endpoint"typing.Iterable
+None *ß
+in_argò
+MUnion[typing.Iterable[tensorflow.core.framework.api_def_pb2.ApiDef.Arg],None]∫
+Atyping.Iterable[tensorflow.core.framework.api_def_pb2.ApiDef.Arg]d
+0tensorflow.core.framework.api_def_pb2.ApiDef.Arg"0tensorflow.core.framework.api_def_pb2.ApiDef.Arg"typing.Iterable
+None *®
+out_argò
+MUnion[typing.Iterable[tensorflow.core.framework.api_def_pb2.ApiDef.Arg],None]∫
+Atyping.Iterable[tensorflow.core.framework.api_def_pb2.ApiDef.Arg]d
+0tensorflow.core.framework.api_def_pb2.ApiDef.Arg"0tensorflow.core.framework.api_def_pb2.ApiDef.Arg"typing.Iterable
+None *ô
+	arg_orderá
+)Union[typing.Iterable[builtins.str],None]N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable
+None *©
+attrú
+NUnion[typing.Iterable[tensorflow.core.framework.api_def_pb2.ApiDef.Attr],None]Ω
+Btyping.Iterable[tensorflow.core.framework.api_def_pb2.ApiDef.Attr]f
+1tensorflow.core.framework.api_def_pb2.ApiDef.Attr"1tensorflow.core.framework.api_def_pb2.ApiDef.Attr"typing.Iterable
+None *S
+summaryD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *W
+descriptionD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *^
+description_prefixD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *^
+description_suffixD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None z38z39z310z311z312z313*‡
+
+ClearField7tensorflow.core.framework.api_def_pb2.ApiDef.ClearField"
+None*f
+self\
+,tensorflow.core.framework.api_def_pb2.ApiDef",tensorflow.core.framework.api_def_pb2.ApiDef*ä
+
+field_name˘
+‹Union[Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z3138j38j39j310j311j312j313rj
+
+DESCRIPTOR7tensorflow.core.framework.api_def_pb2.ApiDef.DESCRIPTOR
+Any*38*39*310*311*312*313r¸
+DEFAULT_VISIBILITY?tensorflow.core.framework.api_def_pb2.ApiDef.DEFAULT_VISIBILITYà
+Btensorflow.core.framework.api_def_pb2.ApiDef._Visibility.ValueType"Btensorflow.core.framework.api_def_pb2.ApiDef._Visibility.ValueType*38*39*310*311*312*313rÊ
+VISIBLE4tensorflow.core.framework.api_def_pb2.ApiDef.VISIBLEà
+Btensorflow.core.framework.api_def_pb2.ApiDef._Visibility.ValueType"Btensorflow.core.framework.api_def_pb2.ApiDef._Visibility.ValueType*38*39*310*311*312*313r‡
+SKIP1tensorflow.core.framework.api_def_pb2.ApiDef.SKIPà
+Btensorflow.core.framework.api_def_pb2.ApiDef._Visibility.ValueType"Btensorflow.core.framework.api_def_pb2.ApiDef._Visibility.ValueType*38*39*310*311*312*313r‰
+HIDDEN3tensorflow.core.framework.api_def_pb2.ApiDef.HIDDENà
+Btensorflow.core.framework.api_def_pb2.ApiDef._Visibility.ValueType"Btensorflow.core.framework.api_def_pb2.ApiDef._Visibility.ValueType*38*39*310*311*312*313rü
+GRAPH_OP_NAME_FIELD_NUMBERGtensorflow.core.framework.api_def_pb2.ApiDef.GRAPH_OP_NAME_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313r´
+ DEPRECATION_MESSAGE_FIELD_NUMBERMtensorflow.core.framework.api_def_pb2.ApiDef.DEPRECATION_MESSAGE_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313r´
+ DEPRECATION_VERSION_FIELD_NUMBERMtensorflow.core.framework.api_def_pb2.ApiDef.DEPRECATION_VERSION_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rô
+VISIBILITY_FIELD_NUMBERDtensorflow.core.framework.api_def_pb2.ApiDef.VISIBILITY_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rï
+ENDPOINT_FIELD_NUMBERBtensorflow.core.framework.api_def_pb2.ApiDef.ENDPOINT_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rë
+IN_ARG_FIELD_NUMBER@tensorflow.core.framework.api_def_pb2.ApiDef.IN_ARG_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rì
+OUT_ARG_FIELD_NUMBERAtensorflow.core.framework.api_def_pb2.ApiDef.OUT_ARG_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313ró
+ARG_ORDER_FIELD_NUMBERCtensorflow.core.framework.api_def_pb2.ApiDef.ARG_ORDER_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rç
+ATTR_FIELD_NUMBER>tensorflow.core.framework.api_def_pb2.ApiDef.ATTR_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rì
+SUMMARY_FIELD_NUMBERAtensorflow.core.framework.api_def_pb2.ApiDef.SUMMARY_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rõ
+DESCRIPTION_FIELD_NUMBEREtensorflow.core.framework.api_def_pb2.ApiDef.DESCRIPTION_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313r©
+DESCRIPTION_PREFIX_FIELD_NUMBERLtensorflow.core.framework.api_def_pb2.ApiDef.DESCRIPTION_PREFIX_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313r©
+DESCRIPTION_SUFFIX_FIELD_NUMBERLtensorflow.core.framework.api_def_pb2.ApiDef.DESCRIPTION_SUFFIX_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rÖ
+graph_op_name:tensorflow.core.framework.api_def_pb2.ApiDef.graph_op_name
+builtins.str"builtins.str*38*39*310*311*312*313rë
+deprecation_message@tensorflow.core.framework.api_def_pb2.ApiDef.deprecation_message
+builtins.str"builtins.str*38*39*310*311*312*313rë
+deprecation_version@tensorflow.core.framework.api_def_pb2.ApiDef.deprecation_version
+builtins.int"builtins.int*38*39*310*311*312*313rÏ
+
+visibility7tensorflow.core.framework.api_def_pb2.ApiDef.visibilityà
+Btensorflow.core.framework.api_def_pb2.ApiDef._Visibility.ValueType"Btensorflow.core.framework.api_def_pb2.ApiDef._Visibility.ValueType*38*39*310*311*312*313ry
+summary4tensorflow.core.framework.api_def_pb2.ApiDef.summary
+builtins.str"builtins.str*38*39*310*311*312*313rÅ
+description8tensorflow.core.framework.api_def_pb2.ApiDef.description
+builtins.str"builtins.str*38*39*310*311*312*313rè
+description_prefix?tensorflow.core.framework.api_def_pb2.ApiDef.description_prefix
+builtins.str"builtins.str*38*39*310*311*312*313rè
+description_suffix?tensorflow.core.framework.api_def_pb2.ApiDef.description_suffix
+builtins.str"builtins.str*38*39*310*311*312*313»
+ApiDefs-tensorflow.core.framework.api_def_pb2.ApiDefs"builtins.object*‹
+op0tensorflow.core.framework.api_def_pb2.ApiDefs.op"
+Any*h
+self^
+-tensorflow.core.framework.api_def_pb2.ApiDefs"-tensorflow.core.framework.api_def_pb2.ApiDefs0:builtins.property`z38z39z310z311z312z313*Ë
+__init__6tensorflow.core.framework.api_def_pb2.ApiDefs.__init__"
+None*h
+self^
+-tensorflow.core.framework.api_def_pb2.ApiDefs"-tensorflow.core.framework.api_def_pb2.ApiDefs*ì
+opà
+IUnion[typing.Iterable[tensorflow.core.framework.api_def_pb2.ApiDef],None]Æ
+=typing.Iterable[tensorflow.core.framework.api_def_pb2.ApiDef]\
+,tensorflow.core.framework.api_def_pb2.ApiDef",tensorflow.core.framework.api_def_pb2.ApiDef"typing.Iterable
+None z38z39z310z311z312z313*ö
+
+ClearField8tensorflow.core.framework.api_def_pb2.ApiDefs.ClearField"
+None*h
+self^
+-tensorflow.core.framework.api_def_pb2.ApiDefs"-tensorflow.core.framework.api_def_pb2.ApiDefs*¡
+
+field_name∞
+4Union[Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z3138j38j39j310j311j312j313rk
+
+DESCRIPTOR8tensorflow.core.framework.api_def_pb2.ApiDefs.DESCRIPTOR
+Any*38*39*310*311*312*313rä
+OP_FIELD_NUMBER=tensorflow.core.framework.api_def_pb2.ApiDefs.OP_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313*Ω
+__annotations__5tensorflow.core.framework.api_def_pb2.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*8
+collectionscollections *38*39*310*311*312*313*[
+google,tensorflow.core.framework.api_def_pb2.google
+Any*38*39*310*311*312*313*6
+
+tensorflow
+tensorflow *38*39*310*311*312*313*c
+
+DESCRIPTOR0tensorflow.core.framework.api_def_pb2.DESCRIPTOR
+Any*38*39*310*311*312*313

@@ -1,0 +1,131 @@
+
+multiprocessing.shared_memoryÄ
+SharedMemory*multiprocessing.shared_memory.SharedMemory"builtins.object*◊
+__init__3multiprocessing.shared_memory.SharedMemory.__init__"
+None*b
+selfX
+*multiprocessing.shared_memory.SharedMemory"*multiprocessing.shared_memory.SharedMemory*P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *,
+create
+builtins.bool"builtins.bool *(
+size
+builtins.int"builtins.int *‹
+buf.multiprocessing.shared_memory.SharedMemory.buf"*
+builtins.memoryview"builtins.memoryview*b
+selfX
+*multiprocessing.shared_memory.SharedMemory"*multiprocessing.shared_memory.SharedMemory0:builtins.property`*–
+name/multiprocessing.shared_memory.SharedMemory.name"
+builtins.str"builtins.str*b
+selfX
+*multiprocessing.shared_memory.SharedMemory"*multiprocessing.shared_memory.SharedMemory0:builtins.property`*–
+size/multiprocessing.shared_memory.SharedMemory.size"
+builtins.int"builtins.int*b
+selfX
+*multiprocessing.shared_memory.SharedMemory"*multiprocessing.shared_memory.SharedMemory0:builtins.property`*ß
+close0multiprocessing.shared_memory.SharedMemory.close"
+None*b
+selfX
+*multiprocessing.shared_memory.SharedMemory"*multiprocessing.shared_memory.SharedMemory*©
+unlink1multiprocessing.shared_memory.SharedMemory.unlink"
+None*b
+selfX
+*multiprocessing.shared_memory.SharedMemory"*multiprocessing.shared_memory.SharedMemoryË$
+ShareableList+multiprocessing.shared_memory.ShareableList"builtins.object*§
+__getitem__7multiprocessing.shared_memory.ShareableList.__getitem__"[
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object*ﬁ€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList*
+builtins.int"builtins.int*∞
+__setitem__7multiprocessing.shared_memory.ShareableList.__setitem__"
+None*ﬁ€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList*
+builtins.int"builtins.int*][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object*Ë
+
+__reduce__6multiprocessing.shared_memory.ShareableList.__reduce__"‘
+jTuple[multiprocessing.shared_memory.ShareableList.Self,builtins.tuple[multiprocessing.shared_memory._SLT]]ø
+0multiprocessing.shared_memory.ShareableList.Self€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList"+multiprocessing.shared_memory.ShareableList°
+2builtins.tuple[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"builtins.tuple* 
+selfø
+0multiprocessing.shared_memory.ShareableList.Self€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList"+multiprocessing.shared_memory.ShareableList*Ω
+__len__3multiprocessing.shared_memory.ShareableList.__len__"
+builtins.int"builtins.int*ﬁ€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList*⁄
+format2multiprocessing.shared_memory.ShareableList.format"
+builtins.str"builtins.str*Ê
+self€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList0:builtins.property`*©
+count1multiprocessing.shared_memory.ShareableList.count"
+builtins.int"builtins.int*Ê
+self€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList*f
+value[
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object*©
+index1multiprocessing.shared_memory.ShareableList.index"
+builtins.int"builtins.int*Ê
+self€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList*f
+value[
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object2…
+__init__4multiprocessing.shared_memory.ShareableList.__init__¥
+__init__4multiprocessing.shared_memory.ShareableList.__init__"
+None*Ê
+self€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList*
+sequence
+None *P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadXœ
+__init__4multiprocessing.shared_memory.ShareableList.__init__"
+None*Ê
+self€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList*≤
+sequence£
+3typing.Iterable[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"typing.Iterable*P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadXPrê
+shm/multiprocessing.shared_memory.ShareableList.shmX
+*multiprocessing.shared_memory.SharedMemory"*multiprocessing.shared_memory.SharedMemory*ô
+__annotations__-multiprocessing.shared_memory.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*|
+__all__%multiprocessing.shared_memory.__all__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list

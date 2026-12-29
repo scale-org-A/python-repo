@@ -1,0 +1,118 @@
+
++tensorflow.core.protobuf.device_filters_pb2Ð
+TaskDeviceFilters=tensorflow.core.protobuf.device_filters_pb2.TaskDeviceFilters"builtins.object*¥
+device_filtersLtensorflow.core.protobuf.device_filters_pb2.TaskDeviceFilters.device_filters"
+Any*ˆ
+self~
+=tensorflow.core.protobuf.device_filters_pb2.TaskDeviceFilters"=tensorflow.core.protobuf.device_filters_pb2.TaskDeviceFilters0:builtins.property`z38z39z310z311z312z313*¤
+__init__Ftensorflow.core.protobuf.device_filters_pb2.TaskDeviceFilters.__init__"
+None*ˆ
+self~
+=tensorflow.core.protobuf.device_filters_pb2.TaskDeviceFilters"=tensorflow.core.protobuf.device_filters_pb2.TaskDeviceFilters*ž
+device_filters‡
+)Union[typing.Iterable[builtins.str],None]N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable
+None z38z39z310z311z312z313*Ë
+
+ClearFieldHtensorflow.core.protobuf.device_filters_pb2.TaskDeviceFilters.ClearField"
+None*ˆ
+self~
+=tensorflow.core.protobuf.device_filters_pb2.TaskDeviceFilters"=tensorflow.core.protobuf.device_filters_pb2.TaskDeviceFilters*Á
+
+field_name°
+4Union[Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z3138j38j39j310j311j312j313r{
+
+DESCRIPTORHtensorflow.core.protobuf.device_filters_pb2.TaskDeviceFilters.DESCRIPTOR
+Any*38*39*310*311*312*313r²
+DEVICE_FILTERS_FIELD_NUMBERYtensorflow.core.protobuf.device_filters_pb2.TaskDeviceFilters.DEVICE_FILTERS_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313®
+JobDeviceFilters<tensorflow.core.protobuf.device_filters_pb2.JobDeviceFilters"builtins.object*
+tasksBtensorflow.core.protobuf.device_filters_pb2.JobDeviceFilters.tasks"
+Any*†
+self|
+<tensorflow.core.protobuf.device_filters_pb2.JobDeviceFilters"<tensorflow.core.protobuf.device_filters_pb2.JobDeviceFilters0:builtins.property`z38z39z310z311z312z313*ä
+__init__Etensorflow.core.protobuf.device_filters_pb2.JobDeviceFilters.__init__"
+None*†
+self|
+<tensorflow.core.protobuf.device_filters_pb2.JobDeviceFilters"<tensorflow.core.protobuf.device_filters_pb2.JobDeviceFilters*P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *
+tasks
+fUnion[typing.Mapping[builtins.int,tensorflow.core.protobuf.device_filters_pb2.TaskDeviceFilters],None]Š
+Ztyping.Mapping[builtins.int,tensorflow.core.protobuf.device_filters_pb2.TaskDeviceFilters]
+builtins.int"builtins.int~
+=tensorflow.core.protobuf.device_filters_pb2.TaskDeviceFilters"=tensorflow.core.protobuf.device_filters_pb2.TaskDeviceFilters"typing.Mapping
+None z38z39z310z311z312z313*î
+
+ClearFieldGtensorflow.core.protobuf.device_filters_pb2.JobDeviceFilters.ClearField"
+None*†
+self|
+<tensorflow.core.protobuf.device_filters_pb2.JobDeviceFilters"<tensorflow.core.protobuf.device_filters_pb2.JobDeviceFilters*ç
+
+field_nameÖ
+bUnion[Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z3138j38j39j310j311j312j313rz
+
+DESCRIPTORGtensorflow.core.protobuf.device_filters_pb2.JobDeviceFilters.DESCRIPTOR
+Any*38*39*310*311*312*313r
+NAME_FIELD_NUMBERNtensorflow.core.protobuf.device_filters_pb2.JobDeviceFilters.NAME_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rŸ
+TASKS_FIELD_NUMBEROtensorflow.core.protobuf.device_filters_pb2.JobDeviceFilters.TASKS_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rƒ
+nameAtensorflow.core.protobuf.device_filters_pb2.JobDeviceFilters.name
+builtins.str"builtins.str*38*39*310*311*312*313‰
+ClusterDeviceFilters@tensorflow.core.protobuf.device_filters_pb2.ClusterDeviceFilters"builtins.object*›
+jobsEtensorflow.core.protobuf.device_filters_pb2.ClusterDeviceFilters.jobs"
+Any*
+self„
+@tensorflow.core.protobuf.device_filters_pb2.ClusterDeviceFilters"@tensorflow.core.protobuf.device_filters_pb2.ClusterDeviceFilters0:builtins.property`z38z39z310z311z312z313*å
+__init__Itensorflow.core.protobuf.device_filters_pb2.ClusterDeviceFilters.__init__"
+None*
+self„
+@tensorflow.core.protobuf.device_filters_pb2.ClusterDeviceFilters"@tensorflow.core.protobuf.device_filters_pb2.ClusterDeviceFilters*Õ
+jobsÈ
+YUnion[typing.Iterable[tensorflow.core.protobuf.device_filters_pb2.JobDeviceFilters],None]Þ
+Mtyping.Iterable[tensorflow.core.protobuf.device_filters_pb2.JobDeviceFilters]|
+<tensorflow.core.protobuf.device_filters_pb2.JobDeviceFilters"<tensorflow.core.protobuf.device_filters_pb2.JobDeviceFilters"typing.Iterable
+None z38z39z310z311z312z313*Õ
+
+ClearFieldKtensorflow.core.protobuf.device_filters_pb2.ClusterDeviceFilters.ClearField"
+None*
+self„
+@tensorflow.core.protobuf.device_filters_pb2.ClusterDeviceFilters"@tensorflow.core.protobuf.device_filters_pb2.ClusterDeviceFilters*Á
+
+field_name°
+4Union[Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z3138j38j39j310j311j312j313r~
+
+DESCRIPTORKtensorflow.core.protobuf.device_filters_pb2.ClusterDeviceFilters.DESCRIPTOR
+Any*38*39*310*311*312*313r¡
+JOBS_FIELD_NUMBERRtensorflow.core.protobuf.device_filters_pb2.ClusterDeviceFilters.JOBS_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313*Ã
+__annotations__;tensorflow.core.protobuf.device_filters_pb2.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*8
+collectionscollections *38*39*310*311*312*313*a
+google2tensorflow.core.protobuf.device_filters_pb2.google
+Any*38*39*310*311*312*313*i
+
+DESCRIPTOR6tensorflow.core.protobuf.device_filters_pb2.DESCRIPTOR
+Any*38*39*310*311*312*313

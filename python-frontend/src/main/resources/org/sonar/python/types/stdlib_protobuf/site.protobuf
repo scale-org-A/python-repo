@@ -1,0 +1,134 @@
+
+site7
+main	site.main"
+Nonez38z39z310z311z312z313A
+	abs_pathssite.abs_paths"
+Nonez38z39z310z311z312z313¼
+
+addpackagesite.addpackage"~
+&Union[builtins.set[builtins.str],None]H
+builtins.set[builtins.str]
+builtins.str"builtins.str"builtins.set
+None*÷
+sitediré
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath*ô
+nameé
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath*
+known_paths~
+&Union[builtins.set[builtins.str],None]H
+builtins.set[builtins.str]
+builtins.str"builtins.str"builtins.set
+Nonez38z39z310z311z312z313‚
+
+addsitedirsite.addsitedir"
+None*)
+sitedir
+builtins.str"builtins.str*‘
+known_paths~
+&Union[builtins.set[builtins.str],None]H
+builtins.set[builtins.str]
+builtins.str"builtins.str"builtins.set
+None z38z39z310z311z312z313ğ
+addsitepackagessite.addsitepackages"~
+&Union[builtins.set[builtins.str],None]H
+builtins.set[builtins.str]
+builtins.str"builtins.str"builtins.set
+None*
+known_paths~
+&Union[builtins.set[builtins.str],None]H
+builtins.set[builtins.str]
+builtins.str"builtins.str"builtins.set
+None*˜
+prefixes‡
+)Union[typing.Iterable[builtins.str],None]N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable
+None z38z39z310z311z312z313İ
+addusersitepackagessite.addusersitepackages"~
+&Union[builtins.set[builtins.str],None]H
+builtins.set[builtins.str]
+builtins.str"builtins.str"builtins.set
+None*
+known_paths~
+&Union[builtins.set[builtins.str],None]H
+builtins.set[builtins.str]
+builtins.str"builtins.str"builtins.set
+Nonez38z39z310z311z312z313–
+check_enableusersitesite.check_enableusersite"G
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+Nonez38z39z310z311z312z313Q
+enablerlcompletersite.enablerlcompleter"
+Nonez38z39z310z311z312z313Q
+execsitecustomizesite.execsitecustomize"
+Nonez38z39z310z311z312z313Q
+execusercustomizesite.execusercustomize"
+Nonez38z39z310z311z312z313ª
+getsitepackagessite.getsitepackages"J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*˜
+prefixes‡
+)Union[typing.Iterable[builtins.str],None]N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable
+None z38z39z310z311z312z313Y
+getuserbasesite.getuserbase"
+builtins.str"builtins.strz38z39z310z311z312z313i
+getusersitepackagessite.getusersitepackages"
+builtins.str"builtins.strz38z39z310z311z312z313
+makepathsite.makepath"`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*õ
+pathsé
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPathz38z39z310z311z312z313‹
+removeduppathssite.removeduppaths"H
+builtins.set[builtins.str]
+builtins.str"builtins.str"builtins.setz38z39z310z311z312z313G
+setcopyrightsite.setcopyright"
+Nonez38z39z310z311z312z313A
+	sethelpersite.sethelper"
+Nonez38z39z310z311z312z313=
+setquitsite.setquit"
+Nonez38z39z310z311z312z313¿
+venv	site.venv"~
+&Union[builtins.set[builtins.str],None]H
+builtins.set[builtins.str]
+builtins.str"builtins.str"builtins.set
+None*
+known_paths~
+&Union[builtins.set[builtins.str],None]H
+builtins.set[builtins.str]
+builtins.str"builtins.str"builtins.set
+Nonez38z39z310z311z312z313*œ
+__annotations__site.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*
+PREFIXESsite.PREFIXESJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313*
+ENABLE_USER_SITEsite.ENABLE_USER_SITEG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None*38*39*310*311*312*313*}
+	USER_SITEsite.USER_SITED
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*38*39*310*311*312*313*}
+	USER_BASEsite.USER_BASED
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*38*39*310*311*312*313

@@ -1,0 +1,69 @@
+
+dateparser.languages.loaderä
+LocaleDataLoader,dateparser.languages.loader.LocaleDataLoader"builtins.object*Ä
+get_locale_map;dateparser.languages.loader.LocaleDataLoader.get_locale_map"∂
+Ycollections.OrderedDict[builtins.str,Union[builtins.list[Any],builtins.str,builtins.int]]
+builtins.str"builtins.str°
+3Union[builtins.list[Any],builtins.str,builtins.int],
+builtins.list[Any]
+Any"builtins.list
+builtins.str"builtins.str
+builtins.int"builtins.int"collections.OrderedDict*f
+self\
+,dateparser.languages.loader.LocaleDataLoader",dateparser.languages.loader.LocaleDataLoader*ì
+	languagesÅ
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None *ë
+localesÅ
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None *R
+regionD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *5
+use_given_order
+builtins.bool"builtins.bool *?
+allow_conflicting_locales
+builtins.bool"builtins.bool z38z39z310z311z312z313*‘
+get_locales8dateparser.languages.loader.LocaleDataLoader.get_locales"ê
+3typing.Iterator[dateparser.languages.locale.Locale]H
+"dateparser.languages.locale.Locale""dateparser.languages.locale.Locale"typing.Iterator*f
+self\
+,dateparser.languages.loader.LocaleDataLoader",dateparser.languages.loader.LocaleDataLoader*ì
+	languagesÅ
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None *ë
+localesÅ
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None *R
+regionD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *5
+use_given_order
+builtins.bool"builtins.bool *?
+allow_conflicting_locales
+builtins.bool"builtins.bool z38z39z310z311z312z313*¿
+
+get_locale7dateparser.languages.loader.LocaleDataLoader.get_locale"H
+"dateparser.languages.locale.Locale""dateparser.languages.locale.Locale*f
+self\
+,dateparser.languages.loader.LocaleDataLoader",dateparser.languages.loader.LocaleDataLoader*+
+	shortname
+builtins.str"builtins.strz38z39z310z311z312z313j38j39j310j311j312j313*≥
+__annotations__+dateparser.languages.loader.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*m
+LOCALE_SPLIT_PATTERN0dateparser.languages.loader.LOCALE_SPLIT_PATTERN
+Any*38*39*310*311*312*313*a
+default_loader*dateparser.languages.loader.default_loader
+Any*38*39*310*311*312*313

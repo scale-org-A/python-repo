@@ -1,0 +1,36 @@
+
+Xlib.ext.geg
+GEQueryVersionXlib.ext.ge.GEQueryVersion"Xlib.protocol.rq.ReplyRequestj38j39j310j311j312j313\
+GenericEventXlib.ext.ge.GenericEvent"Xlib.protocol.rq.Eventj38j39j310j311j312j313º
+query_versionXlib.ext.ge.query_version"8
+Xlib.ext.ge.GEQueryVersion"Xlib.ext.ge.GEQueryVersion*π
+selfÆ
+:Union[Xlib.display.Display,Xlib.xobject.resource.Resource],
+Xlib.display.Display"Xlib.display.Display@
+Xlib.xobject.resource.Resource"Xlib.xobject.resource.Resourcez38z39z310z311z312z313ê
+add_event_dataXlib.ext.ge.add_event_data"
+None*π
+selfÆ
+:Union[Xlib.display.Display,Xlib.xobject.resource.Resource],
+Xlib.display.Display"Xlib.display.Display@
+Xlib.xobject.resource.Resource"Xlib.xobject.resource.Resource*+
+	extension
+builtins.int"builtins.int*(
+evtype
+builtins.int"builtins.int*)
+estruct
+builtins.int"builtins.intz38z39z310z311z312z313§
+initXlib.ext.ge.init"
+None*6
+disp,
+Xlib.display.Display"Xlib.display.Display*,
+info"
+builtins.object"builtins.objectz38z39z310z311z312z313*£
+__annotations__Xlib.ext.ge.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*X
+extnameXlib.ext.ge.extname
+builtins.str"builtins.str*38*39*310*311*312*313*j
+GenericEventCodeXlib.ext.ge.GenericEventCode
+builtins.int"builtins.int*38*39*310*311*312*313

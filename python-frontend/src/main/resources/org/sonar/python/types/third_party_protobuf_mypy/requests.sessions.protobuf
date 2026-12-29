@@ -1,0 +1,1787 @@
+
+requests.sessions˘
+CaseInsensitiveDict'requests.structures.CaseInsensitiveDict"typing.MutableMapping*∑
+__init__0requests.structures.CaseInsensitiveDict.__init__"
+None*»
+selfΩ
+@requests.structures.CaseInsensitiveDict[requests.structures._VT]P
+requests.structures._VT"
+builtins.object"builtins.object"builtins.object"'requests.structures.CaseInsensitiveDict*≈
+data∏
+}Union[typing.Mapping[builtins.str,requests.structures._VT],typing.Iterable[Tuple[builtins.str,requests.structures._VT]],None]∂
+4typing.Mapping[builtins.str,requests.structures._VT]
+builtins.str"builtins.strP
+requests.structures._VT"
+builtins.object"builtins.object"builtins.object"typing.MappingÒ
+<typing.Iterable[Tuple[builtins.str,requests.structures._VT]]ü
++Tuple[builtins.str,requests.structures._VT]
+builtins.str"builtins.strP
+requests.structures._VT"
+builtins.object"builtins.object"builtins.object"typing.Iterable
+None *\
+kwargsP
+requests.structures._VT"
+builtins.object"builtins.object"builtins.object*Å
+lower_items3requests.structures.CaseInsensitiveDict.lower_items"Ò
+<typing.Iterator[Tuple[builtins.str,requests.structures._VT]]ü
++Tuple[builtins.str,requests.structures._VT]
+builtins.str"builtins.strP
+requests.structures._VT"
+builtins.object"builtins.object"builtins.object"typing.Iterator*»
+selfΩ
+@requests.structures.CaseInsensitiveDict[requests.structures._VT]P
+requests.structures._VT"
+builtins.object"builtins.object"builtins.object"'requests.structures.CaseInsensitiveDict*É
+__setitem__3requests.structures.CaseInsensitiveDict.__setitem__"
+None*¿Ω
+@requests.structures.CaseInsensitiveDict[requests.structures._VT]P
+requests.structures._VT"
+builtins.object"builtins.object"builtins.object"'requests.structures.CaseInsensitiveDict*
+builtins.str"builtins.str*RP
+requests.structures._VT"
+builtins.object"builtins.object"builtins.object*˜
+__getitem__3requests.structures.CaseInsensitiveDict.__getitem__"P
+requests.structures._VT"
+builtins.object"builtins.object"builtins.object*¿Ω
+@requests.structures.CaseInsensitiveDict[requests.structures._VT]P
+requests.structures._VT"
+builtins.object"builtins.object"builtins.object"'requests.structures.CaseInsensitiveDict*
+builtins.str"builtins.str*Ø
+__delitem__3requests.structures.CaseInsensitiveDict.__delitem__"
+None*¿Ω
+@requests.structures.CaseInsensitiveDict[requests.structures._VT]P
+requests.structures._VT"
+builtins.object"builtins.object"builtins.object"'requests.structures.CaseInsensitiveDict*
+builtins.str"builtins.str*œ
+__iter__0requests.structures.CaseInsensitiveDict.__iter__"N
+typing.Iterator[builtins.str]
+builtins.str"builtins.str"typing.Iterator*¿Ω
+@requests.structures.CaseInsensitiveDict[requests.structures._VT]P
+requests.structures._VT"
+builtins.object"builtins.object"builtins.object"'requests.structures.CaseInsensitiveDict*õ
+__len__/requests.structures.CaseInsensitiveDict.__len__"
+builtins.int"builtins.int*¿Ω
+@requests.structures.CaseInsensitiveDict[requests.structures._VT]P
+requests.structures._VT"
+builtins.object"builtins.object"builtins.object"'requests.structures.CaseInsensitiveDict*ø
+copy,requests.structures.CaseInsensitiveDict.copy"Ω
+@requests.structures.CaseInsensitiveDict[requests.structures._VT]P
+requests.structures._VT"
+builtins.object"builtins.object"builtins.object"'requests.structures.CaseInsensitiveDict*»
+selfΩ
+@requests.structures.CaseInsensitiveDict[requests.structures._VT]P
+requests.structures._VT"
+builtins.object"builtins.object"builtins.object"'requests.structures.CaseInsensitiveDictP˚
+SessionRedirectMixin&requests.sessions.SessionRedirectMixin"builtins.object*«
+resolve_redirects8requests.sessions.SessionRedirectMixin.resolve_redirects"
+Any*Z
+selfP
+&requests.sessions.SessionRedirectMixin"&requests.sessions.SessionRedirectMixin*
+resp
+Any*
+req
+Any*,
+stream
+builtins.bool"builtins.bool *j
+timeout[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *,
+verify
+builtins.bool"builtins.bool *g
+cert[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *j
+proxies[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *4
+yield_requests
+builtins.bool"builtins.bool *
+adapter_kwargs
+Any*q
+rebuild_auth3requests.sessions.SessionRedirectMixin.rebuild_auth*
+self*
+prepared_request*
+response*v
+rebuild_proxies6requests.sessions.SessionRedirectMixin.rebuild_proxies*
+self*
+prepared_request*
+proxies*q
+should_strip_auth8requests.sessions.SessionRedirectMixin.should_strip_auth*
+self*
+old_url*
+new_url*À
+rebuild_method5requests.sessions.SessionRedirectMixin.rebuild_method"
+None*Z
+selfP
+&requests.sessions.SessionRedirectMixin"&requests.sessions.SessionRedirectMixin*X
+prepared_requestB
+requests.models.PreparedRequest"requests.models.PreparedRequest*B
+response4
+requests.models.Response"requests.models.Response*≥
+get_redirect_target:requests.sessions.SessionRedirectMixin.get_redirect_target"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*Z
+selfP
+&requests.sessions.SessionRedirectMixin"&requests.sessions.SessionRedirectMixin*>
+resp4
+requests.models.Response"requests.models.Response;
+	_Settingsrequests.sessions._Settings"typing._TypedDictåÂ
+Sessionrequests.sessions.Session"&requests.sessions.SessionRedirectMixin*z
+__init__"requests.sessions.Session.__init__"
+None*@
+self6
+requests.sessions.Session"requests.sessions.Session*†
+	__enter__#requests.sessions.Session.__enter__"u
+requests.sessions.Session.Self6
+requests.sessions.Session"requests.sessions.Session"requests.sessions.Session*wu
+requests.sessions.Session.Self6
+requests.sessions.Session"requests.sessions.Session"requests.sessions.Session*ö
+__exit__"requests.sessions.Session.__exit__"
+None*86
+requests.sessions.Session"requests.sessions.Session*&"
+builtins.object"builtins.object*É
+prepare_request)requests.sessions.Session.prepare_request"B
+requests.models.PreparedRequest"requests.models.PreparedRequest*@
+self6
+requests.sessions.Session"requests.sessions.Session*?
+request2
+requests.models.Request"requests.models.Request*®S
+request!requests.sessions.Session.request"4
+requests.models.Response"requests.models.Response*@
+self6
+requests.sessions.Session"requests.sessions.Session*r
+methodf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*o
+urlf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*©
+paramsö
+‹Union[TypeAlias[Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]],None]¨
+–TypeAlias[Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]]π
+≈Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]˚
+
+Å_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]]ª
+ITypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]]¬
+>Union[builtins.str,builtins.bytes,builtins.int,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.float"'requests.sessions._ParamsMappingKeyTypeù
+ûTypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]Ã
+ìUnion[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.floatß
+Otyping.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]]¬
+>Union[builtins.str,builtins.bytes,builtins.int,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.float"typing.Iterable
+None")requests.sessions._ParamsMappingValueType"_typeshed.SupportsItems -
+typing.Iterable[Unknown] "typing.Iterable
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"requests.sessions._Params
+None *ù
+
+dataê
+
+ÈUnion[TypeAlias[Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]],None]ï
+›TypeAlias[Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]]ó
+“Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]T
+typing.Iterable[builtins.bytes] 
+builtins.bytes"builtins.bytes"typing.Iterable
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesº
+:_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"_typeshed.SupportsReadT
+builtins.list[Tuple[Any,Any]]$
+Tuple[Any,Any]
+Any
+Any"builtins.listV
+builtins.tuple[Tuple[Any,Any]]$
+Tuple[Any,Any]
+Any
+Any"builtins.tuple;
+typing.Mapping[Any,Any]
+Any
+Any"typing.Mapping"requests.sessions._Data
+None *Ê
+headers÷
+[Union[TypeAlias[typing.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]],None]Í
+OTypeAlias[typing.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]]Î
+Dtyping.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]
+builtins.str"builtins.stru
+'Union[builtins.str,builtins.bytes,None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+None"typing.Mapping"'requests.sessions._HeadersUpdateMapping
+None *º
+cookies¨
+jUnion[None,requests.cookies.RequestsCookieJar,TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]]
+NoneH
+"requests.cookies.RequestsCookieJar""requests.cookies.RequestsCookieJarÁ
+;TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]Ö
+0typing.MutableMapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.MutableMapping"requests.sessions._TextMapping *ù
+filesè
+áUnion[TypeAlias[Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]],None]ˆ
+˚TypeAlias[Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]]Ÿ
+Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]≤
+
+–typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]]
+builtins.str"builtins.strÆ
+≥TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]÷
+®Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]Ô
+hTypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]]‡
+]Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]º
+:_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"_typeshed.SupportsRead
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"requests.sessions._FileContent;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple2;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple3;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple4"requests.sessions._FileSpec"typing.Mapping-
+typing.Iterable[Unknown] "typing.Iterable"requests.sessions._Files
+None *ﬂ
+auth“
+uUnion[TypeAlias[Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]],None]Ã
+iTypeAlias[Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]]√
+^Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str0
+requests.auth.AuthBase"requests.auth.AuthBaseK
+CallableType[builtins.function]&
+builtins.function"builtins.function"requests.sessions._Auth
+None *≈
+timeoutµ
+lUnion[TypeAlias[Union[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]]],None]∏
+`TypeAlias[Union[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]]]µ
+UUnion[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]] 
+builtins.float"builtins.floatl
+$Tuple[builtins.float,builtins.float] 
+builtins.float"builtins.float 
+builtins.float"builtins.floatJ
+Tuple[builtins.float,None] 
+builtins.float"builtins.float
+None"requests.sessions._Timeout
+None *5
+allow_redirects
+builtins.bool"builtins.bool *œ
+proxiesø
+GUnion[TypeAlias[typing.MutableMapping[builtins.str,builtins.str]],None]Á
+;TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]Ö
+0typing.MutableMapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.MutableMapping"requests.sessions._TextMapping
+None *á
+hooks˘
+~Union[TypeAlias[typing.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]],None]Í
+rTypeAlias[typing.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]]“
+gtyping.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]
+builtins.str"builtins.str∏
+JUnion[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]Â
+;typing.Iterable[TypeAlias[CallableType[builtins.function]]]î
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"requests.sessions._Hook"typing.Iterable "typing.Mapping"requests.sessions._HooksInput
+None *U
+streamG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *à
+verify˘
+8Union[TypeAlias[Union[builtins.bool,builtins.str]],None]∞
+,TypeAlias[Union[builtins.bool,builtins.str]]c
+!Union[builtins.bool,builtins.str]
+builtins.bool"builtins.bool
+builtins.str"builtins.str"requests.sessions._Verify
+None *Ä
+certÛ
+KUnion[TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]],None]ó
+?TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]]∏
+4Union[builtins.str,Tuple[builtins.str,builtins.str]]
+builtins.str"builtins.str`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"requests.sessions._Cert
+None *g
+json[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *¨R
+getrequests.sessions.Session.get"4
+requests.models.Response"requests.models.Response*@
+self6
+requests.sessions.Session"requests.sessions.Session*o
+urlf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*©
+paramsö
+‹Union[TypeAlias[Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]],None]¨
+–TypeAlias[Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]]π
+≈Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]˚
+
+Å_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]]ª
+ITypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]]¬
+>Union[builtins.str,builtins.bytes,builtins.int,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.float"'requests.sessions._ParamsMappingKeyTypeù
+ûTypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]Ã
+ìUnion[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.floatß
+Otyping.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]]¬
+>Union[builtins.str,builtins.bytes,builtins.int,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.float"typing.Iterable
+None")requests.sessions._ParamsMappingValueType"_typeshed.SupportsItems -
+typing.Iterable[Unknown] "typing.Iterable
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"requests.sessions._Params
+None *ù
+
+dataê
+
+ÈUnion[TypeAlias[Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]],None]ï
+›TypeAlias[Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]]ó
+“Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]T
+typing.Iterable[builtins.bytes] 
+builtins.bytes"builtins.bytes"typing.Iterable
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesº
+:_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"_typeshed.SupportsReadT
+builtins.list[Tuple[Any,Any]]$
+Tuple[Any,Any]
+Any
+Any"builtins.listV
+builtins.tuple[Tuple[Any,Any]]$
+Tuple[Any,Any]
+Any
+Any"builtins.tuple;
+typing.Mapping[Any,Any]
+Any
+Any"typing.Mapping"requests.sessions._Data
+None *Ê
+headers÷
+[Union[TypeAlias[typing.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]],None]Í
+OTypeAlias[typing.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]]Î
+Dtyping.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]
+builtins.str"builtins.stru
+'Union[builtins.str,builtins.bytes,None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+None"typing.Mapping"'requests.sessions._HeadersUpdateMapping
+None *º
+cookies¨
+jUnion[requests.cookies.RequestsCookieJar,TypeAlias[typing.MutableMapping[builtins.str,builtins.str]],None]H
+"requests.cookies.RequestsCookieJar""requests.cookies.RequestsCookieJarÁ
+;TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]Ö
+0typing.MutableMapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.MutableMapping"requests.sessions._TextMapping
+None *ù
+filesè
+áUnion[TypeAlias[Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]],None]ˆ
+˚TypeAlias[Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]]Ÿ
+Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]≤
+
+–typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]]
+builtins.str"builtins.strÆ
+≥TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]÷
+®Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]Ô
+hTypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]]‡
+]Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]º
+:_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"_typeshed.SupportsRead
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"requests.sessions._FileContent;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple2;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple3;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple4"requests.sessions._FileSpec"typing.Mapping-
+typing.Iterable[Unknown] "typing.Iterable"requests.sessions._Files
+None *ﬂ
+auth“
+uUnion[TypeAlias[Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]],None]Ã
+iTypeAlias[Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]]√
+^Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str0
+requests.auth.AuthBase"requests.auth.AuthBaseK
+CallableType[builtins.function]&
+builtins.function"builtins.function"requests.sessions._Auth
+None *≈
+timeoutµ
+lUnion[TypeAlias[Union[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]]],None]∏
+`TypeAlias[Union[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]]]µ
+UUnion[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]] 
+builtins.float"builtins.floatl
+$Tuple[builtins.float,builtins.float] 
+builtins.float"builtins.float 
+builtins.float"builtins.floatJ
+Tuple[builtins.float,None] 
+builtins.float"builtins.float
+None"requests.sessions._Timeout
+None *5
+allow_redirects
+builtins.bool"builtins.bool *œ
+proxiesø
+GUnion[TypeAlias[typing.MutableMapping[builtins.str,builtins.str]],None]Á
+;TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]Ö
+0typing.MutableMapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.MutableMapping"requests.sessions._TextMapping
+None *á
+hooks˘
+~Union[TypeAlias[typing.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]],None]Í
+rTypeAlias[typing.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]]“
+gtyping.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]
+builtins.str"builtins.str∏
+JUnion[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]Â
+;typing.Iterable[TypeAlias[CallableType[builtins.function]]]î
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"requests.sessions._Hook"typing.Iterable "typing.Mapping"requests.sessions._HooksInput
+None *U
+streamG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *à
+verify˘
+8Union[TypeAlias[Union[builtins.bool,builtins.str]],None]∞
+,TypeAlias[Union[builtins.bool,builtins.str]]c
+!Union[builtins.bool,builtins.str]
+builtins.bool"builtins.bool
+builtins.str"builtins.str"requests.sessions._Verify
+None *Ä
+certÛ
+KUnion[TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]],None]ó
+?TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]]∏
+4Union[builtins.str,Tuple[builtins.str,builtins.str]]
+builtins.str"builtins.str`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"requests.sessions._Cert
+None *g
+json[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *¥R
+options!requests.sessions.Session.options"4
+requests.models.Response"requests.models.Response*@
+self6
+requests.sessions.Session"requests.sessions.Session*o
+urlf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*©
+paramsö
+‹Union[TypeAlias[Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]],None]¨
+–TypeAlias[Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]]π
+≈Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]˚
+
+Å_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]]ª
+ITypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]]¬
+>Union[builtins.str,builtins.bytes,builtins.int,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.float"'requests.sessions._ParamsMappingKeyTypeù
+ûTypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]Ã
+ìUnion[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.floatß
+Otyping.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]]¬
+>Union[builtins.str,builtins.bytes,builtins.int,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.float"typing.Iterable
+None")requests.sessions._ParamsMappingValueType"_typeshed.SupportsItems -
+typing.Iterable[Unknown] "typing.Iterable
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"requests.sessions._Params
+None *ù
+
+dataê
+
+ÈUnion[TypeAlias[Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]],None]ï
+›TypeAlias[Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]]ó
+“Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]T
+typing.Iterable[builtins.bytes] 
+builtins.bytes"builtins.bytes"typing.Iterable
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesº
+:_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"_typeshed.SupportsReadT
+builtins.list[Tuple[Any,Any]]$
+Tuple[Any,Any]
+Any
+Any"builtins.listV
+builtins.tuple[Tuple[Any,Any]]$
+Tuple[Any,Any]
+Any
+Any"builtins.tuple;
+typing.Mapping[Any,Any]
+Any
+Any"typing.Mapping"requests.sessions._Data
+None *Ê
+headers÷
+[Union[TypeAlias[typing.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]],None]Í
+OTypeAlias[typing.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]]Î
+Dtyping.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]
+builtins.str"builtins.stru
+'Union[builtins.str,builtins.bytes,None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+None"typing.Mapping"'requests.sessions._HeadersUpdateMapping
+None *º
+cookies¨
+jUnion[requests.cookies.RequestsCookieJar,TypeAlias[typing.MutableMapping[builtins.str,builtins.str]],None]H
+"requests.cookies.RequestsCookieJar""requests.cookies.RequestsCookieJarÁ
+;TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]Ö
+0typing.MutableMapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.MutableMapping"requests.sessions._TextMapping
+None *ù
+filesè
+áUnion[TypeAlias[Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]],None]ˆ
+˚TypeAlias[Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]]Ÿ
+Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]≤
+
+–typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]]
+builtins.str"builtins.strÆ
+≥TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]÷
+®Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]Ô
+hTypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]]‡
+]Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]º
+:_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"_typeshed.SupportsRead
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"requests.sessions._FileContent;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple2;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple3;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple4"requests.sessions._FileSpec"typing.Mapping-
+typing.Iterable[Unknown] "typing.Iterable"requests.sessions._Files
+None *ﬂ
+auth“
+uUnion[TypeAlias[Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]],None]Ã
+iTypeAlias[Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]]√
+^Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str0
+requests.auth.AuthBase"requests.auth.AuthBaseK
+CallableType[builtins.function]&
+builtins.function"builtins.function"requests.sessions._Auth
+None *≈
+timeoutµ
+lUnion[TypeAlias[Union[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]]],None]∏
+`TypeAlias[Union[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]]]µ
+UUnion[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]] 
+builtins.float"builtins.floatl
+$Tuple[builtins.float,builtins.float] 
+builtins.float"builtins.float 
+builtins.float"builtins.floatJ
+Tuple[builtins.float,None] 
+builtins.float"builtins.float
+None"requests.sessions._Timeout
+None *5
+allow_redirects
+builtins.bool"builtins.bool *œ
+proxiesø
+GUnion[TypeAlias[typing.MutableMapping[builtins.str,builtins.str]],None]Á
+;TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]Ö
+0typing.MutableMapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.MutableMapping"requests.sessions._TextMapping
+None *á
+hooks˘
+~Union[TypeAlias[typing.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]],None]Í
+rTypeAlias[typing.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]]“
+gtyping.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]
+builtins.str"builtins.str∏
+JUnion[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]Â
+;typing.Iterable[TypeAlias[CallableType[builtins.function]]]î
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"requests.sessions._Hook"typing.Iterable "typing.Mapping"requests.sessions._HooksInput
+None *U
+streamG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *à
+verify˘
+8Union[TypeAlias[Union[builtins.bool,builtins.str]],None]∞
+,TypeAlias[Union[builtins.bool,builtins.str]]c
+!Union[builtins.bool,builtins.str]
+builtins.bool"builtins.bool
+builtins.str"builtins.str"requests.sessions._Verify
+None *Ä
+certÛ
+KUnion[TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]],None]ó
+?TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]]∏
+4Union[builtins.str,Tuple[builtins.str,builtins.str]]
+builtins.str"builtins.str`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"requests.sessions._Cert
+None *g
+json[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *ÆR
+headrequests.sessions.Session.head"4
+requests.models.Response"requests.models.Response*@
+self6
+requests.sessions.Session"requests.sessions.Session*o
+urlf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*©
+paramsö
+‹Union[TypeAlias[Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]],None]¨
+–TypeAlias[Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]]π
+≈Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]˚
+
+Å_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]]ª
+ITypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]]¬
+>Union[builtins.str,builtins.bytes,builtins.int,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.float"'requests.sessions._ParamsMappingKeyTypeù
+ûTypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]Ã
+ìUnion[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.floatß
+Otyping.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]]¬
+>Union[builtins.str,builtins.bytes,builtins.int,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.float"typing.Iterable
+None")requests.sessions._ParamsMappingValueType"_typeshed.SupportsItems -
+typing.Iterable[Unknown] "typing.Iterable
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"requests.sessions._Params
+None *ù
+
+dataê
+
+ÈUnion[TypeAlias[Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]],None]ï
+›TypeAlias[Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]]ó
+“Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]T
+typing.Iterable[builtins.bytes] 
+builtins.bytes"builtins.bytes"typing.Iterable
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesº
+:_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"_typeshed.SupportsReadT
+builtins.list[Tuple[Any,Any]]$
+Tuple[Any,Any]
+Any
+Any"builtins.listV
+builtins.tuple[Tuple[Any,Any]]$
+Tuple[Any,Any]
+Any
+Any"builtins.tuple;
+typing.Mapping[Any,Any]
+Any
+Any"typing.Mapping"requests.sessions._Data
+None *Ê
+headers÷
+[Union[TypeAlias[typing.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]],None]Í
+OTypeAlias[typing.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]]Î
+Dtyping.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]
+builtins.str"builtins.stru
+'Union[builtins.str,builtins.bytes,None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+None"typing.Mapping"'requests.sessions._HeadersUpdateMapping
+None *º
+cookies¨
+jUnion[requests.cookies.RequestsCookieJar,TypeAlias[typing.MutableMapping[builtins.str,builtins.str]],None]H
+"requests.cookies.RequestsCookieJar""requests.cookies.RequestsCookieJarÁ
+;TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]Ö
+0typing.MutableMapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.MutableMapping"requests.sessions._TextMapping
+None *ù
+filesè
+áUnion[TypeAlias[Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]],None]ˆ
+˚TypeAlias[Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]]Ÿ
+Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]≤
+
+–typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]]
+builtins.str"builtins.strÆ
+≥TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]÷
+®Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]Ô
+hTypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]]‡
+]Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]º
+:_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"_typeshed.SupportsRead
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"requests.sessions._FileContent;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple2;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple3;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple4"requests.sessions._FileSpec"typing.Mapping-
+typing.Iterable[Unknown] "typing.Iterable"requests.sessions._Files
+None *ﬂ
+auth“
+uUnion[TypeAlias[Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]],None]Ã
+iTypeAlias[Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]]√
+^Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str0
+requests.auth.AuthBase"requests.auth.AuthBaseK
+CallableType[builtins.function]&
+builtins.function"builtins.function"requests.sessions._Auth
+None *≈
+timeoutµ
+lUnion[TypeAlias[Union[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]]],None]∏
+`TypeAlias[Union[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]]]µ
+UUnion[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]] 
+builtins.float"builtins.floatl
+$Tuple[builtins.float,builtins.float] 
+builtins.float"builtins.float 
+builtins.float"builtins.floatJ
+Tuple[builtins.float,None] 
+builtins.float"builtins.float
+None"requests.sessions._Timeout
+None *5
+allow_redirects
+builtins.bool"builtins.bool *œ
+proxiesø
+GUnion[TypeAlias[typing.MutableMapping[builtins.str,builtins.str]],None]Á
+;TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]Ö
+0typing.MutableMapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.MutableMapping"requests.sessions._TextMapping
+None *á
+hooks˘
+~Union[TypeAlias[typing.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]],None]Í
+rTypeAlias[typing.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]]“
+gtyping.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]
+builtins.str"builtins.str∏
+JUnion[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]Â
+;typing.Iterable[TypeAlias[CallableType[builtins.function]]]î
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"requests.sessions._Hook"typing.Iterable "typing.Mapping"requests.sessions._HooksInput
+None *U
+streamG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *à
+verify˘
+8Union[TypeAlias[Union[builtins.bool,builtins.str]],None]∞
+,TypeAlias[Union[builtins.bool,builtins.str]]c
+!Union[builtins.bool,builtins.str]
+builtins.bool"builtins.bool
+builtins.str"builtins.str"requests.sessions._Verify
+None *Ä
+certÛ
+KUnion[TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]],None]ó
+?TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]]∏
+4Union[builtins.str,Tuple[builtins.str,builtins.str]]
+builtins.str"builtins.str`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"requests.sessions._Cert
+None *g
+json[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *ÆR
+postrequests.sessions.Session.post"4
+requests.models.Response"requests.models.Response*@
+self6
+requests.sessions.Session"requests.sessions.Session*o
+urlf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*ù
+
+dataê
+
+ÈUnion[TypeAlias[Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]],None]ï
+›TypeAlias[Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]]ó
+“Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]T
+typing.Iterable[builtins.bytes] 
+builtins.bytes"builtins.bytes"typing.Iterable
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesº
+:_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"_typeshed.SupportsReadT
+builtins.list[Tuple[Any,Any]]$
+Tuple[Any,Any]
+Any
+Any"builtins.listV
+builtins.tuple[Tuple[Any,Any]]$
+Tuple[Any,Any]
+Any
+Any"builtins.tuple;
+typing.Mapping[Any,Any]
+Any
+Any"typing.Mapping"requests.sessions._Data
+None *g
+json[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *©
+paramsö
+‹Union[TypeAlias[Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]],None]¨
+–TypeAlias[Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]]π
+≈Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]˚
+
+Å_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]]ª
+ITypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]]¬
+>Union[builtins.str,builtins.bytes,builtins.int,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.float"'requests.sessions._ParamsMappingKeyTypeù
+ûTypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]Ã
+ìUnion[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.floatß
+Otyping.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]]¬
+>Union[builtins.str,builtins.bytes,builtins.int,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.float"typing.Iterable
+None")requests.sessions._ParamsMappingValueType"_typeshed.SupportsItems -
+typing.Iterable[Unknown] "typing.Iterable
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"requests.sessions._Params
+None *Ê
+headers÷
+[Union[TypeAlias[typing.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]],None]Í
+OTypeAlias[typing.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]]Î
+Dtyping.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]
+builtins.str"builtins.stru
+'Union[builtins.str,builtins.bytes,None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+None"typing.Mapping"'requests.sessions._HeadersUpdateMapping
+None *º
+cookies¨
+jUnion[requests.cookies.RequestsCookieJar,TypeAlias[typing.MutableMapping[builtins.str,builtins.str]],None]H
+"requests.cookies.RequestsCookieJar""requests.cookies.RequestsCookieJarÁ
+;TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]Ö
+0typing.MutableMapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.MutableMapping"requests.sessions._TextMapping
+None *ù
+filesè
+áUnion[TypeAlias[Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]],None]ˆ
+˚TypeAlias[Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]]Ÿ
+Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]≤
+
+–typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]]
+builtins.str"builtins.strÆ
+≥TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]÷
+®Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]Ô
+hTypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]]‡
+]Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]º
+:_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"_typeshed.SupportsRead
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"requests.sessions._FileContent;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple2;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple3;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple4"requests.sessions._FileSpec"typing.Mapping-
+typing.Iterable[Unknown] "typing.Iterable"requests.sessions._Files
+None *ﬂ
+auth“
+uUnion[TypeAlias[Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]],None]Ã
+iTypeAlias[Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]]√
+^Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str0
+requests.auth.AuthBase"requests.auth.AuthBaseK
+CallableType[builtins.function]&
+builtins.function"builtins.function"requests.sessions._Auth
+None *≈
+timeoutµ
+lUnion[TypeAlias[Union[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]]],None]∏
+`TypeAlias[Union[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]]]µ
+UUnion[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]] 
+builtins.float"builtins.floatl
+$Tuple[builtins.float,builtins.float] 
+builtins.float"builtins.float 
+builtins.float"builtins.floatJ
+Tuple[builtins.float,None] 
+builtins.float"builtins.float
+None"requests.sessions._Timeout
+None *5
+allow_redirects
+builtins.bool"builtins.bool *œ
+proxiesø
+GUnion[TypeAlias[typing.MutableMapping[builtins.str,builtins.str]],None]Á
+;TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]Ö
+0typing.MutableMapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.MutableMapping"requests.sessions._TextMapping
+None *á
+hooks˘
+~Union[TypeAlias[typing.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]],None]Í
+rTypeAlias[typing.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]]“
+gtyping.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]
+builtins.str"builtins.str∏
+JUnion[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]Â
+;typing.Iterable[TypeAlias[CallableType[builtins.function]]]î
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"requests.sessions._Hook"typing.Iterable "typing.Mapping"requests.sessions._HooksInput
+None *U
+streamG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *à
+verify˘
+8Union[TypeAlias[Union[builtins.bool,builtins.str]],None]∞
+,TypeAlias[Union[builtins.bool,builtins.str]]c
+!Union[builtins.bool,builtins.str]
+builtins.bool"builtins.bool
+builtins.str"builtins.str"requests.sessions._Verify
+None *Ä
+certÛ
+KUnion[TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]],None]ó
+?TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]]∏
+4Union[builtins.str,Tuple[builtins.str,builtins.str]]
+builtins.str"builtins.str`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"requests.sessions._Cert
+None *¨R
+putrequests.sessions.Session.put"4
+requests.models.Response"requests.models.Response*@
+self6
+requests.sessions.Session"requests.sessions.Session*o
+urlf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*ù
+
+dataê
+
+ÈUnion[TypeAlias[Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]],None]ï
+›TypeAlias[Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]]ó
+“Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]T
+typing.Iterable[builtins.bytes] 
+builtins.bytes"builtins.bytes"typing.Iterable
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesº
+:_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"_typeshed.SupportsReadT
+builtins.list[Tuple[Any,Any]]$
+Tuple[Any,Any]
+Any
+Any"builtins.listV
+builtins.tuple[Tuple[Any,Any]]$
+Tuple[Any,Any]
+Any
+Any"builtins.tuple;
+typing.Mapping[Any,Any]
+Any
+Any"typing.Mapping"requests.sessions._Data
+None *©
+paramsö
+‹Union[TypeAlias[Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]],None]¨
+–TypeAlias[Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]]π
+≈Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]˚
+
+Å_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]]ª
+ITypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]]¬
+>Union[builtins.str,builtins.bytes,builtins.int,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.float"'requests.sessions._ParamsMappingKeyTypeù
+ûTypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]Ã
+ìUnion[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.floatß
+Otyping.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]]¬
+>Union[builtins.str,builtins.bytes,builtins.int,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.float"typing.Iterable
+None")requests.sessions._ParamsMappingValueType"_typeshed.SupportsItems -
+typing.Iterable[Unknown] "typing.Iterable
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"requests.sessions._Params
+None *Ê
+headers÷
+[Union[TypeAlias[typing.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]],None]Í
+OTypeAlias[typing.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]]Î
+Dtyping.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]
+builtins.str"builtins.stru
+'Union[builtins.str,builtins.bytes,None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+None"typing.Mapping"'requests.sessions._HeadersUpdateMapping
+None *º
+cookies¨
+jUnion[requests.cookies.RequestsCookieJar,TypeAlias[typing.MutableMapping[builtins.str,builtins.str]],None]H
+"requests.cookies.RequestsCookieJar""requests.cookies.RequestsCookieJarÁ
+;TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]Ö
+0typing.MutableMapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.MutableMapping"requests.sessions._TextMapping
+None *ù
+filesè
+áUnion[TypeAlias[Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]],None]ˆ
+˚TypeAlias[Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]]Ÿ
+Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]≤
+
+–typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]]
+builtins.str"builtins.strÆ
+≥TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]÷
+®Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]Ô
+hTypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]]‡
+]Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]º
+:_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"_typeshed.SupportsRead
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"requests.sessions._FileContent;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple2;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple3;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple4"requests.sessions._FileSpec"typing.Mapping-
+typing.Iterable[Unknown] "typing.Iterable"requests.sessions._Files
+None *ﬂ
+auth“
+uUnion[TypeAlias[Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]],None]Ã
+iTypeAlias[Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]]√
+^Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str0
+requests.auth.AuthBase"requests.auth.AuthBaseK
+CallableType[builtins.function]&
+builtins.function"builtins.function"requests.sessions._Auth
+None *≈
+timeoutµ
+lUnion[TypeAlias[Union[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]]],None]∏
+`TypeAlias[Union[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]]]µ
+UUnion[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]] 
+builtins.float"builtins.floatl
+$Tuple[builtins.float,builtins.float] 
+builtins.float"builtins.float 
+builtins.float"builtins.floatJ
+Tuple[builtins.float,None] 
+builtins.float"builtins.float
+None"requests.sessions._Timeout
+None *5
+allow_redirects
+builtins.bool"builtins.bool *œ
+proxiesø
+GUnion[TypeAlias[typing.MutableMapping[builtins.str,builtins.str]],None]Á
+;TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]Ö
+0typing.MutableMapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.MutableMapping"requests.sessions._TextMapping
+None *á
+hooks˘
+~Union[TypeAlias[typing.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]],None]Í
+rTypeAlias[typing.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]]“
+gtyping.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]
+builtins.str"builtins.str∏
+JUnion[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]Â
+;typing.Iterable[TypeAlias[CallableType[builtins.function]]]î
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"requests.sessions._Hook"typing.Iterable "typing.Mapping"requests.sessions._HooksInput
+None *U
+streamG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *à
+verify˘
+8Union[TypeAlias[Union[builtins.bool,builtins.str]],None]∞
+,TypeAlias[Union[builtins.bool,builtins.str]]c
+!Union[builtins.bool,builtins.str]
+builtins.bool"builtins.bool
+builtins.str"builtins.str"requests.sessions._Verify
+None *Ä
+certÛ
+KUnion[TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]],None]ó
+?TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]]∏
+4Union[builtins.str,Tuple[builtins.str,builtins.str]]
+builtins.str"builtins.str`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"requests.sessions._Cert
+None *g
+json[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *∞R
+patchrequests.sessions.Session.patch"4
+requests.models.Response"requests.models.Response*@
+self6
+requests.sessions.Session"requests.sessions.Session*o
+urlf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*ù
+
+dataê
+
+ÈUnion[TypeAlias[Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]],None]ï
+›TypeAlias[Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]]ó
+“Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]T
+typing.Iterable[builtins.bytes] 
+builtins.bytes"builtins.bytes"typing.Iterable
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesº
+:_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"_typeshed.SupportsReadT
+builtins.list[Tuple[Any,Any]]$
+Tuple[Any,Any]
+Any
+Any"builtins.listV
+builtins.tuple[Tuple[Any,Any]]$
+Tuple[Any,Any]
+Any
+Any"builtins.tuple;
+typing.Mapping[Any,Any]
+Any
+Any"typing.Mapping"requests.sessions._Data
+None *©
+paramsö
+‹Union[TypeAlias[Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]],None]¨
+–TypeAlias[Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]]π
+≈Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]˚
+
+Å_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]]ª
+ITypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]]¬
+>Union[builtins.str,builtins.bytes,builtins.int,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.float"'requests.sessions._ParamsMappingKeyTypeù
+ûTypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]Ã
+ìUnion[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.floatß
+Otyping.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]]¬
+>Union[builtins.str,builtins.bytes,builtins.int,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.float"typing.Iterable
+None")requests.sessions._ParamsMappingValueType"_typeshed.SupportsItems -
+typing.Iterable[Unknown] "typing.Iterable
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"requests.sessions._Params
+None *Ê
+headers÷
+[Union[TypeAlias[typing.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]],None]Í
+OTypeAlias[typing.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]]Î
+Dtyping.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]
+builtins.str"builtins.stru
+'Union[builtins.str,builtins.bytes,None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+None"typing.Mapping"'requests.sessions._HeadersUpdateMapping
+None *º
+cookies¨
+jUnion[requests.cookies.RequestsCookieJar,TypeAlias[typing.MutableMapping[builtins.str,builtins.str]],None]H
+"requests.cookies.RequestsCookieJar""requests.cookies.RequestsCookieJarÁ
+;TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]Ö
+0typing.MutableMapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.MutableMapping"requests.sessions._TextMapping
+None *ù
+filesè
+áUnion[TypeAlias[Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]],None]ˆ
+˚TypeAlias[Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]]Ÿ
+Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]≤
+
+–typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]]
+builtins.str"builtins.strÆ
+≥TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]÷
+®Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]Ô
+hTypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]]‡
+]Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]º
+:_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"_typeshed.SupportsRead
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"requests.sessions._FileContent;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple2;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple3;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple4"requests.sessions._FileSpec"typing.Mapping-
+typing.Iterable[Unknown] "typing.Iterable"requests.sessions._Files
+None *ﬂ
+auth“
+uUnion[TypeAlias[Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]],None]Ã
+iTypeAlias[Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]]√
+^Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str0
+requests.auth.AuthBase"requests.auth.AuthBaseK
+CallableType[builtins.function]&
+builtins.function"builtins.function"requests.sessions._Auth
+None *≈
+timeoutµ
+lUnion[TypeAlias[Union[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]]],None]∏
+`TypeAlias[Union[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]]]µ
+UUnion[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]] 
+builtins.float"builtins.floatl
+$Tuple[builtins.float,builtins.float] 
+builtins.float"builtins.float 
+builtins.float"builtins.floatJ
+Tuple[builtins.float,None] 
+builtins.float"builtins.float
+None"requests.sessions._Timeout
+None *5
+allow_redirects
+builtins.bool"builtins.bool *œ
+proxiesø
+GUnion[TypeAlias[typing.MutableMapping[builtins.str,builtins.str]],None]Á
+;TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]Ö
+0typing.MutableMapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.MutableMapping"requests.sessions._TextMapping
+None *á
+hooks˘
+~Union[TypeAlias[typing.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]],None]Í
+rTypeAlias[typing.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]]“
+gtyping.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]
+builtins.str"builtins.str∏
+JUnion[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]Â
+;typing.Iterable[TypeAlias[CallableType[builtins.function]]]î
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"requests.sessions._Hook"typing.Iterable "typing.Mapping"requests.sessions._HooksInput
+None *U
+streamG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *à
+verify˘
+8Union[TypeAlias[Union[builtins.bool,builtins.str]],None]∞
+,TypeAlias[Union[builtins.bool,builtins.str]]c
+!Union[builtins.bool,builtins.str]
+builtins.bool"builtins.bool
+builtins.str"builtins.str"requests.sessions._Verify
+None *Ä
+certÛ
+KUnion[TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]],None]ó
+?TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]]∏
+4Union[builtins.str,Tuple[builtins.str,builtins.str]]
+builtins.str"builtins.str`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"requests.sessions._Cert
+None *g
+json[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *≤R
+delete requests.sessions.Session.delete"4
+requests.models.Response"requests.models.Response*@
+self6
+requests.sessions.Session"requests.sessions.Session*o
+urlf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*©
+paramsö
+‹Union[TypeAlias[Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]],None]¨
+–TypeAlias[Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]]π
+≈Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]˚
+
+Å_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]]ª
+ITypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]]¬
+>Union[builtins.str,builtins.bytes,builtins.int,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.float"'requests.sessions._ParamsMappingKeyTypeù
+ûTypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]Ã
+ìUnion[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.floatß
+Otyping.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]]¬
+>Union[builtins.str,builtins.bytes,builtins.int,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.float"typing.Iterable
+None")requests.sessions._ParamsMappingValueType"_typeshed.SupportsItems -
+typing.Iterable[Unknown] "typing.Iterable
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"requests.sessions._Params
+None *ù
+
+dataê
+
+ÈUnion[TypeAlias[Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]],None]ï
+›TypeAlias[Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]]ó
+“Union[typing.Iterable[builtins.bytes],builtins.str,builtins.bytes,_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.list[Tuple[Any,Any]],builtins.tuple[Tuple[Any,Any]],typing.Mapping[Any,Any]]T
+typing.Iterable[builtins.bytes] 
+builtins.bytes"builtins.bytes"typing.Iterable
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesº
+:_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"_typeshed.SupportsReadT
+builtins.list[Tuple[Any,Any]]$
+Tuple[Any,Any]
+Any
+Any"builtins.listV
+builtins.tuple[Tuple[Any,Any]]$
+Tuple[Any,Any]
+Any
+Any"builtins.tuple;
+typing.Mapping[Any,Any]
+Any
+Any"typing.Mapping"requests.sessions._Data
+None *Ê
+headers÷
+[Union[TypeAlias[typing.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]],None]Í
+OTypeAlias[typing.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]]Î
+Dtyping.Mapping[builtins.str,Union[builtins.str,builtins.bytes,None]]
+builtins.str"builtins.stru
+'Union[builtins.str,builtins.bytes,None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+None"typing.Mapping"'requests.sessions._HeadersUpdateMapping
+None *º
+cookies¨
+jUnion[requests.cookies.RequestsCookieJar,TypeAlias[typing.MutableMapping[builtins.str,builtins.str]],None]H
+"requests.cookies.RequestsCookieJar""requests.cookies.RequestsCookieJarÁ
+;TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]Ö
+0typing.MutableMapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.MutableMapping"requests.sessions._TextMapping
+None *ù
+filesè
+áUnion[TypeAlias[Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]],None]ˆ
+˚TypeAlias[Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]]Ÿ
+Union[typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]],typing.Iterable[Unknown]]≤
+
+–typing.Mapping[builtins.str,TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]]
+builtins.str"builtins.strÆ
+≥TypeAlias[Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]]÷
+®Union[TypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]],TypeAlias[Unknown],TypeAlias[Unknown],TypeAlias[Unknown]]Ô
+hTypeAlias[Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]]‡
+]Union[_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]],builtins.str,builtins.bytes]º
+:_typeshed.SupportsRead[Union[builtins.str,builtins.bytes]]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"_typeshed.SupportsRead
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"requests.sessions._FileContent;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple2;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple3;
+TypeAlias[Unknown] "!requests.sessions._FileSpecTuple4"requests.sessions._FileSpec"typing.Mapping-
+typing.Iterable[Unknown] "typing.Iterable"requests.sessions._Files
+None *ﬂ
+auth“
+uUnion[TypeAlias[Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]],None]Ã
+iTypeAlias[Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]]√
+^Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str0
+requests.auth.AuthBase"requests.auth.AuthBaseK
+CallableType[builtins.function]&
+builtins.function"builtins.function"requests.sessions._Auth
+None *≈
+timeoutµ
+lUnion[TypeAlias[Union[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]]],None]∏
+`TypeAlias[Union[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]]]µ
+UUnion[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]] 
+builtins.float"builtins.floatl
+$Tuple[builtins.float,builtins.float] 
+builtins.float"builtins.float 
+builtins.float"builtins.floatJ
+Tuple[builtins.float,None] 
+builtins.float"builtins.float
+None"requests.sessions._Timeout
+None *5
+allow_redirects
+builtins.bool"builtins.bool *œ
+proxiesø
+GUnion[TypeAlias[typing.MutableMapping[builtins.str,builtins.str]],None]Á
+;TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]Ö
+0typing.MutableMapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.MutableMapping"requests.sessions._TextMapping
+None *á
+hooks˘
+~Union[TypeAlias[typing.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]],None]Í
+rTypeAlias[typing.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]]“
+gtyping.Mapping[builtins.str,Union[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]]
+builtins.str"builtins.str∏
+JUnion[typing.Iterable[TypeAlias[CallableType[builtins.function]]],Unknown]Â
+;typing.Iterable[TypeAlias[CallableType[builtins.function]]]î
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"requests.sessions._Hook"typing.Iterable "typing.Mapping"requests.sessions._HooksInput
+None *U
+streamG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *à
+verify˘
+8Union[TypeAlias[Union[builtins.bool,builtins.str]],None]∞
+,TypeAlias[Union[builtins.bool,builtins.str]]c
+!Union[builtins.bool,builtins.str]
+builtins.bool"builtins.bool
+builtins.str"builtins.str"requests.sessions._Verify
+None *Ä
+certÛ
+KUnion[TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]],None]ó
+?TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]]∏
+4Union[builtins.str,Tuple[builtins.str,builtins.str]]
+builtins.str"builtins.str`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"requests.sessions._Cert
+None *g
+json[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *∫
+sendrequests.sessions.Session.send"4
+requests.models.Response"requests.models.Response*@
+self6
+requests.sessions.Session"requests.sessions.Session*O
+requestB
+requests.models.PreparedRequest"requests.models.PreparedRequest*U
+streamG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *à
+verify˘
+8Union[TypeAlias[Union[builtins.bool,builtins.str]],None]∞
+,TypeAlias[Union[builtins.bool,builtins.str]]c
+!Union[builtins.bool,builtins.str]
+builtins.bool"builtins.bool
+builtins.str"builtins.str"requests.sessions._Verify
+None *œ
+proxiesø
+GUnion[TypeAlias[typing.MutableMapping[builtins.str,builtins.str]],None]Á
+;TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]Ö
+0typing.MutableMapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.MutableMapping"requests.sessions._TextMapping
+None *Ä
+certÛ
+KUnion[TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]],None]ó
+?TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]]∏
+4Union[builtins.str,Tuple[builtins.str,builtins.str]]
+builtins.str"builtins.str`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"requests.sessions._Cert
+None *≈
+timeoutµ
+lUnion[TypeAlias[Union[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]]],None]∏
+`TypeAlias[Union[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]]]µ
+UUnion[builtins.float,Tuple[builtins.float,builtins.float],Tuple[builtins.float,None]] 
+builtins.float"builtins.floatl
+$Tuple[builtins.float,builtins.float] 
+builtins.float"builtins.float 
+builtins.float"builtins.floatJ
+Tuple[builtins.float,None] 
+builtins.float"builtins.float
+None"requests.sessions._Timeout
+None *5
+allow_redirects
+builtins.bool"builtins.bool *
+kwargs
+Any*â
+merge_environment_settings4requests.sessions.Session.merge_environment_settings"D
+TypeAlias[TypedDict]
+	TypedDict"requests.sessions._Settings*@
+self6
+requests.sessions.Session"requests.sessions.Session*~
+urlu
+'Union[builtins.str,builtins.bytes,None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+None*Õ
+proxiesø
+GUnion[TypeAlias[typing.MutableMapping[builtins.str,builtins.str]],None]Á
+;TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]Ö
+0typing.MutableMapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.MutableMapping"requests.sessions._TextMapping
+None*S
+streamG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None*Ü
+verify˘
+8Union[TypeAlias[Union[builtins.bool,builtins.str]],None]∞
+,TypeAlias[Union[builtins.bool,builtins.str]]c
+!Union[builtins.bool,builtins.str]
+builtins.bool"builtins.bool
+builtins.str"builtins.str"requests.sessions._Verify
+None*˛
+certÛ
+KUnion[TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]],None]ó
+?TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]]∏
+4Union[builtins.str,Tuple[builtins.str,builtins.str]]
+builtins.str"builtins.str`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"requests.sessions._Cert
+None*›
+get_adapter%requests.sessions.Session.get_adapter">
+requests.adapters.BaseAdapter"requests.adapters.BaseAdapter*@
+self6
+requests.sessions.Session"requests.sessions.Session*%
+url
+builtins.str"builtins.str*t
+closerequests.sessions.Session.close"
+None*@
+self6
+requests.sessions.Session"requests.sessions.Session*µ
+mountrequests.sessions.Session.mount"
+None*@
+self6
+requests.sessions.Session"requests.sessions.Session*r
+prefixf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*K
+adapter>
+requests.adapters.BaseAdapter"requests.adapters.BaseAdapterr9
+	__attrs__#requests.sessions.Session.__attrs__
+Anyrî
+headers!requests.sessions.Session.headersÂ
+Ftyping.MutableMapping[builtins.str,Union[builtins.str,builtins.bytes]]
+builtins.str"builtins.strf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"typing.MutableMappingr˚
+authrequests.sessions.Session.auth“
+uUnion[TypeAlias[Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]],None]Ã
+iTypeAlias[Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]]√
+^Union[Tuple[builtins.str,builtins.str],requests.auth.AuthBase,CallableType[builtins.function]]`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str0
+requests.auth.AuthBase"requests.auth.AuthBaseK
+CallableType[builtins.function]&
+builtins.function"builtins.function"requests.sessions._Auth
+Nonerñ
+proxies!requests.sessions.Session.proxiesÁ
+;TypeAlias[typing.MutableMapping[builtins.str,builtins.str]]Ö
+0typing.MutableMapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.MutableMapping"requests.sessions._TextMappingrÚ
+hooksrequests.sessions.Session.hooks«
+`builtins.dict[builtins.str,Union[builtins.list[TypeAlias[CallableType[builtins.function]]],Any]]
+builtins.str"builtins.strµ
+DUnion[builtins.list[TypeAlias[CallableType[builtins.function]]],Any]·
+9builtins.list[TypeAlias[CallableType[builtins.function]]]î
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"requests.sessions._Hook"builtins.list
+Any"builtins.dictrŸ
+params requests.sessions.Session.params¨
+–TypeAlias[Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]]π
+≈Union[_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]],Unknown,typing.Iterable[Unknown],builtins.str,builtins.bytes]˚
+
+Å_typeshed.SupportsItems[TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],TypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]]ª
+ITypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]]¬
+>Union[builtins.str,builtins.bytes,builtins.int,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.float"'requests.sessions._ParamsMappingKeyTypeù
+ûTypeAlias[Union[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]]Ã
+ìUnion[builtins.str,builtins.bytes,builtins.int,builtins.float,typing.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]],None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.floatß
+Otyping.Iterable[Union[builtins.str,builtins.bytes,builtins.int,builtins.float]]¬
+>Union[builtins.str,builtins.bytes,builtins.int,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int 
+builtins.float"builtins.float"typing.Iterable
+None")requests.sessions._ParamsMappingValueType"_typeshed.SupportsItems -
+typing.Iterable[Unknown] "typing.Iterable
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes"requests.sessions._ParamsrJ
+stream requests.sessions.Session.stream
+builtins.bool"builtins.boolr¶
+verify requests.sessions.Session.verify˘
+8Union[TypeAlias[Union[builtins.bool,builtins.str]],None]∞
+,TypeAlias[Union[builtins.bool,builtins.str]]c
+!Union[builtins.bool,builtins.str]
+builtins.bool"builtins.bool
+builtins.str"builtins.str"requests.sessions._Verify
+Nonerú
+certrequests.sessions.Session.certÛ
+KUnion[TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]],None]ó
+?TypeAlias[Union[builtins.str,Tuple[builtins.str,builtins.str]]]∏
+4Union[builtins.str,Tuple[builtins.str,builtins.str]]
+builtins.str"builtins.str`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"requests.sessions._Cert
+NonerV
+max_redirects'requests.sessions.Session.max_redirects
+builtins.int"builtins.intrP
+	trust_env#requests.sessions.Session.trust_env
+builtins.bool"builtins.boolrv
+cookies!requests.sessions.Session.cookiesH
+"requests.cookies.RequestsCookieJar""requests.cookies.RequestsCookieJarry
+adapters"requests.sessions.Session.adaptersI
+typing.MutableMapping[Any,Any]
+Any
+Any"typing.MutableMappingrØ
+redirect_cache(requests.sessions.Session.redirect_caches
+3urllib3._collections.RecentlyUsedContainer[Any,Any]
+Any
+Any"*urllib3._collections.RecentlyUsedContainerl
+merge_settingrequests.sessions.merge_setting*
+request_setting*
+session_setting*
+
+dict_class d
+merge_hooksrequests.sessions.merge_hooks*
+request_hooks*
+session_hooks*
+
+dict_class \
+sessionrequests.sessions.session"6
+requests.sessions.Session"requests.sessions.Session*ç
+__annotations__!requests.sessions.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*
+_authrequests.auth *â
+cookiejar_from_dict%requests.sessions.cookiejar_from_dictK
+CallableType[builtins.function]&
+builtins.function"builtins.function*è
+extract_cookies_to_jar(requests.sessions.extract_cookies_to_jarK
+CallableType[builtins.function]&
+builtins.function"builtins.function*}
+merge_cookiesrequests.sessions.merge_cookiesK
+CallableType[builtins.function]&
+builtins.function"builtins.function*K
+DEFAULT_REDIRECT_LIMIT(requests.sessions.DEFAULT_REDIRECT_LIMIT
+Any*}
+default_hooksrequests.sessions.default_hooksK
+CallableType[builtins.function]&
+builtins.function"builtins.function*}
+dispatch_hookrequests.sessions.dispatch_hookK
+CallableType[builtins.function]&
+builtins.function"builtins.function*Å
+to_key_val_list!requests.sessions.to_key_val_listK
+CallableType[builtins.function]&
+builtins.function"builtins.function*Å
+default_headers!requests.sessions.default_headersK
+CallableType[builtins.function]&
+builtins.function"builtins.function*É
+to_native_string"requests.sessions.to_native_stringK
+CallableType[builtins.function]&
+builtins.function"builtins.function*y
+requote_urirequests.sessions.requote_uriK
+CallableType[builtins.function]&
+builtins.function"builtins.function*â
+get_environ_proxies%requests.sessions.get_environ_proxiesK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+get_netrc_auth requests.sessions.get_netrc_authK
+CallableType[builtins.function]&
+builtins.function"builtins.function*ç
+should_bypass_proxies'requests.sessions.should_bypass_proxiesK
+CallableType[builtins.function]&
+builtins.function"builtins.function*Ö
+get_auth_from_url#requests.sessions.get_auth_from_urlK
+CallableType[builtins.function]&
+builtins.function"builtins.function*)
+codesrequests.sessions.codes
+Any*;
+REDIRECT_STATI requests.sessions.REDIRECT_STATI
+Any

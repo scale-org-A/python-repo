@@ -1,0 +1,282 @@
+
++tensorflow.core.util.saved_tensor_slice_pb2≥
+SavedSliceMeta:tensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta"builtins.object*ä
+shape@tensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta.shape"
+Any*Ç
+selfx
+:tensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta":tensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta0:builtins.property`z38z39z310z311z312z313*ä
+slice@tensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta.slice"
+Any*Ç
+selfx
+:tensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta":tensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta0:builtins.property`z38z39z310z311z312z313*§
+__init__Ctensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta.__init__"
+None*Ç
+selfx
+:tensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta":tensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta*P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *3
+shape&
+Union[Any,None]
+Any
+None *2
+type&
+Union[Any,None]
+Any
+None *m
+slice`
+ Union[typing.Iterable[Any],None]0
+typing.Iterable[Any]
+Any"typing.Iterable
+None z38z39z310z311z312z313*‘
+HasFieldCtensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta.HasField"
+builtins.bool"builtins.bool*Ç
+selfx
+:tensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta":tensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta*¡
+
+field_name∞
+4Union[Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z313*µ
+
+ClearFieldEtensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta.ClearField"
+None*Ç
+selfx
+:tensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta":tensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta*¥
+
+field_name£
+æUnion[Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z3138j38j39j310j311j312j313rx
+
+DESCRIPTOREtensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta.DESCRIPTOR
+Any*38*39*310*311*312*313rõ
+NAME_FIELD_NUMBERLtensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta.NAME_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rù
+SHAPE_FIELD_NUMBERMtensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta.SHAPE_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rõ
+TYPE_FIELD_NUMBERLtensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta.TYPE_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rù
+SLICE_FIELD_NUMBERMtensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta.SLICE_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rÅ
+name?tensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta.name
+builtins.str"builtins.str*38*39*310*311*312*313rl
+type?tensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta.type
+Any*38*39*310*311*312*313•
+SavedTensorSliceMeta@tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta"builtins.object*ü
+tensorGtensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta.tensor"
+Any*è
+selfÑ
+@tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta"@tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta0:builtins.property`z38z39z310z311z312z313*£
+versionsItensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta.versions"
+Any*è
+selfÑ
+@tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta"@tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta0:builtins.property`z38z39z310z311z312z313*ó
+__init__Itensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta.__init__"
+None*è
+selfÑ
+@tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta"@tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta*œ
+tensor¿
+WUnion[typing.Iterable[tensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta],None]ÿ
+Ktyping.Iterable[tensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta]x
+:tensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta":tensorflow.core.util.saved_tensor_slice_pb2.SavedSliceMeta"typing.Iterable
+None *6
+versions&
+Union[Any,None]
+Any
+None z38z39z310z311z312z313*Á
+HasFieldItensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta.HasField"
+builtins.bool"builtins.bool*è
+selfÑ
+@tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta"@tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta*¡
+
+field_name∞
+4Union[Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z313*˚
+
+ClearFieldKtensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta.ClearField"
+None*è
+selfÑ
+@tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta"@tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta*Á
+
+field_name÷
+bUnion[Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z3138j38j39j310j311j312j313r~
+
+DESCRIPTORKtensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta.DESCRIPTOR
+Any*38*39*310*311*312*313r•
+TENSOR_FIELD_NUMBERTtensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta.TENSOR_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313r©
+VERSIONS_FIELD_NUMBERVtensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta.VERSIONS_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313÷
+
+SavedSlice6tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice"builtins.object*˝
+slice<tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice.slice"
+Any*z
+selfp
+6tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice"6tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice0:builtins.property`z38z39z310z311z312z313*˚
+data;tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice.data"
+Any*z
+selfp
+6tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice"6tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice0:builtins.property`z38z39z310z311z312z313*®
+__init__?tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice.__init__"
+None*z
+selfp
+6tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice"6tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice*P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *3
+slice&
+Union[Any,None]
+Any
+None *2
+data&
+Union[Any,None]
+Any
+None z38z39z310z311z312z313*Ì
+HasField?tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice.HasField"
+builtins.bool"builtins.bool*z
+selfp
+6tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice"6tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice*Á
+
+field_name÷
+bUnion[Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z313*Ç
+
+ClearFieldAtensorflow.core.util.saved_tensor_slice_pb2.SavedSlice.ClearField"
+None*z
+selfp
+6tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice"6tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice*é
+
+field_name˝
+êUnion[Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z3138j38j39j310j311j312j313rt
+
+DESCRIPTORAtensorflow.core.util.saved_tensor_slice_pb2.SavedSlice.DESCRIPTOR
+Any*38*39*310*311*312*313ró
+NAME_FIELD_NUMBERHtensorflow.core.util.saved_tensor_slice_pb2.SavedSlice.NAME_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rô
+SLICE_FIELD_NUMBERItensorflow.core.util.saved_tensor_slice_pb2.SavedSlice.SLICE_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313ró
+DATA_FIELD_NUMBERHtensorflow.core.util.saved_tensor_slice_pb2.SavedSlice.DATA_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313r}
+name;tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice.name
+builtins.str"builtins.str*38*39*310*311*312*313í
+SavedTensorSlices=tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSlices"builtins.object*è
+metaBtensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSlices.meta"Ñ
+@tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta"@tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta*à
+self~
+=tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSlices"=tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSlices0:builtins.property`z38z39z310z311z312z313*˙
+dataBtensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSlices.data"p
+6tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice"6tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice*à
+self~
+=tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSlices"=tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSlices0:builtins.property`z38z39z310z311z312z313*∆
+__init__Ftensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSlices.__init__"
+None*à
+self~
+=tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSlices"=tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSlices*Ó
+meta·
+LUnion[tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta,None]Ñ
+@tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta"@tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSliceMeta
+None *œ
+data¬
+BUnion[tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice,None]p
+6tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice"6tensorflow.core.util.saved_tensor_slice_pb2.SavedSlice
+None z38z39z310z311z312z313*É
+HasFieldFtensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSlices.HasField"
+builtins.bool"builtins.bool*à
+self~
+=tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSlices"=tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSlices*Á
+
+field_name÷
+bUnion[Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z313*Ò
+
+ClearFieldHtensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSlices.ClearField"
+None*à
+self~
+=tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSlices"=tensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSlices*Á
+
+field_name÷
+bUnion[Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z3138j38j39j310j311j312j313r{
+
+DESCRIPTORHtensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSlices.DESCRIPTOR
+Any*38*39*310*311*312*313rû
+META_FIELD_NUMBEROtensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSlices.META_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rû
+DATA_FIELD_NUMBEROtensorflow.core.util.saved_tensor_slice_pb2.SavedTensorSlices.DATA_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313*√
+__annotations__;tensorflow.core.util.saved_tensor_slice_pb2.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*8
+collectionscollections *38*39*310*311*312*313*a
+google2tensorflow.core.util.saved_tensor_slice_pb2.google
+Any*38*39*310*311*312*313*6
+
+tensorflow
+tensorflow *38*39*310*311*312*313*i
+
+DESCRIPTOR6tensorflow.core.util.saved_tensor_slice_pb2.DESCRIPTOR
+Any*38*39*310*311*312*313

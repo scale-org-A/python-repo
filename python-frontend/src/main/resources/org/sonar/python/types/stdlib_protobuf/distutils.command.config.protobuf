@@ -1,0 +1,266 @@
+
+distutils.command.config∫D
+configdistutils.command.config.config"distutils.cmd.Command*º
+initialize_options2distutils.command.config.config.initialize_options"
+None*L
+selfB
+distutils.command.config.config"distutils.command.config.configz38z39z310z311z312z313*∏
+finalize_options0distutils.command.config.config.finalize_options"
+None*L
+selfB
+distutils.command.config.config"distutils.command.config.configz38z39z310z311z312z313*û
+run#distutils.command.config.config.run"
+None*L
+selfB
+distutils.command.config.config"distutils.command.config.configz38z39z310z311z312z313*Ò
+try_cpp'distutils.command.config.config.try_cpp"
+builtins.bool"builtins.bool*L
+selfB
+distutils.command.config.config"distutils.command.config.config*P
+bodyD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *ó
+headersá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *ú
+include_dirsá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *(
+lang
+builtins.str"builtins.str z38z39z310z311z312z313*ú
+
+search_cpp*distutils.command.config.config.search_cpp"
+builtins.bool"builtins.bool*L
+selfB
+distutils.command.config.config"distutils.command.config.config*¢
+patternî
+,Union[re.Pattern[builtins.str],builtins.str]D
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.Pattern
+builtins.str"builtins.str*P
+bodyD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *ó
+headersá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *ú
+include_dirsá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *(
+lang
+builtins.str"builtins.str z38z39z310z311z312z313*œ
+try_compile+distutils.command.config.config.try_compile"
+builtins.bool"builtins.bool*L
+selfB
+distutils.command.config.config"distutils.command.config.config*&
+body
+builtins.str"builtins.str*ó
+headersá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *ú
+include_dirsá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *(
+lang
+builtins.str"builtins.str z38z39z310z311z312z313*Ñ
+try_link(distutils.command.config.config.try_link"
+builtins.bool"builtins.bool*L
+selfB
+distutils.command.config.config"distutils.command.config.config*&
+body
+builtins.str"builtins.str*ó
+headersá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *ú
+include_dirsá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *ô
+	librariesá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *ú
+library_dirsá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *(
+lang
+builtins.str"builtins.str z38z39z310z311z312z313*Ç
+try_run'distutils.command.config.config.try_run"
+builtins.bool"builtins.bool*L
+selfB
+distutils.command.config.config"distutils.command.config.config*&
+body
+builtins.str"builtins.str*ó
+headersá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *ú
+include_dirsá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *ô
+	librariesá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *ú
+library_dirsá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *(
+lang
+builtins.str"builtins.str z38z39z310z311z312z313*≤
+
+check_func*distutils.command.config.config.check_func"
+builtins.bool"builtins.bool*L
+selfB
+distutils.command.config.config"distutils.command.config.config*&
+func
+builtins.str"builtins.str*ó
+headersá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *ú
+include_dirsá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *ô
+	librariesá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *ú
+library_dirsá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *(
+decl
+builtins.int"builtins.int *(
+call
+builtins.int"builtins.int z38z39z310z311z312z313*¶
+	check_lib)distutils.command.config.config.check_lib"
+builtins.bool"builtins.bool*L
+selfB
+distutils.command.config.config"distutils.command.config.config*)
+library
+builtins.str"builtins.str*ú
+library_dirsá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *ó
+headersá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *ú
+include_dirsá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *a
+other_librariesJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list z38z39z310z311z312z313*ÿ
+check_header,distutils.command.config.config.check_header"
+builtins.bool"builtins.bool*L
+selfB
+distutils.command.config.config"distutils.command.config.config*(
+header
+builtins.str"builtins.str*ú
+include_dirsá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *ú
+library_dirsá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *(
+lang
+builtins.str"builtins.str z38z39z310z311z312z313j38j39j310j311j312j313rt
+description+distutils.command.config.config.description
+builtins.str"builtins.str*38*39*310*311*312*313r˙
+user_options,distutils.command.config.config.user_optionsü
+Jtyping.Sequence[Tuple[builtins.str,Union[builtins.str,None],builtins.str]]ø
+9Tuple[builtins.str,Union[builtins.str,None],builtins.str]
+builtins.str"builtins.strD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None
+builtins.str"builtins.str"typing.Sequence*38*39*310*311*312*313rÊ
+compiler(distutils.command.config.config.compilerì
+1Union[builtins.str,distutils.ccompiler.CCompiler]
+builtins.str"builtins.str>
+distutils.ccompiler.CCompiler"distutils.ccompiler.CCompiler*38*39*310*311*312*313rä
+cc"distutils.command.config.config.ccD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*38*39*310*311*312*313r‚
+include_dirs,distutils.command.config.config.include_dirsá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None*38*39*310*311*312*313r‹
+	libraries)distutils.command.config.config.librariesá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None*38*39*310*311*312*313r‚
+library_dirs,distutils.command.config.config.library_dirsá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None*38*39*310*311*312*313rh
+noisy%distutils.command.config.config.noisy
+builtins.int"builtins.int*38*39*310*311*312*313rt
+dump_source+distutils.command.config.config.dump_source
+builtins.int"builtins.int*38*39*310*311*312*313r§
+
+temp_files*distutils.command.config.config.temp_filesN
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence*38*39*310*311*312*313µ
+	dump_file"distutils.command.config.dump_file"
+None**
+filename
+builtins.str"builtins.str*2
+head&
+Union[Any,None]
+Any
+None z38z39z310z311z312z313*∞
+__annotations__(distutils.command.config.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*¿
+LANG_EXT!distutils.command.config.LANG_EXTu
+(builtins.dict[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"builtins.dict*38*39*310*311*312*313

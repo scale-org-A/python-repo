@@ -1,0 +1,18 @@
+{
+  "title": "\u0027startswith\u0027 or \u0027endswith\u0027 methods should be used instead of string slicing in condition expressions",
+  "type": "CODE_SMELL",
+  "status": "ready",
+  "remediation": {
+    "func": "Constant\/Issue",
+    "constantCost": "5min"
+  },
+  "tags": [
+    "convention",
+    "pep"
+  ],
+  "defaultSeverity": "Minor",
+  "ruleSpecification": "RSPEC-6659",
+  "sqKey": "S6659",
+  "scope": "All",
+  "quickfix": "unknown"
+}

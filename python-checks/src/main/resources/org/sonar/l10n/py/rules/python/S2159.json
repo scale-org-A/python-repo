@@ -1,0 +1,23 @@
+{
+  "title": "Unnecessary equality checks should not be made",
+  "type": "BUG",
+  "code": {
+    "impacts": {
+      "RELIABILITY": "HIGH"
+    },
+    "attribute": "LOGICAL"
+  },
+  "status": "ready",
+  "remediation": {
+    "func": "Constant\/Issue",
+    "constantCost": "15min"
+  },
+  "tags": [
+    "suspicious"
+  ],
+  "defaultSeverity": "Blocker",
+  "ruleSpecification": "RSPEC-2159",
+  "sqKey": "S2159",
+  "scope": "Main",
+  "quickfix": "unknown"
+}

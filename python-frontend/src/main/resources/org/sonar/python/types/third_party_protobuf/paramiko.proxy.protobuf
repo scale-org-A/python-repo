@@ -1,0 +1,61 @@
+
+paramiko.proxyÅ
+ProxyCommandparamiko.proxy.ProxyCommand"#paramiko.util.ClosingContextManager*Ã
+__init__$paramiko.proxy.ProxyCommand.__init__"
+None*D
+self:
+paramiko.proxy.ProxyCommand"paramiko.proxy.ProxyCommand*.
+command_line
+builtins.str"builtins.strz38z39z310z311z312z313*è
+send paramiko.proxy.ProxyCommand.send"
+builtins.int"builtins.int*D
+self:
+paramiko.proxy.ProxyCommand"paramiko.proxy.ProxyCommand*‰
+content÷
+ñTypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]û
+ãUnion[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesÈ
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]“
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBufferz38z39z310z311z312z313*‘
+recv paramiko.proxy.ProxyCommand.recv" 
+builtins.bytes"builtins.bytes*D
+self:
+paramiko.proxy.ProxyCommand"paramiko.proxy.ProxyCommand*&
+size
+builtins.int"builtins.intz38z39z310z311z312z313*ñ
+close!paramiko.proxy.ProxyCommand.close"
+None*D
+self:
+paramiko.proxy.ProxyCommand"paramiko.proxy.ProxyCommandz38z39z310z311z312z313*≈
+closed"paramiko.proxy.ProxyCommand.closed"
+builtins.bool"builtins.bool*D
+self:
+paramiko.proxy.ProxyCommand"paramiko.proxy.ProxyCommand0:builtins.property`z38z39z310z311z312z313*œ
+
+settimeout&paramiko.proxy.ProxyCommand.settimeout"
+None*D
+self:
+paramiko.proxy.ProxyCommand"paramiko.proxy.ProxyCommand*-
+timeout 
+builtins.float"builtins.floatz38z39z310z311z312z313j38j39j310j311j312j313ré
+cmdparamiko.proxy.ProxyCommand.cmdJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313r~
+process#paramiko.proxy.ProxyCommand.process2
+subprocess.Popen[Any]
+Any"subprocess.Popen*38*39*310*311*312*313rñ
+timeout#paramiko.proxy.ProxyCommand.timeoutJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None*38*39*310*311*312*313*¶
+__annotations__paramiko.proxy.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

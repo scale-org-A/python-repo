@@ -1,0 +1,399 @@
+
+asyncoreK
+ExitNowasyncore.ExitNow"builtins.Exceptionj38j39j310j311j312j313É:
+
+dispatcherasyncore.dispatcher"builtins.object*É
+__init__asyncore.dispatcher.__init__"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcher*S
+sockG
+Union[socket.socket,None]
+socket.socket"socket.socket
+None *í
+mapá
+6Union[TypeAlias[builtins.dict[builtins.int,Any]],None]š
+*TypeAlias[builtins.dict[builtins.int,Any]]W
+builtins.dict[builtins.int,Any]
+builtins.int"builtins.int
+Any"builtins.dict"asyncore._MapType
+None z38z39z310z311z312z313*ú
+add_channelasyncore.dispatcher.add_channel"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcher*í
+mapá
+6Union[TypeAlias[builtins.dict[builtins.int,Any]],None]š
+*TypeAlias[builtins.dict[builtins.int,Any]]W
+builtins.dict[builtins.int,Any]
+builtins.int"builtins.int
+Any"builtins.dict"asyncore._MapType
+None z38z39z310z311z312z313*ú
+del_channelasyncore.dispatcher.del_channel"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcher*í
+mapá
+6Union[TypeAlias[builtins.dict[builtins.int,Any]],None]š
+*TypeAlias[builtins.dict[builtins.int,Any]]W
+builtins.dict[builtins.int,Any]
+builtins.int"builtins.int
+Any"builtins.dict"asyncore._MapType
+None z38z39z310z311z312z313*ä
+create_socket!asyncore.dispatcher.create_socket"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcher**
+family
+builtins.int"builtins.int *(
+type
+builtins.int"builtins.int z38z39z310z311z312z313*¢
+
+set_socketasyncore.dispatcher.set_socket"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcher*(
+sock
+socket.socket"socket.socket*í
+mapá
+6Union[TypeAlias[builtins.dict[builtins.int,Any]],None]š
+*TypeAlias[builtins.dict[builtins.int,Any]]W
+builtins.dict[builtins.int,Any]
+builtins.int"builtins.int
+Any"builtins.dict"asyncore._MapType
+None z38z39z310z311z312z313*
+set_reuse_addr"asyncore.dispatcher.set_reuse_addr"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcherz38z39z310z311z312z313*š
+readableasyncore.dispatcher.readable"
+builtins.bool"builtins.bool*4
+self*
+asyncore.dispatcher"asyncore.dispatcherz38z39z310z311z312z313*š
+writableasyncore.dispatcher.writable"
+builtins.bool"builtins.bool*4
+self*
+asyncore.dispatcher"asyncore.dispatcherz38z39z310z311z312z313*§
+listenasyncore.dispatcher.listen"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcher*%
+num
+builtins.int"builtins.intz38z39z310z311z312z313*‚
+bindasyncore.dispatcher.bind"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcher*ƒ
+addry
+'Union[builtins.tuple[Any],builtins.str].
+builtins.tuple[Any]
+Any"builtins.tuple
+builtins.str"builtins.strz38z39z310z311z312z313*‹
+connectasyncore.dispatcher.connect"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcher*†
+addressy
+'Union[builtins.tuple[Any],builtins.str].
+builtins.tuple[Any]
+Any"builtins.tuple
+builtins.str"builtins.strz38z39z310z311z312z313*ñ
+acceptasyncore.dispatcher.accept"y
+$Union[Tuple[socket.socket,Any],None]E
+Tuple[socket.socket,Any]
+socket.socket"socket.socket
+Any
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcherz38z39z310z311z312z313*ú
+sendasyncore.dispatcher.send"
+builtins.int"builtins.int*4
+self*
+asyncore.dispatcher"asyncore.dispatcher*ç
+dataÜ
+—TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,_ctypes._CData,pickle.PickleBuffer]]]]£
+ŒUnion[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,_ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesí
+vTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,_ctypes._CData,pickle.PickleBuffer]]Õ
+kUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,_ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap 
+_ctypes._CData"_ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBufferz38z39z310z311z312z313*Ã
+recvasyncore.dispatcher.recv" 
+builtins.bytes"builtins.bytes*4
+self*
+asyncore.dispatcher"asyncore.dispatcher*-
+buffer_size
+builtins.int"builtins.intz38z39z310z311z312z313*~
+closeasyncore.dispatcher.close"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcherz38z39z310z311z312z313*
+logasyncore.dispatcher.log"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcher*
+message
+Anyz38z39z310z311z312z313*Ä
+log_infoasyncore.dispatcher.log_info"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcher*
+message
+Any*(
+type
+builtins.str"builtins.str z38z39z310z311z312z313*–
+handle_read_event%asyncore.dispatcher.handle_read_event"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcherz38z39z310z311z312z313*œ
+handle_connect_event(asyncore.dispatcher.handle_connect_event"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcherz38z39z310z311z312z313*˜
+handle_write_event&asyncore.dispatcher.handle_write_event"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcherz38z39z310z311z312z313*–
+handle_expt_event%asyncore.dispatcher.handle_expt_event"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcherz38z39z310z311z312z313*Œ
+handle_error asyncore.dispatcher.handle_error"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcherz38z39z310z311z312z313*Š
+handle_exptasyncore.dispatcher.handle_expt"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcherz38z39z310z311z312z313*Š
+handle_readasyncore.dispatcher.handle_read"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcherz38z39z310z311z312z313*Œ
+handle_write asyncore.dispatcher.handle_write"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcherz38z39z310z311z312z313*
+handle_connect"asyncore.dispatcher.handle_connect"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcherz38z39z310z311z312z313*Ž
+handle_accept!asyncore.dispatcher.handle_accept"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcherz38z39z310z311z312z313*Œ
+handle_close asyncore.dispatcher.handle_close"
+None*4
+self*
+asyncore.dispatcher"asyncore.dispatcherz38z39z310z311z312z313j38j39j310j311j312j313r^
+debugasyncore.dispatcher.debug
+builtins.bool"builtins.bool*38*39*310*311*312*313rf
+	connectedasyncore.dispatcher.connected
+builtins.bool"builtins.bool*38*39*310*311*312*313rf
+	acceptingasyncore.dispatcher.accepting
+builtins.bool"builtins.bool*38*39*310*311*312*313rh
+
+connectingasyncore.dispatcher.connecting
+builtins.bool"builtins.bool*38*39*310*311*312*313rb
+closingasyncore.dispatcher.closing
+builtins.bool"builtins.bool*38*39*310*311*312*313rª
+ignore_log_types$asyncore.dispatcher.ignore_log_typesT
+ builtins.frozenset[builtins.str]
+builtins.str"builtins.str"builtins.frozenset*38*39*310*311*312*313r‰
+socketasyncore.dispatcher.socketG
+Union[socket.socket,None]
+socket.socket"socket.socket
+None*38*39*310*311*312*313•
+dispatcher_with_sendasyncore.dispatcher_with_send"asyncore.dispatcher*¬
+initiate_send+asyncore.dispatcher_with_send.initiate_send"
+None*H
+self>
+asyncore.dispatcher_with_send"asyncore.dispatcher_with_sendz38z39z310z311z312z313j38j39j310j311j312j313Â
+file_wrapperasyncore.file_wrapper"builtins.object*°
+__init__asyncore.file_wrapper.__init__"
+None*8
+self.
+asyncore.file_wrapper"asyncore.file_wrapper*$
+fd
+builtins.int"builtins.intz38z39z310z311z312z313*ð
+recvasyncore.file_wrapper.recv" 
+builtins.bytes"builtins.bytes*8
+self.
+asyncore.file_wrapper"asyncore.file_wrapper*)
+bufsize
+builtins.int"builtins.int*)
+flags
+builtins.int"builtins.int z38z39z310z311z312z313*í
+sendasyncore.file_wrapper.send"
+builtins.int"builtins.int*8
+self.
+asyncore.file_wrapper"asyncore.file_wrapper**
+data 
+builtins.bytes"builtins.bytes*)
+flags
+builtins.int"builtins.int z38z39z310z311z312z313*ð
+readasyncore.file_wrapper.read" 
+builtins.bytes"builtins.bytes*8
+self.
+asyncore.file_wrapper"asyncore.file_wrapper*)
+bufsize
+builtins.int"builtins.int*)
+flags
+builtins.int"builtins.int z38z39z310z311z312z313*ï
+writeasyncore.file_wrapper.write"
+builtins.int"builtins.int*8
+self.
+asyncore.file_wrapper"asyncore.file_wrapper**
+data 
+builtins.bytes"builtins.bytes*)
+flags
+builtins.int"builtins.int z38z39z310z311z312z313*„
+closeasyncore.file_wrapper.close"
+None*8
+self.
+asyncore.file_wrapper"asyncore.file_wrapperz38z39z310z311z312z313*š
+filenoasyncore.file_wrapper.fileno"
+builtins.int"builtins.int*8
+self.
+asyncore.file_wrapper"asyncore.file_wrapperz38z39z310z311z312z3132ô
+
+getsockopt asyncore.file_wrapper.getsockopt‡
+
+getsockopt asyncore.file_wrapper.getsockopt"
+builtins.int"builtins.int*8
+self.
+asyncore.file_wrapper"asyncore.file_wrapper*'
+level
+builtins.int"builtins.int*)
+optname
+builtins.int"builtins.int*
+buflen
+None 0:typing.overloadX
+
+getsockopt asyncore.file_wrapper.getsockopt" 
+builtins.bytes"builtins.bytes*8
+self.
+asyncore.file_wrapper"asyncore.file_wrapper*'
+level
+builtins.int"builtins.int*)
+optname
+builtins.int"builtins.int*(
+buflen
+builtins.int"builtins.int0:typing.overloadX"38"39"310"311"312"313j38j39j310j311j312j313rX
+fdasyncore.file_wrapper.fd
+builtins.int"builtins.int*38*39*310*311*312*313õ
+file_dispatcherasyncore.file_dispatcher"asyncore.dispatcher*Ú
+__init__!asyncore.file_dispatcher.__init__"
+None*>
+self4
+asyncore.file_dispatcher"asyncore.file_dispatcher*Ô
+fdË
+2TypeAlias[Union[builtins.int,_typeshed.HasFileno]]u
+'Union[builtins.int,_typeshed.HasFileno]
+builtins.int"builtins.int*
+_typeshed.HasFileno"_typeshed.HasFileno"_typeshed.FileDescriptorLike*í
+mapá
+6Union[TypeAlias[builtins.dict[builtins.int,Any]],None]š
+*TypeAlias[builtins.dict[builtins.int,Any]]W
+builtins.dict[builtins.int,Any]
+builtins.int"builtins.int
+Any"builtins.dict"asyncore._MapType
+None z38z39z310z311z312z313*¹
+set_file!asyncore.file_dispatcher.set_file"
+None*>
+self4
+asyncore.file_dispatcher"asyncore.file_dispatcher*$
+fd
+builtins.int"builtins.intz38z39z310z311z312z313j38j39j310j311j312j313M
+readasyncore.read"
+None*
+obj
+Anyz38z39z310z311z312z313O
+writeasyncore.write"
+None*
+obj
+Anyz38z39z310z311z312z313€
+	readwriteasyncore.readwrite"
+None*
+obj
+Any*'
+flags
+builtins.int"builtins.intz38z39z310z311z312z313Ü
+pollasyncore.poll"
+None*/
+timeout 
+builtins.float"builtins.float *í
+mapá
+6Union[TypeAlias[builtins.dict[builtins.int,Any]],None]š
+*TypeAlias[builtins.dict[builtins.int,Any]]W
+builtins.dict[builtins.int,Any]
+builtins.int"builtins.int
+Any"builtins.dict"asyncore._MapType
+None z38z39z310z311z312z313Þ
+poll2asyncore.poll2"
+None*/
+timeout 
+builtins.float"builtins.float *í
+mapá
+6Union[TypeAlias[builtins.dict[builtins.int,Any]],None]š
+*TypeAlias[builtins.dict[builtins.int,Any]]W
+builtins.dict[builtins.int,Any]
+builtins.int"builtins.int
+Any"builtins.dict"asyncore._MapType
+None z38z39z310z311z312z313ß
+loopasyncore.loop"
+None*/
+timeout 
+builtins.float"builtins.float *.
+use_poll
+builtins.bool"builtins.bool *í
+mapá
+6Union[TypeAlias[builtins.dict[builtins.int,Any]],None]š
+*TypeAlias[builtins.dict[builtins.int,Any]]W
+builtins.dict[builtins.int,Any]
+builtins.int"builtins.int
+Any"builtins.dict"asyncore._MapType
+None *Q
+countD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None z38z39z310z311z312z313›
+compact_tracebackasyncore.compact_traceback"Í
+]Tuple[Tuple[builtins.str,builtins.str,builtins.str],builtins.type,builtins.type,builtins.str]‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.type"builtins.type
+builtins.type"builtins.type
+builtins.str"builtins.strz38z39z310z311z312z313ç
+	close_allasyncore.close_all"
+None*í
+mapá
+6Union[TypeAlias[builtins.dict[builtins.int,Any]],None]š
+*TypeAlias[builtins.dict[builtins.int,Any]]W
+builtins.dict[builtins.int,Any]
+builtins.int"builtins.int
+Any"builtins.dict"asyncore._MapType
+None *0
+
+ignore_all
+builtins.bool"builtins.bool z38z39z310z311z312z313* 
+__annotations__asyncore.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*Ú
+
+socket_mapasyncore.socket_mapš
+*TypeAlias[builtins.dict[builtins.int,Any]]W
+builtins.dict[builtins.int,Any]
+builtins.int"builtins.int
+Any"builtins.dict"asyncore._MapType*38*39*310*311*312*313*€
+poll3asyncore.poll3K
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313

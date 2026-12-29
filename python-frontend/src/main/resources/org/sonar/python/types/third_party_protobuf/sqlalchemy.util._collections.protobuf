@@ -1,0 +1,936 @@
+
+sqlalchemy.util._collectionsÏ)
+immutabledict'sqlalchemy.cimmutabledict.immutabledict"builtins.dict*È
+
+merge_with2sqlalchemy.cimmutabledict.immutabledict.merge_with"“
+∞sqlalchemy.cimmutabledict.immutabledict[Union[sqlalchemy.cimmutabledict._KT,sqlalchemy.cimmutabledict._KT2],Union[sqlalchemy.cimmutabledict._VT,sqlalchemy.cimmutabledict._VT2]]¯
+CUnion[sqlalchemy.cimmutabledict._KT,sqlalchemy.cimmutabledict._KT2]V
+sqlalchemy.cimmutabledict._KT"
+builtins.object"builtins.object"builtins.objectW
+sqlalchemy.cimmutabledict._KT2"
+builtins.object"builtins.object"builtins.object¯
+CUnion[sqlalchemy.cimmutabledict._VT,sqlalchemy.cimmutabledict._VT2]V
+sqlalchemy.cimmutabledict._VT"
+builtins.object"builtins.object"builtins.objectW
+sqlalchemy.cimmutabledict._VT2"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.cimmutabledict.immutabledict* 
+selfø
+dsqlalchemy.cimmutabledict.immutabledict[sqlalchemy.cimmutabledict._KT,sqlalchemy.cimmutabledict._VT]V
+sqlalchemy.cimmutabledict._KT"
+builtins.object"builtins.object"builtins.objectV
+sqlalchemy.cimmutabledict._VT"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.cimmutabledict.immutabledict*Ë
+args›
+ÊUnion[_typeshed.SupportsKeysAndGetItem[Union[sqlalchemy.cimmutabledict._KT,sqlalchemy.cimmutabledict._KT2],sqlalchemy.cimmutabledict._VT2],typing.Iterable[Tuple[sqlalchemy.cimmutabledict._KT2,sqlalchemy.cimmutabledict._VT2]],None]˝
+Ñ_typeshed.SupportsKeysAndGetItem[Union[sqlalchemy.cimmutabledict._KT,sqlalchemy.cimmutabledict._KT2],sqlalchemy.cimmutabledict._VT2]¯
+CUnion[sqlalchemy.cimmutabledict._KT,sqlalchemy.cimmutabledict._KT2]V
+sqlalchemy.cimmutabledict._KT"
+builtins.object"builtins.object"builtins.objectW
+sqlalchemy.cimmutabledict._KT2"
+builtins.object"builtins.object"builtins.objectW
+sqlalchemy.cimmutabledict._VT2"
+builtins.object"builtins.object"builtins.object" _typeshed.SupportsKeysAndGetItemÂ
+Utyping.Iterable[Tuple[sqlalchemy.cimmutabledict._KT2,sqlalchemy.cimmutabledict._VT2]]˙
+DTuple[sqlalchemy.cimmutabledict._KT2,sqlalchemy.cimmutabledict._VT2]W
+sqlalchemy.cimmutabledict._KT2"
+builtins.object"builtins.object"builtins.objectW
+sqlalchemy.cimmutabledict._VT2"
+builtins.object"builtins.object"builtins.object"typing.Iterable
+Nonez38z39z310z311z312z3132ñ
+union-sqlalchemy.cimmutabledict.immutabledict.unionÇ
+union-sqlalchemy.cimmutabledict.immutabledict.union"“
+∞sqlalchemy.cimmutabledict.immutabledict[Union[sqlalchemy.cimmutabledict._KT,sqlalchemy.cimmutabledict._KT2],Union[sqlalchemy.cimmutabledict._VT,sqlalchemy.cimmutabledict._VT2]]¯
+CUnion[sqlalchemy.cimmutabledict._KT,sqlalchemy.cimmutabledict._KT2]V
+sqlalchemy.cimmutabledict._KT"
+builtins.object"builtins.object"builtins.objectW
+sqlalchemy.cimmutabledict._KT2"
+builtins.object"builtins.object"builtins.object¯
+CUnion[sqlalchemy.cimmutabledict._VT,sqlalchemy.cimmutabledict._VT2]V
+sqlalchemy.cimmutabledict._VT"
+builtins.object"builtins.object"builtins.objectW
+sqlalchemy.cimmutabledict._VT2"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.cimmutabledict.immutabledict* 
+selfø
+dsqlalchemy.cimmutabledict.immutabledict[sqlalchemy.cimmutabledict._KT,sqlalchemy.cimmutabledict._VT]V
+sqlalchemy.cimmutabledict._KT"
+builtins.object"builtins.object"builtins.objectV
+sqlalchemy.cimmutabledict._VT"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.cimmutabledict.immutabledict*íè
+Lbuiltins.dict[sqlalchemy.cimmutabledict._KT2,sqlalchemy.cimmutabledict._VT2]W
+sqlalchemy.cimmutabledict._KT2"
+builtins.object"builtins.object"builtins.objectW
+sqlalchemy.cimmutabledict._VT2"
+builtins.object"builtins.object"builtins.object"builtins.dict0:typing.overloadXº
+union-sqlalchemy.cimmutabledict.immutabledict.union"“
+∞sqlalchemy.cimmutabledict.immutabledict[Union[sqlalchemy.cimmutabledict._KT,sqlalchemy.cimmutabledict._KT2],Union[sqlalchemy.cimmutabledict._VT,sqlalchemy.cimmutabledict._VT2]]¯
+CUnion[sqlalchemy.cimmutabledict._KT,sqlalchemy.cimmutabledict._KT2]V
+sqlalchemy.cimmutabledict._KT"
+builtins.object"builtins.object"builtins.objectW
+sqlalchemy.cimmutabledict._KT2"
+builtins.object"builtins.object"builtins.object¯
+CUnion[sqlalchemy.cimmutabledict._VT,sqlalchemy.cimmutabledict._VT2]V
+sqlalchemy.cimmutabledict._VT"
+builtins.object"builtins.object"builtins.objectW
+sqlalchemy.cimmutabledict._VT2"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.cimmutabledict.immutabledict* 
+selfø
+dsqlalchemy.cimmutabledict.immutabledict[sqlalchemy.cimmutabledict._KT,sqlalchemy.cimmutabledict._VT]V
+sqlalchemy.cimmutabledict._KT"
+builtins.object"builtins.object"builtins.objectV
+sqlalchemy.cimmutabledict._VT"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.cimmutabledict.immutabledict*
+None *æ
+kwµ
+__typeshed.SupportsKeysAndGetItem[sqlalchemy.cimmutabledict._KT2,sqlalchemy.cimmutabledict._VT2]W
+sqlalchemy.cimmutabledict._KT2"
+builtins.object"builtins.object"builtins.objectW
+sqlalchemy.cimmutabledict._VT2"
+builtins.object"builtins.object"builtins.object" _typeshed.SupportsKeysAndGetItem0:typing.overloadX"38"39"310"311"312"3138Pj38j39j310j311j312j313ä
+ImmutableContainer/sqlalchemy.util._collections.ImmutableContainer"builtins.object*™
+__delitem__;sqlalchemy.util._collections.ImmutableContainer.__delitem__"
+NoReturn
+*db
+/sqlalchemy.util._collections.ImmutableContainer"/sqlalchemy.util._collections.ImmutableContainer*&"
+builtins.object"builtins.object*&"
+builtins.object"builtins.objectz38z39z310z311z312z313*™
+__setitem__;sqlalchemy.util._collections.ImmutableContainer.__setitem__"
+NoReturn
+*db
+/sqlalchemy.util._collections.ImmutableContainer"/sqlalchemy.util._collections.ImmutableContainer*&"
+builtins.object"builtins.object*&"
+builtins.object"builtins.objectz38z39z310z311z312z313*ª
+__setattr__;sqlalchemy.util._collections.ImmutableContainer.__setattr__"
+NoReturn
+*l
+selfb
+/sqlalchemy.util._collections.ImmutableContainer"/sqlalchemy.util._collections.ImmutableContainer*+
+arg"
+builtins.object"builtins.object**
+kw"
+builtins.object"builtins.objectz38z39z310z311z312z313j38j39j310j311j312j313¸
+
+FacadeDict'sqlalchemy.util._collections.FacadeDict"/sqlalchemy.util._collections.ImmutableContainer"builtins.dict*i
+__new__/sqlalchemy.util._collections.FacadeDict.__new__*
+cls*
+argsz38z39z310z311z312z313*∏
+copy,sqlalchemy.util._collections.FacadeDict.copy"
+None*\
+selfR
+'sqlalchemy.util._collections.FacadeDict"'sqlalchemy.util._collections.FacadeDictz38z39z310z311z312z313*f
+
+__reduce__2sqlalchemy.util._collections.FacadeDict.__reduce__*
+selfz38z39z310z311z312z313j38j39j310j311j312j313r[
+clear-sqlalchemy.util._collections.FacadeDict.clear
+Any*38*39*310*311*312*313rW
+pop+sqlalchemy.util._collections.FacadeDict.pop
+Any*38*39*310*311*312*313r_
+popitem/sqlalchemy.util._collections.FacadeDict.popitem
+Any*38*39*310*311*312*313re
+
+setdefault2sqlalchemy.util._collections.FacadeDict.setdefault
+Any*38*39*310*311*312*313r]
+update.sqlalchemy.util._collections.FacadeDict.update
+Any*38*39*310*311*312*313†N
+
+Properties'sqlalchemy.util._collections.Properties"builtins.object*è
+__init__0sqlalchemy.util._collections.Properties.__init__"
+None*ÿ
+selfÕ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Properties*œ
+dataƒ
+;builtins.dict[builtins.str,sqlalchemy.util._collections._T]
+builtins.str"builtins.strX
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"builtins.dictz38z39z310z311z312z313*«
+__len__/sqlalchemy.util._collections.Properties.__len__"
+builtins.int"builtins.int*–Õ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Propertiesz38z39z310z311z312z313*À
+__iter__0sqlalchemy.util._collections.Properties.__iter__"ù
+0typing.Iterator[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"typing.Iterator*–Õ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Propertiesz38z39z310z311z312z313*˝
+__dir__/sqlalchemy.util._collections.Properties.__dir__"J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*ÿ
+selfÕ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Propertiesz38z39z310z311z312z313*∂
+__add__/sqlalchemy.util._collections.Properties.__add__"Á
+Ubuiltins.list[Union[sqlalchemy.util._collections._S,sqlalchemy.util._collections._T]]˛
+FUnion[sqlalchemy.util._collections._S,sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._S"
+builtins.object"builtins.object"builtins.objectX
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"builtins.list*–Õ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Properties*†ù
+0typing.Iterable[sqlalchemy.util._collections._S]X
+sqlalchemy.util._collections._S"
+builtins.object"builtins.object"builtins.object"typing.Iterablez38z39z310z311z312z313*∑
+__setitem__3sqlalchemy.util._collections.Properties.__setitem__"
+None*–Õ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Properties*
+builtins.str"builtins.str*ZX
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.objectz38z39z310z311z312z313*´
+__getitem__3sqlalchemy.util._collections.Properties.__getitem__"X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object*–Õ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Properties*
+builtins.str"builtins.strz38z39z310z311z312z313*€
+__delitem__3sqlalchemy.util._collections.Properties.__delitem__"
+None*–Õ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Properties*
+builtins.str"builtins.strz38z39z310z311z312z313*Õ
+__setattr__3sqlalchemy.util._collections.Properties.__setattr__"
+None*ÿ
+selfÕ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Properties*%
+key
+builtins.str"builtins.str*a
+objX
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.objectz38z39z310z311z312z313*´
+__getattr__3sqlalchemy.util._collections.Properties.__getattr__"X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object*–Õ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Properties*
+builtins.str"builtins.strz38z39z310z311z312z313*Û
+__contains__4sqlalchemy.util._collections.Properties.__contains__"
+builtins.bool"builtins.bool*–Õ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Properties*
+builtins.str"builtins.strz38z39z310z311z312z313*ù
+as_immutable4sqlalchemy.util._collections.Properties.as_immutable"ﬂ
+Qsqlalchemy.util._collections.ImmutableProperties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"0sqlalchemy.util._collections.ImmutableProperties*ÿ
+selfÕ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Propertiesz38z39z310z311z312z313*‡
+update.sqlalchemy.util._collections.Properties.update"
+None*ÿ
+selfÕ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Properties*§
+valueò
+öUnion[typing.Iterable[Tuple[builtins.str,sqlalchemy.util._collections._T]],_typeshed.SupportsKeysAndGetItem[builtins.str,sqlalchemy.util._collections._T]]â
+Dtyping.Iterable[Tuple[builtins.str,sqlalchemy.util._collections._T]]Ø
+3Tuple[builtins.str,sqlalchemy.util._collections._T]
+builtins.str"builtins.strX
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"typing.IterableÍ
+N_typeshed.SupportsKeysAndGetItem[builtins.str,sqlalchemy.util._collections._T]
+builtins.str"builtins.strX
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object" _typeshed.SupportsKeysAndGetItemz38z39z310z311z312z313*˜
+keys,sqlalchemy.util._collections.Properties.keys"J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*ÿ
+selfÕ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Propertiesz38z39z310z311z312z313*À
+values.sqlalchemy.util._collections.Properties.values"ô
+.builtins.list[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"builtins.list*ÿ
+selfÕ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Propertiesz38z39z310z311z312z313*µ
+items-sqlalchemy.util._collections.Properties.items"Ö
+Bbuiltins.list[Tuple[builtins.str,sqlalchemy.util._collections._T]]Ø
+3Tuple[builtins.str,sqlalchemy.util._collections._T]
+builtins.str"builtins.strX
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"builtins.list*ÿ
+selfÕ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Propertiesz38z39z310z311z312z313*¯
+has_key/sqlalchemy.util._collections.Properties.has_key"
+builtins.bool"builtins.bool*ÿ
+selfÕ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Properties*%
+key
+builtins.str"builtins.strz38z39z310z311z312z313*∑
+clear-sqlalchemy.util._collections.Properties.clear"
+None*ÿ
+selfÕ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Propertiesz38z39z310z311z312z3132‰	
+get+sqlalchemy.util._collections.Properties.getﬂ
+get+sqlalchemy.util._collections.Properties.get"ì
++Union[sqlalchemy.util._collections._T,None]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object
+None*ÿ
+selfÕ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Properties*%
+key
+builtins.str"builtins.str0:typing.overloadX±
+get+sqlalchemy.util._collections.Properties.get"˛
+FUnion[sqlalchemy.util._collections._T,sqlalchemy.util._collections._S]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.objectX
+sqlalchemy.util._collections._S"
+builtins.object"builtins.object"builtins.object*ÿ
+selfÕ
+Hsqlalchemy.util._collections.Properties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.Properties*%
+key
+builtins.str"builtins.str*e
+defaultX
+sqlalchemy.util._collections._S"
+builtins.object"builtins.object"builtins.object0:typing.overloadX"38"39"310"311"312"313Pj38j39j310j311j312j313ﬂ
+OrderedProperties.sqlalchemy.util._collections.OrderedProperties"'sqlalchemy.util._collections.Properties*“
+__init__7sqlalchemy.util._collections.OrderedProperties.__init__"
+None*Ê
+self€
+Osqlalchemy.util._collections.OrderedProperties[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object".sqlalchemy.util._collections.OrderedPropertiesz38z39z310z311z312z313Pj38j39j310j311j312j313ø
+ImmutableProperties0sqlalchemy.util._collections.ImmutableProperties"/sqlalchemy.util._collections.ImmutableContainer"'sqlalchemy.util._collections.PropertiesPj38j39j310j311j312j313öd
+
+OrderedSet'sqlalchemy.util._collections.OrderedSet"builtins.set*ö
+add+sqlalchemy.util._collections.OrderedSet.add"
+None*ÿ
+selfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet*e
+elementX
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.objectz38z39z310z311z312z313*†
+remove.sqlalchemy.util._collections.OrderedSet.remove"
+None*ÿ
+selfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet*e
+elementX
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.objectz38z39z310z311z312z313*«
+insert.sqlalchemy.util._collections.OrderedSet.insert"
+None*ÿ
+selfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet*%
+pos
+builtins.int"builtins.int*e
+elementX
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.objectz38z39z310z311z312z313*¢
+discard/sqlalchemy.util._collections.OrderedSet.discard"
+None*ÿ
+selfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet*e
+elementX
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.objectz38z39z310z311z312z313*∑
+clear-sqlalchemy.util._collections.OrderedSet.clear"
+None*ÿ
+selfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSetz38z39z310z311z312z313*´
+__getitem__3sqlalchemy.util._collections.OrderedSet.__getitem__"X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object*–Õ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet*
+builtins.int"builtins.intz38z39z310z311z312z313*À
+__iter__0sqlalchemy.util._collections.OrderedSet.__iter__"ù
+0typing.Iterator[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"typing.Iterator*–Õ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSetz38z39z310z311z312z313*Í
+__add__/sqlalchemy.util._collections.OrderedSet.__add__"õ
+osqlalchemy.util._collections.OrderedSet[Union[sqlalchemy.util._collections._S,sqlalchemy.util._collections._T]]˛
+FUnion[sqlalchemy.util._collections._S,sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._S"
+builtins.object"builtins.object"builtins.objectX
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet*–Õ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet*†ù
+0typing.Iterable[sqlalchemy.util._collections._S]X
+sqlalchemy.util._collections._S"
+builtins.object"builtins.object"builtins.object"typing.Iterablez38z39z310z311z312z313*Ê
+update.sqlalchemy.util._collections.OrderedSet.update"©
+,sqlalchemy.util._collections.OrderedSet.SelfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet"'sqlalchemy.util._collections.OrderedSet*¥
+self©
+,sqlalchemy.util._collections.OrderedSet.SelfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet"'sqlalchemy.util._collections.OrderedSet*¨
+iterableù
+0typing.Iterable[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"typing.Iterablez38z39z310z311z312z313*˜
+union-sqlalchemy.util._collections.OrderedSet.union"õ
+osqlalchemy.util._collections.OrderedSet[Union[sqlalchemy.util._collections._S,sqlalchemy.util._collections._T]]˛
+FUnion[sqlalchemy.util._collections._S,sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._S"
+builtins.object"builtins.object"builtins.objectX
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet*ÿ
+selfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet*©
+otherù
+0typing.Iterable[sqlalchemy.util._collections._S]X
+sqlalchemy.util._collections._S"
+builtins.object"builtins.object"builtins.object"typing.Iterablez38z39z310z311z312z313*Ä
+intersection4sqlalchemy.util._collections.OrderedSet.intersection"©
+,sqlalchemy.util._collections.OrderedSet.SelfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet"'sqlalchemy.util._collections.OrderedSet*¥
+self©
+,sqlalchemy.util._collections.OrderedSet.SelfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet"'sqlalchemy.util._collections.OrderedSet*;
+other0
+typing.Iterable[Any]
+Any"typing.Iterablez38z39z310z311z312z313*ï
+symmetric_difference<sqlalchemy.util._collections.OrderedSet.symmetric_difference"õ
+osqlalchemy.util._collections.OrderedSet[Union[sqlalchemy.util._collections._S,sqlalchemy.util._collections._T]]˛
+FUnion[sqlalchemy.util._collections._S,sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._S"
+builtins.object"builtins.object"builtins.objectX
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet*ÿ
+selfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet*©
+otherù
+0typing.Iterable[sqlalchemy.util._collections._S]X
+sqlalchemy.util._collections._S"
+builtins.object"builtins.object"builtins.object"typing.Iterablez38z39z310z311z312z313*¸
+
+difference2sqlalchemy.util._collections.OrderedSet.difference"©
+,sqlalchemy.util._collections.OrderedSet.SelfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet"'sqlalchemy.util._collections.OrderedSet*¥
+self©
+,sqlalchemy.util._collections.OrderedSet.SelfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet"'sqlalchemy.util._collections.OrderedSet*;
+other0
+typing.Iterable[Any]
+Any"typing.Iterablez38z39z310z311z312z313*é
+intersection_update;sqlalchemy.util._collections.OrderedSet.intersection_update"©
+,sqlalchemy.util._collections.OrderedSet.SelfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet"'sqlalchemy.util._collections.OrderedSet*¥
+self©
+,sqlalchemy.util._collections.OrderedSet.SelfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet"'sqlalchemy.util._collections.OrderedSet*;
+other0
+typing.Iterable[Any]
+Any"typing.Iterablez38z39z310z311z312z313*ç
+symmetric_difference_updateCsqlalchemy.util._collections.OrderedSet.symmetric_difference_update"©
+,sqlalchemy.util._collections.OrderedSet.SelfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet"'sqlalchemy.util._collections.OrderedSet*¥
+self©
+,sqlalchemy.util._collections.OrderedSet.SelfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet"'sqlalchemy.util._collections.OrderedSet*©
+otherù
+0typing.Iterable[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"typing.Iterablez38z39z310z311z312z313*ä
+difference_update9sqlalchemy.util._collections.OrderedSet.difference_update"©
+,sqlalchemy.util._collections.OrderedSet.SelfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet"'sqlalchemy.util._collections.OrderedSet*¥
+self©
+,sqlalchemy.util._collections.OrderedSet.SelfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet"'sqlalchemy.util._collections.OrderedSet*;
+other0
+typing.Iterable[Any]
+Any"typing.Iterablez38z39z310z311z312z3132Ö
+__init__0sqlalchemy.util._collections.OrderedSet.__init__…
+__init__0sqlalchemy.util._collections.OrderedSet.__init__"
+None*ÿ
+selfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet*
+d
+None 0:typing.overloadXﬁ
+__init__0sqlalchemy.util._collections.OrderedSet.__init__"
+None*ÿ
+selfÕ
+Hsqlalchemy.util._collections.OrderedSet[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.util._collections.OrderedSet*•
+dù
+0typing.Iterable[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"typing.Iterable0:typing.overloadX"38"39"310"311"312"313Pj38j39j310j311j312j313r£
+__ior__/sqlalchemy.util._collections.OrderedSet.__ior__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313r°
+__or__.sqlalchemy.util._collections.OrderedSet.__or__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313r£
+__and__/sqlalchemy.util._collections.OrderedSet.__and__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313r£
+__xor__/sqlalchemy.util._collections.OrderedSet.__xor__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313r£
+__sub__/sqlalchemy.util._collections.OrderedSet.__sub__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313r•
+__iand__0sqlalchemy.util._collections.OrderedSet.__iand__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313r•
+__ixor__0sqlalchemy.util._collections.OrderedSet.__ixor__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313r•
+__isub__0sqlalchemy.util._collections.OrderedSet.__isub__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313ÿ)
+IdentitySet(sqlalchemy.util._collections.IdentitySet"builtins.object*∞
+__init__1sqlalchemy.util._collections.IdentitySet.__init__"
+None*^
+selfT
+(sqlalchemy.util._collections.IdentitySet"(sqlalchemy.util._collections.IdentitySet*k
+iterable[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*Õ
+add,sqlalchemy.util._collections.IdentitySet.add"
+None*^
+selfT
+(sqlalchemy.util._collections.IdentitySet"(sqlalchemy.util._collections.IdentitySet*
+value
+Anyz38z39z310z311z312z313*e
+__contains__5sqlalchemy.util._collections.IdentitySet.__contains__* * z38z39z310z311z312z313*”
+remove/sqlalchemy.util._collections.IdentitySet.remove"
+None*^
+selfT
+(sqlalchemy.util._collections.IdentitySet"(sqlalchemy.util._collections.IdentitySet*
+value
+Anyz38z39z310z311z312z313*’
+discard0sqlalchemy.util._collections.IdentitySet.discard"
+None*^
+selfT
+(sqlalchemy.util._collections.IdentitySet"(sqlalchemy.util._collections.IdentitySet*
+value
+Anyz38z39z310z311z312z313*Y
+pop,sqlalchemy.util._collections.IdentitySet.pop*
+selfz38z39z310z311z312z313*Ω
+clear.sqlalchemy.util._collections.IdentitySet.clear"
+None*^
+selfT
+(sqlalchemy.util._collections.IdentitySet"(sqlalchemy.util._collections.IdentitySetz38z39z310z311z312z313*’
+__cmp__0sqlalchemy.util._collections.IdentitySet.__cmp__"
+None*^
+selfT
+(sqlalchemy.util._collections.IdentitySet"(sqlalchemy.util._collections.IdentitySet*
+other
+Anyz38z39z310z311z312z313*Y
+__eq__/sqlalchemy.util._collections.IdentitySet.__eq__* * z38z39z310z311z312z313*Y
+__ne__/sqlalchemy.util._collections.IdentitySet.__ne__* * z38z39z310z311z312z313*q
+issubset1sqlalchemy.util._collections.IdentitySet.issubset*
+self*
+iterablez38z39z310z311z312z313*Y
+__le__/sqlalchemy.util._collections.IdentitySet.__le__* * z38z39z310z311z312z313*Y
+__lt__/sqlalchemy.util._collections.IdentitySet.__lt__* * z38z39z310z311z312z313*u
+
+issuperset3sqlalchemy.util._collections.IdentitySet.issuperset*
+self*
+iterablez38z39z310z311z312z313*Y
+__ge__/sqlalchemy.util._collections.IdentitySet.__ge__* * z38z39z310z311z312z313*Y
+__gt__/sqlalchemy.util._collections.IdentitySet.__gt__* * z38z39z310z311z312z313*k
+union.sqlalchemy.util._collections.IdentitySet.union*
+self*
+iterablez38z39z310z311z312z313*Y
+__or__/sqlalchemy.util._collections.IdentitySet.__or__* * z38z39z310z311z312z313*÷
+update/sqlalchemy.util._collections.IdentitySet.update"
+None*^
+selfT
+(sqlalchemy.util._collections.IdentitySet"(sqlalchemy.util._collections.IdentitySet*
+iterable
+Anyz38z39z310z311z312z313*[
+__ior__0sqlalchemy.util._collections.IdentitySet.__ior__* * z38z39z310z311z312z313*u
+
+difference3sqlalchemy.util._collections.IdentitySet.difference*
+self*
+iterablez38z39z310z311z312z313*[
+__sub__0sqlalchemy.util._collections.IdentitySet.__sub__* * z38z39z310z311z312z313*Ï
+difference_update:sqlalchemy.util._collections.IdentitySet.difference_update"
+None*^
+selfT
+(sqlalchemy.util._collections.IdentitySet"(sqlalchemy.util._collections.IdentitySet*
+iterable
+Anyz38z39z310z311z312z313*]
+__isub__1sqlalchemy.util._collections.IdentitySet.__isub__* * z38z39z310z311z312z313*y
+intersection5sqlalchemy.util._collections.IdentitySet.intersection*
+self*
+iterablez38z39z310z311z312z313*[
+__and__0sqlalchemy.util._collections.IdentitySet.__and__* * z38z39z310z311z312z313*
+intersection_update<sqlalchemy.util._collections.IdentitySet.intersection_update"
+None*^
+selfT
+(sqlalchemy.util._collections.IdentitySet"(sqlalchemy.util._collections.IdentitySet*
+iterable
+Anyz38z39z310z311z312z313*]
+__iand__1sqlalchemy.util._collections.IdentitySet.__iand__* * z38z39z310z311z312z313*â
+symmetric_difference=sqlalchemy.util._collections.IdentitySet.symmetric_difference*
+self*
+iterablez38z39z310z311z312z313*[
+__xor__0sqlalchemy.util._collections.IdentitySet.__xor__* * z38z39z310z311z312z313*Ä
+symmetric_difference_updateDsqlalchemy.util._collections.IdentitySet.symmetric_difference_update"
+None*^
+selfT
+(sqlalchemy.util._collections.IdentitySet"(sqlalchemy.util._collections.IdentitySet*
+iterable
+Anyz38z39z310z311z312z313*]
+__ixor__1sqlalchemy.util._collections.IdentitySet.__ixor__* * z38z39z310z311z312z313*[
+copy-sqlalchemy.util._collections.IdentitySet.copy*
+selfz38z39z310z311z312z313*Õ
+__len__0sqlalchemy.util._collections.IdentitySet.__len__"
+builtins.int"builtins.int*VT
+(sqlalchemy.util._collections.IdentitySet"(sqlalchemy.util._collections.IdentitySetz38z39z310z311z312z313*[
+__iter__1sqlalchemy.util._collections.IdentitySet.__iter__* z38z39z310z311z312z313*◊
+__hash__1sqlalchemy.util._collections.IdentitySet.__hash__"
+builtins.int"builtins.int*^
+selfT
+(sqlalchemy.util._collections.IdentitySet"(sqlalchemy.util._collections.IdentitySetz38z39z310z311z312z313j38j39j310j311j312j313rb
+__copy__1sqlalchemy.util._collections.IdentitySet.__copy__
+Any*38*39*310*311*312*313•
+WeakSequence)sqlalchemy.util._collections.WeakSequence"builtins.object*Õ
+__init__2sqlalchemy.util._collections.WeakSequence.__init__"
+None*`
+selfV
+)sqlalchemy.util._collections.WeakSequence")sqlalchemy.util._collections.WeakSequence*Ñ
+_WeakSequence__elementse
+typing.Iterable[TypeAlias[Any]]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete"typing.Iterable z38z39z310z311z312z313*’
+append0sqlalchemy.util._collections.WeakSequence.append"
+None*`
+selfV
+)sqlalchemy.util._collections.WeakSequence")sqlalchemy.util._collections.WeakSequence*
+item
+Anyz38z39z310z311z312z313*–
+__len__1sqlalchemy.util._collections.WeakSequence.__len__"
+builtins.int"builtins.int*XV
+)sqlalchemy.util._collections.WeakSequence")sqlalchemy.util._collections.WeakSequencez38z39z310z311z312z313*\
+__iter__2sqlalchemy.util._collections.WeakSequence.__iter__* z38z39z310z311z312z313*d
+__getitem__5sqlalchemy.util._collections.WeakSequence.__getitem__* * z38z39z310z311z312z313j38j39j310j311j312j313”
+OrderedIdentitySet/sqlalchemy.util._collections.OrderedIdentitySet"(sqlalchemy.util._collections.IdentitySet*≈
+__init__8sqlalchemy.util._collections.OrderedIdentitySet.__init__"
+None*l
+selfb
+/sqlalchemy.util._collections.OrderedIdentitySet"/sqlalchemy.util._collections.OrderedIdentitySet*k
+iterable[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313j38j39j310j311j312j313õ
+PopulateDict)sqlalchemy.util._collections.PopulateDict"builtins.dict*‹
+__init__2sqlalchemy.util._collections.PopulateDict.__init__"
+None*`
+selfV
+)sqlalchemy.util._collections.PopulateDict")sqlalchemy.util._collections.PopulateDict*
+creator
+Anyz38z39z310z311z312z313*s
+__missing__5sqlalchemy.util._collections.PopulateDict.__missing__*
+self*
+keyz38z39z310z311z312z313j38j39j310j311j312j313ra
+creator1sqlalchemy.util._collections.PopulateDict.creator
+Any*38*39*310*311*312*313ß
+WeakPopulateDict-sqlalchemy.util._collections.WeakPopulateDict"builtins.dict*Ô
+__init__6sqlalchemy.util._collections.WeakPopulateDict.__init__"
+None*h
+self^
+-sqlalchemy.util._collections.WeakPopulateDict"-sqlalchemy.util._collections.WeakPopulateDict*
+creator_method
+Anyz38z39z310z311z312z313*w
+__missing__9sqlalchemy.util._collections.WeakPopulateDict.__missing__*
+self*
+keyz38z39z310z311z312z313j38j39j310j311j312j313re
+creator5sqlalchemy.util._collections.WeakPopulateDict.creator
+Any*38*39*310*311*312*313rg
+weakself6sqlalchemy.util._collections.WeakPopulateDict.weakself
+Any*38*39*310*311*312*313—
+UniqueAppender+sqlalchemy.util._collections.UniqueAppender"builtins.object*«
+__init__4sqlalchemy.util._collections.UniqueAppender.__init__"
+None*d
+selfZ
++sqlalchemy.util._collections.UniqueAppender"+sqlalchemy.util._collections.UniqueAppender*
+data
+Any*f
+via[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*€
+append2sqlalchemy.util._collections.UniqueAppender.append"
+None*d
+selfZ
++sqlalchemy.util._collections.UniqueAppender"+sqlalchemy.util._collections.UniqueAppender*
+item
+Anyz38z39z310z311z312z313*^
+__iter__4sqlalchemy.util._collections.UniqueAppender.__iter__* z38z39z310z311z312z313j38j39j310j311j312j313r]
+data0sqlalchemy.util._collections.UniqueAppender.data
+Any*38*39*310*311*312*313”
+LRUCache%sqlalchemy.util._collections.LRUCache"builtins.dict*ä
+__init__.sqlalchemy.util._collections.LRUCache.__init__"
+None*X
+selfN
+%sqlalchemy.util._collections.LRUCache"%sqlalchemy.util._collections.LRUCache*,
+capacity
+builtins.int"builtins.int *1
+	threshold 
+builtins.float"builtins.float *m
+
+size_alert[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*≠
+get)sqlalchemy.util._collections.LRUCache.get"
+Any*X
+selfN
+%sqlalchemy.util._collections.LRUCache"%sqlalchemy.util._collections.LRUCache*
+key
+Any*j
+default[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*`
+__getitem__1sqlalchemy.util._collections.LRUCache.__getitem__* * z38z39z310z311z312z313*\
+values,sqlalchemy.util._collections.LRUCache.values*
+selfz38z39z310z311z312z313*x
+
+setdefault0sqlalchemy.util._collections.LRUCache.setdefault*
+self*
+key*	
+valuez38z39z310z311z312z313*Œ
+__setitem__1sqlalchemy.util._collections.LRUCache.__setitem__"
+None*PN
+%sqlalchemy.util._collections.LRUCache"%sqlalchemy.util._collections.LRUCache*	
+Any*	
+Anyz38z39z310z311z312z313*É
+size_threshold4sqlalchemy.util._collections.LRUCache.size_threshold*
+self0:builtins.property`z38z39z310z311z312z313j38j39j310j311j312j313r_
+capacity.sqlalchemy.util._collections.LRUCache.capacity
+Any*38*39*310*311*312*313ra
+	threshold/sqlalchemy.util._collections.LRUCache.threshold
+Any*38*39*310*311*312*313rc
+
+size_alert0sqlalchemy.util._collections.LRUCache.size_alert
+Any*38*39*310*311*312*313ã
+
+ScopedRegistry+sqlalchemy.util._collections.ScopedRegistry"builtins.object*˝
+__init__4sqlalchemy.util._collections.ScopedRegistry.__init__"
+None*d
+selfZ
++sqlalchemy.util._collections.ScopedRegistry"+sqlalchemy.util._collections.ScopedRegistry*
+
+createfunc
+Any*
+	scopefunc
+Anyz38z39z310z311z312z313*f
+__call__4sqlalchemy.util._collections.ScopedRegistry.__call__*
+selfz38z39z310z311z312z313*\
+has/sqlalchemy.util._collections.ScopedRegistry.has*
+selfz38z39z310z311z312z313*‘
+set/sqlalchemy.util._collections.ScopedRegistry.set"
+None*d
+selfZ
++sqlalchemy.util._collections.ScopedRegistry"+sqlalchemy.util._collections.ScopedRegistry*
+obj
+Anyz38z39z310z311z312z313*∆
+clear1sqlalchemy.util._collections.ScopedRegistry.clear"
+None*d
+selfZ
++sqlalchemy.util._collections.ScopedRegistry"+sqlalchemy.util._collections.ScopedRegistryz38z39z310z311z312z313j38j39j310j311j312j313ri
+
+createfunc6sqlalchemy.util._collections.ScopedRegistry.createfunc
+Any*38*39*310*311*312*313rg
+	scopefunc5sqlalchemy.util._collections.ScopedRegistry.scopefunc
+Any*38*39*310*311*312*313re
+registry4sqlalchemy.util._collections.ScopedRegistry.registry
+Any*38*39*310*311*312*313Ò	
+ThreadLocalRegistry0sqlalchemy.util._collections.ThreadLocalRegistry"+sqlalchemy.util._collections.ScopedRegistry*Ù
+__init__9sqlalchemy.util._collections.ThreadLocalRegistry.__init__"
+None*n
+selfd
+0sqlalchemy.util._collections.ThreadLocalRegistry"0sqlalchemy.util._collections.ThreadLocalRegistry*
+
+createfunc
+Anyz38z39z310z311z312z313*k
+__call__9sqlalchemy.util._collections.ThreadLocalRegistry.__call__*
+selfz38z39z310z311z312z313*a
+has4sqlalchemy.util._collections.ThreadLocalRegistry.has*
+selfz38z39z310z311z312z313*„
+set4sqlalchemy.util._collections.ThreadLocalRegistry.set"
+None*n
+selfd
+0sqlalchemy.util._collections.ThreadLocalRegistry"0sqlalchemy.util._collections.ThreadLocalRegistry*
+obj
+Anyz38z39z310z311z312z313*’
+clear6sqlalchemy.util._collections.ThreadLocalRegistry.clear"
+None*n
+selfd
+0sqlalchemy.util._collections.ThreadLocalRegistry"0sqlalchemy.util._collections.ThreadLocalRegistryz38z39z310z311z312z313j38j39j310j311j312j313rn
+
+createfunc;sqlalchemy.util._collections.ThreadLocalRegistry.createfunc
+Any*38*39*310*311*312*313rj
+registry9sqlalchemy.util._collections.ThreadLocalRegistry.registry
+Any*38*39*310*311*312*313‹
+sort_dictionary,sqlalchemy.util._collections.sort_dictionary"
+Any*
+d
+Any*f
+key[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313≥
+unique_list(sqlalchemy.util._collections.unique_list"ô
+.builtins.list[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"builtins.list*ß
+seqù
+0typing.Iterable[sqlalchemy.util._collections._T]X
+sqlalchemy.util._collections._T"
+builtins.object"builtins.object"builtins.object"typing.Iterable*ó
+hashfuncÜ
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None z38z39z310z311z312z313n
+coerce_generator_arg1sqlalchemy.util._collections.coerce_generator_arg*
+argz38z39z310z311z312z313–
+to_list$sqlalchemy.util._collections.to_list"
+Any*
+x
+Any*j
+default[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313u
+has_intersection-sqlalchemy.util._collections.has_intersection*
+set_*
+iterablez38z39z310z311z312z313P
+to_set#sqlalchemy.util._collections.to_set*
+xz38z39z310z311z312z313^
+to_column_set*sqlalchemy.util._collections.to_column_set*
+xz38z39z310z311z312z313Ê
+update_copy(sqlalchemy.util._collections.update_copy"
+Any*
+d
+Any*g
+_new[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *
+kw
+Anyz38z39z310z311z312z313w
+flatten_iterator-sqlalchemy.util._collections.flatten_iterator"
+None*
+x
+Anyz38z39z310z311z312z313i
+	has_dupes&sqlalchemy.util._collections.has_dupes*
+sequence*
+
+targetz38z39z310z311z312z313"´
+coerce_to_immutabledict4sqlalchemy.util._collections.coerce_to_immutabledict‰
+coerce_to_immutabledict4sqlalchemy.util._collections.coerce_to_immutabledict"m
+0sqlalchemy.cimmutabledict.immutabledict[Any,Any]
+Any
+Any"'sqlalchemy.cimmutabledict.immutabledict*
+d
+None0:typing.overloadX÷
+coerce_to_immutabledict4sqlalchemy.util._collections.coerce_to_immutabledict"À
+jsqlalchemy.cimmutabledict.immutabledict[sqlalchemy.util._collections._KT,sqlalchemy.util._collections._VT]Y
+ sqlalchemy.util._collections._KT"
+builtins.object"builtins.object"builtins.objectY
+ sqlalchemy.util._collections._VT"
+builtins.object"builtins.object"builtins.object"'sqlalchemy.cimmutabledict.immutabledict*°
+dô
+Qtyping.Mapping[sqlalchemy.util._collections._KT,sqlalchemy.util._collections._VT]Y
+ sqlalchemy.util._collections._KT"
+builtins.object"builtins.object"builtins.objectY
+ sqlalchemy.util._collections._VT"
+builtins.object"builtins.object"builtins.object"typing.Mapping0:typing.overloadX"38"39"310"311"312"313*¥
+__annotations__,sqlalchemy.util._collections.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*8
+collectionscollections *38*39*310*311*312*313*@
+collections_abccollections.abc *38*39*310*311*312*313*á
+	EMPTY_SET&sqlalchemy.util._collections.EMPTY_SET6
+builtins.frozenset[Any]
+Any"builtins.frozenset*38*39*310*311*312*313*¿
+
+EMPTY_DICT'sqlalchemy.util._collections.EMPTY_DICTm
+0sqlalchemy.cimmutabledict.immutabledict[Any,Any]
+Any
+Any"'sqlalchemy.cimmutabledict.immutabledict*38*39*310*311*312*313

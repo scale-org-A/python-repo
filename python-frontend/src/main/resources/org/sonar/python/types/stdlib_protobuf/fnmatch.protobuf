@@ -1,0 +1,40 @@
+
+fnmatch˘
+fnmatchfnmatch.fnmatch"
+builtins.bool"builtins.bool*P
+nameF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*O
+patF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.objectz38z39z310z311z312z313Å
+fnmatchcasefnmatch.fnmatchcase"
+builtins.bool"builtins.bool*P
+nameF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*O
+patF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.objectz38z39z310z311z312z313É
+filterfnmatch.filter"u
+builtins.list[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"builtins.list*Ñ
+namesy
+typing.Iterable[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"typing.Iterable*O
+patF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.objectz38z39z310z311z312z313
+	translatefnmatch.translate"
+builtins.str"builtins.str*%
+pat
+builtins.str"builtins.strz38z39z310z311z312z313*ü
+__annotations__fnmatch.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*Ç
+__all__fnmatch.__all__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313

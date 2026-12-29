@@ -1,0 +1,113 @@
+
+unittest.util€
+_shortenunittest.util._shorten"
+builtins.str"builtins.str*#
+s
+builtins.str"builtins.str*+
+	prefixlen
+builtins.int"builtins.int*+
+	suffixlen
+builtins.int"builtins.intz38z39z310z311z312z313Ã
+_common_shorten_repr"unittest.util._common_shorten_repr"L
+builtins.tuple[builtins.str]
+builtins.str"builtins.str"builtins.tuple*&
+args
+builtins.str"builtins.strz38z39z310z311z312z313∏
+	safe_reprunittest.util.safe_repr"
+builtins.str"builtins.str*+
+obj"
+builtins.object"builtins.object*+
+short
+builtins.bool"builtins.bool z38z39z310z311z312z313Ö
+strclassunittest.util.strclass"
+builtins.str"builtins.str*'
+cls
+builtins.type"builtins.typez38z39z310z311z312z313ø
+sorted_list_difference$unittest.util.sorted_list_difference"ƒ
+FTuple[builtins.list[unittest.util._T],builtins.list[unittest.util._T]]{
+builtins.list[unittest.util._T]I
+unittest.util._T"
+builtins.object"builtins.object"builtins.object"builtins.list{
+builtins.list[unittest.util._T]I
+unittest.util._T"
+builtins.object"builtins.object"builtins.object"builtins.list*ç
+expected
+!typing.Sequence[unittest.util._T]I
+unittest.util._T"
+builtins.object"builtins.object"builtins.object"typing.Sequence*ã
+actual
+!typing.Sequence[unittest.util._T]I
+unittest.util._T"
+builtins.object"builtins.object"builtins.object"typing.Sequencez38z39z310z311z312z313…
+unorderable_list_difference)unittest.util.unorderable_list_difference"ƒ
+FTuple[builtins.list[unittest.util._T],builtins.list[unittest.util._T]]{
+builtins.list[unittest.util._T]I
+unittest.util._T"
+builtins.object"builtins.object"builtins.object"builtins.list{
+builtins.list[unittest.util._T]I
+unittest.util._T"
+builtins.object"builtins.object"builtins.object"builtins.list*ç
+expected
+!typing.Sequence[unittest.util._T]I
+unittest.util._T"
+builtins.object"builtins.object"builtins.object"typing.Sequence*ã
+actual
+!typing.Sequence[unittest.util._T]I
+unittest.util._T"
+builtins.object"builtins.object"builtins.object"typing.Sequencez38z39z310z311z312z313Ü
+three_way_cmpunittest.util.three_way_cmp"
+builtins.int"builtins.int*
+x
+Any*
+y
+Anyz38z39z310z311z312z313≠
+_count_diff_all_purpose%unittest.util._count_diff_all_purpose"∞
+Obuiltins.list[TypeAlias[Tuple[unittest.util._T,unittest.util._T,builtins.int]]]Õ
+@TypeAlias[Tuple[unittest.util._T,unittest.util._T,builtins.int]]Ì
+5Tuple[unittest.util._T,unittest.util._T,builtins.int]I
+unittest.util._T"
+builtins.object"builtins.object"builtins.objectI
+unittest.util._T"
+builtins.object"builtins.object"builtins.object
+builtins.int"builtins.int"unittest.util._Mismatch"builtins.list*ã
+actual
+!typing.Sequence[unittest.util._T]I
+unittest.util._T"
+builtins.object"builtins.object"builtins.object"typing.Sequence*ç
+expected
+!typing.Sequence[unittest.util._T]I
+unittest.util._T"
+builtins.object"builtins.object"builtins.object"typing.Sequencez38z39z310z311z312z313ß
+_count_diff_hashable"unittest.util._count_diff_hashable"∞
+Obuiltins.list[TypeAlias[Tuple[unittest.util._T,unittest.util._T,builtins.int]]]Õ
+@TypeAlias[Tuple[unittest.util._T,unittest.util._T,builtins.int]]Ì
+5Tuple[unittest.util._T,unittest.util._T,builtins.int]I
+unittest.util._T"
+builtins.object"builtins.object"builtins.objectI
+unittest.util._T"
+builtins.object"builtins.object"builtins.object
+builtins.int"builtins.int"unittest.util._Mismatch"builtins.list*ã
+actual
+!typing.Sequence[unittest.util._T]I
+unittest.util._T"
+builtins.object"builtins.object"builtins.object"typing.Sequence*ç
+expected
+!typing.Sequence[unittest.util._T]I
+unittest.util._T"
+builtins.object"builtins.object"builtins.object"typing.Sequencez38z39z310z311z312z313*•
+__annotations__unittest.util.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*b
+_MAX_LENGTHunittest.util._MAX_LENGTH
+builtins.int"builtins.int*38*39*310*311*312*313*l
+_PLACEHOLDER_LENunittest.util._PLACEHOLDER_LEN
+builtins.int"builtins.int*38*39*310*311*312*313*h
+_MIN_BEGIN_LENunittest.util._MIN_BEGIN_LEN
+builtins.int"builtins.int*38*39*310*311*312*313*d
+_MIN_END_LENunittest.util._MIN_END_LEN
+builtins.int"builtins.int*38*39*310*311*312*313*j
+_MIN_COMMON_LENunittest.util._MIN_COMMON_LEN
+builtins.int"builtins.int*38*39*310*311*312*313*f
+_MIN_DIFF_LENunittest.util._MIN_DIFF_LEN
+builtins.int"builtins.int*38*39*310*311*312*313

@@ -1,0 +1,839 @@
+
+pandas._libs.interval˜
+_LengthDescriptor'pandas._libs.interval._LengthDescriptor"builtins.object2È
+__get__/pandas._libs.interval._LengthDescriptor.__get__è
+__get__/pandas._libs.interval._LengthDescriptor.__get__"“
+'pandas._libs.interval._OrderableScalarTf
+"Union[builtins.int,builtins.float]
+builtins.int"builtins.int 
+builtins.float"builtins.float*\
+selfR
+'pandas._libs.interval._LengthDescriptor"'pandas._libs.interval._LengthDescriptor*
+instanceÿ
+Gpandas._libs.interval.Interval[pandas._libs.interval._OrderableScalarT]“
+'pandas._libs.interval._OrderableScalarTf
+"Union[builtins.int,builtins.float]
+builtins.int"builtins.int 
+builtins.float"builtins.float"pandas._libs.interval.Interval*
+owner
+Any0:typing.overloadXÉ
+__get__/pandas._libs.interval._LengthDescriptor.__get__"T
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta*\
+selfR
+'pandas._libs.interval._LengthDescriptor"'pandas._libs.interval._LengthDescriptor*¯
+instance 
+Fpandas._libs.interval.Interval[pandas._libs.interval._OrderableTimesT]µ
+&pandas._libs.interval._OrderableTimesTˆ
+XUnion[pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*
+owner
+Any0:typing.overloadXÔ
+__get__/pandas._libs.interval._LengthDescriptor.__get__"9
+numpy.ndarray[Any,Any]
+Any
+Any"numpy.ndarray*\
+selfR
+'pandas._libs.interval._LengthDescriptor"'pandas._libs.interval._LengthDescriptor*V
+instanceH
+"pandas._libs.interval.IntervalTree""pandas._libs.interval.IntervalTree*
+owner
+Any0:typing.overloadXâ
+_MidDescriptor$pandas._libs.interval._MidDescriptor"builtins.object2˜
+__get__,pandas._libs.interval._MidDescriptor.__get__ë
+__get__,pandas._libs.interval._MidDescriptor.__get__" 
+builtins.float"builtins.float*V
+selfL
+$pandas._libs.interval._MidDescriptor"$pandas._libs.interval._MidDescriptor*
+instanceÿ
+Gpandas._libs.interval.Interval[pandas._libs.interval._OrderableScalarT]“
+'pandas._libs.interval._OrderableScalarTf
+"Union[builtins.int,builtins.float]
+builtins.int"builtins.int 
+builtins.float"builtins.float"pandas._libs.interval.Interval*
+owner
+Any0:typing.overloadX¢
+__get__,pandas._libs.interval._MidDescriptor.__get__"µ
+&pandas._libs.interval._OrderableTimesTˆ
+XUnion[pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta*V
+selfL
+$pandas._libs.interval._MidDescriptor"$pandas._libs.interval._MidDescriptor*¯
+instance 
+Fpandas._libs.interval.Interval[pandas._libs.interval._OrderableTimesT]µ
+&pandas._libs.interval._OrderableTimesTˆ
+XUnion[pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*
+owner
+Any0:typing.overloadXË
+__get__,pandas._libs.interval._MidDescriptor.__get__"9
+numpy.ndarray[Any,Any]
+Any
+Any"numpy.ndarray*V
+selfL
+$pandas._libs.interval._MidDescriptor"$pandas._libs.interval._MidDescriptor*V
+instanceH
+"pandas._libs.interval.IntervalTree""pandas._libs.interval.IntervalTree*
+owner
+Any0:typing.overloadXÁ
+IntervalMixin#pandas._libs.interval.IntervalMixin"builtins.object*Ë
+closed_left/pandas._libs.interval.IntervalMixin.closed_left"
+builtins.bool"builtins.bool*T
+selfJ
+#pandas._libs.interval.IntervalMixin"#pandas._libs.interval.IntervalMixin0:builtins.property`*Í
+closed_right0pandas._libs.interval.IntervalMixin.closed_right"
+builtins.bool"builtins.bool*T
+selfJ
+#pandas._libs.interval.IntervalMixin"#pandas._libs.interval.IntervalMixin0:builtins.property`*Ç
+	open_left-pandas._libs.interval.IntervalMixin.open_left"
+builtins.bool"builtins.bool*T
+selfJ
+#pandas._libs.interval.IntervalMixin"#pandas._libs.interval.IntervalMixin0:builtins.property`*É
+
+open_right.pandas._libs.interval.IntervalMixin.open_right"
+builtins.bool"builtins.bool*T
+selfJ
+#pandas._libs.interval.IntervalMixin"#pandas._libs.interval.IntervalMixin0:builtins.property`*Å
+is_empty,pandas._libs.interval.IntervalMixin.is_empty"
+builtins.bool"builtins.bool*T
+selfJ
+#pandas._libs.interval.IntervalMixin"#pandas._libs.interval.IntervalMixin0:builtins.property`¡Ò
+Intervalpandas._libs.interval.Interval"#pandas._libs.interval.IntervalMixin*Ñ
+left#pandas._libs.interval.Interval.left"Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta*ı
+selfò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval0:builtins.property`*Ó
+right$pandas._libs.interval.Interval.right"Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta*ı
+selfò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval0:builtins.property`*¢
+closed%pandas._libs.interval.Interval.closed"Ù
+iTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]Æ
+^Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"!pandas._typing.IntervalClosedType*ı
+selfò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval0:builtins.property`*İ
+__init__'pandas._libs.interval.Interval.__init__"
+None*ı
+selfò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*—
+leftŒ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta*˜
+rightŒ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta*è
+closedÙ
+iTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]Æ
+^Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"!pandas._typing.IntervalClosedType *Ñ
+__hash__'pandas._libs.interval.Interval.__hash__"
+builtins.int"builtins.int*ı
+selfò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval2ñ
+
+__contains__+pandas._libs.interval.Interval.__contains__
+__contains__+pandas._libs.interval.Interval.__contains__"
+builtins.bool"builtins.bool*ÃÀ
+Hpandas._libs.interval.Interval[pandas._libs.tslibs.timestamps.Timestamp]T
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.Timestamp"pandas._libs.interval.Interval*VT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.Timestamp0:typing.overloadX
+__contains__+pandas._libs.interval.Interval.__contains__"
+builtins.bool"builtins.bool*ÃÀ
+Hpandas._libs.interval.Interval[pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*VT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta0:typing.overloadX„
+__contains__+pandas._libs.interval.Interval.__contains__"
+builtins.bool"builtins.bool*nl
+,pandas._libs.interval.Interval[builtins.int]
+builtins.int"builtins.int"pandas._libs.interval.Interval*" 
+builtins.float"builtins.float0:typing.overloadXŠ
+__contains__+pandas._libs.interval.Interval.__contains__"
+builtins.bool"builtins.bool*tr
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval*" 
+builtins.float"builtins.float0:typing.overloadX2°
+__add__&pandas._libs.interval.Interval.__add__§
+__add__&pandas._libs.interval.Interval.__add__"À
+Hpandas._libs.interval.Interval[pandas._libs.tslibs.timestamps.Timestamp]T
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.Timestamp"pandas._libs.interval.Interval*ÃÀ
+Hpandas._libs.interval.Interval[pandas._libs.tslibs.timestamps.Timestamp]T
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.Timestamp"pandas._libs.interval.Interval*VT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta0:typing.overloadX§
+__add__&pandas._libs.interval.Interval.__add__"À
+Hpandas._libs.interval.Interval[pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*ÃÀ
+Hpandas._libs.interval.Interval[pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*VT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta0:typing.overloadXÑ
+__add__&pandas._libs.interval.Interval.__add__"ÿ
+Gpandas._libs.interval.Interval[pandas._libs.interval._OrderableScalarT]“
+'pandas._libs.interval._OrderableScalarTf
+"Union[builtins.int,builtins.float]
+builtins.int"builtins.int 
+builtins.float"builtins.float"pandas._libs.interval.Interval*nl
+,pandas._libs.interval.Interval[builtins.int]
+builtins.int"builtins.int"pandas._libs.interval.Interval*–“
+'pandas._libs.interval._OrderableScalarTf
+"Union[builtins.int,builtins.float]
+builtins.int"builtins.int 
+builtins.float"builtins.float0:typing.overloadXÔ
+__add__&pandas._libs.interval.Interval.__add__"r
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval*tr
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval*" 
+builtins.float"builtins.float0:typing.overloadX2Î
+__radd__'pandas._libs.interval.Interval.__radd__é
+__radd__'pandas._libs.interval.Interval.__radd__" 
+Fpandas._libs.interval.Interval[pandas._libs.interval._OrderableTimesT]µ
+&pandas._libs.interval._OrderableTimesTˆ
+XUnion[pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*£ 
+Fpandas._libs.interval.Interval[pandas._libs.interval._OrderableTimesT]µ
+&pandas._libs.interval._OrderableTimesTˆ
+XUnion[pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*VT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta0:typing.overloadXÓ
+__radd__'pandas._libs.interval.Interval.__radd__"ÿ
+Gpandas._libs.interval.Interval[pandas._libs.interval._OrderableScalarT]“
+'pandas._libs.interval._OrderableScalarTf
+"Union[builtins.int,builtins.float]
+builtins.int"builtins.int 
+builtins.float"builtins.float"pandas._libs.interval.Interval*nl
+,pandas._libs.interval.Interval[builtins.int]
+builtins.int"builtins.int"pandas._libs.interval.Interval*–“
+'pandas._libs.interval._OrderableScalarTf
+"Union[builtins.int,builtins.float]
+builtins.int"builtins.int 
+builtins.float"builtins.float0:typing.overloadXÖ
+__radd__'pandas._libs.interval.Interval.__radd__"r
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval*tr
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval*" 
+builtins.float"builtins.float0:typing.overloadX2Æ
+__sub__&pandas._libs.interval.Interval.__sub__ç
+__sub__&pandas._libs.interval.Interval.__sub__" 
+Fpandas._libs.interval.Interval[pandas._libs.interval._OrderableTimesT]µ
+&pandas._libs.interval._OrderableTimesTˆ
+XUnion[pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*£ 
+Fpandas._libs.interval.Interval[pandas._libs.interval._OrderableTimesT]µ
+&pandas._libs.interval._OrderableTimesTˆ
+XUnion[pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*VT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta0:typing.overloadXÑ
+__sub__&pandas._libs.interval.Interval.__sub__"ÿ
+Gpandas._libs.interval.Interval[pandas._libs.interval._OrderableScalarT]“
+'pandas._libs.interval._OrderableScalarTf
+"Union[builtins.int,builtins.float]
+builtins.int"builtins.int 
+builtins.float"builtins.float"pandas._libs.interval.Interval*nl
+,pandas._libs.interval.Interval[builtins.int]
+builtins.int"builtins.int"pandas._libs.interval.Interval*–“
+'pandas._libs.interval._OrderableScalarTf
+"Union[builtins.int,builtins.float]
+builtins.int"builtins.int 
+builtins.float"builtins.float0:typing.overloadXÔ
+__sub__&pandas._libs.interval.Interval.__sub__"r
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval*tr
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval*" 
+builtins.float"builtins.float0:typing.overloadX2Î
+__rsub__'pandas._libs.interval.Interval.__rsub__é
+__rsub__'pandas._libs.interval.Interval.__rsub__" 
+Fpandas._libs.interval.Interval[pandas._libs.interval._OrderableTimesT]µ
+&pandas._libs.interval._OrderableTimesTˆ
+XUnion[pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*£ 
+Fpandas._libs.interval.Interval[pandas._libs.interval._OrderableTimesT]µ
+&pandas._libs.interval._OrderableTimesTˆ
+XUnion[pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*VT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta0:typing.overloadXÓ
+__rsub__'pandas._libs.interval.Interval.__rsub__"ÿ
+Gpandas._libs.interval.Interval[pandas._libs.interval._OrderableScalarT]“
+'pandas._libs.interval._OrderableScalarTf
+"Union[builtins.int,builtins.float]
+builtins.int"builtins.int 
+builtins.float"builtins.float"pandas._libs.interval.Interval*nl
+,pandas._libs.interval.Interval[builtins.int]
+builtins.int"builtins.int"pandas._libs.interval.Interval*–“
+'pandas._libs.interval._OrderableScalarTf
+"Union[builtins.int,builtins.float]
+builtins.int"builtins.int 
+builtins.float"builtins.float0:typing.overloadXÖ
+__rsub__'pandas._libs.interval.Interval.__rsub__"r
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval*tr
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval*" 
+builtins.float"builtins.float0:typing.overloadX2Ò
+__mul__&pandas._libs.interval.Interval.__mul__Ñ
+__mul__&pandas._libs.interval.Interval.__mul__"ÿ
+Gpandas._libs.interval.Interval[pandas._libs.interval._OrderableScalarT]“
+'pandas._libs.interval._OrderableScalarTf
+"Union[builtins.int,builtins.float]
+builtins.int"builtins.int 
+builtins.float"builtins.float"pandas._libs.interval.Interval*nl
+,pandas._libs.interval.Interval[builtins.int]
+builtins.int"builtins.int"pandas._libs.interval.Interval*–“
+'pandas._libs.interval._OrderableScalarTf
+"Union[builtins.int,builtins.float]
+builtins.int"builtins.int 
+builtins.float"builtins.float0:typing.overloadXÔ
+__mul__&pandas._libs.interval.Interval.__mul__"r
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval*tr
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval*" 
+builtins.float"builtins.float0:typing.overloadXó
+__mul__&pandas._libs.interval.Interval.__mul__"À
+Hpandas._libs.interval.Interval[pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*ÃÀ
+Hpandas._libs.interval.Interval[pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*" 
+builtins.float"builtins.float0:typing.overloadX2Ú
+__rmul__'pandas._libs.interval.Interval.__rmul__Ó
+__rmul__'pandas._libs.interval.Interval.__rmul__"ÿ
+Gpandas._libs.interval.Interval[pandas._libs.interval._OrderableScalarT]“
+'pandas._libs.interval._OrderableScalarTf
+"Union[builtins.int,builtins.float]
+builtins.int"builtins.int 
+builtins.float"builtins.float"pandas._libs.interval.Interval*nl
+,pandas._libs.interval.Interval[builtins.int]
+builtins.int"builtins.int"pandas._libs.interval.Interval*–“
+'pandas._libs.interval._OrderableScalarTf
+"Union[builtins.int,builtins.float]
+builtins.int"builtins.int 
+builtins.float"builtins.float0:typing.overloadXÖ
+__rmul__'pandas._libs.interval.Interval.__rmul__"r
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval*tr
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval*" 
+builtins.float"builtins.float0:typing.overloadXõ
+__rmul__'pandas._libs.interval.Interval.__rmul__"À
+Hpandas._libs.interval.Interval[pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*ÃÀ
+Hpandas._libs.interval.Interval[pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*" 
+builtins.float"builtins.float0:typing.overloadX2ï	
+__truediv__*pandas._libs.interval.Interval.__truediv__Ö
+__truediv__*pandas._libs.interval.Interval.__truediv__"r
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval*nl
+,pandas._libs.interval.Interval[builtins.int]
+builtins.int"builtins.int"pandas._libs.interval.Interval*" 
+builtins.float"builtins.float0:typing.overloadXÜ
+__truediv__*pandas._libs.interval.Interval.__truediv__"r
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval*tr
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval*" 
+builtins.float"builtins.float0:typing.overloadXû
+__truediv__*pandas._libs.interval.Interval.__truediv__"À
+Hpandas._libs.interval.Interval[pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*ÃÀ
+Hpandas._libs.interval.Interval[pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*" 
+builtins.float"builtins.float0:typing.overloadX2ú
+__floordiv__+pandas._libs.interval.Interval.__floordiv__Û
+__floordiv__+pandas._libs.interval.Interval.__floordiv__"ÿ
+Gpandas._libs.interval.Interval[pandas._libs.interval._OrderableScalarT]“
+'pandas._libs.interval._OrderableScalarTf
+"Union[builtins.int,builtins.float]
+builtins.int"builtins.int 
+builtins.float"builtins.float"pandas._libs.interval.Interval*nl
+,pandas._libs.interval.Interval[builtins.int]
+builtins.int"builtins.int"pandas._libs.interval.Interval*–“
+'pandas._libs.interval._OrderableScalarTf
+"Union[builtins.int,builtins.float]
+builtins.int"builtins.int 
+builtins.float"builtins.float0:typing.overloadXŞ
+__floordiv__+pandas._libs.interval.Interval.__floordiv__"r
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval*tr
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval*" 
+builtins.float"builtins.float0:typing.overloadXı
+__floordiv__+pandas._libs.interval.Interval.__floordiv__"À
+Hpandas._libs.interval.Interval[pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*ÃÀ
+Hpandas._libs.interval.Interval[pandas._libs.tslibs.timedeltas.Timedelta]T
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*" 
+builtins.float"builtins.float0:typing.overloadX2ã
+overlaps'pandas._libs.interval.Interval.overlapsé
+overlaps'pandas._libs.interval.Interval.overlaps"
+builtins.bool"builtins.bool*ı
+selfò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*ş
+otherò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval0:typing.overloadXß
+overlaps'pandas._libs.interval.Interval.overlaps"
+builtins.bool"builtins.bool*v
+selfl
+,pandas._libs.interval.Interval[builtins.int]
+builtins.int"builtins.int"pandas._libs.interval.Interval*}
+otherr
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval0:typing.overloadXß
+overlaps'pandas._libs.interval.Interval.overlaps"
+builtins.bool"builtins.bool*|
+selfr
+.pandas._libs.interval.Interval[builtins.float] 
+builtins.float"builtins.float"pandas._libs.interval.Interval*w
+otherl
+,pandas._libs.interval.Interval[builtins.int]
+builtins.int"builtins.int"pandas._libs.interval.Interval0:typing.overloadX2¢
+__gt__%pandas._libs.interval.Interval.__gt__Ô
+__gt__%pandas._libs.interval.Interval.__gt__"
+builtins.bool"builtins.bool*õò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*õò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval0:typing.overloadXè
+__gt__%pandas._libs.interval.Interval.__gt__"ˆ
+^TypeAlias[TypeAlias[numpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]]]ƒ
+STypeAlias[numpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]]†
+Hnumpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]
+Any¡
+5numpy.dtype[numpy._typing._array_like._ScalarType_co][
+(numpy._typing._array_like._ScalarType_co
+numpy.generic"numpy.generic"numpy.generic"numpy.dtype"numpy.ndarray"!numpy._typing._array_like.NDArray"pandas._typing.np_ndarray_bool*Œ
+pandas._typing.IntervalTN
+#pandas._libs.interval.Interval[Any]
+Any"pandas._libs.interval.Interval"pandas._libs.interval.Interval*„
+Dpandas.core.indexes.interval.IntervalIndex[pandas._typing.IntervalT]Œ
+pandas._typing.IntervalTN
+#pandas._libs.interval.Interval[Any]
+Any"pandas._libs.interval.Interval"pandas._libs.interval.Interval"*pandas.core.indexes.interval.IntervalIndex0:typing.overloadX®	
+__gt__%pandas._libs.interval.Interval.__gt__"e
+(pandas.core.series.Series[builtins.bool]
+builtins.bool"builtins.bool"pandas.core.series.Series*õò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*ˆ…
+Union[pandas.core.series.Series[builtins.int],pandas.core.series.Series[builtins.float],pandas.core.series.TimestampSeries,pandas.core.series.TimedeltaSeries]b
+'pandas.core.series.Series[builtins.int]
+builtins.int"builtins.int"pandas.core.series.Seriesh
+)pandas.core.series.Series[builtins.float] 
+builtins.float"builtins.float"pandas.core.series.SeriesH
+"pandas.core.series.TimestampSeries""pandas.core.series.TimestampSeriesH
+"pandas.core.series.TimedeltaSeries""pandas.core.series.TimedeltaSeries0:typing.overloadX2¢
+__lt__%pandas._libs.interval.Interval.__lt__Ô
+__lt__%pandas._libs.interval.Interval.__lt__"
+builtins.bool"builtins.bool*õò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*õò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval0:typing.overloadXè
+__lt__%pandas._libs.interval.Interval.__lt__"ˆ
+^TypeAlias[TypeAlias[numpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]]]ƒ
+STypeAlias[numpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]]†
+Hnumpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]
+Any¡
+5numpy.dtype[numpy._typing._array_like._ScalarType_co][
+(numpy._typing._array_like._ScalarType_co
+numpy.generic"numpy.generic"numpy.generic"numpy.dtype"numpy.ndarray"!numpy._typing._array_like.NDArray"pandas._typing.np_ndarray_bool*Œ
+pandas._typing.IntervalTN
+#pandas._libs.interval.Interval[Any]
+Any"pandas._libs.interval.Interval"pandas._libs.interval.Interval*„
+Dpandas.core.indexes.interval.IntervalIndex[pandas._typing.IntervalT]Œ
+pandas._typing.IntervalTN
+#pandas._libs.interval.Interval[Any]
+Any"pandas._libs.interval.Interval"pandas._libs.interval.Interval"*pandas.core.indexes.interval.IntervalIndex0:typing.overloadX®	
+__lt__%pandas._libs.interval.Interval.__lt__"e
+(pandas.core.series.Series[builtins.bool]
+builtins.bool"builtins.bool"pandas.core.series.Series*õò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*ˆ…
+Union[pandas.core.series.Series[builtins.int],pandas.core.series.Series[builtins.float],pandas.core.series.TimestampSeries,pandas.core.series.TimedeltaSeries]b
+'pandas.core.series.Series[builtins.int]
+builtins.int"builtins.int"pandas.core.series.Seriesh
+)pandas.core.series.Series[builtins.float] 
+builtins.float"builtins.float"pandas.core.series.SeriesH
+"pandas.core.series.TimestampSeries""pandas.core.series.TimestampSeriesH
+"pandas.core.series.TimedeltaSeries""pandas.core.series.TimedeltaSeries0:typing.overloadX2¢
+__ge__%pandas._libs.interval.Interval.__ge__Ô
+__ge__%pandas._libs.interval.Interval.__ge__"
+builtins.bool"builtins.bool*õò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*õò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval0:typing.overloadXè
+__ge__%pandas._libs.interval.Interval.__ge__"ˆ
+^TypeAlias[TypeAlias[numpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]]]ƒ
+STypeAlias[numpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]]†
+Hnumpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]
+Any¡
+5numpy.dtype[numpy._typing._array_like._ScalarType_co][
+(numpy._typing._array_like._ScalarType_co
+numpy.generic"numpy.generic"numpy.generic"numpy.dtype"numpy.ndarray"!numpy._typing._array_like.NDArray"pandas._typing.np_ndarray_bool*Œ
+pandas._typing.IntervalTN
+#pandas._libs.interval.Interval[Any]
+Any"pandas._libs.interval.Interval"pandas._libs.interval.Interval*„
+Dpandas.core.indexes.interval.IntervalIndex[pandas._typing.IntervalT]Œ
+pandas._typing.IntervalTN
+#pandas._libs.interval.Interval[Any]
+Any"pandas._libs.interval.Interval"pandas._libs.interval.Interval"*pandas.core.indexes.interval.IntervalIndex0:typing.overloadX®	
+__ge__%pandas._libs.interval.Interval.__ge__"e
+(pandas.core.series.Series[builtins.bool]
+builtins.bool"builtins.bool"pandas.core.series.Series*õò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*ˆ…
+Union[pandas.core.series.Series[builtins.int],pandas.core.series.Series[builtins.float],pandas.core.series.TimestampSeries,pandas.core.series.TimedeltaSeries]b
+'pandas.core.series.Series[builtins.int]
+builtins.int"builtins.int"pandas.core.series.Seriesh
+)pandas.core.series.Series[builtins.float] 
+builtins.float"builtins.float"pandas.core.series.SeriesH
+"pandas.core.series.TimestampSeries""pandas.core.series.TimestampSeriesH
+"pandas.core.series.TimedeltaSeries""pandas.core.series.TimedeltaSeries0:typing.overloadX2ñ
+__le__%pandas._libs.interval.Interval.__le__Ô
+__le__%pandas._libs.interval.Interval.__le__"
+builtins.bool"builtins.bool*õò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*õò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval0:typing.overloadXè
+__le__%pandas._libs.interval.Interval.__le__"ˆ
+^TypeAlias[TypeAlias[numpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]]]ƒ
+STypeAlias[numpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]]†
+Hnumpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]
+Any¡
+5numpy.dtype[numpy._typing._array_like._ScalarType_co][
+(numpy._typing._array_like._ScalarType_co
+numpy.generic"numpy.generic"numpy.generic"numpy.dtype"numpy.ndarray"!numpy._typing._array_like.NDArray"pandas._typing.np_ndarray_bool*Œ
+pandas._typing.IntervalTN
+#pandas._libs.interval.Interval[Any]
+Any"pandas._libs.interval.Interval"pandas._libs.interval.Interval*„
+Dpandas.core.indexes.interval.IntervalIndex[pandas._typing.IntervalT]Œ
+pandas._typing.IntervalTN
+#pandas._libs.interval.Interval[Any]
+Any"pandas._libs.interval.Interval"pandas._libs.interval.Interval"*pandas.core.indexes.interval.IntervalIndex0:typing.overloadX2¦
+__eq__%pandas._libs.interval.Interval.__eq__Ô
+__eq__%pandas._libs.interval.Interval.__eq__"
+builtins.bool"builtins.bool*õò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*õò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval0:typing.overloadXè
+__eq__%pandas._libs.interval.Interval.__eq__"ˆ
+^TypeAlias[TypeAlias[numpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]]]ƒ
+STypeAlias[numpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]]†
+Hnumpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]
+Any¡
+5numpy.dtype[numpy._typing._array_like._ScalarType_co][
+(numpy._typing._array_like._ScalarType_co
+numpy.generic"numpy.generic"numpy.generic"numpy.dtype"numpy.ndarray"!numpy._typing._array_like.NDArray"pandas._typing.np_ndarray_bool*Œ
+pandas._typing.IntervalTN
+#pandas._libs.interval.Interval[Any]
+Any"pandas._libs.interval.Interval"pandas._libs.interval.Interval*„
+Dpandas.core.indexes.interval.IntervalIndex[pandas._typing.IntervalT]Œ
+pandas._typing.IntervalTN
+#pandas._libs.interval.Interval[Any]
+Any"pandas._libs.interval.Interval"pandas._libs.interval.Interval"*pandas.core.indexes.interval.IntervalIndex0:typing.overloadX‘	
+__eq__%pandas._libs.interval.Interval.__eq__"e
+(pandas.core.series.Series[builtins.bool]
+builtins.bool"builtins.bool"pandas.core.series.Series*õò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*ëè
+<pandas.core.series.Series[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas.core.series.Series0:typing.overloadX
+__eq__%pandas._libs.interval.Interval.__eq__":
+Literal[builtins.bool]	
+builtins.bool"builtins.bool*õò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*$"
+builtins.object"builtins.object0:typing.overloadX2¦
+__ne__%pandas._libs.interval.Interval.__ne__Ô
+__ne__%pandas._libs.interval.Interval.__ne__"
+builtins.bool"builtins.bool*õò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*õò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval0:typing.overloadXè
+__ne__%pandas._libs.interval.Interval.__ne__"ˆ
+^TypeAlias[TypeAlias[numpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]]]ƒ
+STypeAlias[numpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]]†
+Hnumpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]
+Any¡
+5numpy.dtype[numpy._typing._array_like._ScalarType_co][
+(numpy._typing._array_like._ScalarType_co
+numpy.generic"numpy.generic"numpy.generic"numpy.dtype"numpy.ndarray"!numpy._typing._array_like.NDArray"pandas._typing.np_ndarray_bool*Œ
+pandas._typing.IntervalTN
+#pandas._libs.interval.Interval[Any]
+Any"pandas._libs.interval.Interval"pandas._libs.interval.Interval*„
+Dpandas.core.indexes.interval.IntervalIndex[pandas._typing.IntervalT]Œ
+pandas._typing.IntervalTN
+#pandas._libs.interval.Interval[Any]
+Any"pandas._libs.interval.Interval"pandas._libs.interval.Interval"*pandas.core.indexes.interval.IntervalIndex0:typing.overloadX‘	
+__ne__%pandas._libs.interval.Interval.__ne__"e
+(pandas.core.series.Series[builtins.bool]
+builtins.bool"builtins.bool"pandas.core.series.Series*õò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*ëè
+<pandas.core.series.Series[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas.core.series.Series0:typing.overloadX
+__ne__%pandas._libs.interval.Interval.__ne__":
+Literal[builtins.bool]	
+builtins.bool"builtins.bool*õò
+Apandas._libs.interval.Interval[pandas._libs.interval._OrderableT]Œ
+!pandas._libs.interval._OrderableTä
+tUnion[builtins.int,builtins.float,pandas._libs.tslibs.timestamps.Timestamp,pandas._libs.tslibs.timedeltas.Timedelta]
+builtins.int"builtins.int 
+builtins.float"builtins.floatT
+(pandas._libs.tslibs.timestamps.Timestamp"(pandas._libs.tslibs.timestamps.TimestampT
+(pandas._libs.tslibs.timedeltas.Timedelta"(pandas._libs.tslibs.timedeltas.Timedelta"pandas._libs.interval.Interval*$"
+builtins.object"builtins.object0:typing.overloadXPrw
+mid"pandas._libs.interval.Interval.midL
+$pandas._libs.interval._MidDescriptor"$pandas._libs.interval._MidDescriptorrƒ
+length%pandas._libs.interval.Interval.lengthR
+'pandas._libs.interval._LengthDescriptor"'pandas._libs.interval._LengthDescriptor³
+IntervalTree"pandas._libs.interval.IntervalTree"#pandas._libs.interval.IntervalMixin*º
+__init__+pandas._libs.interval.IntervalTree.__init__"
+None*R
+selfH
+"pandas._libs.interval.IntervalTree""pandas._libs.interval.IntervalTree*C
+left9
+numpy.ndarray[Any,Any]
+Any
+Any"numpy.ndarray*D
+right9
+numpy.ndarray[Any,Any]
+Any
+Any"numpy.ndarray*è
+closedÙ
+iTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]Æ
+^Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"!pandas._typing.IntervalClosedType *-
+	leaf_size
+builtins.int"builtins.int *¬
+get_indexer.pandas._libs.interval.IntervalTree.get_indexer"ƒ
+STypeAlias[numpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]]†
+Hnumpy.ndarray[Any,numpy.dtype[numpy._typing._array_like._ScalarType_co]]
+Any¡
+5numpy.dtype[numpy._typing._array_like._ScalarType_co][
+(numpy._typing._array_like._ScalarType_co
+numpy.generic"numpy.generic"numpy.generic"numpy.dtype"numpy.ndarray"!numpy._typing._array_like.NDArray*R
+selfH
+"pandas._libs.interval.IntervalTree""pandas._libs.interval.IntervalTree*
+target
+Any*¾
+get_indexer_non_unique9pandas._libs.interval.IntervalTree.get_indexer_non_unique" *R
+selfH
+"pandas._libs.interval.IntervalTree""pandas._libs.interval.IntervalTree*
+target
+Any*Î
+is_overlapping1pandas._libs.interval.IntervalTree.is_overlapping"
+builtins.bool"builtins.bool*R
+selfH
+"pandas._libs.interval.IntervalTree""pandas._libs.interval.IntervalTree0:builtins.property`*à
+is_monotonic_increasing:pandas._libs.interval.IntervalTree.is_monotonic_increasing"
+builtins.bool"builtins.bool*R
+selfH
+"pandas._libs.interval.IntervalTree""pandas._libs.interval.IntervalTree0:builtins.property`*Ÿ
+clear_mapping0pandas._libs.interval.IntervalTree.clear_mapping"
+None*R
+selfH
+"pandas._libs.interval.IntervalTree""pandas._libs.interval.IntervalTreerW
+	_na_count,pandas._libs.interval.IntervalTree._na_count
+builtins.int"builtins.int*‘
+__annotations__%pandas._libs.interval.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*
+npnumpy *ˆ
+VALID_CLOSED"pandas._libs.interval.VALID_CLOSEDT
+ builtins.frozenset[builtins.str]
+builtins.str"builtins.str"builtins.frozenset

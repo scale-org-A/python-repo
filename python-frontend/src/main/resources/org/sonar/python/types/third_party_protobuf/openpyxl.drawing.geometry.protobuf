@@ -1,0 +1,2614 @@
+
+openpyxl.drawing.geometryá
+Point2D!openpyxl.drawing.geometry.Point2D".openpyxl.descriptors.serialisable.Serialisable*ú
+__init__*openpyxl.drawing.geometry.Point2D.__init__"
+None*P
+selfF
+!openpyxl.drawing.geometry.Point2D"!openpyxl.drawing.geometry.Point2D*d
+x[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *d
+y[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313j38j39j310j311j312j313rn
+tagname)openpyxl.drawing.geometry.Point2D.tagname
+builtins.str"builtins.str*38*39*310*311*312*313r‡
+	namespace+openpyxl.drawing.geometry.Point2D.namespace1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313rw
+x#openpyxl.drawing.geometry.Point2D.x1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313rw
+y#openpyxl.drawing.geometry.Point2D.y1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313ü$
+PositiveSize2D(openpyxl.drawing.geometry.PositiveSize2D".openpyxl.descriptors.serialisable.Serialisable*Û
+__init__1openpyxl.drawing.geometry.PositiveSize2D.__init__"
+None*^
+selfT
+(openpyxl.drawing.geometry.PositiveSize2D"(openpyxl.drawing.geometry.PositiveSize2D*‰
+cx€
+TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]¾
+
+‚Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToInt*‰
+cy€
+TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]¾
+
+‚Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToIntz38z39z310z311z312z313j38j39j310j311j312j313ru
+tagname0openpyxl.drawing.geometry.PositiveSize2D.tagname
+builtins.str"builtins.str*38*39*310*311*312*313r
+	namespace2openpyxl.drawing.geometry.PositiveSize2D.namespace1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313rê
+cx+openpyxl.drawing.geometry.PositiveSize2D.cxš
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313r—
+width.openpyxl.drawing.geometry.PositiveSize2D.widthB
+openpyxl.descriptors.base.Alias"openpyxl.descriptors.base.Alias*38*39*310*311*312*313rê
+cy+openpyxl.drawing.geometry.PositiveSize2D.cyš
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313r™
+height/openpyxl.drawing.geometry.PositiveSize2D.heightB
+openpyxl.descriptors.base.Alias"openpyxl.descriptors.base.Alias*38*39*310*311*312*313Ğ0
+Transform2D%openpyxl.drawing.geometry.Transform2D".openpyxl.descriptors.serialisable.Serialisable*â
+__init__.openpyxl.drawing.geometry.Transform2D.__init__"
+None*X
+selfN
+%openpyxl.drawing.geometry.Transform2D"%openpyxl.drawing.geometry.Transform2D*·
+rot«
+™Union[TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]],None]€
+TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]¾
+
+‚Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToInt
+None *ù
+flipHë
+JUnion[TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]],None]
+>TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]]
+3Union[builtins.bool,builtins.str,builtins.int,None]
+builtins.bool"builtins.bool
+builtins.str"builtins.str
+builtins.int"builtins.int
+None",openpyxl.descriptors.base._ConvertibleToBool
+None *ù
+flipVë
+JUnion[TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]],None]
+>TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]]
+3Union[builtins.bool,builtins.str,builtins.int,None]
+builtins.bool"builtins.bool
+builtins.str"builtins.str
+builtins.int"builtins.int
+None",openpyxl.descriptors.base._ConvertibleToBool
+None *
+offƒ
+-Union[openpyxl.drawing.geometry.Point2D,None]F
+!openpyxl.drawing.geometry.Point2D"!openpyxl.drawing.geometry.Point2D
+None *¤
+ext˜
+4Union[openpyxl.drawing.geometry.PositiveSize2D,None]T
+(openpyxl.drawing.geometry.PositiveSize2D"(openpyxl.drawing.geometry.PositiveSize2D
+None *‘
+chOffƒ
+-Union[openpyxl.drawing.geometry.Point2D,None]F
+!openpyxl.drawing.geometry.Point2D"!openpyxl.drawing.geometry.Point2D
+None *¦
+chExt˜
+4Union[openpyxl.drawing.geometry.PositiveSize2D,None]T
+(openpyxl.drawing.geometry.PositiveSize2D"(openpyxl.drawing.geometry.PositiveSize2D
+None z38z39z310z311z312z313j38j39j310j311j312j313rr
+tagname-openpyxl.drawing.geometry.Transform2D.tagname
+builtins.str"builtins.str*38*39*310*311*312*313r‹
+	namespace/openpyxl.drawing.geometry.Transform2D.namespace1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313ré
+rot)openpyxl.drawing.geometry.Transform2D.rotš
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313rç
+flipH+openpyxl.drawing.geometry.Transform2D.flipH”
+6openpyxl.descriptors.base.Bool[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Bool*38*39*310*311*312*313rç
+flipV+openpyxl.drawing.geometry.Transform2D.flipV”
+6openpyxl.descriptors.base.Bool[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Bool*38*39*310*311*312*313rÏ
+off)openpyxl.drawing.geometry.Transform2D.off€
+Yopenpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.Point2D,Literal[builtins.bool]]F
+!openpyxl.drawing.geometry.Point2D"!openpyxl.drawing.geometry.Point2D:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rä
+ext)openpyxl.drawing.geometry.Transform2D.ext•
+`openpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.PositiveSize2D,Literal[builtins.bool]]T
+(openpyxl.drawing.geometry.PositiveSize2D"(openpyxl.drawing.geometry.PositiveSize2D:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rÓ
+chOff+openpyxl.drawing.geometry.Transform2D.chOff€
+Yopenpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.Point2D,Literal[builtins.bool]]F
+!openpyxl.drawing.geometry.Point2D"!openpyxl.drawing.geometry.Point2D:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rè
+chExt+openpyxl.drawing.geometry.Transform2D.chExt•
+`openpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.PositiveSize2D,Literal[builtins.bool]]T
+(openpyxl.drawing.geometry.PositiveSize2D"(openpyxl.drawing.geometry.PositiveSize2D:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313r¬
+__elements__2openpyxl.drawing.geometry.Transform2D.__elements__L
+builtins.tuple[builtins.str]
+builtins.str"builtins.str"builtins.tuple*38*39*310*311*312*313›1
+GroupTransform2D*openpyxl.drawing.geometry.GroupTransform2D".openpyxl.descriptors.serialisable.Serialisable*ñ
+__init__3openpyxl.drawing.geometry.GroupTransform2D.__init__"
+None*b
+selfX
+*openpyxl.drawing.geometry.GroupTransform2D"*openpyxl.drawing.geometry.GroupTransform2D*·
+rot«
+™Union[TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]],None]€
+TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]¾
+
+‚Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToInt
+None *ù
+flipHë
+JUnion[TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]],None]
+>TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]]
+3Union[builtins.bool,builtins.str,builtins.int,None]
+builtins.bool"builtins.bool
+builtins.str"builtins.str
+builtins.int"builtins.int
+None",openpyxl.descriptors.base._ConvertibleToBool
+None *ù
+flipVë
+JUnion[TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]],None]
+>TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]]
+3Union[builtins.bool,builtins.str,builtins.int,None]
+builtins.bool"builtins.bool
+builtins.str"builtins.str
+builtins.int"builtins.int
+None",openpyxl.descriptors.base._ConvertibleToBool
+None *
+offƒ
+-Union[openpyxl.drawing.geometry.Point2D,None]F
+!openpyxl.drawing.geometry.Point2D"!openpyxl.drawing.geometry.Point2D
+None *¤
+ext˜
+4Union[openpyxl.drawing.geometry.PositiveSize2D,None]T
+(openpyxl.drawing.geometry.PositiveSize2D"(openpyxl.drawing.geometry.PositiveSize2D
+None *‘
+chOffƒ
+-Union[openpyxl.drawing.geometry.Point2D,None]F
+!openpyxl.drawing.geometry.Point2D"!openpyxl.drawing.geometry.Point2D
+None *¦
+chExt˜
+4Union[openpyxl.drawing.geometry.PositiveSize2D,None]T
+(openpyxl.drawing.geometry.PositiveSize2D"(openpyxl.drawing.geometry.PositiveSize2D
+None z38z39z310z311z312z313j38j39j310j311j312j313rw
+tagname2openpyxl.drawing.geometry.GroupTransform2D.tagname
+builtins.str"builtins.str*38*39*310*311*312*313r
+	namespace4openpyxl.drawing.geometry.GroupTransform2D.namespace1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313rî
+rot.openpyxl.drawing.geometry.GroupTransform2D.rotš
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313rì
+flipH0openpyxl.drawing.geometry.GroupTransform2D.flipH”
+6openpyxl.descriptors.base.Bool[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Bool*38*39*310*311*312*313rì
+flipV0openpyxl.drawing.geometry.GroupTransform2D.flipV”
+6openpyxl.descriptors.base.Bool[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Bool*38*39*310*311*312*313rÔ
+off.openpyxl.drawing.geometry.GroupTransform2D.off€
+Yopenpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.Point2D,Literal[builtins.bool]]F
+!openpyxl.drawing.geometry.Point2D"!openpyxl.drawing.geometry.Point2D:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313ré
+ext.openpyxl.drawing.geometry.GroupTransform2D.ext•
+`openpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.PositiveSize2D,Literal[builtins.bool]]T
+(openpyxl.drawing.geometry.PositiveSize2D"(openpyxl.drawing.geometry.PositiveSize2D:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rØ
+chOff0openpyxl.drawing.geometry.GroupTransform2D.chOff€
+Yopenpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.Point2D,Literal[builtins.bool]]F
+!openpyxl.drawing.geometry.Point2D"!openpyxl.drawing.geometry.Point2D:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rí
+chExt0openpyxl.drawing.geometry.GroupTransform2D.chExt•
+`openpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.PositiveSize2D,Literal[builtins.bool]]T
+(openpyxl.drawing.geometry.PositiveSize2D"(openpyxl.drawing.geometry.PositiveSize2D:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313r±
+__elements__7openpyxl.drawing.geometry.GroupTransform2D.__elements__L
+builtins.tuple[builtins.str]
+builtins.str"builtins.str"builtins.tuple*38*39*310*311*312*313¥0
+SphereCoords&openpyxl.drawing.geometry.SphereCoords".openpyxl.descriptors.serialisable.Serialisable*ä(
+__init__/openpyxl.drawing.geometry.SphereCoords.__init__"
+None*Z
+selfP
+&openpyxl.drawing.geometry.SphereCoords"&openpyxl.drawing.geometry.SphereCoords*Š
+lat€
+TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]¾
+
+‚Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToInt*Š
+lon€
+TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]¾
+
+‚Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToInt*Š
+rev€
+TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]¾
+
+‚Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToIntz38z39z310z311z312z313j38j39j310j311j312j313rs
+tagname.openpyxl.drawing.geometry.SphereCoords.tagname
+builtins.str"builtins.str*38*39*310*311*312*313rê
+lat*openpyxl.drawing.geometry.SphereCoords.latš
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313rê
+lon*openpyxl.drawing.geometry.SphereCoords.lonš
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313rê
+rev*openpyxl.drawing.geometry.SphereCoords.revš
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313³‹
+Camera openpyxl.drawing.geometry.Camera".openpyxl.descriptors.serialisable.Serialisable*ôD
+__init__)openpyxl.drawing.geometry.Camera.__init__"
+None*N
+selfD
+ openpyxl.drawing.geometry.Camera" openpyxl.drawing.geometry.Camera*Ì1
+prstÁ1
+å
+TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]­&
+Ú
+Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"%openpyxl.drawing.geometry._CameraPrst*·
+fov«
+™Union[TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]],None]€
+TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]¾
+
+‚Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToInt
+None *œ
+zoom
+1Union[openpyxl.descriptors.excel.Percentage,None]N
+%openpyxl.descriptors.excel.Percentage"%openpyxl.descriptors.excel.Percentage
+None *
+rot’
+2Union[openpyxl.drawing.geometry.SphereCoords,None]P
+&openpyxl.drawing.geometry.SphereCoords"&openpyxl.drawing.geometry.SphereCoords
+None z38z39z310z311z312z313j38j39j310j311j312j313rm
+tagname(openpyxl.drawing.geometry.Camera.tagname
+builtins.str"builtins.str*38*39*310*311*312*313r¶=
+prst%openpyxl.drawing.geometry.Camera.prstê<
+„openpyxl.descriptors.base.Set[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]]Á1
+å
+TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]­&
+Ú
+Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"%openpyxl.drawing.geometry._CameraPrst"openpyxl.descriptors.base.Set*38*39*310*311*312*313rä
+fov$openpyxl.drawing.geometry.Camera.fovš
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313rØ
+zoom%openpyxl.drawing.geometry.Camera.zoomŒ
+]openpyxl.descriptors.base.Typed[openpyxl.descriptors.excel.Percentage,Literal[builtins.bool]]N
+%openpyxl.descriptors.excel.Percentage"%openpyxl.descriptors.excel.Percentage:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rÙ
+rot$openpyxl.drawing.geometry.Camera.rot
+^openpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.SphereCoords,Literal[builtins.bool]]P
+&openpyxl.drawing.geometry.SphereCoords"&openpyxl.drawing.geometry.SphereCoords:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313ĞI
+LightRig"openpyxl.drawing.geometry.LightRig".openpyxl.descriptors.serialisable.Serialisable*Ó
+__init__+openpyxl.drawing.geometry.LightRig.__init__"
+None*R
+selfH
+"openpyxl.drawing.geometry.LightRig""openpyxl.drawing.geometry.LightRig*ı
+rigó
+ãTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]à
+ØUnion[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"&openpyxl.drawing.geometry._LightRigRig*ş
+dirô
+ÁTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]ƒ
+¶Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"&openpyxl.drawing.geometry._LightRigDir*
+rot’
+2Union[openpyxl.drawing.geometry.SphereCoords,None]P
+&openpyxl.drawing.geometry.SphereCoords"&openpyxl.drawing.geometry.SphereCoords
+None z38z39z310z311z312z313j38j39j310j311j312j313ro
+tagname*openpyxl.drawing.geometry.LightRig.tagname
+builtins.str"builtins.str*38*39*310*311*312*313ræ
+rig&openpyxl.drawing.geometry.LightRig.rigš
+‚openpyxl.descriptors.base.Set[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]]ó
+ãTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]à
+ØUnion[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"&openpyxl.drawing.geometry._LightRigRig"openpyxl.descriptors.base.Set*38*39*310*311*312*313rÅ	
+dir&openpyxl.drawing.geometry.LightRig.dirù
+àopenpyxl.descriptors.base.Set[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]]ô
+ÁTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]ƒ
+¶Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"&openpyxl.drawing.geometry._LightRigDir"openpyxl.descriptors.base.Set*38*39*310*311*312*313rÛ
+rot&openpyxl.drawing.geometry.LightRig.rot
+^openpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.SphereCoords,Literal[builtins.bool]]P
+&openpyxl.drawing.geometry.SphereCoords"&openpyxl.drawing.geometry.SphereCoords:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313ø/
+Vector3D"openpyxl.drawing.geometry.Vector3D".openpyxl.descriptors.serialisable.Serialisable*Õ(
+__init__+openpyxl.drawing.geometry.Vector3D.__init__"
+None*R
+selfH
+"openpyxl.drawing.geometry.Vector3D""openpyxl.drawing.geometry.Vector3D*‰
+dx€
+TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]¾
+
+‚Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToInt*‰
+dy€
+TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]¾
+
+‚Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToInt*‰
+dz€
+TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]¾
+
+‚Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToIntz38z39z310z311z312z313j38j39j310j311j312j313ro
+tagname*openpyxl.drawing.geometry.Vector3D.tagname
+builtins.str"builtins.str*38*39*310*311*312*313rä
+dx%openpyxl.drawing.geometry.Vector3D.dxš
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313rä
+dy%openpyxl.drawing.geometry.Vector3D.dyš
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313rä
+dz%openpyxl.drawing.geometry.Vector3D.dzš
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313æ/
+Point3D!openpyxl.drawing.geometry.Point3D".openpyxl.descriptors.serialisable.Serialisable*Ï(
+__init__*openpyxl.drawing.geometry.Point3D.__init__"
+None*P
+selfF
+!openpyxl.drawing.geometry.Point3D"!openpyxl.drawing.geometry.Point3D*ˆ
+x€
+TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]¾
+
+‚Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToInt*ˆ
+y€
+TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]¾
+
+‚Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToInt*ˆ
+z€
+TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]¾
+
+‚Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToIntz38z39z310z311z312z313j38j39j310j311j312j313rn
+tagname)openpyxl.drawing.geometry.Point3D.tagname
+builtins.str"builtins.str*38*39*310*311*312*313rá
+x#openpyxl.drawing.geometry.Point3D.xš
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313rá
+y#openpyxl.drawing.geometry.Point3D.yš
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313rá
+z#openpyxl.drawing.geometry.Point3D.zš
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313µ
+Backdrop"openpyxl.drawing.geometry.Backdrop".openpyxl.descriptors.serialisable.Serialisable*Õ
+__init__+openpyxl.drawing.geometry.Backdrop.__init__"
+None*R
+selfH
+"openpyxl.drawing.geometry.Backdrop""openpyxl.drawing.geometry.Backdrop*R
+anchorF
+!openpyxl.drawing.geometry.Point3D"!openpyxl.drawing.geometry.Point3D*R
+normH
+"openpyxl.drawing.geometry.Vector3D""openpyxl.drawing.geometry.Vector3D*P
+upH
+"openpyxl.drawing.geometry.Vector3D""openpyxl.drawing.geometry.Vector3D*§
+extLst˜
+4Union[openpyxl.descriptors.excel.ExtensionList,None]T
+(openpyxl.descriptors.excel.ExtensionList"(openpyxl.descriptors.excel.ExtensionList
+None z38z39z310z311z312z313j38j39j310j311j312j313rÒ
+anchor)openpyxl.drawing.geometry.Backdrop.anchor€
+Yopenpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.Point3D,Literal[builtins.bool]]F
+!openpyxl.drawing.geometry.Point3D"!openpyxl.drawing.geometry.Point3D:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rÑ
+norm'openpyxl.drawing.geometry.Backdrop.normƒ
+Zopenpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.Vector3D,Literal[builtins.bool]]H
+"openpyxl.drawing.geometry.Vector3D""openpyxl.drawing.geometry.Vector3D:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rÍ
+up%openpyxl.drawing.geometry.Backdrop.upƒ
+Zopenpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.Vector3D,Literal[builtins.bool]]H
+"openpyxl.drawing.geometry.Vector3D""openpyxl.drawing.geometry.Vector3D:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rç
+extLst)openpyxl.drawing.geometry.Backdrop.extLst•
+`openpyxl.descriptors.base.Typed[openpyxl.descriptors.excel.ExtensionList,Literal[builtins.bool]]T
+(openpyxl.descriptors.excel.ExtensionList"(openpyxl.descriptors.excel.ExtensionList:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313‡
+Scene3D!openpyxl.drawing.geometry.Scene3D".openpyxl.descriptors.serialisable.Serialisable*œ
+__init__*openpyxl.drawing.geometry.Scene3D.__init__"
+None*P
+selfF
+!openpyxl.drawing.geometry.Scene3D"!openpyxl.drawing.geometry.Scene3D*P
+cameraD
+ openpyxl.drawing.geometry.Camera" openpyxl.drawing.geometry.Camera*V
+lightRigH
+"openpyxl.drawing.geometry.LightRig""openpyxl.drawing.geometry.LightRig*—
+backdrop†
+.Union[openpyxl.drawing.geometry.Backdrop,None]H
+"openpyxl.drawing.geometry.Backdrop""openpyxl.drawing.geometry.Backdrop
+None *§
+extLst˜
+4Union[openpyxl.descriptors.excel.ExtensionList,None]T
+(openpyxl.descriptors.excel.ExtensionList"(openpyxl.descriptors.excel.ExtensionList
+None z38z39z310z311z312z313j38j39j310j311j312j313rÎ
+camera(openpyxl.drawing.geometry.Scene3D.cameraı
+Xopenpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.Camera,Literal[builtins.bool]]D
+ openpyxl.drawing.geometry.Camera" openpyxl.drawing.geometry.Camera:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rØ
+lightRig*openpyxl.drawing.geometry.Scene3D.lightRigƒ
+Zopenpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.LightRig,Literal[builtins.bool]]H
+"openpyxl.drawing.geometry.LightRig""openpyxl.drawing.geometry.LightRig:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rØ
+backdrop*openpyxl.drawing.geometry.Scene3D.backdropƒ
+Zopenpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.Backdrop,Literal[builtins.bool]]H
+"openpyxl.drawing.geometry.Backdrop""openpyxl.drawing.geometry.Backdrop:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313ræ
+extLst(openpyxl.drawing.geometry.Scene3D.extLst•
+`openpyxl.descriptors.base.Typed[openpyxl.descriptors.excel.ExtensionList,Literal[builtins.bool]]T
+(openpyxl.descriptors.excel.ExtensionList"(openpyxl.descriptors.excel.ExtensionList:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313¼;
+Bevelopenpyxl.drawing.geometry.Bevel".openpyxl.descriptors.serialisable.Serialisable*Ú(
+__init__(openpyxl.drawing.geometry.Bevel.__init__"
+None*L
+selfB
+openpyxl.drawing.geometry.Bevel"openpyxl.drawing.geometry.Bevel*ˆ
+w€
+TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]¾
+
+‚Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToInt*ˆ
+h€
+TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]¾
+
+‚Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToInt*™
+prstŒ
+»Union[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],Literal[builtins.str],None]†
+
+™TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]¿
+Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"$openpyxl.drawing.geometry._BevelPrst7
+Literal[builtins.str]	
+builtins.str"builtins.str
+None z38z39z310z311z312z313j38j39j310j311j312j313rl
+tagname'openpyxl.drawing.geometry.Bevel.tagname
+builtins.str"builtins.str*38*39*310*311*312*313rß
+w!openpyxl.drawing.geometry.Bevel.wš
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313rß
+h!openpyxl.drawing.geometry.Bevel.hš
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313r¶
+prst$openpyxl.drawing.geometry.Bevel.prstë
+¼openpyxl.descriptors.base.NoneSet[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]]†
+
+™TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]¿
+Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"$openpyxl.drawing.geometry._BevelPrst"!openpyxl.descriptors.base.NoneSet*38*39*310*311*312*313Ó^
+Shape3D!openpyxl.drawing.geometry.Shape3D".openpyxl.descriptors.serialisable.Serialisable*õ7
+__init__*openpyxl.drawing.geometry.Shape3D.__init__"
+None*P
+selfF
+!openpyxl.drawing.geometry.Shape3D"!openpyxl.drawing.geometry.Shape3D*Ë
+zÁ
+<Union[openpyxl.descriptors.base.Integer[builtins.bool],None]u
+0openpyxl.descriptors.base.Integer[builtins.bool]
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer
+None *¾
+
+extrusionH«
+™Union[TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]],None]€
+TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]¾
+
+‚Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToInt
+None *¼
+contourW«
+™Union[TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]],None]€
+TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]¾
+
+‚Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToInt
+None *œ
+prstMaterial‡
+ıUnion[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],Literal[builtins.str],None]¿
+ÛTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]¬	
+ĞUnion[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str".openpyxl.drawing.geometry._Shape3DPrstMaterial7
+Literal[builtins.str]	
+builtins.str"builtins.str
+None *‹
+bevelT}
++Union[openpyxl.drawing.geometry.Bevel,None]B
+openpyxl.drawing.geometry.Bevel"openpyxl.drawing.geometry.Bevel
+None *‹
+bevelB}
++Union[openpyxl.drawing.geometry.Bevel,None]B
+openpyxl.drawing.geometry.Bevel"openpyxl.drawing.geometry.Bevel
+None *ˆ
+extrusionClrt
+(Union[openpyxl.styles.colors.Color,None]<
+openpyxl.styles.colors.Color"openpyxl.styles.colors.Color
+None *†
+
+contourClrt
+(Union[openpyxl.styles.colors.Color,None]<
+openpyxl.styles.colors.Color"openpyxl.styles.colors.Color
+None *§
+extLst˜
+4Union[openpyxl.descriptors.excel.ExtensionList,None]T
+(openpyxl.descriptors.excel.ExtensionList"(openpyxl.descriptors.excel.ExtensionList
+None z38z39z310z311z312z313j38j39j310j311j312j313r‡
+	namespace+openpyxl.drawing.geometry.Shape3D.namespace1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313r…
+z#openpyxl.drawing.geometry.Shape3D.z¾
+hopenpyxl.descriptors.base.Typed[openpyxl.descriptors.base.Integer[builtins.bool],Literal[builtins.bool]]u
+0openpyxl.descriptors.base.Integer[builtins.bool]
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313ró
+
+extrusionH,openpyxl.drawing.geometry.Shape3D.extrusionHš
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313rï
+contourW*openpyxl.drawing.geometry.Shape3D.contourWš
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313rÃ
+prstMaterial.openpyxl.drawing.geometry.Shape3D.prstMaterialæ
+şopenpyxl.descriptors.base.NoneSet[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]]¿
+ÛTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]¬	
+ĞUnion[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str".openpyxl.drawing.geometry._Shape3DPrstMaterial"!openpyxl.descriptors.base.NoneSet*38*39*310*311*312*313rË
+bevelT(openpyxl.drawing.geometry.Shape3D.bevelTú
+Wopenpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.Bevel,Literal[builtins.bool]]B
+openpyxl.drawing.geometry.Bevel"openpyxl.drawing.geometry.Bevel:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rË
+bevelB(openpyxl.drawing.geometry.Shape3D.bevelBú
+Wopenpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.Bevel,Literal[builtins.bool]]B
+openpyxl.drawing.geometry.Bevel"openpyxl.drawing.geometry.Bevel:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rÎ
+extrusionClr.openpyxl.drawing.geometry.Shape3D.extrusionClrñ
+Topenpyxl.descriptors.base.Typed[openpyxl.styles.colors.Color,Literal[builtins.bool]]<
+openpyxl.styles.colors.Color"openpyxl.styles.colors.Color:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rÊ
+
+contourClr,openpyxl.drawing.geometry.Shape3D.contourClrñ
+Topenpyxl.descriptors.base.Typed[openpyxl.styles.colors.Color,Literal[builtins.bool]]<
+openpyxl.styles.colors.Color"openpyxl.styles.colors.Color:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313ræ
+extLst(openpyxl.drawing.geometry.Shape3D.extLst•
+`openpyxl.descriptors.base.Typed[openpyxl.descriptors.excel.ExtensionList,Literal[builtins.bool]]T
+(openpyxl.descriptors.excel.ExtensionList"(openpyxl.descriptors.excel.ExtensionList:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313Å5
+Path2D openpyxl.drawing.geometry.Path2D".openpyxl.descriptors.serialisable.Serialisable*Ú&
+__init__)openpyxl.drawing.geometry.Path2D.__init__"
+None*N
+selfD
+ openpyxl.drawing.geometry.Path2D" openpyxl.drawing.geometry.Path2D*¶
+w®
+ùTypeAlias[Union[builtins.float,typing.SupportsFloat,typing_extensions.SupportsIndex,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]]]ş	
+îUnion[builtins.float,typing.SupportsFloat,typing_extensions.SupportsIndex,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]] 
+builtins.float"builtins.float,
+typing.SupportsFloat"typing.SupportsFloatB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer"-openpyxl.descriptors.base._ConvertibleToFloat*¶
+h®
+ùTypeAlias[Union[builtins.float,typing.SupportsFloat,typing_extensions.SupportsIndex,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]]]ş	
+îUnion[builtins.float,typing.SupportsFloat,typing_extensions.SupportsIndex,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]] 
+builtins.float"builtins.float,
+typing.SupportsFloat"typing.SupportsFloatB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer"-openpyxl.descriptors.base._ConvertibleToFloat*»
+fill®
+¡Union[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],Literal[builtins.str],None]Â
+TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]•
+tUnion[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"%openpyxl.drawing.geometry._Path2DFill7
+Literal[builtins.str]	
+builtins.str"builtins.str
+None *ú
+strokeë
+JUnion[TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]],None]
+>TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]]
+3Union[builtins.bool,builtins.str,builtins.int,None]
+builtins.bool"builtins.bool
+builtins.str"builtins.str
+builtins.int"builtins.int
+None",openpyxl.descriptors.base._ConvertibleToBool
+None *ÿ
+extrusionOkë
+JUnion[TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]],None]
+>TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]]
+3Union[builtins.bool,builtins.str,builtins.int,None]
+builtins.bool"builtins.bool
+builtins.str"builtins.str
+builtins.int"builtins.int
+None",openpyxl.descriptors.base._ConvertibleToBool
+None z38z39z310z311z312z313j38j39j310j311j312j313rÜ
+w"openpyxl.drawing.geometry.Path2D.w–
+7openpyxl.descriptors.base.Float[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Float*38*39*310*311*312*313rÜ
+h"openpyxl.drawing.geometry.Path2D.h–
+7openpyxl.descriptors.base.Float[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Float*38*39*310*311*312*313rÙ
+fill%openpyxl.drawing.geometry.Path2D.fill
+¢openpyxl.descriptors.base.NoneSet[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]]Â
+TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]•
+tUnion[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"%openpyxl.drawing.geometry._Path2DFill"!openpyxl.descriptors.base.NoneSet*38*39*310*311*312*313rä
+stroke'openpyxl.drawing.geometry.Path2D.stroke”
+6openpyxl.descriptors.base.Bool[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Bool*38*39*310*311*312*313rî
+extrusionOk,openpyxl.drawing.geometry.Path2D.extrusionOk”
+6openpyxl.descriptors.base.Bool[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Bool*38*39*310*311*312*313˜
+
+Path2DList$openpyxl.drawing.geometry.Path2DList".openpyxl.descriptors.serialisable.Serialisable*Ç
+__init__-openpyxl.drawing.geometry.Path2DList.__init__"
+None*V
+selfL
+$openpyxl.drawing.geometry.Path2DList"$openpyxl.drawing.geometry.Path2DList*
+path€
+,Union[openpyxl.drawing.geometry.Path2D,None]D
+ openpyxl.drawing.geometry.Path2D" openpyxl.drawing.geometry.Path2D
+None z38z39z310z311z312z313j38j39j310j311j312j313rÍ
+path)openpyxl.drawing.geometry.Path2DList.pathı
+Xopenpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.Path2D,Literal[builtins.bool]]D
+ openpyxl.drawing.geometry.Path2D" openpyxl.drawing.geometry.Path2D:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313®	
+GeomRect"openpyxl.drawing.geometry.GeomRect".openpyxl.descriptors.serialisable.Serialisable*É
+__init__+openpyxl.drawing.geometry.GeomRect.__init__"
+None*R
+selfH
+"openpyxl.drawing.geometry.GeomRect""openpyxl.drawing.geometry.GeomRect*d
+l[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *d
+t[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *d
+r[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *d
+b[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313j38j39j310j311j312j313rx
+l$openpyxl.drawing.geometry.GeomRect.l1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313rx
+t$openpyxl.drawing.geometry.GeomRect.t1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313rx
+r$openpyxl.drawing.geometry.GeomRect.r1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313rx
+b$openpyxl.drawing.geometry.GeomRect.b1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313ü
+
+AdjPoint2D$openpyxl.drawing.geometry.AdjPoint2D".openpyxl.descriptors.serialisable.Serialisable*ƒ
+__init__-openpyxl.drawing.geometry.AdjPoint2D.__init__"
+None*V
+selfL
+$openpyxl.drawing.geometry.AdjPoint2D"$openpyxl.drawing.geometry.AdjPoint2D*d
+x[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *d
+y[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313j38j39j310j311j312j313rz
+x&openpyxl.drawing.geometry.AdjPoint2D.x1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313rz
+y&openpyxl.drawing.geometry.AdjPoint2D.y1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313Ú
+ConnectionSite(openpyxl.drawing.geometry.ConnectionSite".openpyxl.descriptors.serialisable.Serialisable*Õ
+__init__1openpyxl.drawing.geometry.ConnectionSite.__init__"
+None*^
+selfT
+(openpyxl.drawing.geometry.ConnectionSite"(openpyxl.drawing.geometry.ConnectionSite*¸
+ang®
+ùTypeAlias[Union[builtins.float,typing.SupportsFloat,typing_extensions.SupportsIndex,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]]]ş	
+îUnion[builtins.float,typing.SupportsFloat,typing_extensions.SupportsIndex,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]] 
+builtins.float"builtins.float,
+typing.SupportsFloat"typing.SupportsFloatB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer"-openpyxl.descriptors.base._ConvertibleToFloat*U
+posL
+$openpyxl.drawing.geometry.AdjPoint2D"$openpyxl.drawing.geometry.AdjPoint2Dz38z39z310z311z312z313j38j39j310j311j312j313r›
+ang,openpyxl.drawing.geometry.ConnectionSite.angÉ
+Gopenpyxl.descriptors.base.MinMax[builtins.float,Literal[builtins.bool]] 
+builtins.float"builtins.float:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool" openpyxl.descriptors.base.MinMax*38*39*310*311*312*313rÛ
+pos,openpyxl.drawing.geometry.ConnectionSite.pos‰
+\openpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.AdjPoint2D,Literal[builtins.bool]]L
+$openpyxl.drawing.geometry.AdjPoint2D"$openpyxl.drawing.geometry.AdjPoint2D:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313õ
+ConnectionSiteList,openpyxl.drawing.geometry.ConnectionSiteList".openpyxl.descriptors.serialisable.Serialisable*ö
+__init__5openpyxl.drawing.geometry.ConnectionSiteList.__init__"
+None*f
+self\
+,openpyxl.drawing.geometry.ConnectionSiteList",openpyxl.drawing.geometry.ConnectionSiteList*¤
+cxn˜
+4Union[openpyxl.drawing.geometry.ConnectionSite,None]T
+(openpyxl.drawing.geometry.ConnectionSite"(openpyxl.drawing.geometry.ConnectionSite
+None z38z39z310z311z312z313j38j39j310j311j312j313rë
+cxn0openpyxl.drawing.geometry.ConnectionSiteList.cxn•
+`openpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.ConnectionSite,Literal[builtins.bool]]T
+(openpyxl.drawing.geometry.ConnectionSite"(openpyxl.drawing.geometry.ConnectionSite:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313Š
+AdjustHandleList*openpyxl.drawing.geometry.AdjustHandleList".openpyxl.descriptors.serialisable.Serialisablej38j39j310j311j312j313×
+	GeomGuide#openpyxl.drawing.geometry.GeomGuide".openpyxl.descriptors.serialisable.Serialisable*„
+__init__,openpyxl.drawing.geometry.GeomGuide.__init__"
+None*T
+selfJ
+#openpyxl.drawing.geometry.GeomGuide"#openpyxl.drawing.geometry.GeomGuide*&
+name
+builtins.str"builtins.str*&
+fmla
+builtins.str"builtins.strz38z39z310z311z312z313j38j39j310j311j312j313rç
+name(openpyxl.drawing.geometry.GeomGuide.name˜
+8openpyxl.descriptors.base.String[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool" openpyxl.descriptors.base.String*38*39*310*311*312*313rç
+fmla(openpyxl.drawing.geometry.GeomGuide.fmla˜
+8openpyxl.descriptors.base.String[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool" openpyxl.descriptors.base.String*38*39*310*311*312*313¶
+GeomGuideList'openpyxl.drawing.geometry.GeomGuideList".openpyxl.descriptors.serialisable.Serialisable*×
+__init__0openpyxl.drawing.geometry.GeomGuideList.__init__"
+None*\
+selfR
+'openpyxl.drawing.geometry.GeomGuideList"'openpyxl.drawing.geometry.GeomGuideList*”
+gd‰
+/Union[openpyxl.drawing.geometry.GeomGuide,None]J
+#openpyxl.drawing.geometry.GeomGuide"#openpyxl.drawing.geometry.GeomGuide
+None z38z39z310z311z312z313j38j39j310j311j312j313rÕ
+gd*openpyxl.drawing.geometry.GeomGuideList.gd†
+[openpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.GeomGuide,Literal[builtins.bool]]J
+#openpyxl.drawing.geometry.GeomGuide"#openpyxl.drawing.geometry.GeomGuide:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313õ!
+CustomGeometry2D*openpyxl.drawing.geometry.CustomGeometry2D".openpyxl.descriptors.serialisable.Serialisable2Ó
+__init__3openpyxl.drawing.geometry.CustomGeometry2D.__init__ş
+__init__3openpyxl.drawing.geometry.CustomGeometry2D.__init__"
+None*b
+selfX
+*openpyxl.drawing.geometry.CustomGeometry2D"*openpyxl.drawing.geometry.CustomGeometry2D*£
+avLst•
+3Union[openpyxl.drawing.geometry.GeomGuideList,None]R
+'openpyxl.drawing.geometry.GeomGuideList"'openpyxl.drawing.geometry.GeomGuideList
+None *£
+gdLst•
+3Union[openpyxl.drawing.geometry.GeomGuideList,None]R
+'openpyxl.drawing.geometry.GeomGuideList"'openpyxl.drawing.geometry.GeomGuideList
+None *¬
+ahLst
+6Union[openpyxl.drawing.geometry.AdjustHandleList,None]X
+*openpyxl.drawing.geometry.AdjustHandleList"*openpyxl.drawing.geometry.AdjustHandleList
+None *³
+cxnLst¤
+8Union[openpyxl.drawing.geometry.ConnectionSiteList,None]\
+,openpyxl.drawing.geometry.ConnectionSiteList",openpyxl.drawing.geometry.ConnectionSiteList
+None *.
+rect"
+builtins.object"builtins.object *Y
+pathLstL
+$openpyxl.drawing.geometry.Path2DList"$openpyxl.drawing.geometry.Path2DList0:typing.overloadXô
+__init__3openpyxl.drawing.geometry.CustomGeometry2D.__init__"
+None*b
+selfX
+*openpyxl.drawing.geometry.CustomGeometry2D"*openpyxl.drawing.geometry.CustomGeometry2D*¡
+avLst•
+3Union[openpyxl.drawing.geometry.GeomGuideList,None]R
+'openpyxl.drawing.geometry.GeomGuideList"'openpyxl.drawing.geometry.GeomGuideList
+None*¡
+gdLst•
+3Union[openpyxl.drawing.geometry.GeomGuideList,None]R
+'openpyxl.drawing.geometry.GeomGuideList"'openpyxl.drawing.geometry.GeomGuideList
+None*ª
+ahLst
+6Union[openpyxl.drawing.geometry.AdjustHandleList,None]X
+*openpyxl.drawing.geometry.AdjustHandleList"*openpyxl.drawing.geometry.AdjustHandleList
+None*±
+cxnLst¤
+8Union[openpyxl.drawing.geometry.ConnectionSiteList,None]\
+,openpyxl.drawing.geometry.ConnectionSiteList",openpyxl.drawing.geometry.ConnectionSiteList
+None*,
+rect"
+builtins.object"builtins.object*Y
+pathLstL
+$openpyxl.drawing.geometry.Path2DList"$openpyxl.drawing.geometry.Path2DList0:typing.overloadX"38"39"310"311"312"313j38j39j310j311j312j313rê
+avLst0openpyxl.drawing.geometry.CustomGeometry2D.avLst’
+_openpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.GeomGuideList,Literal[builtins.bool]]R
+'openpyxl.drawing.geometry.GeomGuideList"'openpyxl.drawing.geometry.GeomGuideList:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rê
+gdLst0openpyxl.drawing.geometry.CustomGeometry2D.gdLst’
+_openpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.GeomGuideList,Literal[builtins.bool]]R
+'openpyxl.drawing.geometry.GeomGuideList"'openpyxl.drawing.geometry.GeomGuideList:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313ró
+ahLst0openpyxl.drawing.geometry.CustomGeometry2D.ahLst›
+bopenpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.AdjustHandleList,Literal[builtins.bool]]X
+*openpyxl.drawing.geometry.AdjustHandleList"*openpyxl.drawing.geometry.AdjustHandleList:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rû
+cxnLst1openpyxl.drawing.geometry.CustomGeometry2D.cxnLst¡
+dopenpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.ConnectionSiteList,Literal[builtins.bool]]\
+,openpyxl.drawing.geometry.ConnectionSiteList",openpyxl.drawing.geometry.ConnectionSiteList:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rå
+pathLst2openpyxl.drawing.geometry.CustomGeometry2D.pathLst‰
+\openpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.Path2DList,Literal[builtins.bool]]L
+$openpyxl.drawing.geometry.Path2DList"$openpyxl.drawing.geometry.Path2DList:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rÜ
+rect/openpyxl.drawing.geometry.CustomGeometry2D.rect†
+.Union[openpyxl.drawing.geometry.GeomRect,None]H
+"openpyxl.drawing.geometry.GeomRect""openpyxl.drawing.geometry.GeomRect
+None*38*39*310*311*312*313ˆÒ
+PresetGeometry2D*openpyxl.drawing.geometry.PresetGeometry2D".openpyxl.descriptors.serialisable.Serialisable*›—
+__init__3openpyxl.drawing.geometry.PresetGeometry2D.__init__"
+None*b
+selfX
+*openpyxl.drawing.geometry.PresetGeometry2D"*openpyxl.drawing.geometry.PresetGeometry2D*¨”
+prstœ”
+£ TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]Às
+˜ Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"/openpyxl.drawing.geometry._PresetGeometry2DPrst*£
+avLst•
+3Union[openpyxl.drawing.geometry.GeomGuideList,None]R
+'openpyxl.drawing.geometry.GeomGuideList"'openpyxl.drawing.geometry.GeomGuideList
+None z38z39z310z311z312z313j38j39j310j311j312j313r
+	namespace4openpyxl.drawing.geometry.PresetGeometry2D.namespace1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313rÛµ
+prst/openpyxl.drawing.geometry.PresetGeometry2D.prst„µ
+Â openpyxl.descriptors.base.Set[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]]œ”
+£ TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]Às
+˜ Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"/openpyxl.drawing.geometry._PresetGeometry2DPrst"openpyxl.descriptors.base.Set*38*39*310*311*312*313rê
+avLst0openpyxl.drawing.geometry.PresetGeometry2D.avLst’
+_openpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.GeomGuideList,Literal[builtins.bool]]R
+'openpyxl.drawing.geometry.GeomGuideList"'openpyxl.drawing.geometry.GeomGuideList:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313
+
+FontReference'openpyxl.drawing.geometry.FontReference".openpyxl.descriptors.serialisable.Serialisable*‘
+__init__0openpyxl.drawing.geometry.FontReference.__init__"
+None*\
+selfR
+'openpyxl.drawing.geometry.FontReference"'openpyxl.drawing.geometry.FontReference*Î
+idxÂ
+_Union[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str]]],Literal[builtins.str],None]™
+=TypeAlias[Union[Literal[builtins.str],Literal[builtins.str]]]¨
+2Union[Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"+openpyxl.drawing.geometry._FontReferenceIdx7
+Literal[builtins.str]	
+builtins.str"builtins.str
+None z38z39z310z311z312z313j38j39j310j311j312j313rò
+idx+openpyxl.drawing.geometry.FontReference.idx¡
+`openpyxl.descriptors.base.NoneSet[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str]]]]™
+=TypeAlias[Union[Literal[builtins.str],Literal[builtins.str]]]¨
+2Union[Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"+openpyxl.drawing.geometry._FontReferenceIdx"!openpyxl.descriptors.base.NoneSet*38*39*310*311*312*313ì
+StyleMatrixReference.openpyxl.drawing.geometry.StyleMatrixReference".openpyxl.descriptors.serialisable.Serialisable*â
+__init__7openpyxl.drawing.geometry.StyleMatrixReference.__init__"
+None*j
+self`
+.openpyxl.drawing.geometry.StyleMatrixReference".openpyxl.drawing.geometry.StyleMatrixReference*Š
+idx€
+TypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]¾
+
+‚Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToIntz38z39z310z311z312z313j38j39j310j311j312j313rò
+idx2openpyxl.drawing.geometry.StyleMatrixReference.idxš
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313Ñ
+
+ShapeStyle$openpyxl.drawing.geometry.ShapeStyle".openpyxl.descriptors.serialisable.Serialisable*å
+__init__-openpyxl.drawing.geometry.ShapeStyle.__init__"
+None*V
+selfL
+$openpyxl.drawing.geometry.ShapeStyle"$openpyxl.drawing.geometry.ShapeStyle*k
+lnRef`
+.openpyxl.drawing.geometry.StyleMatrixReference".openpyxl.drawing.geometry.StyleMatrixReference*m
+fillRef`
+.openpyxl.drawing.geometry.StyleMatrixReference".openpyxl.drawing.geometry.StyleMatrixReference*o
+	effectRef`
+.openpyxl.drawing.geometry.StyleMatrixReference".openpyxl.drawing.geometry.StyleMatrixReference*_
+fontRefR
+'openpyxl.drawing.geometry.FontReference"'openpyxl.drawing.geometry.FontReferencez38z39z310z311z312z313j38j39j310j311j312j313rù
+lnRef*openpyxl.drawing.geometry.ShapeStyle.lnRef§
+fopenpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.StyleMatrixReference,Literal[builtins.bool]]`
+.openpyxl.drawing.geometry.StyleMatrixReference".openpyxl.drawing.geometry.StyleMatrixReference:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rı
+fillRef,openpyxl.drawing.geometry.ShapeStyle.fillRef§
+fopenpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.StyleMatrixReference,Literal[builtins.bool]]`
+.openpyxl.drawing.geometry.StyleMatrixReference".openpyxl.drawing.geometry.StyleMatrixReference:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313r
+	effectRef.openpyxl.drawing.geometry.ShapeStyle.effectRef§
+fopenpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.StyleMatrixReference,Literal[builtins.bool]]`
+.openpyxl.drawing.geometry.StyleMatrixReference".openpyxl.drawing.geometry.StyleMatrixReference:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rè
+fontRef,openpyxl.drawing.geometry.ShapeStyle.fontRef’
+_openpyxl.descriptors.base.Typed[openpyxl.drawing.geometry.FontReference,Literal[builtins.bool]]R
+'openpyxl.drawing.geometry.FontReference"'openpyxl.drawing.geometry.FontReference:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313*±
+__annotations__)openpyxl.drawing.geometry.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

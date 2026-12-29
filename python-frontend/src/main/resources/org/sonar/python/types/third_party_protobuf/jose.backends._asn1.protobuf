@@ -1,0 +1,33 @@
+
+jose.backends._asn1Ÿ
+RsaAlgorithmIdentifier*jose.backends._asn1.RsaAlgorithmIdentifier"builtins.objectj38j39j310j311j312j313r«
+componentType8jose.backends._asn1.RsaAlgorithmIdentifier.componentTypeD
+ pyasn1.type.namedtype.NamedTypes" pyasn1.type.namedtype.NamedTypes*38*39*310*311*312*313Š
+PKCS8PrivateKey#jose.backends._asn1.PKCS8PrivateKey"builtins.objectj38j39j310j311j312j313r¤
+componentType1jose.backends._asn1.PKCS8PrivateKey.componentTypeD
+ pyasn1.type.namedtype.NamedTypes" pyasn1.type.namedtype.NamedTypes*38*39*310*311*312*313„
+PublicKeyInfo!jose.backends._asn1.PublicKeyInfo"builtins.objectj38j39j310j311j312j313r¢
+componentType/jose.backends._asn1.PublicKeyInfo.componentTypeD
+ pyasn1.type.namedtype.NamedTypes" pyasn1.type.namedtype.NamedTypes*38*39*310*311*312*313ª
+rsa_private_key_pkcs8_to_pkcs12jose.backends._asn1.rsa_private_key_pkcs8_to_pkcs1" 
+builtins.bytes"builtins.bytes*
+	pkcs8_key
+Anyz38z39z310z311z312z313ª
+rsa_private_key_pkcs1_to_pkcs82jose.backends._asn1.rsa_private_key_pkcs1_to_pkcs8" 
+builtins.bytes"builtins.bytes*
+	pkcs1_key
+Anyz38z39z310z311z312z313¨
+rsa_public_key_pkcs1_to_pkcs81jose.backends._asn1.rsa_public_key_pkcs1_to_pkcs8" 
+builtins.bytes"builtins.bytes*
+	pkcs1_key
+Anyz38z39z310z311z312z313¨
+rsa_public_key_pkcs8_to_pkcs11jose.backends._asn1.rsa_public_key_pkcs8_to_pkcs1" 
+builtins.bytes"builtins.bytes*
+	pkcs8_key
+Anyz38z39z310z311z312z313*«
+__annotations__#jose.backends._asn1.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*€
+RSA_ENCRYPTION_ASN1_OID+jose.backends._asn1.RSA_ENCRYPTION_ASN1_OID
+builtins.str"builtins.str*38*39*310*311*312*313

@@ -1,0 +1,36 @@
+
+sqlalchemy.databases*‘
+__path__sqlalchemy.databases.__path__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313*¬
+__annotations__$sqlalchemy.databases.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*P
+firebird_base!sqlalchemy.dialects.firebird.base *38*39*310*311*312*313*K
+firebird!sqlalchemy.dialects.firebird.base *38*39*310*311*312*313*J
+
+mssql_basesqlalchemy.dialects.mssql.base *38*39*310*311*312*313*E
+mssqlsqlalchemy.dialects.mssql.base *38*39*310*311*312*313*J
+
+mysql_basesqlalchemy.dialects.mysql.base *38*39*310*311*312*313*E
+mysqlsqlalchemy.dialects.mysql.base *38*39*310*311*312*313*L
+oracle_basesqlalchemy.dialects.oracle.base *38*39*310*311*312*313*G
+oraclesqlalchemy.dialects.oracle.base *38*39*310*311*312*313*T
+postgresql_base#sqlalchemy.dialects.postgresql.base *38*39*310*311*312*313*O
+
+postgresql#sqlalchemy.dialects.postgresql.base *38*39*310*311*312*313*M
+postgres#sqlalchemy.dialects.postgresql.base *38*39*310*311*312*313*L
+sqlite_basesqlalchemy.dialects.sqlite.base *38*39*310*311*312*313*G
+sqlitesqlalchemy.dialects.sqlite.base *38*39*310*311*312*313*L
+sybase_basesqlalchemy.dialects.sybase.base *38*39*310*311*312*313*G
+sybasesqlalchemy.dialects.sybase.base *38*39*310*311*312*313*ý
+__all__sqlalchemy.databases.__all__·
+aTuple[builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*38*39*310*311*312*313

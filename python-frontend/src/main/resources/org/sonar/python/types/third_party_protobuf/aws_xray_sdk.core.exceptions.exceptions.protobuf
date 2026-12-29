@@ -1,0 +1,14 @@
+
+'aws_xray_sdk.core.exceptions.exceptions”
+InvalidSamplingManifestErrorDaws_xray_sdk.core.exceptions.exceptions.InvalidSamplingManifestError"builtins.Exceptionj38j39j310j311j312j313Œ
+SegmentNotFoundException@aws_xray_sdk.core.exceptions.exceptions.SegmentNotFoundException"builtins.Exceptionj38j39j310j311j312j313–
+InvalidDaemonAddressExceptionEaws_xray_sdk.core.exceptions.exceptions.InvalidDaemonAddressException"builtins.Exceptionj38j39j310j311j312j313’
+SegmentNameMissingExceptionCaws_xray_sdk.core.exceptions.exceptions.SegmentNameMissingException"builtins.Exceptionj38j39j310j311j312j313˜
+SubsegmentNameMissingExceptionFaws_xray_sdk.core.exceptions.exceptions.SubsegmentNameMissingException"builtins.Exceptionj38j39j310j311j312j313˜
+FacadeSegmentMutationExceptionFaws_xray_sdk.core.exceptions.exceptions.FacadeSegmentMutationException"builtins.Exceptionj38j39j310j311j312j313€
+MissingPluginNames:aws_xray_sdk.core.exceptions.exceptions.MissingPluginNames"builtins.Exceptionj38j39j310j311j312j313†
+AlreadyEndedException=aws_xray_sdk.core.exceptions.exceptions.AlreadyEndedException"builtins.Exceptionj38j39j310j311j312j313*¿
+__annotations__7aws_xray_sdk.core.exceptions.exceptions.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

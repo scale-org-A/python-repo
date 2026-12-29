@@ -1,0 +1,33 @@
+
+exifread.tags*Š
+__path__exifread.tags.__path__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313*¥
+__annotations__exifread.tags.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*ò
+	EXIF_TAGSexifread.tags.exif.EXIF_TAGSª
+YTypeAlias[builtins.dict[builtins.int,Union[Tuple[builtins.str],Tuple[builtins.str,Any]]]]±
+Nbuiltins.dict[builtins.int,Union[Tuple[builtins.str],Tuple[builtins.str,Any]]]
+builtins.int"builtins.int±
+2Union[Tuple[builtins.str],Tuple[builtins.str,Any]]5
+Tuple[builtins.str]
+builtins.str"builtins.strB
+Tuple[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict"exifread._types.TagDict*38*39*310*311*312*313*D
+appleexifread.tags.makernote.apple *38*39*310*311*312*313*D
+canonexifread.tags.makernote.canon *38*39*310*311*312*313*D
+casioexifread.tags.makernote.casio *38*39*310*311*312*313*J
+fujifilm exifread.tags.makernote.fujifilm *38*39*310*311*312*313*D
+nikonexifread.tags.makernote.nikon *38*39*310*311*312*313*H
+olympusexifread.tags.makernote.olympus *38*39*310*311*312*313*l
+DEFAULT_STOP_TAGexifread.tags.DEFAULT_STOP_TAG
+builtins.str"builtins.str*38*39*310*311*312*313*w
+FIELD_TYPESexifread.tags.FIELD_TYPES1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313*w
+IGNORE_TAGSexifread.tags.IGNORE_TAGS1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313

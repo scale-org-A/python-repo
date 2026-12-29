@@ -1,0 +1,27 @@
+
+sqlalchemy.engine.base±
+
+Connection!sqlalchemy.engine.base.Connection"*SonarPythonAnalyzerFakeStub.CustomStubBase*T
+execute)sqlalchemy.engine.base.Connection.execute*
+self*
+args*
+
+kwargs’
+Enginesqlalchemy.engine.base.Engine"*SonarPythonAnalyzerFakeStub.CustomStubBase*ê
+connect%sqlalchemy.engine.base.Engine.connect"F
+!sqlalchemy.engine.base.Connection"!sqlalchemy.engine.base.Connection*H
+self>
+sqlalchemy.engine.base.Engine"sqlalchemy.engine.base.Engine*
+args
+Any*
+kwargs
+Any*P
+execute%sqlalchemy.engine.base.Engine.execute*
+self*
+args*
+
+kwargs*’
+__annotations__&sqlalchemy.engine.base.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict

@@ -1,0 +1,43 @@
+
+asyncio.coroutines“
+	coroutineasyncio.coroutines.coroutine"n
+asyncio.coroutines._FunctionTK
+CallableType[builtins.function]&
+builtins.function"builtins.function*x
+funcn
+asyncio.coroutines._FunctionTK
+CallableType[builtins.function]&
+builtins.function"builtins.functionz
+iscoroutineasyncio.coroutines.iscoroutine"
+builtins.bool"builtins.bool*+
+obj"
+builtins.object"builtins.object"Ä
+iscoroutinefunction&asyncio.coroutines.iscoroutinefunctionÉ
+iscoroutinefunction&asyncio.coroutines.iscoroutinefunction"
+builtins.bool"builtins.bool*U
+funcK
+CallableType[builtins.function]&
+builtins.function"builtins.function0:typing.overloadXÉ
+iscoroutinefunction&asyncio.coroutines.iscoroutinefunction"
+builtins.bool"builtins.bool*U
+funcK
+CallableType[builtins.function]&
+builtins.function"builtins.function0:typing.overloadXÉ
+iscoroutinefunction&asyncio.coroutines.iscoroutinefunction"
+builtins.bool"builtins.bool*U
+funcK
+CallableType[builtins.function]&
+builtins.function"builtins.function0:typing.overloadX 
+iscoroutinefunction&asyncio.coroutines.iscoroutinefunction"
+builtins.bool"builtins.bool*,
+func"
+builtins.object"builtins.object0:typing.overloadX*Ž
+__annotations__"asyncio.coroutines.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*³
+__all__asyncio.coroutines.__all__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str

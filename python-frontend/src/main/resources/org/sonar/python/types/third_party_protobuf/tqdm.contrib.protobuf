@@ -1,0 +1,73 @@
+
+tqdm.contrib˘
+DummyTqdmFiletqdm.contrib.DummyTqdmFile"tqdm.utils.ObjectWrapper*Ø
+__init__#tqdm.contrib.DummyTqdmFile.__init__"
+None*B
+self8
+tqdm.contrib.DummyTqdmFile"tqdm.contrib.DummyTqdmFile*
+wrapped
+Anyz38z39z310z311z312z313*—
+write tqdm.contrib.DummyTqdmFile.write"
+None*B
+self8
+tqdm.contrib.DummyTqdmFile"tqdm.contrib.DummyTqdmFile*
+x
+Any*,
+nolock
+builtins.bool"builtins.bool z38z39z310z311z312z313*è
+__del__"tqdm.contrib.DummyTqdmFile.__del__"
+None*:8
+tqdm.contrib.DummyTqdmFile"tqdm.contrib.DummyTqdmFilez38z39z310z311z312z313j38j39j310j311j312j313¿
+
+tenumeratetqdm.contrib.tenumerate"
+Any*
+iterable
+Any*)
+start
+builtins.int"builtins.int *h
+total[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *.
+
+tqdm_class
+	Type[Any]
+Any"type *
+tqdm_kwargs
+Anyz38z39z310z311z312z313É
+tziptqdm.contrib.tzip"Ö
+*typing.Generator[TypeAlias[Any],None,None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None
+None"typing.Generator*
+iter1
+Any*
+	iter2plus
+Any*
+tqdm_kwargs
+Anyz38z39z310z311z312z313 
+tmaptqdm.contrib.tmap"Ö
+*typing.Generator[TypeAlias[Any],None,None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None
+None"typing.Generator*Y
+functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+	sequences
+Any*
+tqdm_kwargs
+Anyz38z39z310z311z312z313*â
+__path__tqdm.contrib.__path__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313*§
+__annotations__tqdm.contrib.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*á
+__all__tqdm.contrib.__all__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313

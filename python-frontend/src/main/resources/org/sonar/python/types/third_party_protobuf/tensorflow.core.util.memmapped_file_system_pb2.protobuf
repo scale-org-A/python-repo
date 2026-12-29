@@ -1,0 +1,95 @@
+
+.tensorflow.core.util.memmapped_file_system_pb2Ü
+#MemmappedFileSystemDirectoryElementRtensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectoryElement"builtins.object*½
+__init__[tensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectoryElement.__init__"
+None*³
+self¨
+Rtensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectoryElement"Rtensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectoryElement*R
+offsetD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *R
+lengthD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None z38z39z310z311z312z313*Ø
+
+ClearField]tensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectoryElement.ClearField"
+None*³
+self¨
+Rtensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectoryElement"Rtensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectoryElement*Ž
+
+field_nameý
+Union[Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z3138j38j39j310j311j312j313r
+
+DESCRIPTOR]tensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectoryElement.DESCRIPTOR
+Any*38*39*310*311*312*313r·
+OFFSET_FIELD_NUMBERftensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectoryElement.OFFSET_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313r³
+NAME_FIELD_NUMBERdtensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectoryElement.NAME_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313r·
+LENGTH_FIELD_NUMBERftensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectoryElement.LENGTH_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313r
+offsetYtensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectoryElement.offset
+builtins.int"builtins.int*38*39*310*311*312*313r™
+nameWtensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectoryElement.name
+builtins.str"builtins.str*38*39*310*311*312*313r
+lengthYtensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectoryElement.length
+builtins.int"builtins.int*38*39*310*311*312*313þ
+MemmappedFileSystemDirectoryKtensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectory"builtins.object*Â
+elementStensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectory.element"
+Any*¥
+selfš
+Ktensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectory"Ktensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectory0:builtins.property`z38z39z310z311z312z313*â
+__init__Ttensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectory.__init__"
+None*¥
+selfš
+Ktensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectory"Ktensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectory*±
+element¡
+oUnion[typing.Iterable[tensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectoryElement],None]¡
+ctyping.Iterable[tensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectoryElement]¨
+Rtensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectoryElement"Rtensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectoryElement"typing.Iterable
+None z38z39z310z311z312z313*ö
+
+ClearFieldVtensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectory.ClearField"
+None*¥
+selfš
+Ktensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectory"Ktensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectory*Á
+
+field_name°
+4Union[Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z3138j38j39j310j311j312j313r‰
+
+DESCRIPTORVtensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectory.DESCRIPTOR
+Any*38*39*310*311*312*313r²
+ELEMENT_FIELD_NUMBER`tensorflow.core.util.memmapped_file_system_pb2.MemmappedFileSystemDirectory.ELEMENT_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313*Æ
+__annotations__>tensorflow.core.util.memmapped_file_system_pb2.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*8
+collectionscollections *38*39*310*311*312*313*d
+google5tensorflow.core.util.memmapped_file_system_pb2.google
+Any*38*39*310*311*312*313*l
+
+DESCRIPTOR9tensorflow.core.util.memmapped_file_system_pb2.DESCRIPTOR
+Any*38*39*310*311*312*313

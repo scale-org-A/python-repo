@@ -1,0 +1,22 @@
+
+slumber.exceptionso
+SlumberBaseException'slumber.exceptions.SlumberBaseException"builtins.Exceptionj38j39j310j311j312j313ƒ
+SlumberHttpBaseException+slumber.exceptions.SlumberHttpBaseException"'slumber.exceptions.SlumberBaseException*ô
+__init__4slumber.exceptions.SlumberHttpBaseException.__init__"
+None*d
+selfZ
++slumber.exceptions.SlumberHttpBaseException"+slumber.exceptions.SlumberHttpBaseException*
+args
+Any*
+kwargs
+Anyz38z39z310z311z312z313j38j39j310j311j312j313~
+HttpClientError"slumber.exceptions.HttpClientError"+slumber.exceptions.SlumberHttpBaseExceptionj38j39j310j311j312j313y
+HttpNotFoundError$slumber.exceptions.HttpNotFoundError""slumber.exceptions.HttpClientErrorj38j39j310j311j312j313~
+HttpServerError"slumber.exceptions.HttpServerError"+slumber.exceptions.SlumberHttpBaseExceptionj38j39j310j311j312j313†
+SerializerNoAvailable(slumber.exceptions.SerializerNoAvailable"'slumber.exceptions.SlumberBaseExceptionj38j39j310j311j312j313ˆ
+SerializerNotAvailable)slumber.exceptions.SerializerNotAvailable"'slumber.exceptions.SlumberBaseExceptionj38j39j310j311j312j313„
+ImproperlyConfigured'slumber.exceptions.ImproperlyConfigured"'slumber.exceptions.SlumberBaseExceptionj38j39j310j311j312j313*ª
+__annotations__"slumber.exceptions.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

@@ -1,0 +1,775 @@
+
+ctypes¼	
+CDLLctypes.CDLL"builtins.object*Ú
+__init__ctypes.CDLL.__init__"
+None*$
+self
+ctypes.CDLL"ctypes.CDLL*N
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*(
+mode
+builtins.int"builtins.int *R
+handleD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None */
+	use_errno
+builtins.bool"builtins.bool *4
+use_last_error
+builtins.bool"builtins.bool *S
+winmodeD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *š
+__getattr__ctypes.CDLL.__getattr__"4
+ctypes._NamedFuncPointer"ctypes._NamedFuncPointer*
+ctypes.CDLL"ctypes.CDLL*
+builtins.str"builtins.str*š
+__getitem__ctypes.CDLL.__getitem__"4
+ctypes._NamedFuncPointer"ctypes._NamedFuncPointer*
+ctypes.CDLL"ctypes.CDLL*
+builtins.str"builtins.strrF
+_func_flags_ctypes.CDLL._func_flags_
+builtins.int"builtins.intrL
+_func_restype_ctypes.CDLL._func_restype_
+ctypes._CData"ctypes._CDatar8
+_namectypes.CDLL._name
+builtins.str"builtins.strr<
+_handlectypes.CDLL._handle
+builtins.int"builtins.intrq
+_FuncPtrctypes.CDLL._FuncPtrO
+Type[ctypes._FuncPointer]*
+ctypes._FuncPointer"ctypes._FuncPointer"type"
+PyDLLctypes.PyDLL"ctypes.CDLL÷
+LibraryLoaderctypes.LibraryLoader"builtins.object*š
+__init__ctypes.LibraryLoader.__init__"
+None*
+selfu
+"ctypes.LibraryLoader[ctypes._DLLT]9
+ctypes._DLLT
+ctypes.CDLL"ctypes.CDLL"ctypes.CDLL"ctypes.LibraryLoader*d
+dlltypeW
+Type[ctypes._DLLT]9
+ctypes._DLLT
+ctypes.CDLL"ctypes.CDLL"ctypes.CDLL"type*ƒ
+__getattr__ ctypes.LibraryLoader.__getattr__"9
+ctypes._DLLT
+ctypes.CDLL"ctypes.CDLL"ctypes.CDLL*wu
+"ctypes.LibraryLoader[ctypes._DLLT]9
+ctypes._DLLT
+ctypes.CDLL"ctypes.CDLL"ctypes.CDLL"ctypes.LibraryLoader*
+builtins.str"builtins.str*ƒ
+__getitem__ ctypes.LibraryLoader.__getitem__"9
+ctypes._DLLT
+ctypes.CDLL"ctypes.CDLL"ctypes.CDLL*wu
+"ctypes.LibraryLoader[ctypes._DLLT]9
+ctypes._DLLT
+ctypes.CDLL"ctypes.CDLL"ctypes.CDLL"ctypes.LibraryLoader*
+builtins.str"builtins.str*“
+LoadLibrary ctypes.LibraryLoader.LoadLibrary"9
+ctypes._DLLT
+ctypes.CDLL"ctypes.CDLL"ctypes.CDLL*
+selfu
+"ctypes.LibraryLoader[ctypes._DLLT]9
+ctypes._DLLT
+ctypes.CDLL"ctypes.CDLL"ctypes.CDLL"ctypes.LibraryLoader*&
+name
+builtins.str"builtins.strP 
+
+_CDataMetactypes._CDataMeta"builtins.type*µ
+__mul__ctypes._CDataMeta.__mul__"‘
+Type[ctypes.Array[ctypes._CT]]g
+ctypes.Array[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes.Array"type*[Y
+Type[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"type*
+builtins.int"builtins.int*·
+__rmul__ctypes._CDataMeta.__rmul__"‘
+Type[ctypes.Array[ctypes._CT]]g
+ctypes.Array[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes.Array"type*[Y
+Type[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"type*
+builtins.int"builtins.int¬
+_CDatactypes._CData"builtins.object*¢
+from_bufferctypes._CData.from_buffer"E
+ctypes._CData.Self
+ctypes._CData"ctypes._CData"ctypes._CData*r
+clsi
+Type[ctypes._CData.Self]E
+ctypes._CData.Self
+ctypes._CData"ctypes._CData"ctypes._CData"type*ö
+sourceé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer**
+offset
+builtins.int"builtins.int 0:builtins.classmethodp*™	
+from_buffer_copyctypes._CData.from_buffer_copy"E
+ctypes._CData.Self
+ctypes._CData"ctypes._CData"ctypes._CData*r
+clsi
+Type[ctypes._CData.Self]E
+ctypes._CData.Self
+ctypes._CData"ctypes._CData"ctypes._CData"type*ã
+sourceÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]ž
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer**
+offset
+builtins.int"builtins.int 0:builtins.classmethodp*ª
+from_addressctypes._CData.from_address"E
+ctypes._CData.Self
+ctypes._CData"ctypes._CData"ctypes._CData*r
+clsi
+Type[ctypes._CData.Self]E
+ctypes._CData.Self
+ctypes._CData"ctypes._CData"ctypes._CData"type*)
+address
+builtins.int"builtins.int0:builtins.classmethodp*ê
+
+from_paramctypes._CData.from_param"¡
+,Union[ctypes._CData.Self,ctypes._CArgObject]E
+ctypes._CData.Self
+ctypes._CData"ctypes._CData"ctypes._CData(
+ctypes._CArgObject"ctypes._CArgObject*r
+clsi
+Type[ctypes._CData.Self]E
+ctypes._CData.Self
+ctypes._CData"ctypes._CData"ctypes._CData"type*
+obj
+Any0:builtins.classmethodp*Ä
+in_dllctypes._CData.in_dll"E
+ctypes._CData.Self
+ctypes._CData"ctypes._CData"ctypes._CData*r
+clsi
+Type[ctypes._CData.Self]E
+ctypes._CData.Self
+ctypes._CData"ctypes._CData"ctypes._CData"type*'
+library
+ctypes.CDLL"ctypes.CDLL*&
+name
+builtins.str"builtins.str0:builtins.classmethodp@bctypes._CDataMetar@
+_b_base_ctypes._CData._b_base_
+builtins.int"builtins.intrL
+_b_needsfree_ctypes._CData._b_needsfree_
+builtins.bool"builtins.boolrº
+_objectsctypes._CData._objects•
+,Union[typing.Mapping[Any,builtins.int],None]Y
+ typing.Mapping[Any,builtins.int]
+Any
+builtins.int"builtins.int"typing.Mapping
+None.
+
+_CanCastToctypes._CanCastTo"ctypes._CData6
+_PointerLikectypes._PointerLike"ctypes._CanCastTo
+_FuncPointerctypes._FuncPointer"ctypes._PointerLike"ctypes._CData*
+__call__ctypes._FuncPointer.__call__"
+Any*4
+self*
+ctypes._FuncPointer"ctypes._FuncPointer*
+args
+Any*
+kwargs
+Any2Ç
+__init__ctypes._FuncPointer.__init__¨
+__init__ctypes._FuncPointer.__init__"
+None*4
+self*
+ctypes._FuncPointer"ctypes._FuncPointer*)
+address
+builtins.int"builtins.int0:typing.overloadXØ
+__init__ctypes._FuncPointer.__init__"
+None*4
+self*
+ctypes._FuncPointer"ctypes._FuncPointer*Y
+callableK
+CallableType[builtins.function]&
+builtins.function"builtins.function0:typing.overloadXÕ
+__init__ctypes._FuncPointer.__init__"
+None*4
+self*
+ctypes._FuncPointer"ctypes._FuncPointer*Å
+	func_specµ
+3Tuple[Union[builtins.str,builtins.int],ctypes.CDLL]`
+ Union[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int
+ctypes.CDLL"ctypes.CDLL*
+
+paramflagsú
+{builtins.tuple[TypeAlias[Union[Tuple[builtins.int],Tuple[builtins.int,builtins.str],Tuple[builtins.int,builtins.str,Any]]]]ê
+kTypeAlias[Union[Tuple[builtins.int],Tuple[builtins.int,builtins.str],Tuple[builtins.int,builtins.str,Any]]]ì
+`Union[Tuple[builtins.int],Tuple[builtins.int,builtins.str],Tuple[builtins.int,builtins.str,Any]]5
+Tuple[builtins.int]
+builtins.int"builtins.int`
+ Tuple[builtins.int,builtins.str]
+builtins.int"builtins.int
+builtins.str"builtins.strm
+$Tuple[builtins.int,builtins.str,Any]
+builtins.int"builtins.int
+builtins.str"builtins.str
+Any"
+ctypes._PF"builtins.tuple 0:typing.overloadX¾
+__init__ctypes._FuncPointer.__init__"
+None*4
+self*
+ctypes._FuncPointer"ctypes._FuncPointer*,
+
+vtlb_index
+builtins.int"builtins.int*&
+name
+builtins.str"builtins.str*
+
+paramflagsú
+{builtins.tuple[TypeAlias[Union[Tuple[builtins.int],Tuple[builtins.int,builtins.str],Tuple[builtins.int,builtins.str,Any]]]]ê
+kTypeAlias[Union[Tuple[builtins.int],Tuple[builtins.int,builtins.str],Tuple[builtins.int,builtins.str,Any]]]ì
+`Union[Tuple[builtins.int],Tuple[builtins.int,builtins.str],Tuple[builtins.int,builtins.str,Any]]5
+Tuple[builtins.int]
+builtins.int"builtins.int`
+ Tuple[builtins.int,builtins.str]
+builtins.int"builtins.int
+builtins.str"builtins.strm
+$Tuple[builtins.int,builtins.str,Any]
+builtins.int"builtins.int
+builtins.str"builtins.str
+Any"
+ctypes._PF"builtins.tuple *Y
+iidN
+ctypes._Pointer[ctypes.c_int]
+ctypes.c_int"ctypes.c_int"ctypes._Pointer 0:typing.overloadXr‚
+restypectypes._FuncPointer.restypeÙ
+?Union[Type[ctypes._CData],CallableType[builtins.function],None]=
+Type[ctypes._CData]
+ctypes._CData"ctypes._CData"typeK
+CallableType[builtins.function]&
+builtins.function"builtins.function
+Noner 
+argtypesctypes._FuncPointer.argtypesv
+$typing.Sequence[Type[ctypes._CData]]=
+Type[ctypes._CData]
+ctypes._CData"ctypes._CData"type"typing.Sequencer³
+errcheckctypes._FuncPointer.errcheckˆ
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"ctypes._ECTB
+_NamedFuncPointerctypes._NamedFuncPointer"ctypes._FuncPointer9
+ArgumentErrorctypes.ArgumentError"builtins.Exception2
+_CArgObjectctypes._CArgObject"builtins.objectñ
+_Pointerctypes._Pointer"ctypes._PointerLike"ctypes._CData*Ð
+__setitem__ctypes._Pointer.__setitem__"
+None*om
+ctypes._Pointer[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes._Pointer*
+builtins.int"builtins.int*	
+Any2ê
+__init__ctypes._Pointer.__init__¼
+__init__ctypes._Pointer.__init__"
+None*w
+selfm
+ctypes._Pointer[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes._Pointer0:typing.overloadX„
+__init__ctypes._Pointer.__init__"
+None*w
+selfm
+ctypes._Pointer[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes._Pointer*F
+arg=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData0:typing.overloadX2‹
+__getitem__ctypes._Pointer.__getitem__Ù
+__getitem__ctypes._Pointer.__getitem__"
+Any*om
+ctypes._Pointer[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes._Pointer*
+builtins.int"builtins.int0:typing.overloadX‚
+__getitem__ctypes._Pointer.__getitem__",
+builtins.list[Any]
+Any"builtins.list*om
+ctypes._Pointer[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes._Pointer*" 
+builtins.slice"builtins.slice0:typing.overloadXPr{
+_type_ctypes._Pointer._type_Y
+Type[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"typerc
+contentsctypes._Pointer.contents=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData¨
+_SimpleCDatactypes._SimpleCData"ctypes._CData*‰
+__init__ctypes._SimpleCData.__init__"
+None*ƒ
+selfy
+ctypes._SimpleCData[ctypes._T]B
+	ctypes._T"
+builtins.object"builtins.object"builtins.object"ctypes._SimpleCData*O
+valueB
+	ctypes._T"
+builtins.object"builtins.object"builtins.object Prf
+valuectypes._SimpleCData.valueB
+	ctypes._T"
+builtins.object"builtins.object"builtins.object,
+c_bytectypes.c_byte"ctypes._SimpleCData¹
+c_charctypes.c_char"ctypes._SimpleCData*Š
+__init__ctypes.c_char.__init__"
+None*(
+self
+ctypes.c_char"ctypes.c_char*±
+value£
+5Union[builtins.int,builtins.bytes,builtins.bytearray]
+builtins.int"builtins.int 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray ©
+c_char_pctypes.c_char_p"ctypes._PointerLike"ctypes._SimpleCData*á
+__init__ctypes.c_char_p.__init__"
+None*,
+self"
+ctypes.c_char_p"ctypes.c_char_p*‚
+valueu
+'Union[builtins.int,builtins.bytes,None]
+builtins.int"builtins.int 
+builtins.bytes"builtins.bytes
+None 0
+c_doublectypes.c_double"ctypes._SimpleCData8
+c_longdoublectypes.c_longdouble"ctypes._SimpleCData.
+c_floatctypes.c_float"ctypes._SimpleCData*
+c_intctypes.c_int"ctypes._SimpleCData,
+c_int8ctypes.c_int8"ctypes._SimpleCData.
+c_int16ctypes.c_int16"ctypes._SimpleCData.
+c_int32ctypes.c_int32"ctypes._SimpleCData.
+c_int64ctypes.c_int64"ctypes._SimpleCData,
+c_longctypes.c_long"ctypes._SimpleCData4
+
+c_longlongctypes.c_longlong"ctypes._SimpleCData.
+c_shortctypes.c_short"ctypes._SimpleCData0
+c_size_tctypes.c_size_t"ctypes._SimpleCData2
+	c_ssize_tctypes.c_ssize_t"ctypes._SimpleCData.
+c_ubytectypes.c_ubyte"ctypes._SimpleCData,
+c_uintctypes.c_uint"ctypes._SimpleCData.
+c_uint8ctypes.c_uint8"ctypes._SimpleCData0
+c_uint16ctypes.c_uint16"ctypes._SimpleCData0
+c_uint32ctypes.c_uint32"ctypes._SimpleCData0
+c_uint64ctypes.c_uint64"ctypes._SimpleCData.
+c_ulongctypes.c_ulong"ctypes._SimpleCData6
+c_ulonglongctypes.c_ulonglong"ctypes._SimpleCData0
+c_ushortctypes.c_ushort"ctypes._SimpleCDataE
+c_void_pctypes.c_void_p"ctypes._PointerLike"ctypes._SimpleCData.
+c_wcharctypes.c_wchar"ctypes._SimpleCData§
+	c_wchar_pctypes.c_wchar_p"ctypes._PointerLike"ctypes._SimpleCData*Ý
+__init__ctypes.c_wchar_p.__init__"
+None*.
+self$
+ctypes.c_wchar_p"ctypes.c_wchar_p*|
+valueo
+%Union[builtins.int,builtins.str,None]
+builtins.int"builtins.int
+builtins.str"builtins.str
+None ²
+c_boolctypes.c_bool"ctypes._SimpleCData*ƒ
+__init__ctypes.c_bool.__init__"
+None*(
+self
+ctypes.c_bool"ctypes.c_bool*+
+value
+builtins.bool"builtins.bool G
+	py_objectctypes.py_object"ctypes._CanCastTo"ctypes._SimpleCDataP¤
+_CFieldctypes._CField"builtins.objectr=
+offsetctypes._CField.offset
+builtins.int"builtins.intr9
+sizectypes._CField.size
+builtins.int"builtins.intœ
+_StructUnionMetactypes._StructUnionMeta"ctypes._CDataMeta*ª
+__getattr__#ctypes._StructUnionMeta.__getattr__" 
+ctypes._CField"ctypes._CField*42
+ctypes._StructUnionMeta"ctypes._StructUnionMeta*
+builtins.str"builtins.strrá
+_fields_ ctypes._StructUnionMeta._fields_²
+ttyping.Sequence[Union[Tuple[builtins.str,Type[ctypes._CData]],Tuple[builtins.str,Type[ctypes._CData],builtins.int]]]¨
+cUnion[Tuple[builtins.str,Type[ctypes._CData]],Tuple[builtins.str,Type[ctypes._CData],builtins.int]]ˆ
+'Tuple[builtins.str,Type[ctypes._CData]]
+builtins.str"builtins.str=
+Type[ctypes._CData]
+ctypes._CData"ctypes._CData"type³
+4Tuple[builtins.str,Type[ctypes._CData],builtins.int]
+builtins.str"builtins.str=
+Type[ctypes._CData]
+ctypes._CData"ctypes._CData"type
+builtins.int"builtins.int"typing.SequencerF
+_pack_ctypes._StructUnionMeta._pack_
+builtins.int"builtins.intr‚
+_anonymous_#ctypes._StructUnionMeta._anonymous_N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence½
+_StructUnionBasectypes._StructUnionBase"ctypes._CData*˜
+__init__ ctypes._StructUnionBase.__init__"
+None*<
+self2
+ctypes._StructUnionBase"ctypes._StructUnionBase*
+args
+Any*
+kw
+Any*‘
+__getattr__#ctypes._StructUnionBase.__getattr__"
+Any*42
+ctypes._StructUnionBase"ctypes._StructUnionBase*
+builtins.str"builtins.str*¶
+__setattr__#ctypes._StructUnionBase.__setattr__"
+None*<
+self2
+ctypes._StructUnionBase"ctypes._StructUnionBase*&
+name
+builtins.str"builtins.str*
+value
+Any@bctypes._StructUnionMeta.
+Unionctypes.Union"ctypes._StructUnionBase6
+	Structurectypes.Structure"ctypes._StructUnionBaseA
+BigEndianStructurectypes.BigEndianStructure"ctypes.StructureG
+LittleEndianStructurectypes.LittleEndianStructure"ctypes.Structureá
+Arrayctypes.Array"ctypes._CData*±
+__init__ctypes.Array.__init__"
+None*q
+selfg
+ctypes.Array[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes.Array*
+args
+Any*¾
+__iter__ctypes.Array.__iter__"0
+typing.Iterator[Any]
+Any"typing.Iterator*ig
+ctypes.Array[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes.Array*¨
+__len__ctypes.Array.__len__"
+builtins.int"builtins.int*ig
+ctypes.Array[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes.Array2Ü
+_length_ctypes.Array._length_á
+_length_ctypes.Array._length_"
+builtins.int"builtins.int*q
+selfg
+ctypes.Array[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes.Array0:builtins.property:abc.abstractmethod@X`Ô
+_length_ctypes.Array._length_"
+None*q
+selfg
+ctypes.Array[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes.Array*'
+value
+builtins.int"builtins.int0:.setter@2Ê
+_type_ctypes.Array._type_š
+_type_ctypes.Array._type_"Y
+Type[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"type*q
+selfg
+ctypes.Array[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes.Array0:builtins.property:abc.abstractmethod@X`
+_type_ctypes.Array._type_"
+None*q
+selfg
+ctypes.Array[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes.Array*d
+valueY
+Type[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"type0:.setter@2ö
+__getitem__ctypes.Array.__getitem__Ð
+__getitem__ctypes.Array.__getitem__"
+Any*ig
+ctypes.Array[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes.Array*
+builtins.int"builtins.int0:typing.overloadXù
+__getitem__ctypes.Array.__getitem__",
+builtins.list[Any]
+Any"builtins.list*ig
+ctypes.Array[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes.Array*" 
+builtins.slice"builtins.slice0:typing.overloadX2’
+__setitem__ctypes.Array.__setitem__Ü
+__setitem__ctypes.Array.__setitem__"
+None*ig
+ctypes.Array[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes.Array*
+builtins.int"builtins.int*	
+Any0:typing.overloadX‰
+__setitem__ctypes.Array.__setitem__"
+None*ig
+ctypes.Array[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes.Array*" 
+builtins.slice"builtins.slice*20
+typing.Iterable[Any]
+Any"typing.Iterable0:typing.overloadXPr9
+rawctypes.Array.raw 
+builtins.bytes"builtins.bytesr$
+valuectypes.Array.value
+Any
+	CFUNCTYPEctypes.CFUNCTYPE"O
+Type[ctypes._FuncPointer]*
+ctypes._FuncPointer"ctypes._FuncPointer"type*y
+restypel
+Union[Type[ctypes._CData],None]=
+Type[ctypes._CData]
+ctypes._CData"ctypes._CData"type
+None*K
+argtypes=
+Type[ctypes._CData]
+ctypes._CData"ctypes._CData"type*/
+	use_errno
+builtins.bool"builtins.bool *4
+use_last_error
+builtins.bool"builtins.bool ¸
+
+PYFUNCTYPEctypes.PYFUNCTYPE"O
+Type[ctypes._FuncPointer]*
+ctypes._FuncPointer"ctypes._FuncPointer"type*y
+restypel
+Union[Type[ctypes._CData],None]=
+Type[ctypes._CData]
+ctypes._CData"ctypes._CData"type
+None*K
+argtypes=
+Type[ctypes._CData]
+ctypes._CData"ctypes._CData"typed
+	addressofctypes.addressof"
+builtins.int"builtins.int*'
+obj
+ctypes._CData"ctypes._CDataÛ
+	alignmentctypes.alignment"
+builtins.int"builtins.int*
+obj_or_type‹
+(Union[ctypes._CData,Type[ctypes._CData]]
+ctypes._CData"ctypes._CData=
+Type[ctypes._CData]
+ctypes._CData"ctypes._CData"type”
+byrefctypes.byref"(
+ctypes._CArgObject"ctypes._CArgObject*'
+obj
+ctypes._CData"ctypes._CData**
+offset
+builtins.int"builtins.int „
+castctypes.cast"L
+ctypes._CastT&
+ctypes._CanCastTo"ctypes._CanCastTo"ctypes._CanCastTo*ª
+obj 
+4Union[ctypes._CData,ctypes._CArgObject,builtins.int]
+ctypes._CData"ctypes._CData(
+ctypes._CArgObject"ctypes._CArgObject
+builtins.int"builtins.int*t
+typk
+Type[ctypes._CastT]L
+ctypes._CastT&
+ctypes._CanCastTo"ctypes._CanCastTo"ctypes._CanCastTo"typeÄ
+create_string_bufferctypes.create_string_buffer"K
+ctypes.Array[ctypes.c_char]
+ctypes.c_char"ctypes.c_char"ctypes.Array*p
+initf
+"Union[builtins.int,builtins.bytes]
+builtins.int"builtins.int 
+builtins.bytes"builtins.bytes*P
+sizeD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None Ã
+create_unicode_bufferctypes.create_unicode_buffer"N
+ctypes.Array[ctypes.c_wchar] 
+ctypes.c_wchar"ctypes.c_wchar"ctypes.Array*j
+init`
+ Union[builtins.int,builtins.str]
+builtins.int"builtins.int
+builtins.str"builtins.str*P
+sizeD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None ;
+	get_errnoctypes.get_errno"
+builtins.int"builtins.intì
+memmovectypes.memmove"
+builtins.int"builtins.int*ì
+dstâ
+WTypeAlias[Union[ctypes._PointerLike,ctypes.Array[Any],ctypes._CArgObject,builtins.int]]ð
+LUnion[ctypes._PointerLike,ctypes.Array[Any],ctypes._CArgObject,builtins.int]*
+ctypes._PointerLike"ctypes._PointerLike*
+ctypes.Array[Any]
+Any"ctypes.Array(
+ctypes._CArgObject"ctypes._CArgObject
+builtins.int"builtins.int"ctypes._CVoidPLike*š
+src
+xTypeAlias[Union[TypeAlias[Union[ctypes._PointerLike,ctypes.Array[Any],ctypes._CArgObject,builtins.int]],builtins.bytes]]ø
+mUnion[TypeAlias[Union[ctypes._PointerLike,ctypes.Array[Any],ctypes._CArgObject,builtins.int]],builtins.bytes]â
+WTypeAlias[Union[ctypes._PointerLike,ctypes.Array[Any],ctypes._CArgObject,builtins.int]]ð
+LUnion[ctypes._PointerLike,ctypes.Array[Any],ctypes._CArgObject,builtins.int]*
+ctypes._PointerLike"ctypes._PointerLike*
+ctypes.Array[Any]
+Any"ctypes.Array(
+ctypes._CArgObject"ctypes._CArgObject
+builtins.int"builtins.int"ctypes._CVoidPLike 
+builtins.bytes"builtins.bytes"ctypes._CVoidConstPLike*'
+count
+builtins.int"builtins.intò
+memsetctypes.memset"
+builtins.int"builtins.int*ì
+dstâ
+WTypeAlias[Union[ctypes._PointerLike,ctypes.Array[Any],ctypes._CArgObject,builtins.int]]ð
+LUnion[ctypes._PointerLike,ctypes.Array[Any],ctypes._CArgObject,builtins.int]*
+ctypes._PointerLike"ctypes._PointerLike*
+ctypes.Array[Any]
+Any"ctypes.Array(
+ctypes._CArgObject"ctypes._CArgObject
+builtins.int"builtins.int"ctypes._CVoidPLike*#
+c
+builtins.int"builtins.int*'
+count
+builtins.int"builtins.int›
+POINTERctypes.POINTER"š
+!Type[ctypes._Pointer[ctypes._CT]]m
+ctypes._Pointer[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes._Pointer"type*c
+typeY
+Type[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"typeÉ
+pointerctypes.pointer"m
+ctypes._Pointer[ctypes._CT]=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CData"ctypes._Pointer*?=
+
+ctypes._CT
+ctypes._CData"ctypes._CData"ctypes._CDatar
+resizectypes.resize"
+None*'
+obj
+ctypes._CData"ctypes._CData*&
+size
+builtins.int"builtins.intd
+	set_errnoctypes.set_errno"
+builtins.int"builtins.int*'
+value
+builtins.int"builtins.intÕ
+sizeofctypes.sizeof"
+builtins.int"builtins.int*
+obj_or_type‹
+(Union[ctypes._CData,Type[ctypes._CData]]
+ctypes._CData"ctypes._CData=
+Type[ctypes._CData]
+ctypes._CData"ctypes._CData"typeŠ
+	string_atctypes.string_at" 
+builtins.bytes"builtins.bytes*ž
+address
+xTypeAlias[Union[TypeAlias[Union[ctypes._PointerLike,ctypes.Array[Any],ctypes._CArgObject,builtins.int]],builtins.bytes]]ø
+mUnion[TypeAlias[Union[ctypes._PointerLike,ctypes.Array[Any],ctypes._CArgObject,builtins.int]],builtins.bytes]â
+WTypeAlias[Union[ctypes._PointerLike,ctypes.Array[Any],ctypes._CArgObject,builtins.int]]ð
+LUnion[ctypes._PointerLike,ctypes.Array[Any],ctypes._CArgObject,builtins.int]*
+ctypes._PointerLike"ctypes._PointerLike*
+ctypes.Array[Any]
+Any"ctypes.Array(
+ctypes._CArgObject"ctypes._CArgObject
+builtins.int"builtins.int"ctypes._CVoidPLike 
+builtins.bytes"builtins.bytes"ctypes._CVoidConstPLike*(
+size
+builtins.int"builtins.int ˆ
+
+wstring_atctypes.wstring_at"
+builtins.str"builtins.str*ž
+address
+xTypeAlias[Union[TypeAlias[Union[ctypes._PointerLike,ctypes.Array[Any],ctypes._CArgObject,builtins.int]],builtins.bytes]]ø
+mUnion[TypeAlias[Union[ctypes._PointerLike,ctypes.Array[Any],ctypes._CArgObject,builtins.int]],builtins.bytes]â
+WTypeAlias[Union[ctypes._PointerLike,ctypes.Array[Any],ctypes._CArgObject,builtins.int]]ð
+LUnion[ctypes._PointerLike,ctypes.Array[Any],ctypes._CArgObject,builtins.int]*
+ctypes._PointerLike"ctypes._PointerLike*
+ctypes.Array[Any]
+Any"ctypes.Array(
+ctypes._CArgObject"ctypes._CArgObject
+builtins.int"builtins.int"ctypes._CVoidPLike 
+builtins.bytes"builtins.bytes"ctypes._CVoidConstPLike*(
+size
+builtins.int"builtins.int *g
+__path__ctypes.__path__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*‚
+__annotations__ctypes.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*@
+RTLD_GLOBAL_ctypes.RTLD_GLOBAL
+builtins.int"builtins.int*>
+
+RTLD_LOCAL_ctypes.RTLD_LOCAL
+builtins.int"builtins.int*A
+DEFAULT_MODEctypes.DEFAULT_MODE
+builtins.int"builtins.int*j
+cdllctypes.cdllU
+!ctypes.LibraryLoader[ctypes.CDLL]
+ctypes.CDLL"ctypes.CDLL"ctypes.LibraryLoader*o
+pydllctypes.pydllX
+"ctypes.LibraryLoader[ctypes.PyDLL]
+ctypes.PyDLL"ctypes.PyDLL"ctypes.LibraryLoader*;
+	pythonapictypes.pythonapi
+ctypes.PyDLL"ctypes.PyDLL*h
+c_bufferctypes.c_bufferK
+CallableType[builtins.function]&
+builtins.function"builtins.function

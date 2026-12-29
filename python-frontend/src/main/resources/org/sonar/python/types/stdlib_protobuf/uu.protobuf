@@ -1,0 +1,53 @@
+
+uuA
+Erroruu.Error"builtins.Exceptionj38j39j310j311j312j313þ
+encode	uu.encode"
+None*µ
+in_file§
+.TypeAlias[Union[builtins.str,typing.BinaryIO]]i
+#Union[builtins.str,typing.BinaryIO]
+builtins.str"builtins.str"
+typing.BinaryIO"typing.BinaryIO"uu._File*¶
+out_file§
+.TypeAlias[Union[builtins.str,typing.BinaryIO]]i
+#Union[builtins.str,typing.BinaryIO]
+builtins.str"builtins.str"
+typing.BinaryIO"typing.BinaryIO"uu._File*P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *P
+modeD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *.
+backtick
+builtins.bool"builtins.bool z38z39z310z311z312z313ö
+decode	uu.decode"
+None*µ
+in_file§
+.TypeAlias[Union[builtins.str,typing.BinaryIO]]i
+#Union[builtins.str,typing.BinaryIO]
+builtins.str"builtins.str"
+typing.BinaryIO"typing.BinaryIO"uu._File*ƒ
+out_fileò
+:Union[TypeAlias[Union[builtins.str,typing.BinaryIO]],None]§
+.TypeAlias[Union[builtins.str,typing.BinaryIO]]i
+#Union[builtins.str,typing.BinaryIO]
+builtins.str"builtins.str"
+typing.BinaryIO"typing.BinaryIO"uu._File
+None *P
+modeD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *+
+quiet
+builtins.bool"builtins.bool z38z39z310z311z312z313*š
+__annotations__uu.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*}
+__all__
+uu.__all__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313

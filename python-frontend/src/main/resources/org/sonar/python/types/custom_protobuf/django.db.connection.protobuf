@@ -1,0 +1,12 @@
+
+django.db.connectionü
+cursordjango.db.connection.cursor"P
+&django.db.backends.utils.CursorWrapper"&django.db.backends.utils.CursorWrapper*
+args
+Any*
+kwargs
+Any*ê
+__annotations__$django.db.connection.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict

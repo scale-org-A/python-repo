@@ -1,0 +1,15 @@
+
+sqlalchemy.orm.session³
+Sessionsqlalchemy.orm.session.Session"*SonarPythonAnalyzerFakeStub.CustomStubBase*Û
+query$sqlalchemy.orm.session.Session.query"8
+sqlalchemy.orm.query.Query"sqlalchemy.orm.query.Query*J
+self@
+sqlalchemy.orm.session.Session"sqlalchemy.orm.session.Session*
+args
+Any*
+kwargs
+Any*’
+__annotations__&sqlalchemy.orm.session.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict

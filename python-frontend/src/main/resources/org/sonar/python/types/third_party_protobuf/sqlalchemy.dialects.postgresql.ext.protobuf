@@ -1,0 +1,66 @@
+
+"sqlalchemy.dialects.postgresql.ext˝
+aggregate_order_by5sqlalchemy.dialects.postgresql.ext.aggregate_order_by"%sqlalchemy.sql.elements.ColumnElement*ñ
+__init__>sqlalchemy.dialects.postgresql.ext.aggregate_order_by.__init__"
+None*x
+selfn
+5sqlalchemy.dialects.postgresql.ext.aggregate_order_by"5sqlalchemy.dialects.postgresql.ext.aggregate_order_by*
+target
+Any*
+order_by
+Anyz38z39z310z311z312z313*Ÿ
+
+self_group@sqlalchemy.dialects.postgresql.ext.aggregate_order_by.self_group"
+Any*x
+selfn
+5sqlalchemy.dialects.postgresql.ext.aggregate_order_by"5sqlalchemy.dialects.postgresql.ext.aggregate_order_by*j
+against[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*Ñ
+get_childrenBsqlalchemy.dialects.postgresql.ext.aggregate_order_by.get_children*
+self*
+
+kwargsz38z39z310z311z312z313j38j39j310j311j312j313rê
+__visit_name__Dsqlalchemy.dialects.postgresql.ext.aggregate_order_by.__visit_name__
+builtins.str"builtins.str*38*39*310*311*312*313rñ
+stringify_dialectGsqlalchemy.dialects.postgresql.ext.aggregate_order_by.stringify_dialect
+builtins.str"builtins.str*38*39*310*311*312*313rk
+target<sqlalchemy.dialects.postgresql.ext.aggregate_order_by.target
+Any*38*39*310*311*312*313rg
+type:sqlalchemy.dialects.postgresql.ext.aggregate_order_by.type
+Any*38*39*310*311*312*313ro
+order_by>sqlalchemy.dialects.postgresql.ext.aggregate_order_by.order_by
+Any*38*39*310*311*312*313©
+
+ExcludeConstraint4sqlalchemy.dialects.postgresql.ext.ExcludeConstraint"0sqlalchemy.sql.schema.ColumnCollectionConstraint*è
+__init__=sqlalchemy.dialects.postgresql.ext.ExcludeConstraint.__init__"
+None*v
+selfl
+4sqlalchemy.dialects.postgresql.ext.ExcludeConstraint"4sqlalchemy.dialects.postgresql.ext.ExcludeConstraint*
+elements
+Any*
+kw
+Anyz38z39z310z311z312z313j38j39j310j311j312j313rè
+__visit_name__Csqlalchemy.dialects.postgresql.ext.ExcludeConstraint.__visit_name__
+builtins.str"builtins.str*38*39*310*311*312*313rh
+where:sqlalchemy.dialects.postgresql.ext.ExcludeConstraint.where
+Any*38*39*310*311*312*313rè
+inherit_cacheBsqlalchemy.dialects.postgresql.ext.ExcludeConstraint.inherit_cache
+builtins.bool"builtins.bool*38*39*310*311*312*313r≠
+create_drop_stringify_dialectRsqlalchemy.dialects.postgresql.ext.ExcludeConstraint.create_drop_stringify_dialect
+builtins.str"builtins.str*38*39*310*311*312*313rp
+	operators>sqlalchemy.dialects.postgresql.ext.ExcludeConstraint.operators
+Any*38*39*310*311*312*313rh
+using:sqlalchemy.dialects.postgresql.ext.ExcludeConstraint.using
+Any*38*39*310*311*312*313rd
+ops8sqlalchemy.dialects.postgresql.ext.ExcludeConstraint.ops
+Any*38*39*310*311*312*313f
+	array_agg,sqlalchemy.dialects.postgresql.ext.array_agg*
+arg*
+kwz38z39z310z311z312z313*∫
+__annotations__2sqlalchemy.dialects.postgresql.ext.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

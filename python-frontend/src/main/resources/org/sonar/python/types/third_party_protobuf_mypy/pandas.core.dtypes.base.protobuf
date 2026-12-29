@@ -1,0 +1,79 @@
+
+pandas.core.dtypes.base­
+ExtensionDtype&pandas.core.dtypes.base.ExtensionDtype"builtins.object*Ò
+na_value/pandas.core.dtypes.base.ExtensionDtype.na_value""
+builtins.object"builtins.object*Z
+selfP
+&pandas.core.dtypes.base.ExtensionDtype"&pandas.core.dtypes.base.ExtensionDtype0:builtins.property`*™
+kind+pandas.core.dtypes.base.ExtensionDtype.kind"ğ
+øUnion[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str*Z
+selfP
+&pandas.core.dtypes.base.ExtensionDtype"&pandas.core.dtypes.base.ExtensionDtype0:builtins.property`*¬
+names,pandas.core.dtypes.base.ExtensionDtype.names"
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None*Z
+selfP
+&pandas.core.dtypes.base.ExtensionDtype"&pandas.core.dtypes.base.ExtensionDtype0:builtins.property`*Ê
+empty,pandas.core.dtypes.base.ExtensionDtype.empty"ˆ
+,Type[pandas.core.arrays.base.ExtensionArray]P
+&pandas.core.arrays.base.ExtensionArray"&pandas.core.arrays.base.ExtensionArray"type*Z
+selfP
+&pandas.core.dtypes.base.ExtensionDtype"&pandas.core.dtypes.base.ExtensionDtype*«
+size 
+0Union[builtins.int,builtins.tuple[builtins.int]]
+builtins.int"builtins.intL
+builtins.tuple[builtins.int]
+builtins.int"builtins.int"builtins.tuple*
+construct_array_type;pandas.core.dtypes.base.ExtensionDtype.construct_array_type"ˆ
+,Type[pandas.core.arrays.base.ExtensionArray]P
+&pandas.core.arrays.base.ExtensionArray"&pandas.core.arrays.base.ExtensionArray"type*’
+clsˆ
+,Type[pandas.core.dtypes.base.ExtensionDtype]P
+&pandas.core.dtypes.base.ExtensionDtype"&pandas.core.dtypes.base.ExtensionDtype"type0:builtins.classmethodp*€
+construct_from_string<pandas.core.dtypes.base.ExtensionDtype.construct_from_string"P
+&pandas.core.dtypes.base.ExtensionDtype"&pandas.core.dtypes.base.ExtensionDtype*’
+clsˆ
+,Type[pandas.core.dtypes.base.ExtensionDtype]P
+&pandas.core.dtypes.base.ExtensionDtype"&pandas.core.dtypes.base.ExtensionDtype"type*(
+string
+builtins.str"builtins.str0:builtins.classmethodp*¹
+is_dtype/pandas.core.dtypes.base.ExtensionDtype.is_dtype"
+builtins.bool"builtins.bool*’
+clsˆ
+,Type[pandas.core.dtypes.base.ExtensionDtype]P
+&pandas.core.dtypes.base.ExtensionDtype"&pandas.core.dtypes.base.ExtensionDtype"type*-
+dtype"
+builtins.object"builtins.object0:builtins.classmethodprS
+type+pandas.core.dtypes.base.ExtensionDtype.type
+builtins.type"builtins.typerQ
+name+pandas.core.dtypes.base.ExtensionDtype.name
+builtins.str"builtins.strn
+StorageExtensionDtype-pandas.core.dtypes.base.StorageExtensionDtype"&pandas.core.dtypes.base.ExtensionDtype*“
+__annotations__'pandas.core.dtypes.base.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict

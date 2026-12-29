@@ -1,0 +1,48 @@
+
+setuptools.archive_util‰
+UnrecognizedFormat*setuptools.archive_util.UnrecognizedFormat"+setuptools._distutils.errors.DistutilsErrorj38j39j310j311j312j313f
+default_filter&setuptools.archive_util.default_filter*
+src*
+dstz38z39z310z311z312z313›
+unpack_archive&setuptools.archive_util.unpack_archive"
+None*
+filename
+Any*
+extract_dir
+Any*
+progress_filter
+Any *j
+drivers[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313³
+unpack_directory(setuptools.archive_util.unpack_directory"
+None*
+filename
+Any*
+extract_dir
+Any*
+progress_filter
+Any z38z39z310z311z312z313¯
+unpack_zipfile&setuptools.archive_util.unpack_zipfile"
+None*
+filename
+Any*
+extract_dir
+Any*
+progress_filter
+Any z38z39z310z311z312z313Š
+unpack_tarfile&setuptools.archive_util.unpack_tarfile*
+filename*
+extract_dir*
+progress_filter z38z39z310z311z312z313*¯
+__annotations__'setuptools.archive_util.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*’
+__all__setuptools.archive_util.__all__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313*e
+extraction_drivers*setuptools.archive_util.extraction_drivers
+Any*38*39*310*311*312*313

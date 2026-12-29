@@ -1,0 +1,142 @@
+
+timeit£
+Timertimeit.Timer"builtins.object*∫
+__init__timeit.Timer.__init__"
+None*&
+self
+timeit.Timer"timeit.Timer*Ç
+stmtı
+>TypeAlias[Union[builtins.str,CallableType[builtins.function]]]¢
+3Union[builtins.str,CallableType[builtins.function]]
+builtins.str"builtins.strK
+CallableType[builtins.function]&
+builtins.function"builtins.function"timeit._Stmt *É
+setupı
+>TypeAlias[Union[builtins.str,CallableType[builtins.function]]]¢
+3Union[builtins.str,CallableType[builtins.function]]
+builtins.str"builtins.strK
+CallableType[builtins.function]&
+builtins.function"builtins.function"timeit._Stmt *ò
+timerä
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"timeit._Timer *¢
+globalsí
++Union[builtins.dict[builtins.str,Any],None]W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict
+None z38z39z310z311z312z313*ı
+	print_exctimeit.Timer.print_exc"
+None*&
+self
+timeit.Timer"timeit.Timer*Å
+fileu
+#Union[typing.IO[builtins.str],None]B
+typing.IO[builtins.str]
+builtins.str"builtins.str"	typing.IO
+None z38z39z310z311z312z313*Ø
+timeittimeit.Timer.timeit" 
+builtins.float"builtins.float*&
+self
+timeit.Timer"timeit.Timer**
+number
+builtins.int"builtins.int z38z39z310z311z312z313*ã
+repeattimeit.Timer.repeat"P
+builtins.list[builtins.float] 
+builtins.float"builtins.float"builtins.list*&
+self
+timeit.Timer"timeit.Timer**
+repeat
+builtins.int"builtins.int **
+number
+builtins.int"builtins.int z38z39z310z311z312z313*È
+	autorangetimeit.Timer.autorange"f
+"Tuple[builtins.int,builtins.float]
+builtins.int"builtins.int 
+builtins.float"builtins.float*&
+self
+timeit.Timer"timeit.Timer*ó
+callbackÜ
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None z38z39z310z311z312z313j38j39j310j311j312j313Ã
+timeittimeit.timeit" 
+builtins.float"builtins.float*Ç
+stmtı
+>TypeAlias[Union[builtins.str,CallableType[builtins.function]]]¢
+3Union[builtins.str,CallableType[builtins.function]]
+builtins.str"builtins.strK
+CallableType[builtins.function]&
+builtins.function"builtins.function"timeit._Stmt *É
+setupı
+>TypeAlias[Union[builtins.str,CallableType[builtins.function]]]¢
+3Union[builtins.str,CallableType[builtins.function]]
+builtins.str"builtins.strK
+CallableType[builtins.function]&
+builtins.function"builtins.function"timeit._Stmt *ò
+timerä
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"timeit._Timer **
+number
+builtins.int"builtins.int *¢
+globalsí
++Union[builtins.dict[builtins.str,Any],None]W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict
+None z38z39z310z311z312z313®
+repeattimeit.repeat"P
+builtins.list[builtins.float] 
+builtins.float"builtins.float"builtins.list*Ç
+stmtı
+>TypeAlias[Union[builtins.str,CallableType[builtins.function]]]¢
+3Union[builtins.str,CallableType[builtins.function]]
+builtins.str"builtins.strK
+CallableType[builtins.function]&
+builtins.function"builtins.function"timeit._Stmt *É
+setupı
+>TypeAlias[Union[builtins.str,CallableType[builtins.function]]]¢
+3Union[builtins.str,CallableType[builtins.function]]
+builtins.str"builtins.strK
+CallableType[builtins.function]&
+builtins.function"builtins.function"timeit._Stmt *ò
+timerä
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"timeit._Timer **
+repeat
+builtins.int"builtins.int **
+number
+builtins.int"builtins.int *¢
+globalsí
++Union[builtins.dict[builtins.str,Any],None]W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict
+None z38z39z310z311z312z313Ì
+maintimeit.main"
+None*î
+argsá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *ö
+_wrap_timerÜ
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None z38z39z310z311z312z313*û
+__annotations__timeit.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*Å
+__all__timeit.__all__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313*Œ
+default_timertimeit.default_timerä
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"timeit._Timer*38*39*310*311*312*313

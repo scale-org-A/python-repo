@@ -1,0 +1,62 @@
+
+faulthandlerm
+cancel_dump_traceback_later(faulthandler.cancel_dump_traceback_later"
+Nonez38z39z310z311z312z313E
+disablefaulthandler.disable"
+Nonez38z39z310z311z312z313á
+dump_tracebackfaulthandler.dump_traceback"
+None*Ø
+fileË
+2TypeAlias[Union[builtins.int,_typeshed.HasFileno]]u
+'Union[builtins.int,_typeshed.HasFileno]
+builtins.int"builtins.int*
+_typeshed.HasFileno"_typeshed.HasFileno"_typeshed.FileDescriptorLike *1
+all_threads
+builtins.bool"builtins.bool z38z39z310z311z312z313Ã
+dump_traceback_later!faulthandler.dump_traceback_later"
+None*-
+timeout 
+builtins.float"builtins.float*,
+repeat
+builtins.bool"builtins.bool *Ø
+fileË
+2TypeAlias[Union[builtins.int,_typeshed.HasFileno]]u
+'Union[builtins.int,_typeshed.HasFileno]
+builtins.int"builtins.int*
+_typeshed.HasFileno"_typeshed.HasFileno"_typeshed.FileDescriptorLike **
+exit
+builtins.bool"builtins.bool z38z39z310z311z312z313Ñ
+enablefaulthandler.enable"
+None*Ø
+fileË
+2TypeAlias[Union[builtins.int,_typeshed.HasFileno]]u
+'Union[builtins.int,_typeshed.HasFileno]
+builtins.int"builtins.int*
+_typeshed.HasFileno"_typeshed.HasFileno"_typeshed.FileDescriptorLike *1
+all_threads
+builtins.bool"builtins.bool z38z39z310z311z312z313a
+
+is_enabledfaulthandler.is_enabled"
+builtins.bool"builtins.boolz38z39z310z311z312z313¬
+registerfaulthandler.register"
+None*(
+signum
+builtins.int"builtins.int*Ø
+fileË
+2TypeAlias[Union[builtins.int,_typeshed.HasFileno]]u
+'Union[builtins.int,_typeshed.HasFileno]
+builtins.int"builtins.int*
+_typeshed.HasFileno"_typeshed.HasFileno"_typeshed.FileDescriptorLike *1
+all_threads
+builtins.bool"builtins.bool *+
+chain
+builtins.bool"builtins.bool z38z39z310z311z312z313u
+
+unregisterfaulthandler.unregister"
+None*(
+signum
+builtins.int"builtins.intz38z39z310z311z312z313*¤
+__annotations__faulthandler.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

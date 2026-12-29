@@ -1,0 +1,64 @@
+
+distutils.archive_utilğ
+make_archive#distutils.archive_util.make_archive"
+builtins.str"builtins.str*+
+	base_name
+builtins.str"builtins.str*(
+format
+builtins.str"builtins.str*T
+root_dirD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *T
+base_dirD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *+
+verbose
+builtins.int"builtins.int *+
+dry_run
+builtins.int"builtins.int *Q
+ownerD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *Q
+groupD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None z38z39z310z311z312z313œ
+make_tarball#distutils.archive_util.make_tarball"
+builtins.str"builtins.str*+
+	base_name
+builtins.str"builtins.str**
+base_dir
+builtins.str"builtins.str*T
+compressD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *+
+verbose
+builtins.int"builtins.int *+
+dry_run
+builtins.int"builtins.int *Q
+ownerD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *Q
+groupD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None z38z39z310z311z312z313 
+make_zipfile#distutils.archive_util.make_zipfile"
+builtins.str"builtins.str*+
+	base_name
+builtins.str"builtins.str**
+base_dir
+builtins.str"builtins.str*+
+verbose
+builtins.int"builtins.int *+
+dry_run
+builtins.int"builtins.int z38z39z310z311z312z313*®
+__annotations__&distutils.archive_util.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

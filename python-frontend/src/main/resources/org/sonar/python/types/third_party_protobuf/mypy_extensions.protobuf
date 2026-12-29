@@ -1,0 +1,198 @@
+
+mypy_extensions¬
+
+_TypedDictmypy_extensions._TypedDict"typing.Mapping*Ä
+copymypy_extensions._TypedDict.copy"y
+mypy_extensions._TypedDict.Self8
+mypy_extensions._TypedDict"mypy_extensions._TypedDict"mypy_extensions._TypedDict*ƒ
+selfy
+mypy_extensions._TypedDict.Self8
+mypy_extensions._TypedDict"mypy_extensions._TypedDict"mypy_extensions._TypedDictz38z39z310z311z312z313*ý
+
+setdefault%mypy_extensions._TypedDict.setdefault""
+builtins.object"builtins.object*B
+self8
+mypy_extensions._TypedDict"mypy_extensions._TypedDict*
+k
+NoReturn
+*/
+default"
+builtins.object"builtins.objectz38z39z310z311z312z313*š
+popmypy_extensions._TypedDict.pop""
+builtins.object"builtins.object*B
+self8
+mypy_extensions._TypedDict"mypy_extensions._TypedDict*
+k
+NoReturn
+*Z
+defaultK
+mypy_extensions._T"
+builtins.object"builtins.object"builtins.object z38z39z310z311z312z313*Ô
+update!mypy_extensions._TypedDict.update"
+None*ƒ
+selfy
+mypy_extensions._TypedDict.Self8
+mypy_extensions._TypedDict"mypy_extensions._TypedDict"mypy_extensions._TypedDict*{y
+mypy_extensions._TypedDict.Self8
+mypy_extensions._TypedDict"mypy_extensions._TypedDict"mypy_extensions._TypedDictz38z39z310z311z312z313*¦
+items mypy_extensions._TypedDict.items"š
+9_collections_abc.dict_items[builtins.str,builtins.object]
+builtins.str"builtins.str"
+builtins.object"builtins.object"_collections_abc.dict_items*B
+self8
+mypy_extensions._TypedDict"mypy_extensions._TypedDictz38z39z310z311z312z313*¢
+keysmypy_extensions._TypedDict.keys"˜
+8_collections_abc.dict_keys[builtins.str,builtins.object]
+builtins.str"builtins.str"
+builtins.object"builtins.object"_collections_abc.dict_keys*B
+self8
+mypy_extensions._TypedDict"mypy_extensions._TypedDictz38z39z310z311z312z313*ª
+values!mypy_extensions._TypedDict.values"œ
+:_collections_abc.dict_values[builtins.str,builtins.object]
+builtins.str"builtins.str"
+builtins.object"builtins.object"_collections_abc.dict_values*B
+self8
+mypy_extensions._TypedDict"mypy_extensions._TypedDictz38z39z310z311z312z313*§
+__delitem__&mypy_extensions._TypedDict.__delitem__"
+None*:8
+mypy_extensions._TypedDict"mypy_extensions._TypedDict*
+NoReturn
+z38z39z310z311z312z313*¸
+__or__!mypy_extensions._TypedDict.__or__"y
+mypy_extensions._TypedDict.Self8
+mypy_extensions._TypedDict"mypy_extensions._TypedDict"mypy_extensions._TypedDict*{y
+mypy_extensions._TypedDict.Self8
+mypy_extensions._TypedDict"mypy_extensions._TypedDict"mypy_extensions._TypedDict*{y
+mypy_extensions._TypedDict.Self8
+mypy_extensions._TypedDict"mypy_extensions._TypedDict"mypy_extensions._TypedDictz39z310z311z312z313*º
+__ior__"mypy_extensions._TypedDict.__ior__"y
+mypy_extensions._TypedDict.Self8
+mypy_extensions._TypedDict"mypy_extensions._TypedDict"mypy_extensions._TypedDict*{y
+mypy_extensions._TypedDict.Self8
+mypy_extensions._TypedDict"mypy_extensions._TypedDict"mypy_extensions._TypedDict*{y
+mypy_extensions._TypedDict.Self8
+mypy_extensions._TypedDict"mypy_extensions._TypedDict"mypy_extensions._TypedDictz39z310z311z312z3138@babc.ABCMetaj38j39j310j311j312j313rm
+	__total__$mypy_extensions._TypedDict.__total__
+builtins.bool"builtins.bool*38*39*310*311*312*313Q
+NoReturnmypy_extensions.NoReturn"builtins.objectj38j39j310j311j312j313]
+FlexibleAliasmypy_extensions.FlexibleAlias"builtins.objectPj38j39j310j311j312j313¦
+	TypedDictmypy_extensions.TypedDict"ˆ
+%Type[builtins.dict[builtins.str,Any]]W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict"type**
+typename
+builtins.str"builtins.str*~
+fieldsr
+%builtins.dict[builtins.str,Type[Any]]
+builtins.str"builtins.str
+	Type[Any]
+Any"type"builtins.dict*+
+total
+builtins.bool"builtins.bool z38z39z310z311z312z313Ý
+traitmypy_extensions.trait"K
+mypy_extensions._T"
+builtins.object"builtins.object"builtins.object*T
+clsK
+mypy_extensions._T"
+builtins.object"builtins.object"builtins.objectz38z39z310z311z312z313Ø
+
+mypyc_attrmypy_extensions.mypyc_attr"8
+_typeshed.IdentityFunction"_typeshed.IdentityFunction*'
+attrs
+builtins.str"builtins.str*/
+kwattrs"
+builtins.object"builtins.objectz38z39z310z311z312z313"ë
+Argmypy_extensions.Arg¥
+Argmypy_extensions.Arg"K
+mypy_extensions._T"
+builtins.object"builtins.object"builtins.object*U
+typeK
+mypy_extensions._T"
+builtins.object"builtins.object"builtins.object*P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadXŠ
+Argmypy_extensions.Arg"
+Any*P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadX"38"39"310"311"312"313"•
+
+DefaultArgmypy_extensions.DefaultArg³
+
+DefaultArgmypy_extensions.DefaultArg"K
+mypy_extensions._T"
+builtins.object"builtins.object"builtins.object*U
+typeK
+mypy_extensions._T"
+builtins.object"builtins.object"builtins.object*P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadX˜
+
+DefaultArgmypy_extensions.DefaultArg"
+Any*P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadX"38"39"310"311"312"313"‰
+NamedArgmypy_extensions.NamedArg¯
+NamedArgmypy_extensions.NamedArg"K
+mypy_extensions._T"
+builtins.object"builtins.object"builtins.object*U
+typeK
+mypy_extensions._T"
+builtins.object"builtins.object"builtins.object*P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadX”
+NamedArgmypy_extensions.NamedArg"
+Any*P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadX"38"39"310"311"312"313"³
+DefaultNamedArgmypy_extensions.DefaultNamedArg½
+DefaultNamedArgmypy_extensions.DefaultNamedArg"K
+mypy_extensions._T"
+builtins.object"builtins.object"builtins.object*U
+typeK
+mypy_extensions._T"
+builtins.object"builtins.object"builtins.object*P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadX¢
+DefaultNamedArgmypy_extensions.DefaultNamedArg"
+Any*P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadX"38"39"310"311"312"313"Ø
+VarArgmypy_extensions.VarArgÙ
+VarArgmypy_extensions.VarArg"K
+mypy_extensions._T"
+builtins.object"builtins.object"builtins.object*U
+typeK
+mypy_extensions._T"
+builtins.object"builtins.object"builtins.object0:typing.overloadX>
+VarArgmypy_extensions.VarArg"
+Any0:typing.overloadX"38"39"310"311"312"313"Ò
+KwArgmypy_extensions.KwArg×
+KwArgmypy_extensions.KwArg"K
+mypy_extensions._T"
+builtins.object"builtins.object"builtins.object*U
+typeK
+mypy_extensions._T"
+builtins.object"builtins.object"builtins.object0:typing.overloadX<
+KwArgmypy_extensions.KwArg"
+Any0:typing.overloadX"38"39"310"311"312"313*§
+__annotations__mypy_extensions.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

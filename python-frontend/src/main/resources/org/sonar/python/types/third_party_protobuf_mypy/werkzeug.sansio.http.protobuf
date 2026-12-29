@@ -1,0 +1,87 @@
+
+werkzeug.sansio.http™
+is_resource_modified)werkzeug.sansio.http.is_resource_modified"
+builtins.bool"builtins.bool*V
+
+http_rangeD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *Y
+http_if_rangeD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *b
+http_if_modified_sinceD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *^
+http_if_none_matchD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *Y
+http_if_matchD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *P
+etagD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *V
+dataJ
+Union[builtins.bytes,None] 
+builtins.bytes"builtins.bytes
+None *ì
+last_modified~
+*Union[datetime.datetime,builtins.str,None]&
+datetime.datetime"datetime.datetime
+builtins.str"builtins.str
+None *5
+ignore_if_range
+builtins.bool"builtins.bool ∏
+_cookie_unslash_replace,werkzeug.sansio.http._cookie_unslash_replace" 
+builtins.bytes"builtins.bytes*M
+mF
+re.Match[builtins.bytes] 
+builtins.bytes"builtins.bytes"re.Matchâ
+parse_cookie!werkzeug.sansio.http.parse_cookie"≥
+Gwerkzeug.datastructures.structures.MultiDict[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str",werkzeug.datastructures.structures.MultiDict*R
+cookieD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *S
+charsetD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *R
+errorsD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *¢
+clsñ
+GUnion[Type[werkzeug.datastructures.structures.MultiDict[Any,Any]],None]æ
+;Type[werkzeug.datastructures.structures.MultiDict[Any,Any]]w
+5werkzeug.datastructures.structures.MultiDict[Any,Any]
+Any
+Any",werkzeug.datastructures.structures.MultiDict"type
+None *ê
+__annotations__$werkzeug.sansio.http.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*
+ttyping *o
+_etag_rewerkzeug.sansio.http._etag_reD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.Pattern*s
+
+_cookie_rewerkzeug.sansio.http._cookie_reD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.Pattern*â
+_cookie_unslash_re'werkzeug.sansio.http._cookie_unslash_reJ
+re.Pattern[builtins.bytes] 
+builtins.bytes"builtins.bytes"
+re.Pattern*
+dswerkzeug.datastructures 

@@ -1,0 +1,30 @@
+
+markdown.postprocessors°
+Postprocessor%markdown.postprocessors.Postprocessor"markdown.util.Processor*Â
+run)markdown.postprocessors.Postprocessor.run"
+Any*X
+selfN
+%markdown.postprocessors.Postprocessor"%markdown.postprocessors.Postprocessor*
+text
+Anyz38z39z310z311z312z313j38j39j310j311j312j313‚
+RawHtmlPostprocessor,markdown.postprocessors.RawHtmlPostprocessor"%markdown.postprocessors.Postprocessor*y
+isblocklevel9markdown.postprocessors.RawHtmlPostprocessor.isblocklevel*
+self*
+htmlz38z39z310z311z312z313j38j39j310j311j312j313“
+AndSubstitutePostprocessor2markdown.postprocessors.AndSubstitutePostprocessor"%markdown.postprocessors.Postprocessorj38j39j310j311j312j313•
+UnescapePostprocessor-markdown.postprocessors.UnescapePostprocessor"%markdown.postprocessors.Postprocessor*o
+unescape6markdown.postprocessors.UnescapePostprocessor.unescape*
+self*
+mz38z39z310z311z312z313j38j39j310j311j312j313r˜
+RE0markdown.postprocessors.UnescapePostprocessor.RED
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.Pattern*38*39*310*311*312*313t
+build_postprocessors,markdown.postprocessors.build_postprocessors*
+md*
+
+kwargsz38z39z310z311z312z313*¯
+__annotations__'markdown.postprocessors.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

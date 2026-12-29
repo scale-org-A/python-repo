@@ -1,0 +1,120 @@
+
+slumber.serializeì
+BaseSerializer slumber.serialize.BaseSerializer"builtins.object*œ
+get_content_type1slumber.serialize.BaseSerializer.get_content_type"
+builtins.str"builtins.str*N
+selfD
+ slumber.serialize.BaseSerializer" slumber.serialize.BaseSerializerz38z39z310z311z312z313*µ
+loads&slumber.serialize.BaseSerializer.loads"
+Any*N
+selfD
+ slumber.serialize.BaseSerializer" slumber.serialize.BaseSerializer*é
+dataÉ
+@TypeAlias[Union[builtins.str,builtins.bytes,builtins.bytearray]]£
+5Union[builtins.str,builtins.bytes,builtins.bytearray]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray"slumber.serialize._Dataz38z39z310z311z312z313*µ
+dumps&slumber.serialize.BaseSerializer.dumps"
+Any*N
+selfD
+ slumber.serialize.BaseSerializer" slumber.serialize.BaseSerializer*é
+dataÉ
+@TypeAlias[Union[builtins.str,builtins.bytes,builtins.bytearray]]£
+5Union[builtins.str,builtins.bytes,builtins.bytearray]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray"slumber.serialize._Dataz38z39z310z311z312z313j38j39j310j311j312j313rﬂ
+content_types.slumber.serialize.BaseSerializer.content_typesÅ
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None*38*39*310*311*312*313rç
+key$slumber.serialize.BaseSerializer.keyD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*38*39*310*311*312*313Å
+JsonSerializer slumber.serialize.JsonSerializer" slumber.serialize.BaseSerializerj38j39j310j311j312j313rß
+content_types.slumber.serialize.JsonSerializer.content_typesJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313re
+key$slumber.serialize.JsonSerializer.key
+builtins.str"builtins.str*38*39*310*311*312*313Å
+YamlSerializer slumber.serialize.YamlSerializer" slumber.serialize.BaseSerializerj38j39j310j311j312j313rß
+content_types.slumber.serialize.YamlSerializer.content_typesJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313re
+key$slumber.serialize.YamlSerializer.key
+builtins.str"builtins.str*38*39*310*311*312*313±
+
+Serializerslumber.serialize.Serializer"builtins.object*›
+__init__%slumber.serialize.Serializer.__init__"
+None*F
+self<
+slumber.serialize.Serializer"slumber.serialize.Serializer*S
+defaultD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *Ê
+serializers“
+;Union[builtins.list[slumber.serialize.BaseSerializer],None]Ü
+/builtins.list[slumber.serialize.BaseSerializer]D
+ slumber.serialize.BaseSerializer" slumber.serialize.BaseSerializer"builtins.list
+None z38z39z310z311z312z313*ì
+get_serializer+slumber.serialize.Serializer.get_serializer"D
+ slumber.serialize.BaseSerializer" slumber.serialize.BaseSerializer*F
+self<
+slumber.serialize.Serializer"slumber.serialize.Serializer*P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *X
+content_typeD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None z38z39z310z311z312z313*˝
+loads"slumber.serialize.Serializer.loads"
+Any*F
+self<
+slumber.serialize.Serializer"slumber.serialize.Serializer*é
+dataÉ
+@TypeAlias[Union[builtins.str,builtins.bytes,builtins.bytearray]]£
+5Union[builtins.str,builtins.bytes,builtins.bytearray]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray"slumber.serialize._Data*R
+formatD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None z38z39z310z311z312z313*˝
+dumps"slumber.serialize.Serializer.dumps"
+Any*F
+self<
+slumber.serialize.Serializer"slumber.serialize.Serializer*é
+dataÉ
+@TypeAlias[Union[builtins.str,builtins.bytes,builtins.bytearray]]£
+5Union[builtins.str,builtins.bytes,builtins.bytearray]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray"slumber.serialize._Data*R
+formatD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None z38z39z310z311z312z313*ó
+get_content_type-slumber.serialize.Serializer.get_content_type"
+builtins.str"builtins.str*F
+self<
+slumber.serialize.Serializer"slumber.serialize.Serializer*R
+formatD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None z38z39z310z311z312z313j38j39j310j311j312j313r‹
+serializers(slumber.serialize.Serializer.serializersÜ
+/builtins.list[slumber.serialize.BaseSerializer]D
+ slumber.serialize.BaseSerializer" slumber.serialize.BaseSerializer"builtins.list*38*39*310*311*312*313ri
+default$slumber.serialize.Serializer.default
+builtins.str"builtins.str*38*39*310*311*312*313*©
+__annotations__!slumber.serialize.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

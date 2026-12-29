@@ -1,0 +1,672 @@
+
+operatorı
+
+attrgetter_operator.attrgetter"builtins.object*ö
+__call___operator.attrgetter.__call__"H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object*í
+selfá
+%_operator.attrgetter[_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator.attrgetter*
+obj
+Any2û
+__new___operator.attrgetter.__new__Ï
+__new___operator.attrgetter.__new__":
+_operator.attrgetter[Any]
+Any"_operator.attrgetter*…
+clsø
++Type[_operator.attrgetter[_operator._T_co]]á
+%_operator.attrgetter[_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator.attrgetter"type*&
+attr
+builtins.str"builtins.str0:typing.overloadX¥
+__new___operator.attrgetter.__new__"b
+$_operator.attrgetter[Tuple[Any,Any]]$
+Tuple[Any,Any]
+Any
+Any"_operator.attrgetter*…
+clsø
++Type[_operator.attrgetter[_operator._T_co]]á
+%_operator.attrgetter[_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator.attrgetter"type*&
+attr
+builtins.str"builtins.str*
+builtins.str"builtins.str0:typing.overloadXÂ
+__new___operator.attrgetter.__new__"s
+(_operator.attrgetter[Tuple[Any,Any,Any]]1
+Tuple[Any,Any,Any]
+Any
+Any
+Any"_operator.attrgetter*…
+clsø
++Type[_operator.attrgetter[_operator._T_co]]á
+%_operator.attrgetter[_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator.attrgetter"type*&
+attr
+builtins.str"builtins.str*
+builtins.str"builtins.str*
+builtins.str"builtins.str0:typing.overloadXó
+__new___operator.attrgetter.__new__"Ñ
+,_operator.attrgetter[Tuple[Any,Any,Any,Any]]>
+Tuple[Any,Any,Any,Any]
+Any
+Any
+Any
+Any"_operator.attrgetter*…
+clsø
++Type[_operator.attrgetter[_operator._T_co]]á
+%_operator.attrgetter[_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator.attrgetter"type*&
+attr
+builtins.str"builtins.str*
+builtins.str"builtins.str*
+builtins.str"builtins.str*
+builtins.str"builtins.str0:typing.overloadXÃ
+__new___operator.attrgetter.__new__"q
+)_operator.attrgetter[builtins.tuple[Any]].
+builtins.tuple[Any]
+Any"builtins.tuple"_operator.attrgetter*…
+clsø
++Type[_operator.attrgetter[_operator._T_co]]á
+%_operator.attrgetter[_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator.attrgetter"type*&
+attr
+builtins.str"builtins.str*'
+attrs
+builtins.str"builtins.str0:typing.overloadX8P¿"
+
+itemgetter_operator.itemgetter"builtins.object*£
+__call___operator.itemgetter.__call__"
+Any*í
+selfá
+%_operator.itemgetter[_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator.itemgetter*Z
+objQ
+"_typeshed.SupportsGetItem[Any,Any]
+Any
+Any"_typeshed.SupportsGetItem2‡
+__new___operator.itemgetter.__new__Ê
+__new___operator.itemgetter.__new__"á
+%_operator.itemgetter[_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator.itemgetter*…
+clsø
++Type[_operator.itemgetter[_operator._T_co]]á
+%_operator.itemgetter[_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator.itemgetter"type*R
+itemH
+_operator._T_co"
+builtins.object"builtins.object"builtins.object0:typing.overloadX¿
+__new___operator.itemgetter.__new__"ï
+<_operator.itemgetter[Tuple[_operator._T_co,_operator._T_co]]æ
+&Tuple[_operator._T_co,_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.objectH
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator.itemgetter*…
+clsø
++Type[_operator.itemgetter[_operator._T_co]]á
+%_operator.itemgetter[_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator.itemgetter"type*R
+itemH
+_operator._T_co"
+builtins.object"builtins.object"builtins.object*JH
+_operator._T_co"
+builtins.object"builtins.object"builtins.object0:typing.overloadXˆ
+__new___operator.itemgetter.__new__"ˇ
+L_operator.itemgetter[Tuple[_operator._T_co,_operator._T_co,_operator._T_co]]ò
+6Tuple[_operator._T_co,_operator._T_co,_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.objectH
+_operator._T_co"
+builtins.object"builtins.object"builtins.objectH
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator.itemgetter*…
+clsø
++Type[_operator.itemgetter[_operator._T_co]]á
+%_operator.itemgetter[_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator.itemgetter"type*R
+itemH
+_operator._T_co"
+builtins.object"builtins.object"builtins.object*JH
+_operator._T_co"
+builtins.object"builtins.object"builtins.object*JH
+_operator._T_co"
+builtins.object"builtins.object"builtins.object0:typing.overloadX¨
+__new___operator.itemgetter.__new__"È
+\_operator.itemgetter[Tuple[_operator._T_co,_operator._T_co,_operator._T_co,_operator._T_co]]Ú
+FTuple[_operator._T_co,_operator._T_co,_operator._T_co,_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.objectH
+_operator._T_co"
+builtins.object"builtins.object"builtins.objectH
+_operator._T_co"
+builtins.object"builtins.object"builtins.objectH
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator.itemgetter*…
+clsø
++Type[_operator.itemgetter[_operator._T_co]]á
+%_operator.itemgetter[_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator.itemgetter"type*R
+itemH
+_operator._T_co"
+builtins.object"builtins.object"builtins.object*JH
+_operator._T_co"
+builtins.object"builtins.object"builtins.object*JH
+_operator._T_co"
+builtins.object"builtins.object"builtins.object*JH
+_operator._T_co"
+builtins.object"builtins.object"builtins.object0:typing.overloadX‚
+__new___operator.itemgetter.__new__" 
+5_operator.itemgetter[builtins.tuple[_operator._T_co]]{
+builtins.tuple[_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"builtins.tuple"_operator.itemgetter*…
+clsø
++Type[_operator.itemgetter[_operator._T_co]]á
+%_operator.itemgetter[_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator.itemgetter"type*R
+itemH
+_operator._T_co"
+builtins.object"builtins.object"builtins.object*JH
+_operator._T_co"
+builtins.object"builtins.object"builtins.object*JH
+_operator._T_co"
+builtins.object"builtins.object"builtins.object*JH
+_operator._T_co"
+builtins.object"builtins.object"builtins.object*S
+itemsH
+_operator._T_co"
+builtins.object"builtins.object"builtins.object0:typing.overloadX8P˙
+methodcaller_operator.methodcaller"builtins.object*π
+__init___operator.methodcaller.__init__"
+None*:
+self0
+_operator.methodcaller"_operator.methodcaller*
+builtins.str"builtins.str*
+args
+Any*
+kwargs
+Any*Ç
+__call___operator.methodcaller.__call__"
+Any*:
+self0
+_operator.methodcaller"_operator.methodcaller*
+obj
+Any8À
+lt_operator.lt"
+Any*ïí
+ÅTypeAlias[Union[_operator._SupportsDunderLE,_operator._SupportsDunderGE,_operator._SupportsDunderGT,_operator._SupportsDunderLT]]Í
+vUnion[_operator._SupportsDunderLE,_operator._SupportsDunderGE,_operator._SupportsDunderGT,_operator._SupportsDunderLT]:
+_operator._SupportsDunderLE"_operator._SupportsDunderLE:
+_operator._SupportsDunderGE"_operator._SupportsDunderGE:
+_operator._SupportsDunderGT"_operator._SupportsDunderGT:
+_operator._SupportsDunderLT"_operator._SupportsDunderLT"_operator._SupportsComparison*ïí
+ÅTypeAlias[Union[_operator._SupportsDunderLE,_operator._SupportsDunderGE,_operator._SupportsDunderGT,_operator._SupportsDunderLT]]Í
+vUnion[_operator._SupportsDunderLE,_operator._SupportsDunderGE,_operator._SupportsDunderGT,_operator._SupportsDunderLT]:
+_operator._SupportsDunderLE"_operator._SupportsDunderLE:
+_operator._SupportsDunderGE"_operator._SupportsDunderGE:
+_operator._SupportsDunderGT"_operator._SupportsDunderGT:
+_operator._SupportsDunderLT"_operator._SupportsDunderLT"_operator._SupportsComparisonÀ
+le_operator.le"
+Any*ïí
+ÅTypeAlias[Union[_operator._SupportsDunderLE,_operator._SupportsDunderGE,_operator._SupportsDunderGT,_operator._SupportsDunderLT]]Í
+vUnion[_operator._SupportsDunderLE,_operator._SupportsDunderGE,_operator._SupportsDunderGT,_operator._SupportsDunderLT]:
+_operator._SupportsDunderLE"_operator._SupportsDunderLE:
+_operator._SupportsDunderGE"_operator._SupportsDunderGE:
+_operator._SupportsDunderGT"_operator._SupportsDunderGT:
+_operator._SupportsDunderLT"_operator._SupportsDunderLT"_operator._SupportsComparison*ïí
+ÅTypeAlias[Union[_operator._SupportsDunderLE,_operator._SupportsDunderGE,_operator._SupportsDunderGT,_operator._SupportsDunderLT]]Í
+vUnion[_operator._SupportsDunderLE,_operator._SupportsDunderGE,_operator._SupportsDunderGT,_operator._SupportsDunderLT]:
+_operator._SupportsDunderLE"_operator._SupportsDunderLE:
+_operator._SupportsDunderGE"_operator._SupportsDunderGE:
+_operator._SupportsDunderGT"_operator._SupportsDunderGT:
+_operator._SupportsDunderLT"_operator._SupportsDunderLT"_operator._SupportsComparisong
+eq_operator.eq"
+Any*$"
+builtins.object"builtins.object*$"
+builtins.object"builtins.objectg
+ne_operator.ne"
+Any*$"
+builtins.object"builtins.object*$"
+builtins.object"builtins.objectÀ
+ge_operator.ge"
+Any*ïí
+ÅTypeAlias[Union[_operator._SupportsDunderLE,_operator._SupportsDunderGE,_operator._SupportsDunderGT,_operator._SupportsDunderLT]]Í
+vUnion[_operator._SupportsDunderLE,_operator._SupportsDunderGE,_operator._SupportsDunderGT,_operator._SupportsDunderLT]:
+_operator._SupportsDunderLE"_operator._SupportsDunderLE:
+_operator._SupportsDunderGE"_operator._SupportsDunderGE:
+_operator._SupportsDunderGT"_operator._SupportsDunderGT:
+_operator._SupportsDunderLT"_operator._SupportsDunderLT"_operator._SupportsComparison*ïí
+ÅTypeAlias[Union[_operator._SupportsDunderLE,_operator._SupportsDunderGE,_operator._SupportsDunderGT,_operator._SupportsDunderLT]]Í
+vUnion[_operator._SupportsDunderLE,_operator._SupportsDunderGE,_operator._SupportsDunderGT,_operator._SupportsDunderLT]:
+_operator._SupportsDunderLE"_operator._SupportsDunderLE:
+_operator._SupportsDunderGE"_operator._SupportsDunderGE:
+_operator._SupportsDunderGT"_operator._SupportsDunderGT:
+_operator._SupportsDunderLT"_operator._SupportsDunderLT"_operator._SupportsComparisonÀ
+gt_operator.gt"
+Any*ïí
+ÅTypeAlias[Union[_operator._SupportsDunderLE,_operator._SupportsDunderGE,_operator._SupportsDunderGT,_operator._SupportsDunderLT]]Í
+vUnion[_operator._SupportsDunderLE,_operator._SupportsDunderGE,_operator._SupportsDunderGT,_operator._SupportsDunderLT]:
+_operator._SupportsDunderLE"_operator._SupportsDunderLE:
+_operator._SupportsDunderGE"_operator._SupportsDunderGE:
+_operator._SupportsDunderGT"_operator._SupportsDunderGT:
+_operator._SupportsDunderLT"_operator._SupportsDunderLT"_operator._SupportsComparison*ïí
+ÅTypeAlias[Union[_operator._SupportsDunderLE,_operator._SupportsDunderGE,_operator._SupportsDunderGT,_operator._SupportsDunderLT]]Í
+vUnion[_operator._SupportsDunderLE,_operator._SupportsDunderGE,_operator._SupportsDunderGT,_operator._SupportsDunderLT]:
+_operator._SupportsDunderLE"_operator._SupportsDunderLE:
+_operator._SupportsDunderGE"_operator._SupportsDunderGE:
+_operator._SupportsDunderGT"_operator._SupportsDunderGT:
+_operator._SupportsDunderLT"_operator._SupportsDunderLT"_operator._SupportsComparison\
+not__operator.not_"
+builtins.bool"builtins.bool*$"
+builtins.object"builtins.object^
+truth_operator.truth"
+builtins.bool"builtins.bool*$"
+builtins.object"builtins.objectÄ
+is__operator.is_"
+builtins.bool"builtins.bool*$"
+builtins.object"builtins.object*$"
+builtins.object"builtins.objectÜ
+is_not_operator.is_not"
+builtins.bool"builtins.bool*$"
+builtins.object"builtins.object*$"
+builtins.object"builtins.object‹
+abs_operator.abs"E
+_operator._T"
+builtins.object"builtins.object"builtins.object*}
+ typing.SupportsAbs[_operator._T]E
+_operator._T"
+builtins.object"builtins.object"builtins.object"typing.SupportsAbs3
+add_operator.add"
+Any*	
+Any*	
+Any5
+and__operator.and_"
+Any*	
+Any*	
+Any=
+floordiv_operator.floordiv"
+Any*	
+Any*	
+Any|
+index_operator.index"
+builtins.int"builtins.int*DB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex˚
+inv_operator.inv"H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object*öó
+-_operator._SupportsInversion[_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator._SupportsInversionÅ
+invert_operator.invert"H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object*öó
+-_operator._SupportsInversion[_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator._SupportsInversion9
+lshift_operator.lshift"
+Any*	
+Any*	
+Any3
+mod_operator.mod"
+Any*	
+Any*	
+Any3
+mul_operator.mul"
+Any*	
+Any*	
+Any9
+matmul_operator.matmul"
+Any*	
+Any*	
+AnyÔ
+neg_operator.neg"H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object*éã
+'_operator._SupportsNeg[_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator._SupportsNeg3
+or__operator.or_"
+Any*	
+Any*	
+AnyÔ
+pos_operator.pos"H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object*éã
+'_operator._SupportsPos[_operator._T_co]H
+_operator._T_co"
+builtins.object"builtins.object"builtins.object"_operator._SupportsPos3
+pow_operator.pow"
+Any*	
+Any*	
+Any9
+rshift_operator.rshift"
+Any*	
+Any*	
+Any3
+sub_operator.sub"
+Any*	
+Any*	
+Any;
+truediv_operator.truediv"
+Any*	
+Any*	
+Any3
+xor_operator.xor"
+Any*	
+Any*	
+Anyâ
+concat_operator.concat"w
+typing.Sequence[_operator._T]E
+_operator._T"
+builtins.object"builtins.object"builtins.object"typing.Sequence*yw
+typing.Sequence[_operator._T]E
+_operator._T"
+builtins.object"builtins.object"builtins.object"typing.Sequence*yw
+typing.Sequence[_operator._T]E
+_operator._T"
+builtins.object"builtins.object"builtins.object"typing.Sequence¡
+contains_operator.contains"
+builtins.bool"builtins.bool*[Y
+!typing.Container[builtins.object]"
+builtins.object"builtins.object"typing.Container*$"
+builtins.object"builtins.objectª
+countOf_operator.countOf"
+builtins.int"builtins.int*YW
+ typing.Iterable[builtins.object]"
+builtins.object"builtins.object"typing.Iterable*$"
+builtins.object"builtins.object˛
+indexOf_operator.indexOf"
+builtins.int"builtins.int*yw
+typing.Iterable[_operator._T]E
+_operator._T"
+builtins.object"builtins.object"builtins.object"typing.Iterable*GE
+_operator._T"
+builtins.object"builtins.object"builtins.objectä
+length_hint_operator.length_hint"
+builtins.int"builtins.int*$"
+builtins.object"builtins.object* 
+builtins.int"builtins.int 5
+iadd_operator.iadd"
+Any*	
+Any*	
+Any5
+iand_operator.iand"
+Any*	
+Any*	
+Any;
+iconcat_operator.iconcat"
+Any*	
+Any*	
+Any?
+	ifloordiv_operator.ifloordiv"
+Any*	
+Any*	
+Any;
+ilshift_operator.ilshift"
+Any*	
+Any*	
+Any5
+imod_operator.imod"
+Any*	
+Any*	
+Any5
+imul_operator.imul"
+Any*	
+Any*	
+Any;
+imatmul_operator.imatmul"
+Any*	
+Any*	
+Any3
+ior_operator.ior"
+Any*	
+Any*	
+Any5
+ipow_operator.ipow"
+Any*	
+Any*	
+Any;
+irshift_operator.irshift"
+Any*	
+Any*	
+Any5
+isub_operator.isub"
+Any*	
+Any*	
+Any=
+itruediv_operator.itruediv"
+Any*	
+Any*	
+Any5
+ixor_operator.ixor"
+Any*	
+Any*	
+Any"£
+delitem_operator.delitem√
+delitem_operator.delitem"
+None*@>
+typing.MutableSequence[Any]
+Any"typing.MutableSequence*DB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex0:typing.overloadX°
+delitem_operator.delitem"
+None*@>
+typing.MutableSequence[Any]
+Any"typing.MutableSequence*" 
+builtins.slice"builtins.slice0:typing.overloadXö
+delitem_operator.delitem"
+None*ìê
+'typing.MutableMapping[_operator._K,Any]E
+_operator._K"
+builtins.object"builtins.object"builtins.object
+Any"typing.MutableMapping*GE
+_operator._K"
+builtins.object"builtins.object"builtins.object0:typing.overloadX"ë
+getitem_operator.getitem…
+getitem_operator.getitem"w
+typing.Sequence[_operator._T]E
+_operator._T"
+builtins.object"builtins.object"builtins.object"typing.Sequence*yw
+typing.Sequence[_operator._T]E
+_operator._T"
+builtins.object"builtins.object"builtins.object"typing.Sequence*" 
+builtins.slice"builtins.slice0:typing.overloadX¶
+getitem_operator.getitem"E
+_operator._V"
+builtins.object"builtins.object"builtins.object*‚ﬂ
+4_typeshed.SupportsGetItem[_operator._K,_operator._V]E
+_operator._K"
+builtins.object"builtins.object"builtins.objectE
+_operator._V"
+builtins.object"builtins.object"builtins.object"_typeshed.SupportsGetItem*GE
+_operator._K"
+builtins.object"builtins.object"builtins.object0:typing.overloadX"â	
+setitem_operator.setitem’
+setitem_operator.setitem"
+None*àÖ
+$typing.MutableSequence[_operator._T]E
+_operator._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSequence*DB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex*GE
+_operator._T"
+builtins.object"builtins.object"builtins.object0:typing.overloadXÂ
+setitem_operator.setitem"
+None*àÖ
+$typing.MutableSequence[_operator._T]E
+_operator._T"
+builtins.object"builtins.object"builtins.object"typing.MutableSequence*" 
+builtins.slice"builtins.slice*yw
+typing.Sequence[_operator._T]E
+_operator._T"
+builtins.object"builtins.object"builtins.object"typing.Sequence0:typing.overloadX™
+setitem_operator.setitem"
+None*⁄◊
+0typing.MutableMapping[_operator._K,_operator._V]E
+_operator._K"
+builtins.object"builtins.object"builtins.objectE
+_operator._V"
+builtins.object"builtins.object"builtins.object"typing.MutableMapping*GE
+_operator._K"
+builtins.object"builtins.object"builtins.object*GE
+_operator._V"
+builtins.object"builtins.object"builtins.object0:typing.overloadX*Ñ
+__annotations__operator.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*g
+__all__operator.__all__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*f
+__lt__operator.__lt__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*f
+__le__operator.__le__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*f
+__eq__operator.__eq__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*f
+__ne__operator.__ne__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*f
+__ge__operator.__ge__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*f
+__gt__operator.__gt__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*h
+__not__operator.__not__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*h
+__abs__operator.__abs__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*h
+__add__operator.__add__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*h
+__and__operator.__and__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*r
+__floordiv__operator.__floordiv__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*l
+	__index__operator.__index__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*h
+__inv__operator.__inv__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*n
+
+__invert__operator.__invert__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*n
+
+__lshift__operator.__lshift__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*h
+__mod__operator.__mod__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*h
+__mul__operator.__mul__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*n
+
+__matmul__operator.__matmul__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*h
+__neg__operator.__neg__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*f
+__or__operator.__or__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*h
+__pos__operator.__pos__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*h
+__pow__operator.__pow__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*n
+
+__rshift__operator.__rshift__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*h
+__sub__operator.__sub__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*p
+__truediv__operator.__truediv__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*h
+__xor__operator.__xor__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*n
+
+__concat__operator.__concat__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*r
+__contains__operator.__contains__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*É
+__delitem__operator.__delitem__^
+CallableType[builtins.function]&
+builtins.function"builtins.function"builtins.function*É
+__getitem__operator.__getitem__^
+CallableType[builtins.function]&
+builtins.function"builtins.function"builtins.function*É
+__setitem__operator.__setitem__^
+CallableType[builtins.function]&
+builtins.function"builtins.function"builtins.function*j
+__iadd__operator.__iadd__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*j
+__iand__operator.__iand__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*p
+__iconcat__operator.__iconcat__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*t
+__ifloordiv__operator.__ifloordiv__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*p
+__ilshift__operator.__ilshift__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*j
+__imod__operator.__imod__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*j
+__imul__operator.__imul__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*p
+__imatmul__operator.__imatmul__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*h
+__ior__operator.__ior__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*j
+__ipow__operator.__ipow__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*p
+__irshift__operator.__irshift__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*j
+__isub__operator.__isub__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*r
+__itruediv__operator.__itruediv__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*j
+__ixor__operator.__ixor__K
+CallableType[builtins.function]&
+builtins.function"builtins.function

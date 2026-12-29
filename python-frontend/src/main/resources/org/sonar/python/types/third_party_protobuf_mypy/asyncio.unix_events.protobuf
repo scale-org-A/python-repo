@@ -1,0 +1,298 @@
+
+asyncio.unix_eventsï
+AbstractChildWatcher(asyncio.unix_events.AbstractChildWatcher"builtins.object*Ê
+add_child_handler:asyncio.unix_events.AbstractChildWatcher.add_child_handler"
+None*^
+selfT
+(asyncio.unix_events.AbstractChildWatcher"(asyncio.unix_events.AbstractChildWatcher*%
+pid
+builtins.int"builtins.int*Y
+callbackK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+args
+Any0:abc.abstractmethod@*î
+remove_child_handler=asyncio.unix_events.AbstractChildWatcher.remove_child_handler"
+builtins.bool"builtins.bool*^
+selfT
+(asyncio.unix_events.AbstractChildWatcher"(asyncio.unix_events.AbstractChildWatcher*%
+pid
+builtins.int"builtins.int0:abc.abstractmethod@*”
+attach_loop4asyncio.unix_events.AbstractChildWatcher.attach_loop"
+None*^
+selfT
+(asyncio.unix_events.AbstractChildWatcher"(asyncio.unix_events.AbstractChildWatcher*ã
+loopÄ
+,Union[asyncio.events.AbstractEventLoop,None]D
+ asyncio.events.AbstractEventLoop" asyncio.events.AbstractEventLoop
+None0:abc.abstractmethod@*π
+close.asyncio.unix_events.AbstractChildWatcher.close"
+None*^
+selfT
+(asyncio.unix_events.AbstractChildWatcher"(asyncio.unix_events.AbstractChildWatcher0:abc.abstractmethod@*¬
+	__enter__2asyncio.unix_events.AbstractChildWatcher.__enter__"±
+-asyncio.unix_events.AbstractChildWatcher.SelfT
+(asyncio.unix_events.AbstractChildWatcher"(asyncio.unix_events.AbstractChildWatcher"(asyncio.unix_events.AbstractChildWatcher*¥±
+-asyncio.unix_events.AbstractChildWatcher.SelfT
+(asyncio.unix_events.AbstractChildWatcher"(asyncio.unix_events.AbstractChildWatcher"(asyncio.unix_events.AbstractChildWatcher0:abc.abstractmethod@*ê
+__exit__1asyncio.unix_events.AbstractChildWatcher.__exit__"
+None*VT
+(asyncio.unix_events.AbstractChildWatcher"(asyncio.unix_events.AbstractChildWatcher*ìê
+(Union[Type[builtins.BaseException],None]X
+Type[builtins.BaseException]0
+builtins.BaseException"builtins.BaseException"type
+None*db
+"Union[builtins.BaseException,None]0
+builtins.BaseException"builtins.BaseException
+None*[Y
+Union[types.TracebackType,None]*
+types.TracebackType"types.TracebackType
+None0:abc.abstractmethod@*◊
+	is_active2asyncio.unix_events.AbstractChildWatcher.is_active"
+builtins.bool"builtins.bool*^
+selfT
+(asyncio.unix_events.AbstractChildWatcher"(asyncio.unix_events.AbstractChildWatcher0:abc.abstractmethod@Ò
+BaseChildWatcher$asyncio.unix_events.BaseChildWatcher"(asyncio.unix_events.AbstractChildWatcher*ï
+close*asyncio.unix_events.BaseChildWatcher.close"
+None*V
+selfL
+$asyncio.unix_events.BaseChildWatcher"$asyncio.unix_events.BaseChildWatcher*≥
+	is_active.asyncio.unix_events.BaseChildWatcher.is_active"
+builtins.bool"builtins.bool*V
+selfL
+$asyncio.unix_events.BaseChildWatcher"$asyncio.unix_events.BaseChildWatcher*Ø
+attach_loop0asyncio.unix_events.BaseChildWatcher.attach_loop"
+None*V
+selfL
+$asyncio.unix_events.BaseChildWatcher"$asyncio.unix_events.BaseChildWatcher*ã
+loopÄ
+,Union[asyncio.events.AbstractEventLoop,None]D
+ asyncio.events.AbstractEventLoop" asyncio.events.AbstractEventLoop
+None@babc.ABCMetaé
+SafeChildWatcher$asyncio.unix_events.SafeChildWatcher"$asyncio.unix_events.BaseChildWatcher*Ü
+	__enter__.asyncio.unix_events.SafeChildWatcher.__enter__"°
+)asyncio.unix_events.SafeChildWatcher.SelfL
+$asyncio.unix_events.SafeChildWatcher"$asyncio.unix_events.SafeChildWatcher"$asyncio.unix_events.SafeChildWatcher*§°
+)asyncio.unix_events.SafeChildWatcher.SelfL
+$asyncio.unix_events.SafeChildWatcher"$asyncio.unix_events.SafeChildWatcher"$asyncio.unix_events.SafeChildWatcher*Ï
+__exit__-asyncio.unix_events.SafeChildWatcher.__exit__"
+None*NL
+$asyncio.unix_events.SafeChildWatcher"$asyncio.unix_events.SafeChildWatcher*ìê
+(Union[Type[builtins.BaseException],None]X
+Type[builtins.BaseException]0
+builtins.BaseException"builtins.BaseException"type
+None*db
+"Union[builtins.BaseException,None]0
+builtins.BaseException"builtins.BaseException
+None*[Y
+Union[types.TracebackType,None]*
+types.TracebackType"types.TracebackType
+None*¬
+add_child_handler6asyncio.unix_events.SafeChildWatcher.add_child_handler"
+None*V
+selfL
+$asyncio.unix_events.SafeChildWatcher"$asyncio.unix_events.SafeChildWatcher*%
+pid
+builtins.int"builtins.int*Y
+callbackK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+args
+Any*
+remove_child_handler9asyncio.unix_events.SafeChildWatcher.remove_child_handler"
+builtins.bool"builtins.bool*V
+selfL
+$asyncio.unix_events.SafeChildWatcher"$asyncio.unix_events.SafeChildWatcher*%
+pid
+builtins.int"builtins.inté
+FastChildWatcher$asyncio.unix_events.FastChildWatcher"$asyncio.unix_events.BaseChildWatcher*Ü
+	__enter__.asyncio.unix_events.FastChildWatcher.__enter__"°
+)asyncio.unix_events.FastChildWatcher.SelfL
+$asyncio.unix_events.FastChildWatcher"$asyncio.unix_events.FastChildWatcher"$asyncio.unix_events.FastChildWatcher*§°
+)asyncio.unix_events.FastChildWatcher.SelfL
+$asyncio.unix_events.FastChildWatcher"$asyncio.unix_events.FastChildWatcher"$asyncio.unix_events.FastChildWatcher*Ï
+__exit__-asyncio.unix_events.FastChildWatcher.__exit__"
+None*NL
+$asyncio.unix_events.FastChildWatcher"$asyncio.unix_events.FastChildWatcher*ìê
+(Union[Type[builtins.BaseException],None]X
+Type[builtins.BaseException]0
+builtins.BaseException"builtins.BaseException"type
+None*db
+"Union[builtins.BaseException,None]0
+builtins.BaseException"builtins.BaseException
+None*[Y
+Union[types.TracebackType,None]*
+types.TracebackType"types.TracebackType
+None*¬
+add_child_handler6asyncio.unix_events.FastChildWatcher.add_child_handler"
+None*V
+selfL
+$asyncio.unix_events.FastChildWatcher"$asyncio.unix_events.FastChildWatcher*%
+pid
+builtins.int"builtins.int*Y
+callbackK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+args
+Any*
+remove_child_handler9asyncio.unix_events.FastChildWatcher.remove_child_handler"
+builtins.bool"builtins.bool*V
+selfL
+$asyncio.unix_events.FastChildWatcher"$asyncio.unix_events.FastChildWatcher*%
+pid
+builtins.int"builtins.ints
+_UnixSelectorEventLoop*asyncio.unix_events._UnixSelectorEventLoop"-asyncio.selector_events.BaseSelectorEventLoopê
+_UnixDefaultEventLoopPolicy/asyncio.unix_events._UnixDefaultEventLoopPolicy")asyncio.events.BaseDefaultEventLoopPolicy*ö
+get_child_watcherAasyncio.unix_events._UnixDefaultEventLoopPolicy.get_child_watcher"T
+(asyncio.unix_events.AbstractChildWatcher"(asyncio.unix_events.AbstractChildWatcher*l
+selfb
+/asyncio.unix_events._UnixDefaultEventLoopPolicy"/asyncio.unix_events._UnixDefaultEventLoopPolicy*˜
+set_child_watcherAasyncio.unix_events._UnixDefaultEventLoopPolicy.set_child_watcher"
+None*l
+selfb
+/asyncio.unix_events._UnixDefaultEventLoopPolicy"/asyncio.unix_events._UnixDefaultEventLoopPolicy*¶
+watcherò
+4Union[asyncio.unix_events.AbstractChildWatcher,None]T
+(asyncio.unix_events.AbstractChildWatcher"(asyncio.unix_events.AbstractChildWatcher
+NoneË
+_Warnasyncio.unix_events._Warn"builtins.object*∞
+__call__"asyncio.unix_events._Warn.__call__""
+builtins.object"builtins.object*@
+self6
+asyncio.unix_events._Warn"asyncio.unix_events._Warn*)
+message
+builtins.str"builtins.str*à
+categoryx
+"Union[Type[builtins.Warning],None]F
+Type[builtins.Warning]$
+builtins.Warning"builtins.Warning"type
+None *.
+
+stacklevel
+builtins.int"builtins.int *4
+source&
+Union[Any,None]
+Any
+None X£
+MultiLoopChildWatcher)asyncio.unix_events.MultiLoopChildWatcher"(asyncio.unix_events.AbstractChildWatcher*¬
+	is_active3asyncio.unix_events.MultiLoopChildWatcher.is_active"
+builtins.bool"builtins.bool*`
+selfV
+)asyncio.unix_events.MultiLoopChildWatcher")asyncio.unix_events.MultiLoopChildWatcher*§
+close/asyncio.unix_events.MultiLoopChildWatcher.close"
+None*`
+selfV
+)asyncio.unix_events.MultiLoopChildWatcher")asyncio.unix_events.MultiLoopChildWatcher*≥
+	__enter__3asyncio.unix_events.MultiLoopChildWatcher.__enter__"µ
+.asyncio.unix_events.MultiLoopChildWatcher.SelfV
+)asyncio.unix_events.MultiLoopChildWatcher")asyncio.unix_events.MultiLoopChildWatcher")asyncio.unix_events.MultiLoopChildWatcher*∏µ
+.asyncio.unix_events.MultiLoopChildWatcher.SelfV
+)asyncio.unix_events.MultiLoopChildWatcher")asyncio.unix_events.MultiLoopChildWatcher")asyncio.unix_events.MultiLoopChildWatcher*˚
+__exit__2asyncio.unix_events.MultiLoopChildWatcher.__exit__"
+None*XV
+)asyncio.unix_events.MultiLoopChildWatcher")asyncio.unix_events.MultiLoopChildWatcher*ìê
+(Union[Type[builtins.BaseException],None]X
+Type[builtins.BaseException]0
+builtins.BaseException"builtins.BaseException"type
+None*db
+"Union[builtins.BaseException,None]0
+builtins.BaseException"builtins.BaseException
+None*[Y
+Union[types.TracebackType,None]*
+types.TracebackType"types.TracebackType
+None*—
+add_child_handler;asyncio.unix_events.MultiLoopChildWatcher.add_child_handler"
+None*`
+selfV
+)asyncio.unix_events.MultiLoopChildWatcher")asyncio.unix_events.MultiLoopChildWatcher*%
+pid
+builtins.int"builtins.int*Y
+callbackK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+args
+Any*ˇ
+remove_child_handler>asyncio.unix_events.MultiLoopChildWatcher.remove_child_handler"
+builtins.bool"builtins.bool*`
+selfV
+)asyncio.unix_events.MultiLoopChildWatcher")asyncio.unix_events.MultiLoopChildWatcher*%
+pid
+builtins.int"builtins.int*æ
+attach_loop5asyncio.unix_events.MultiLoopChildWatcher.attach_loop"
+None*`
+selfV
+)asyncio.unix_events.MultiLoopChildWatcher")asyncio.unix_events.MultiLoopChildWatcher*ã
+loopÄ
+,Union[asyncio.events.AbstractEventLoop,None]D
+ asyncio.events.AbstractEventLoop" asyncio.events.AbstractEventLoop
+None˛
+ThreadedChildWatcher(asyncio.unix_events.ThreadedChildWatcher"(asyncio.unix_events.AbstractChildWatcher*€
+	is_active2asyncio.unix_events.ThreadedChildWatcher.is_active":
+Literal[builtins.bool]	
+builtins.bool"builtins.bool*^
+selfT
+(asyncio.unix_events.ThreadedChildWatcher"(asyncio.unix_events.ThreadedChildWatcher*°
+close.asyncio.unix_events.ThreadedChildWatcher.close"
+None*^
+selfT
+(asyncio.unix_events.ThreadedChildWatcher"(asyncio.unix_events.ThreadedChildWatcher*™
+	__enter__2asyncio.unix_events.ThreadedChildWatcher.__enter__"±
+-asyncio.unix_events.ThreadedChildWatcher.SelfT
+(asyncio.unix_events.ThreadedChildWatcher"(asyncio.unix_events.ThreadedChildWatcher"(asyncio.unix_events.ThreadedChildWatcher*¥±
+-asyncio.unix_events.ThreadedChildWatcher.SelfT
+(asyncio.unix_events.ThreadedChildWatcher"(asyncio.unix_events.ThreadedChildWatcher"(asyncio.unix_events.ThreadedChildWatcher*¯
+__exit__1asyncio.unix_events.ThreadedChildWatcher.__exit__"
+None*VT
+(asyncio.unix_events.ThreadedChildWatcher"(asyncio.unix_events.ThreadedChildWatcher*ìê
+(Union[Type[builtins.BaseException],None]X
+Type[builtins.BaseException]0
+builtins.BaseException"builtins.BaseException"type
+None*db
+"Union[builtins.BaseException,None]0
+builtins.BaseException"builtins.BaseException
+None*[Y
+Union[types.TracebackType,None]*
+types.TracebackType"types.TracebackType
+None*Ÿ
+__del__0asyncio.unix_events.ThreadedChildWatcher.__del__"
+None*VT
+(asyncio.unix_events.ThreadedChildWatcher"(asyncio.unix_events.ThreadedChildWatcher*:6
+asyncio.unix_events._Warn"asyncio.unix_events._Warn *Œ
+add_child_handler:asyncio.unix_events.ThreadedChildWatcher.add_child_handler"
+None*^
+selfT
+(asyncio.unix_events.ThreadedChildWatcher"(asyncio.unix_events.ThreadedChildWatcher*%
+pid
+builtins.int"builtins.int*Y
+callbackK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+args
+Any*¸
+remove_child_handler=asyncio.unix_events.ThreadedChildWatcher.remove_child_handler"
+builtins.bool"builtins.bool*^
+selfT
+(asyncio.unix_events.ThreadedChildWatcher"(asyncio.unix_events.ThreadedChildWatcher*%
+pid
+builtins.int"builtins.int*ª
+attach_loop4asyncio.unix_events.ThreadedChildWatcher.attach_loop"
+None*^
+selfT
+(asyncio.unix_events.ThreadedChildWatcher"(asyncio.unix_events.ThreadedChildWatcher*ã
+loopÄ
+,Union[asyncio.events.AbstractEventLoop,None]D
+ asyncio.events.AbstractEventLoop" asyncio.events.AbstractEventLoop
+None*è
+__annotations__#asyncio.unix_events.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*‡
+__all__asyncio.unix_events.__all__∑
+aTuple[builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str

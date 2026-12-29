@@ -1,0 +1,154 @@
+
+bs4.formatter’
+EntitySubstitutionbs4.dammit.EntitySubstitution"builtins.object*˜
+quoted_attribute_value4bs4.dammit.EntitySubstitution.quoted_attribute_value*
+cls*	
+value0:builtins.classmethodpz38z39z310z311z312z313*Æ
+substitute_xml,bs4.dammit.EntitySubstitution.substitute_xml"
+Any*v
+clsm
+#Type[bs4.dammit.EntitySubstitution]>
+bs4.dammit.EntitySubstitution"bs4.dammit.EntitySubstitution"type*
+value
+Any*;
+make_quoted_attribute
+builtins.bool"builtins.bool 0:builtins.classmethodpz38z39z310z311z312z313*î
+"substitute_xml_containing_entities@bs4.dammit.EntitySubstitution.substitute_xml_containing_entities"
+Any*v
+clsm
+#Type[bs4.dammit.EntitySubstitution]>
+bs4.dammit.EntitySubstitution"bs4.dammit.EntitySubstitution"type*
+value
+Any*;
+make_quoted_attribute
+builtins.bool"builtins.bool 0:builtins.classmethodpz38z39z310z311z312z313*†
+substitute_html-bs4.dammit.EntitySubstitution.substitute_html*
+cls*
+s0:builtins.classmethodpz38z39z310z311z312z313j38j39j310j311j312j313rw
+CHARACTER_TO_HTML_ENTITY6bs4.dammit.EntitySubstitution.CHARACTER_TO_HTML_ENTITY
+Any*38*39*310*311*312*313rw
+HTML_ENTITY_TO_CHARACTER6bs4.dammit.EntitySubstitution.HTML_ENTITY_TO_CHARACTER
+Any*38*39*310*311*312*313r}
+CHARACTER_TO_HTML_ENTITY_RE9bs4.dammit.EntitySubstitution.CHARACTER_TO_HTML_ENTITY_RE
+Any*38*39*310*311*312*313ru
+CHARACTER_TO_XML_ENTITY5bs4.dammit.EntitySubstitution.CHARACTER_TO_XML_ENTITY
+Any*38*39*310*311*312*313ry
+BARE_AMPERSAND_OR_BRACKET7bs4.dammit.EntitySubstitution.BARE_AMPERSAND_OR_BRACKET
+Any*38*39*310*311*312*313ro
+AMPERSAND_OR_BRACKET2bs4.dammit.EntitySubstitution.AMPERSAND_OR_BRACKET
+Any*38*39*310*311*312*313×
+	Formatterbs4.formatter.Formatter"bs4.dammit.EntitySubstitution*¼
+__init__ bs4.formatter.Formatter.__init__"
+None*<
+self2
+bs4.formatter.Formatter"bs4.formatter.Formatter*T
+languageD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *
+entity_substitutionå
+6Union[TypeAlias[CallableType[builtins.function]],None]ž
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"!bs4.formatter._EntitySubstitution
+None *=
+void_element_close_prefix
+builtins.str"builtins.str *Ÿ
+cdata_containing_tags
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None *C
+empty_attributes_are_booleans
+builtins.bool"builtins.bool **
+indent
+builtins.int"builtins.int z38z39z310z311z312z313*Î
+
+substitute"bs4.formatter.Formatter.substitute"
+builtins.str"builtins.str*<
+self2
+bs4.formatter.Formatter"bs4.formatter.Formatter*$
+ns
+builtins.str"builtins.strz38z39z310z311z312z313*Û
+attribute_value'bs4.formatter.Formatter.attribute_value"
+builtins.str"builtins.str*<
+self2
+bs4.formatter.Formatter"bs4.formatter.Formatter*'
+value
+builtins.str"builtins.strz38z39z310z311z312z313*_
+
+attributes"bs4.formatter.Formatter.attributes*
+self*
+tagz38z39z310z311z312z313j38j39j310j311j312j313r^
+HTMLbs4.formatter.Formatter.HTML
+builtins.str"builtins.str*38*39*310*311*312*313r\
+XMLbs4.formatter.Formatter.XML
+builtins.str"builtins.str*38*39*310*311*312*313r„
+HTML_DEFAULTS%bs4.formatter.Formatter.HTML_DEFAULTS¯
+6builtins.dict[builtins.str,builtins.set[builtins.str]]
+builtins.str"builtins.strH
+builtins.set[builtins.str]
+builtins.str"builtins.str"builtins.set"builtins.dict*38*39*310*311*312*313rŽ
+language bs4.formatter.Formatter.languageD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*38*39*310*311*312*313rÿ
+entity_substitution+bs4.formatter.Formatter.entity_substitutionž
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"!bs4.formatter._EntitySubstitution*38*39*310*311*312*313rˆ
+void_element_close_prefix1bs4.formatter.Formatter.void_element_close_prefix
+builtins.str"builtins.str*38*39*310*311*312*313r®
+cdata_containing_tags-bs4.formatter.Formatter.cdata_containing_tagsJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313r’
+empty_attributes_are_booleans5bs4.formatter.Formatter.empty_attributes_are_booleans
+builtins.bool"builtins.bool*38*39*310*311*312*313Ù
+HTMLFormatterbs4.formatter.HTMLFormatter"bs4.formatter.Formatter*
+__init__$bs4.formatter.HTMLFormatter.__init__"
+None*D
+self:
+bs4.formatter.HTMLFormatter"bs4.formatter.HTMLFormatter*
+entity_substitutionå
+6Union[TypeAlias[CallableType[builtins.function]],None]ž
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"!bs4.formatter._EntitySubstitution
+None *=
+void_element_close_prefix
+builtins.str"builtins.str *Ÿ
+cdata_containing_tags
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None z38z39z310z311z312z313j38j39j310j311j312j313rñ
+REGISTRY$bs4.formatter.HTMLFormatter.REGISTRY¢
+7builtins.dict[builtins.str,bs4.formatter.HTMLFormatter]
+builtins.str"builtins.str:
+bs4.formatter.HTMLFormatter"bs4.formatter.HTMLFormatter"builtins.dict*38*39*310*311*312*313Ð
+XMLFormatterbs4.formatter.XMLFormatter"bs4.formatter.Formatter*þ
+__init__#bs4.formatter.XMLFormatter.__init__"
+None*B
+self8
+bs4.formatter.XMLFormatter"bs4.formatter.XMLFormatter*
+entity_substitutionå
+6Union[TypeAlias[CallableType[builtins.function]],None]ž
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"!bs4.formatter._EntitySubstitution
+None *=
+void_element_close_prefix
+builtins.str"builtins.str *Ÿ
+cdata_containing_tags
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None z38z39z310z311z312z313j38j39j310j311j312j313rí
+REGISTRY#bs4.formatter.XMLFormatter.REGISTRYŸ
+6builtins.dict[builtins.str,bs4.formatter.XMLFormatter]
+builtins.str"builtins.str8
+bs4.formatter.XMLFormatter"bs4.formatter.XMLFormatter"builtins.dict*38*39*310*311*312*313*¥
+__annotations__bs4.formatter.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

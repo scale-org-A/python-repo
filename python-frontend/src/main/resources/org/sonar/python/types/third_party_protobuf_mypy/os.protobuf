@@ -1,0 +1,4353 @@
+
+osƒ
+_TextIOWrapperio.TextIOWrapper"io.TextIOBase"typing.TextIO*Ÿ
+__init__io.TextIOWrapper.__init__"
+None*.
+self$
+io.TextIOWrapper"io.TextIOWrapper*T
+bufferH
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO*T
+encodingD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *R
+errorsD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *S
+newlineD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *4
+line_buffering
+builtins.bool"builtins.bool *3
+write_through
+builtins.bool"builtins.bool *Œ
+bufferio.TextIOWrapper.buffer""
+typing.BinaryIO"typing.BinaryIO*.
+self$
+io.TextIOWrapper"io.TextIOWrapper0:builtins.property`*ˆ
+closedio.TextIOWrapper.closed"
+builtins.bool"builtins.bool*.
+self$
+io.TextIOWrapper"io.TextIOWrapper0:builtins.property`*˜
+line_bufferingio.TextIOWrapper.line_buffering"
+builtins.bool"builtins.bool*.
+self$
+io.TextIOWrapper"io.TextIOWrapper0:builtins.property`*–
+write_throughio.TextIOWrapper.write_through"
+builtins.bool"builtins.bool*.
+self$
+io.TextIOWrapper"io.TextIOWrapper0:builtins.property`*¡
+reconfigureio.TextIOWrapper.reconfigure"
+None*.
+self$
+io.TextIOWrapper"io.TextIOWrapper*T
+encodingD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *R
+errorsD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *S
+newlineD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *]
+line_bufferingG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *\
+write_throughG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *Ï
+	__enter__io.TextIOWrapper.__enter__"Q
+io.TextIOWrapper.Self$
+io.TextIOWrapper"io.TextIOWrapper"io.TextIOWrapper*SQ
+io.TextIOWrapper.Self$
+io.TextIOWrapper"io.TextIOWrapper"io.TextIOWrapper*
+__iter__io.TextIOWrapper.__iter__"N
+typing.Iterator[builtins.str]
+builtins.str"builtins.str"typing.Iterator*&$
+io.TextIOWrapper"io.TextIOWrapper*s
+__next__io.TextIOWrapper.__next__"
+builtins.str"builtins.str*.
+self$
+io.TextIOWrapper"io.TextIOWrapper*µ
+
+writelinesio.TextIOWrapper.writelines"
+None*.
+self$
+io.TextIOWrapper"io.TextIOWrapper*PN
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable*•
+readlineio.TextIOWrapper.readline"
+builtins.str"builtins.str*.
+self$
+io.TextIOWrapper"io.TextIOWrapper* 
+builtins.int"builtins.int *Å
+	readlinesio.TextIOWrapper.readlines"J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*.
+self$
+io.TextIOWrapper"io.TextIOWrapper* 
+builtins.int"builtins.int *­
+seekio.TextIOWrapper.seek"
+builtins.int"builtins.int*.
+self$
+io.TextIOWrapper"io.TextIOWrapper*
+builtins.int"builtins.int* 
+builtins.int"builtins.int ä!
+_Environos._Environ"typing.MutableMapping*Ô	
+__init__os._Environ.__init__"
+None*{
+selfq
+os._Environ[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os._Environ*æ
+dataÛ
+2typing.MutableMapping[typing.AnyStr,typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.objectF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"typing.MutableMapping* 
+	encodekey
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"os._EnvironCodeFunc* 
+	decodekey
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"os._EnvironCodeFunc*¢
+encodevalue
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"os._EnvironCodeFunc*¢
+decodevalue
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"os._EnvironCodeFunc*W
+putenvK
+CallableType[builtins.function]&
+builtins.function"builtins.function*Y
+unsetenvK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+
+setdefaultos._Environ.setdefault"F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*{
+selfq
+os._Environ[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os._Environ*O
+keyF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*Q
+valueF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*ã
+copyos._Environ.copy"Ë
+*builtins.dict[typing.AnyStr,typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.objectF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"builtins.dict*{
+selfq
+os._Environ[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os._Environ*ï
+__delitem__os._Environ.__delitem__"
+None*sq
+os._Environ[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os._Environ*HF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*­
+__getitem__os._Environ.__getitem__"F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*sq
+os._Environ[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os._Environ*HF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*¹
+__setitem__os._Environ.__setitem__"
+None*sq
+os._Environ[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os._Environ*HF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*HF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*
+__iter__os._Environ.__iter__"y
+typing.Iterator[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"typing.Iterator*sq
+os._Environ[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os._Environ*±
+__len__os._Environ.__len__"
+builtins.int"builtins.int*sq
+os._Environ[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os._EnvironPrµ
+	encodekeyos._Environ.encodekey
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"os._EnvironCodeFuncrµ
+	decodekeyos._Environ.decodekey
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"os._EnvironCodeFuncr¹
+encodevalueos._Environ.encodevalue
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"os._EnvironCodeFuncr¹
+decodevalueos._Environ.decodevalue
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"os._EnvironCodeFuncri
+putenvos._Environ.putenvK
+CallableType[builtins.function]&
+builtins.function"builtins.functionrm
+unsetenvos._Environ.unsetenvK
+CallableType[builtins.function]&
+builtins.function"builtins.function’G
+stat_resultos.stat_result"_typeshed.structseq"builtins.tuple*¯
+st_modeos.stat_result.st_mode"
+builtins.int"builtins.int*Ö
+selfË
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`*­
+st_inoos.stat_result.st_ino"
+builtins.int"builtins.int*Ö
+selfË
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`*­
+st_devos.stat_result.st_dev"
+builtins.int"builtins.int*Ö
+selfË
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`*±
+st_nlinkos.stat_result.st_nlink"
+builtins.int"builtins.int*Ö
+selfË
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`*­
+st_uidos.stat_result.st_uid"
+builtins.int"builtins.int*Ö
+selfË
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`*­
+st_gidos.stat_result.st_gid"
+builtins.int"builtins.int*Ö
+selfË
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`*¯
+st_sizeos.stat_result.st_size"
+builtins.int"builtins.int*Ö
+selfË
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`*µ
+st_atimeos.stat_result.st_atime" 
+builtins.float"builtins.float*Ö
+selfË
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`*µ
+st_mtimeos.stat_result.st_mtime" 
+builtins.float"builtins.float*Ö
+selfË
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`*µ
+st_ctimeos.stat_result.st_ctime" 
+builtins.float"builtins.float*Ö
+selfË
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`*·
+st_atime_nsos.stat_result.st_atime_ns"
+builtins.int"builtins.int*Ö
+selfË
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`*·
+st_mtime_nsos.stat_result.st_mtime_ns"
+builtins.int"builtins.int*Ö
+selfË
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`*·
+st_ctime_nsos.stat_result.st_ctime_ns"
+builtins.int"builtins.int*Ö
+selfË
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`*³
+	st_blocksos.stat_result.st_blocks"
+builtins.int"builtins.int*Ö
+selfË
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`*µ
+
+st_blksizeos.stat_result.st_blksize"
+builtins.int"builtins.int*Ö
+selfË
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`*¯
+st_rdevos.stat_result.st_rdev"
+builtins.int"builtins.int*Ö
+selfË
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`8Å
+PathLikeos.PathLike"builtins.object*”
+
+__fspath__os.PathLike.__fspath__"L
+_typeshed.AnyStr_co"
+builtins.object"builtins.object"builtins.object*‡
+self}
+ os.PathLike[_typeshed.AnyStr_co]L
+_typeshed.AnyStr_co"
+builtins.object"builtins.object"builtins.object"os.PathLike0:abc.abstractmethod@8PX¸
+DirEntryos.DirEntry"builtins.object*ô
+nameos.DirEntry.name"F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*{
+selfq
+os.DirEntry[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os.DirEntry0:builtins.property`*ô
+pathos.DirEntry.path"F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*{
+selfq
+os.DirEntry[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os.DirEntry0:builtins.property`*µ
+inodeos.DirEntry.inode"
+builtins.int"builtins.int*{
+selfq
+os.DirEntry[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os.DirEntry*ğ
+is_diros.DirEntry.is_dir"
+builtins.bool"builtins.bool*{
+selfq
+os.DirEntry[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os.DirEntry*5
+follow_symlinks
+builtins.bool"builtins.bool *ò
+is_fileos.DirEntry.is_file"
+builtins.bool"builtins.bool*{
+selfq
+os.DirEntry[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os.DirEntry*5
+follow_symlinks
+builtins.bool"builtins.bool *Á
+
+is_symlinkos.DirEntry.is_symlink"
+builtins.bool"builtins.bool*{
+selfq
+os.DirEntry[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os.DirEntry*Ë
+statos.DirEntry.stat"ü
+™TypeAlias[Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]]Ë
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float"os.stat_result*{
+selfq
+os.DirEntry[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os.DirEntry*5
+follow_symlinks
+builtins.bool"builtins.bool *é
+
+__fspath__os.DirEntry.__fspath__"F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*{
+selfq
+os.DirEntry[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os.DirEntry8P¬3
+statvfs_resultos.statvfs_result"_typeshed.structseq"builtins.tuple*Ë
+f_bsizeos.statvfs_result.f_bsize"
+builtins.int"builtins.int*ï
+selfä
+•Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*Í
+f_frsizeos.statvfs_result.f_frsize"
+builtins.int"builtins.int*ï
+selfä
+•Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*Í
+f_blocksos.statvfs_result.f_blocks"
+builtins.int"builtins.int*ï
+selfä
+•Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*Ë
+f_bfreeos.statvfs_result.f_bfree"
+builtins.int"builtins.int*ï
+selfä
+•Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*Í
+f_bavailos.statvfs_result.f_bavail"
+builtins.int"builtins.int*ï
+selfä
+•Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*Ë
+f_filesos.statvfs_result.f_files"
+builtins.int"builtins.int*ï
+selfä
+•Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*Ë
+f_ffreeos.statvfs_result.f_ffree"
+builtins.int"builtins.int*ï
+selfä
+•Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*Í
+f_favailos.statvfs_result.f_favail"
+builtins.int"builtins.int*ï
+selfä
+•Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*É
+f_flagos.statvfs_result.f_flag"
+builtins.int"builtins.int*ï
+selfä
+•Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*Ï
+	f_namemaxos.statvfs_result.f_namemax"
+builtins.int"builtins.int*ï
+selfä
+•Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*É
+f_fsidos.statvfs_result.f_fsid"
+builtins.int"builtins.int*ï
+selfä
+•Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`8µ
+uname_resultos.uname_result"_typeshed.structseq"builtins.tuple*Æ
+sysnameos.uname_result.sysname"
+builtins.str"builtins.str*ì
+selfá
+GTuple[builtins.str,builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str0:builtins.property`*È
+nodenameos.uname_result.nodename"
+builtins.str"builtins.str*ì
+selfá
+GTuple[builtins.str,builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str0:builtins.property`*Æ
+releaseos.uname_result.release"
+builtins.str"builtins.str*ì
+selfá
+GTuple[builtins.str,builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str0:builtins.property`*Æ
+versionos.uname_result.version"
+builtins.str"builtins.str*ì
+selfá
+GTuple[builtins.str,builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str0:builtins.property`*Æ
+machineos.uname_result.machine"
+builtins.str"builtins.str*ì
+selfá
+GTuple[builtins.str,builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str0:builtins.property`8Ò
+terminal_sizeos.terminal_size"_typeshed.structseq"builtins.tuple*Ä
+columnsos.terminal_size.columns"
+builtins.int"builtins.int*j
+self`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*À
+linesos.terminal_size.lines"
+builtins.int"builtins.int*j
+self`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`8¬
+_ScandirIteratoros._ScandirIterator"typing.Iterator"!contextlib.AbstractContextManager*ª
+__next__os._ScandirIterator.__next__"q
+os.DirEntry[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os.DirEntry*Œ
+self
+"os._ScandirIterator[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os._ScandirIterator*á
+__exit__os._ScandirIterator.__exit__"
+None*„
+"os._ScandirIterator[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os._ScandirIterator*&"
+builtins.object"builtins.object*»
+closeos._ScandirIterator.close"
+None*Œ
+self
+"os._ScandirIterator[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os._ScandirIteratorP«
+_wrap_closeos._wrap_close"io.TextIOWrapper*ç
+__init__os._wrap_close.__init__"
+None**
+self 
+os._wrap_close"os._wrap_close*0
+stream$
+io.TextIOWrapper"io.TextIOWrapper*Z
+procP
+subprocess.Popen[builtins.str]
+builtins.str"builtins.str"subprocess.Popen*
+closeos._wrap_close.close"D
+Union[builtins.int,None]
+builtins.int"builtins.int
+None**
+self 
+os._wrap_close"os._wrap_closeñ
+times_resultos.times_result"_typeshed.structseq"builtins.tuple*â
+useros.times_result.user" 
+builtins.float"builtins.float*Š
+selfÿ
+QTuple[builtins.float,builtins.float,builtins.float,builtins.float,builtins.float] 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`*æ
+systemos.times_result.system" 
+builtins.float"builtins.float*Š
+selfÿ
+QTuple[builtins.float,builtins.float,builtins.float,builtins.float,builtins.float] 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`*ô
+children_useros.times_result.children_user" 
+builtins.float"builtins.float*Š
+selfÿ
+QTuple[builtins.float,builtins.float,builtins.float,builtins.float,builtins.float] 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`*ø
+children_systemos.times_result.children_system" 
+builtins.float"builtins.float*Š
+selfÿ
+QTuple[builtins.float,builtins.float,builtins.float,builtins.float,builtins.float] 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`*è
+elapsedos.times_result.elapsed" 
+builtins.float"builtins.float*Š
+selfÿ
+QTuple[builtins.float,builtins.float,builtins.float,builtins.float,builtins.float] 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float0:builtins.property`8¼
+waitid_resultos.waitid_result"_typeshed.structseq"builtins.tuple*Å
+si_pidos.waitid_result.si_pid"
+builtins.int"builtins.int*ì
+selfá
+GTuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*Å
+si_uidos.waitid_result.si_uid"
+builtins.int"builtins.int*ì
+selfá
+GTuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*É
+si_signoos.waitid_result.si_signo"
+builtins.int"builtins.int*ì
+selfá
+GTuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*Ë
+	si_statusos.waitid_result.si_status"
+builtins.int"builtins.int*ì
+selfá
+GTuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*Ç
+si_codeos.waitid_result.si_code"
+builtins.int"builtins.int*ì
+selfá
+GTuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`8÷
+sched_paramos.sched_param"_typeshed.structseq"builtins.tuple*ˆ
+__new__os.sched_param.__new__"5
+Tuple[builtins.int]
+builtins.int"builtins.int*|
+clss
+Type[os.sched_param.Self]N
+os.sched_param.Self5
+Tuple[builtins.int]
+builtins.int"builtins.int"type*0
+sched_priority
+builtins.int"builtins.int*¥
+sched_priorityos.sched_param.sched_priority"
+builtins.int"builtins.int*?
+self5
+Tuple[builtins.int]
+builtins.int"builtins.int0:builtins.property`8
+fsencodeos.fsencode" 
+builtins.bytes"builtins.bytes*Å
+filename¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPathı
+fsdecodeos.fsdecode"
+builtins.str"builtins.str*Å
+filename¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath¸
+get_exec_pathos.get_exec_path"J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*È
+env¼
+5Union[typing.Mapping[builtins.str,builtins.str],None]w
+)typing.Mapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.Mapping
+None 5
+getloginos.getlogin"
+builtins.str"builtins.str1
+getpid	os.getpid"
+builtins.int"builtins.int3
+getppid
+os.getppid"
+builtins.int"builtins.intU
+strerroros.strerror"
+builtins.str"builtins.str*
+builtins.int"builtins.intO
+umaskos.umask"
+builtins.int"builtins.int*
+builtins.int"builtins.int3
+ctermid
+os.ctermid"
+builtins.str"builtins.str3
+getegid
+os.getegid"
+builtins.int"builtins.int3
+geteuid
+os.geteuid"
+builtins.int"builtins.int1
+getgid	os.getgid"
+builtins.int"builtins.int«
+getgrouplistos.getgrouplist"J
+builtins.list[builtins.int]
+builtins.int"builtins.int"builtins.list*
+builtins.str"builtins.str*
+builtins.int"builtins.inte
+	getgroupsos.getgroups"J
+builtins.list[builtins.int]
+builtins.int"builtins.int"builtins.liste
+
+initgroupsos.initgroups"
+None*
+builtins.str"builtins.str*
+builtins.int"builtins.intZ
+getpgid
+os.getpgid"
+builtins.int"builtins.int*%
+pid
+builtins.int"builtins.int3
+getpgrp
+os.getpgrp"
+builtins.int"builtins.int‹
+getpriorityos.getpriority"
+builtins.int"builtins.int*'
+which
+builtins.int"builtins.int*%
+who
+builtins.int"builtins.int£
+setpriorityos.setpriority"
+None*'
+which
+builtins.int"builtins.int*%
+who
+builtins.int"builtins.int**
+priority
+builtins.int"builtins.int§
+	getresuidos.getresuid"‹
+-Tuple[builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int§
+	getresgidos.getresgid"‹
+-Tuple[builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int1
+getuid	os.getuid"
+builtins.int"builtins.int?
+setegid
+os.setegid"
+None*
+builtins.int"builtins.int?
+seteuid
+os.seteuid"
+None*
+builtins.int"builtins.int=
+setgid	os.setgid"
+None*
+builtins.int"builtins.intu
+	setgroupsos.setgroups"
+None*PN
+typing.Sequence[builtins.int]
+builtins.int"builtins.int"typing.Sequence
+setpgrp
+os.setpgrp"
+None_
+setpgid
+os.setpgid"
+None*
+builtins.int"builtins.int*
+builtins.int"builtins.inta
+setregidos.setregid"
+None*
+builtins.int"builtins.int*
+builtins.int"builtins.int›
+	setresgidos.setresgid"
+None*&
+rgid
+builtins.int"builtins.int*&
+egid
+builtins.int"builtins.int*&
+sgid
+builtins.int"builtins.int›
+	setresuidos.setresuid"
+None*&
+ruid
+builtins.int"builtins.int*&
+euid
+builtins.int"builtins.int*&
+suid
+builtins.int"builtins.inta
+setreuidos.setreuid"
+None*
+builtins.int"builtins.int*
+builtins.int"builtins.intQ
+getsid	os.getsid"
+builtins.int"builtins.int*
+builtins.int"builtins.int
+setsid	os.setsid"
+None=
+setuid	os.setuid"
+None*
+builtins.int"builtins.intß
+unameos.uname"Ë
+RTypeAlias[Tuple[builtins.str,builtins.str,builtins.str,builtins.str,builtins.str]]á
+GTuple[builtins.str,builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str"os.uname_result•
+putenv	os.putenv"
+None*¹¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*¹¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPathİ
+unsetenvos.unsetenv"
+None*¹¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPathA
+closeos.close"
+None*$
+fd
+builtins.int"builtins.inte
+
+closerangeos.closerange"
+None*
+builtins.int"builtins.int*
+builtins.int"builtins.int‘
+device_encodingos.device_encoding"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*$
+fd
+builtins.int"builtins.intK
+dupos.dup"
+builtins.int"builtins.int*
+builtins.int"builtins.int­
+dup2os.dup2"
+builtins.int"builtins.int*$
+fd
+builtins.int"builtins.int*%
+fd2
+builtins.int"builtins.int*1
+inheritable
+builtins.bool"builtins.bool ¶
+fstatos.fstat"ü
+™TypeAlias[Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]]Ë
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float"os.stat_result*$
+fd
+builtins.int"builtins.intc
+	ftruncateos.ftruncate"
+None*
+builtins.int"builtins.int*
+builtins.int"builtins.intò
+fsyncos.fsync"
+None*Ô
+fdË
+2TypeAlias[Union[builtins.int,_typeshed.HasFileno]]u
+'Union[builtins.int,_typeshed.HasFileno]
+builtins.int"builtins.int*
+_typeshed.HasFileno"_typeshed.HasFileno"_typeshed.FileDescriptorLikeS
+isatty	os.isatty"
+builtins.bool"builtins.bool*
+builtins.int"builtins.int
+lseekos.lseek"
+builtins.int"builtins.int*
+builtins.int"builtins.int*
+builtins.int"builtins.int*
+builtins.int"builtins.int˜
+openos.open"
+builtins.int"builtins.int*Á
+path¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*'
+flags
+builtins.int"builtins.int*(
+mode
+builtins.int"builtins.int *R
+dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None q
+pipeos.pipe"`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.intq
+reados.read" 
+builtins.bytes"builtins.bytes*
+builtins.int"builtins.int*
+builtins.int"builtins.intk
+fchmod	os.fchmod"
+None*$
+fd
+builtins.int"builtins.int*&
+mode
+builtins.int"builtins.int‘
+fchown	os.fchown"
+None*$
+fd
+builtins.int"builtins.int*%
+uid
+builtins.int"builtins.int*%
+gid
+builtins.int"builtins.int»
+	fpathconfos.fpathconf"
+builtins.int"builtins.int*
+builtins.int"builtins.int*b`
+ Union[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.intÙ
+fstatvfsos.fstatvfs"Ÿ
+ TypeAlias[Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]]ä
+•Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int"os.statvfs_result*
+builtins.int"builtins.int_
+get_blockingos.get_blocking"
+builtins.bool"builtins.bool*
+builtins.int"builtins.intk
+set_blockingos.set_blocking"
+None*
+builtins.int"builtins.int* 
+builtins.bool"builtins.bool{
+lockfos.lockf"
+None*
+builtins.int"builtins.int*
+builtins.int"builtins.int*
+builtins.int"builtins.intw
+openpty
+os.openpty"`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.intú
+	fdatasyncos.fdatasync"
+None*Ô
+fdË
+2TypeAlias[Union[builtins.int,_typeshed.HasFileno]]u
+'Union[builtins.int,_typeshed.HasFileno]
+builtins.int"builtins.int*
+_typeshed.HasFileno"_typeshed.HasFileno"_typeshed.FileDescriptorLike“
+pipe2os.pipe2"`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int*
+builtins.int"builtins.int
+posix_fallocateos.posix_fallocate"
+None*
+builtins.int"builtins.int*
+builtins.int"builtins.int*
+builtins.int"builtins.int«
+posix_fadviseos.posix_fadvise"
+None*
+builtins.int"builtins.int*
+builtins.int"builtins.int*
+builtins.int"builtins.int*
+builtins.int"builtins.int“
+preados.pread" 
+builtins.bytes"builtins.bytes*
+builtins.int"builtins.int*
+builtins.int"builtins.int*
+builtins.int"builtins.intÍ
+pwrite	os.pwrite"
+builtins.int"builtins.int*
+builtins.int"builtins.int*ÙÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer*
+builtins.int"builtins.int¿
+preadv	os.preadv"
+builtins.int"builtins.int*
+builtins.int"builtins.int*©¦
+–_typeshed.SupportsLenAndGetItem[TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]é
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.SupportsLenAndGetItem*
+builtins.int"builtins.int* 
+builtins.int"builtins.int Ï	
+pwritev
+os.pwritev"
+builtins.int"builtins.int*
+builtins.int"builtins.int*·´
+·_typeshed.SupportsLenAndGetItem[TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]]Ö
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer"_typeshed.SupportsLenAndGetItem*
+builtins.int"builtins.int* 
+builtins.int"builtins.int û
+readvos.readv"
+builtins.int"builtins.int*
+builtins.int"builtins.int*©¦
+–_typeshed.SupportsLenAndGetItem[TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]é
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.SupportsLenAndGetItem‹	
+writev	os.writev"
+builtins.int"builtins.int*
+builtins.int"builtins.int*·´
+·_typeshed.SupportsLenAndGetItem[TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]]Ö
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer"_typeshed.SupportsLenAndGetItemñ
+get_terminal_sizeos.get_terminal_size"£
++TypeAlias[Tuple[builtins.int,builtins.int]]`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int"os.terminal_size* 
+builtins.int"builtins.int e
+get_inheritableos.get_inheritable"
+builtins.bool"builtins.bool*
+builtins.int"builtins.intq
+set_inheritableos.set_inheritable"
+None*
+builtins.int"builtins.int* 
+builtins.bool"builtins.boolW
+	tcgetpgrpos.tcgetpgrp"
+builtins.int"builtins.int*
+builtins.int"builtins.intc
+	tcsetpgrpos.tcsetpgrp"
+None*
+builtins.int"builtins.int*
+builtins.int"builtins.intS
+ttyname
+os.ttyname"
+builtins.str"builtins.str*
+builtins.int"builtins.int«
+writeos.write"
+builtins.int"builtins.int*
+builtins.int"builtins.int*ÙÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer¥
+access	os.access"
+builtins.bool"builtins.bool*‡
+pathü
+‚TypeAlias[Union[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]]Ò
+wUnion[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]
+builtins.int"builtins.int¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"_typeshed.FileDescriptorOrPath*&
+mode
+builtins.int"builtins.int*R
+dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *3
+effective_ids
+builtins.bool"builtins.bool *5
+follow_symlinks
+builtins.bool"builtins.bool ¥
+chdiros.chdir"
+None*‡
+pathü
+‚TypeAlias[Union[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]]Ò
+wUnion[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]
+builtins.int"builtins.int¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"_typeshed.FileDescriptorOrPathô
+fchdir	os.fchdir"
+None*Ô
+fdË
+2TypeAlias[Union[builtins.int,_typeshed.HasFileno]]u
+'Union[builtins.int,_typeshed.HasFileno]
+builtins.int"builtins.int*
+_typeshed.HasFileno"_typeshed.HasFileno"_typeshed.FileDescriptorLike1
+getcwd	os.getcwd"
+builtins.str"builtins.str7
+getcwdb
+os.getcwdb" 
+builtins.bytes"builtins.bytesØ
+chmodos.chmod"
+None*‡
+pathü
+‚TypeAlias[Union[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]]Ò
+wUnion[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]
+builtins.int"builtins.int¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"_typeshed.FileDescriptorOrPath*&
+mode
+builtins.int"builtins.int*R
+dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *5
+follow_symlinks
+builtins.bool"builtins.bool á
+chroot	os.chroot"
+None*Á
+path¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPathş
+chownos.chown"
+None*‡
+pathü
+‚TypeAlias[Union[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]]Ò
+wUnion[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]
+builtins.int"builtins.int¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"_typeshed.FileDescriptorOrPath*%
+uid
+builtins.int"builtins.int*%
+gid
+builtins.int"builtins.int*R
+dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *5
+follow_symlinks
+builtins.bool"builtins.bool ¯
+lchown	os.lchown"
+None*Á
+path¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*%
+uid
+builtins.int"builtins.int*%
+gid
+builtins.int"builtins.int†	
+linkos.link"
+None*À
+src¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*À
+dst¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*V
+
+src_dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *V
+
+dst_dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *5
+follow_symlinks
+builtins.bool"builtins.bool ¨	
+lstatos.lstat"ü
+™TypeAlias[Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]]Ë
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float"os.stat_result*Á
+path¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*R
+dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None İ
+mkdiros.mkdir"
+None*Á
+path¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*(
+mode
+builtins.int"builtins.int *R
+dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None ß
+mkfifo	os.mkfifo"
+None*Á
+path¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*(
+mode
+builtins.int"builtins.int *R
+dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None ¿
+makedirsos.makedirs"
+None*Á
+name¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*(
+mode
+builtins.int"builtins.int *.
+exist_ok
+builtins.bool"builtins.bool ‰
+mknodos.mknod"
+None*Á
+path¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*(
+mode
+builtins.int"builtins.int **
+device
+builtins.int"builtins.int *R
+dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None O
+majoros.major"
+builtins.int"builtins.int*
+builtins.int"builtins.intO
+minoros.minor"
+builtins.int"builtins.int*
+builtins.int"builtins.ints
+makedev
+os.makedev"
+builtins.int"builtins.int*
+builtins.int"builtins.int*
+builtins.int"builtins.int«
+pathconfos.pathconf"
+builtins.int"builtins.int*‡
+pathü
+‚TypeAlias[Union[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]]Ò
+wUnion[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]
+builtins.int"builtins.int¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"_typeshed.FileDescriptorOrPath*j
+name`
+ Union[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int‡
+readlinkos.readlink"F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*Ñ
+pathÆ
+:TypeAlias[Union[typing.AnyStr,os.PathLike[typing.AnyStr]]]î
+/Union[typing.AnyStr,os.PathLike[typing.AnyStr]]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.objectq
+os.PathLike[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os.PathLike"_typeshed.GenericPath*R
+dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None µ
+remove	os.remove"
+None*Á
+path¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*R
+dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None é
+
+removedirsos.removedirs"
+None*Á
+name¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPathÓ
+rename	os.rename"
+None*À
+src¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*À
+dst¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*V
+
+src_dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *V
+
+dst_dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None ¥
+renames
+os.renames"
+None*À
+old¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*À
+new¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPathÕ
+replace
+os.replace"
+None*À
+src¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*À
+dst¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*V
+
+src_dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *V
+
+dst_dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None ³
+rmdiros.rmdir"
+None*Á
+path¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*R
+dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None £
+statos.stat"ü
+™TypeAlias[Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]]Ë
+Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.float,builtins.float]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float"os.stat_result*‡
+pathü
+‚TypeAlias[Union[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]]Ò
+wUnion[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]
+builtins.int"builtins.int¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"_typeshed.FileDescriptorOrPath*R
+dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *5
+follow_symlinks
+builtins.bool"builtins.bool Á
+statvfs
+os.statvfs"Ÿ
+ TypeAlias[Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]]ä
+•Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int"os.statvfs_result*‡
+pathü
+‚TypeAlias[Union[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]]Ò
+wUnion[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]
+builtins.int"builtins.int¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"_typeshed.FileDescriptorOrPath´
+symlink
+os.symlink"
+None*À
+src¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*À
+dst¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*9
+target_is_directory
+builtins.bool"builtins.bool *R
+dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None 
+syncos.sync"
+NoneÕ
+truncateos.truncate"
+None*‡
+pathü
+‚TypeAlias[Union[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]]Ò
+wUnion[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]
+builtins.int"builtins.int¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"_typeshed.FileDescriptorOrPath*(
+length
+builtins.int"builtins.intµ
+unlink	os.unlink"
+None*Á
+path¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*R
+dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None Ü
+
+utimeos.utime"
+None*‡
+pathü
+‚TypeAlias[Union[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]]Ò
+wUnion[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]
+builtins.int"builtins.int¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"_typeshed.FileDescriptorOrPath*½
+times¯
+QUnion[Tuple[builtins.int,builtins.int],Tuple[builtins.float,builtins.float],None]`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.intl
+$Tuple[builtins.float,builtins.float] 
+builtins.float"builtins.float 
+builtins.float"builtins.float
+None *j
+ns`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int *R
+dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *5
+follow_symlinks
+builtins.bool"builtins.bool ¦	
+walkos.walk"ı
+_typing.Iterator[Tuple[typing.AnyStr,builtins.list[typing.AnyStr],builtins.list[typing.AnyStr]]]ˆ
+NTuple[typing.AnyStr,builtins.list[typing.AnyStr],builtins.list[typing.AnyStr]]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.objectu
+builtins.list[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"builtins.listu
+builtins.list[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"builtins.list"typing.Iterator*Ğ
+topÆ
+:TypeAlias[Union[typing.AnyStr,os.PathLike[typing.AnyStr]]]î
+/Union[typing.AnyStr,os.PathLike[typing.AnyStr]]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.objectq
+os.PathLike[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os.PathLike"_typeshed.GenericPath*-
+topdown
+builtins.bool"builtins.bool *ß
+onerrorÏ
+6Union[TypeAlias[CallableType[builtins.function]],None]ˆ
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"os._OnError
+None *1
+followlinks
+builtins.bool"builtins.bool Ã
+
+getxattros.getxattr" 
+builtins.bytes"builtins.bytes*‡
+pathü
+‚TypeAlias[Union[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]]Ò
+wUnion[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]
+builtins.int"builtins.int¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"_typeshed.FileDescriptorOrPath*Æ
+	attribute¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*5
+follow_symlinks
+builtins.bool"builtins.bool È
+	listxattros.listxattr"J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*©
+pathœ
+Union[TypeAlias[Union[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]],None]ü
+‚TypeAlias[Union[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]]Ò
+wUnion[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]
+builtins.int"builtins.int¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"_typeshed.FileDescriptorOrPath
+None *5
+follow_symlinks
+builtins.bool"builtins.bool ±
+
+removexattros.removexattr"
+None*‡
+pathü
+‚TypeAlias[Union[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]]Ò
+wUnion[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]
+builtins.int"builtins.int¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"_typeshed.FileDescriptorOrPath*Æ
+	attribute¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*5
+follow_symlinks
+builtins.bool"builtins.bool »
+setxattros.setxattr"
+None*‡
+pathü
+‚TypeAlias[Union[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]]Ò
+wUnion[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]
+builtins.int"builtins.int¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"_typeshed.FileDescriptorOrPath*Æ
+	attribute¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*â
+valueÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer*)
+flags
+builtins.int"builtins.int *5
+follow_symlinks
+builtins.bool"builtins.bool 
+abortos.abort"
+NoReturn
+ã
+
+execlos.execl"
+NoReturn
+*Á
+file¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*¹¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*Á
+args¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPathå
+
+execlp	os.execlp"
+NoReturn
+*Á
+file¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*¹¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*Á
+args¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath´
+execle	os.execle"
+NoReturn
+*Á
+file¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*¹¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*
+args
+Any¶
+execlpe
+os.execlpe"
+NoReturn
+*Á
+file¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*¹¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*
+args
+AnyÊ
+execvos.execv"
+NoReturn
+*¹¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*ìé
+¾TypeAlias[Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]]”
+³Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]¾
+sbuiltins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"builtins.tupleP
+builtins.list[builtins.bytes] 
+builtins.bytes"builtins.bytes"builtins.listJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.listZ
+builtins.list[os.PathLike[Any]](
+os.PathLike[Any]
+Any"os.PathLike"builtins.listª
+1builtins.list[Union[builtins.bytes,builtins.str]]f
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"builtins.list¾
+5builtins.list[Union[builtins.bytes,os.PathLike[Any]]]v
+&Union[builtins.bytes,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list¶
+3builtins.list[Union[builtins.str,os.PathLike[Any]]]p
+$Union[builtins.str,os.PathLike[Any]]
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list÷
+Bbuiltins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]¡
+3Union[builtins.bytes,builtins.str,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list"os._ExecVArgs 
+execve	os.execve"
+NoReturn
+*‡
+pathü
+‚TypeAlias[Union[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]]Ò
+wUnion[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]
+builtins.int"builtins.int¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"_typeshed.FileDescriptorOrPath*ô
+argvé
+¾TypeAlias[Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]]”
+³Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]¾
+sbuiltins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"builtins.tupleP
+builtins.list[builtins.bytes] 
+builtins.bytes"builtins.bytes"builtins.listJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.listZ
+builtins.list[os.PathLike[Any]](
+os.PathLike[Any]
+Any"os.PathLike"builtins.listª
+1builtins.list[Union[builtins.bytes,builtins.str]]f
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"builtins.list¾
+5builtins.list[Union[builtins.bytes,os.PathLike[Any]]]v
+&Union[builtins.bytes,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list¶
+3builtins.list[Union[builtins.str,os.PathLike[Any]]]p
+$Union[builtins.str,os.PathLike[Any]]
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list÷
+Bbuiltins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]¡
+3Union[builtins.bytes,builtins.str,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list"os._ExecVArgs*ù
+envï
+“TypeAlias[Union[typing.Mapping[builtins.bytes,Union[builtins.bytes,builtins.str]],typing.Mapping[builtins.str,Union[builtins.bytes,builtins.str]]]]Ç
+ˆUnion[typing.Mapping[builtins.bytes,Union[builtins.bytes,builtins.str]],typing.Mapping[builtins.str,Union[builtins.bytes,builtins.str]]]İ
+Atyping.Mapping[builtins.bytes,Union[builtins.bytes,builtins.str]] 
+builtins.bytes"builtins.bytesf
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"typing.Mapping×
+?typing.Mapping[builtins.str,Union[builtins.bytes,builtins.str]]
+builtins.str"builtins.strf
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"typing.Mapping"os._ExecEnvÜ
+execvp	os.execvp"
+NoReturn
+*Á
+file¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*ô
+argsé
+¾TypeAlias[Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]]”
+³Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]¾
+sbuiltins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"builtins.tupleP
+builtins.list[builtins.bytes] 
+builtins.bytes"builtins.bytes"builtins.listJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.listZ
+builtins.list[os.PathLike[Any]](
+os.PathLike[Any]
+Any"os.PathLike"builtins.listª
+1builtins.list[Union[builtins.bytes,builtins.str]]f
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"builtins.list¾
+5builtins.list[Union[builtins.bytes,os.PathLike[Any]]]v
+&Union[builtins.bytes,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list¶
+3builtins.list[Union[builtins.str,os.PathLike[Any]]]p
+$Union[builtins.str,os.PathLike[Any]]
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list÷
+Bbuiltins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]¡
+3Union[builtins.bytes,builtins.str,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list"os._ExecVArgsÚ
+execvpe
+os.execvpe"
+NoReturn
+*Á
+file¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*ô
+argsé
+¾TypeAlias[Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]]”
+³Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]¾
+sbuiltins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"builtins.tupleP
+builtins.list[builtins.bytes] 
+builtins.bytes"builtins.bytes"builtins.listJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.listZ
+builtins.list[os.PathLike[Any]](
+os.PathLike[Any]
+Any"os.PathLike"builtins.listª
+1builtins.list[Union[builtins.bytes,builtins.str]]f
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"builtins.list¾
+5builtins.list[Union[builtins.bytes,os.PathLike[Any]]]v
+&Union[builtins.bytes,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list¶
+3builtins.list[Union[builtins.str,os.PathLike[Any]]]p
+$Union[builtins.str,os.PathLike[Any]]
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list÷
+Bbuiltins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]¡
+3Union[builtins.bytes,builtins.str,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list"os._ExecVArgs*ù
+envï
+“TypeAlias[Union[typing.Mapping[builtins.bytes,Union[builtins.bytes,builtins.str]],typing.Mapping[builtins.str,Union[builtins.bytes,builtins.str]]]]Ç
+ˆUnion[typing.Mapping[builtins.bytes,Union[builtins.bytes,builtins.str]],typing.Mapping[builtins.str,Union[builtins.bytes,builtins.str]]]İ
+Atyping.Mapping[builtins.bytes,Union[builtins.bytes,builtins.str]] 
+builtins.bytes"builtins.bytesf
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"typing.Mapping×
+?typing.Mapping[builtins.str,Union[builtins.bytes,builtins.str]]
+builtins.str"builtins.strf
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"typing.Mapping"os._ExecEnvI
+_exitos._exit"
+NoReturn
+*(
+status
+builtins.int"builtins.intY
+killos.kill"
+None*
+builtins.int"builtins.int*
+builtins.int"builtins.int-
+forkos.fork"
+builtins.int"builtins.intw
+forkpty
+os.forkpty"`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int]
+killpg	os.killpg"
+None*
+builtins.int"builtins.int*
+builtins.int"builtins.intM
+niceos.nice"
+builtins.int"builtins.int*
+builtins.int"builtins.int;
+plockos.plock"
+None*
+builtins.int"builtins.int³
+popenos.popen" 
+os._wrap_close"os._wrap_close*%
+cmd
+builtins.str"builtins.str*(
+mode
+builtins.str"builtins.str *-
+	buffering
+builtins.int"builtins.int ¥
+spawnl	os.spawnl"
+builtins.int"builtins.int*&
+mode
+builtins.int"builtins.int*Á
+file¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*Á
+arg0¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*Á
+args¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPathö
+spawnle
+os.spawnle"
+builtins.int"builtins.int*&
+mode
+builtins.int"builtins.int*Á
+file¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*Á
+arg0¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*
+args
+Any”
+spawnv	os.spawnv"
+builtins.int"builtins.int*&
+mode
+builtins.int"builtins.int*Á
+file¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*ô
+argsé
+¾TypeAlias[Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]]”
+³Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]¾
+sbuiltins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"builtins.tupleP
+builtins.list[builtins.bytes] 
+builtins.bytes"builtins.bytes"builtins.listJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.listZ
+builtins.list[os.PathLike[Any]](
+os.PathLike[Any]
+Any"os.PathLike"builtins.listª
+1builtins.list[Union[builtins.bytes,builtins.str]]f
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"builtins.list¾
+5builtins.list[Union[builtins.bytes,os.PathLike[Any]]]v
+&Union[builtins.bytes,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list¶
+3builtins.list[Union[builtins.str,os.PathLike[Any]]]p
+$Union[builtins.str,os.PathLike[Any]]
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list÷
+Bbuiltins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]¡
+3Union[builtins.bytes,builtins.str,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list"os._ExecVArgs’
+spawnve
+os.spawnve"
+builtins.int"builtins.int*&
+mode
+builtins.int"builtins.int*Á
+file¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*ô
+argsé
+¾TypeAlias[Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]]”
+³Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]¾
+sbuiltins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"builtins.tupleP
+builtins.list[builtins.bytes] 
+builtins.bytes"builtins.bytes"builtins.listJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.listZ
+builtins.list[os.PathLike[Any]](
+os.PathLike[Any]
+Any"os.PathLike"builtins.listª
+1builtins.list[Union[builtins.bytes,builtins.str]]f
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"builtins.list¾
+5builtins.list[Union[builtins.bytes,os.PathLike[Any]]]v
+&Union[builtins.bytes,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list¶
+3builtins.list[Union[builtins.str,os.PathLike[Any]]]p
+$Union[builtins.str,os.PathLike[Any]]
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list÷
+Bbuiltins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]¡
+3Union[builtins.bytes,builtins.str,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list"os._ExecVArgs*ù
+envï
+“TypeAlias[Union[typing.Mapping[builtins.bytes,Union[builtins.bytes,builtins.str]],typing.Mapping[builtins.str,Union[builtins.bytes,builtins.str]]]]Ç
+ˆUnion[typing.Mapping[builtins.bytes,Union[builtins.bytes,builtins.str]],typing.Mapping[builtins.str,Union[builtins.bytes,builtins.str]]]İ
+Atyping.Mapping[builtins.bytes,Union[builtins.bytes,builtins.str]] 
+builtins.bytes"builtins.bytesf
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"typing.Mapping×
+?typing.Mapping[builtins.str,Union[builtins.bytes,builtins.str]]
+builtins.str"builtins.strf
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"typing.Mapping"os._ExecEnvø
+system	os.system"
+builtins.int"builtins.int*Ä
+command¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath‡
+timesos.times"ó
+\TypeAlias[Tuple[builtins.float,builtins.float,builtins.float,builtins.float,builtins.float]]ÿ
+QTuple[builtins.float,builtins.float,builtins.float,builtins.float,builtins.float] 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float"os.times_result·
+waitpid
+os.waitpid"`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int*
+builtins.int"builtins.int*
+builtins.int"builtins.int§
+spawnlp
+os.spawnlp"
+builtins.int"builtins.int*&
+mode
+builtins.int"builtins.int*Á
+file¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*Á
+arg0¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*Á
+args¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPathø
+spawnlpeos.spawnlpe"
+builtins.int"builtins.int*&
+mode
+builtins.int"builtins.int*Á
+file¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*Á
+arg0¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*
+args
+Any–
+spawnvp
+os.spawnvp"
+builtins.int"builtins.int*&
+mode
+builtins.int"builtins.int*Á
+file¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*ô
+argsé
+¾TypeAlias[Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]]”
+³Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]¾
+sbuiltins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"builtins.tupleP
+builtins.list[builtins.bytes] 
+builtins.bytes"builtins.bytes"builtins.listJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.listZ
+builtins.list[os.PathLike[Any]](
+os.PathLike[Any]
+Any"os.PathLike"builtins.listª
+1builtins.list[Union[builtins.bytes,builtins.str]]f
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"builtins.list¾
+5builtins.list[Union[builtins.bytes,os.PathLike[Any]]]v
+&Union[builtins.bytes,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list¶
+3builtins.list[Union[builtins.str,os.PathLike[Any]]]p
+$Union[builtins.str,os.PathLike[Any]]
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list÷
+Bbuiltins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]¡
+3Union[builtins.bytes,builtins.str,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list"os._ExecVArgs”
+spawnvpeos.spawnvpe"
+builtins.int"builtins.int*&
+mode
+builtins.int"builtins.int*Á
+file¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*ô
+argsé
+¾TypeAlias[Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]]”
+³Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]¾
+sbuiltins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"builtins.tupleP
+builtins.list[builtins.bytes] 
+builtins.bytes"builtins.bytes"builtins.listJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.listZ
+builtins.list[os.PathLike[Any]](
+os.PathLike[Any]
+Any"os.PathLike"builtins.listª
+1builtins.list[Union[builtins.bytes,builtins.str]]f
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"builtins.list¾
+5builtins.list[Union[builtins.bytes,os.PathLike[Any]]]v
+&Union[builtins.bytes,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list¶
+3builtins.list[Union[builtins.str,os.PathLike[Any]]]p
+$Union[builtins.str,os.PathLike[Any]]
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list÷
+Bbuiltins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]¡
+3Union[builtins.bytes,builtins.str,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list"os._ExecVArgs*ù
+envï
+“TypeAlias[Union[typing.Mapping[builtins.bytes,Union[builtins.bytes,builtins.str]],typing.Mapping[builtins.str,Union[builtins.bytes,builtins.str]]]]Ç
+ˆUnion[typing.Mapping[builtins.bytes,Union[builtins.bytes,builtins.str]],typing.Mapping[builtins.str,Union[builtins.bytes,builtins.str]]]İ
+Atyping.Mapping[builtins.bytes,Union[builtins.bytes,builtins.str]] 
+builtins.bytes"builtins.bytesf
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"typing.Mapping×
+?typing.Mapping[builtins.str,Union[builtins.bytes,builtins.str]]
+builtins.str"builtins.strf
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"typing.Mapping"os._ExecEnvq
+waitos.wait"`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.intÂ
+waitid	os.waitid"Ì
+RTypeAlias[Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]]á
+GTuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int"os.waitid_result*
+builtins.int"builtins.int*
+builtins.int"builtins.int*
+builtins.int"builtins.int«
+wait3os.wait3"m
+$Tuple[builtins.int,builtins.int,Any]
+builtins.int"builtins.int
+builtins.int"builtins.int
+Any*)
+options
+builtins.int"builtins.intÒ
+wait4os.wait4"m
+$Tuple[builtins.int,builtins.int,Any]
+builtins.int"builtins.int
+builtins.int"builtins.int
+Any*%
+pid
+builtins.int"builtins.int*)
+options
+builtins.int"builtins.intY
+	WCOREDUMPos.WCOREDUMP"
+builtins.bool"builtins.bool*
+builtins.int"builtins.inti
+WIFCONTINUEDos.WIFCONTINUED"
+builtins.bool"builtins.bool*(
+status
+builtins.int"builtins.inte
+
+WIFSTOPPEDos.WIFSTOPPED"
+builtins.bool"builtins.bool*(
+status
+builtins.int"builtins.intg
+WIFSIGNALEDos.WIFSIGNALED"
+builtins.bool"builtins.bool*(
+status
+builtins.int"builtins.intc
+	WIFEXITEDos.WIFEXITED"
+builtins.bool"builtins.bool*(
+status
+builtins.int"builtins.inte
+WEXITSTATUSos.WEXITSTATUS"
+builtins.int"builtins.int*(
+status
+builtins.int"builtins.int_
+WSTOPSIGos.WSTOPSIG"
+builtins.int"builtins.int*(
+status
+builtins.int"builtins.int_
+WTERMSIGos.WTERMSIG"
+builtins.int"builtins.int*(
+status
+builtins.int"builtins.int¥$
+posix_spawnos.posix_spawn"
+builtins.int"builtins.int*Á
+path¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*ô
+argvé
+¾TypeAlias[Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]]”
+³Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]¾
+sbuiltins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"builtins.tupleP
+builtins.list[builtins.bytes] 
+builtins.bytes"builtins.bytes"builtins.listJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.listZ
+builtins.list[os.PathLike[Any]](
+os.PathLike[Any]
+Any"os.PathLike"builtins.listª
+1builtins.list[Union[builtins.bytes,builtins.str]]f
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"builtins.list¾
+5builtins.list[Union[builtins.bytes,os.PathLike[Any]]]v
+&Union[builtins.bytes,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list¶
+3builtins.list[Union[builtins.str,os.PathLike[Any]]]p
+$Union[builtins.str,os.PathLike[Any]]
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list÷
+Bbuiltins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]¡
+3Union[builtins.bytes,builtins.str,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list"os._ExecVArgs*ù
+envï
+“TypeAlias[Union[typing.Mapping[builtins.bytes,Union[builtins.bytes,builtins.str]],typing.Mapping[builtins.str,Union[builtins.bytes,builtins.str]]]]Ç
+ˆUnion[typing.Mapping[builtins.bytes,Union[builtins.bytes,builtins.str]],typing.Mapping[builtins.str,Union[builtins.bytes,builtins.str]]]İ
+Atyping.Mapping[builtins.bytes,Union[builtins.bytes,builtins.str]] 
+builtins.bytes"builtins.bytesf
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"typing.Mapping×
+?typing.Mapping[builtins.str,Union[builtins.bytes,builtins.str]]
+builtins.str"builtins.strf
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"typing.Mapping"os._ExecEnv*¼
+file_actions§
+0Union[typing.Sequence[builtins.tuple[Any]],None]g
+$typing.Sequence[builtins.tuple[Any]].
+builtins.tuple[Any]
+Any"builtins.tuple"typing.Sequence
+None *U
+	setpgroupD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *.
+resetids
+builtins.bool"builtins.bool *,
+setsid
+builtins.bool"builtins.bool *`
+
+setsigmaskN
+typing.Iterable[builtins.int]
+builtins.int"builtins.int"typing.Iterable *_
+	setsigdefN
+typing.Iterable[builtins.int]
+builtins.int"builtins.int"typing.Iterable *ù
+	schedulerç
+5Union[Tuple[Any,TypeAlias[Tuple[builtins.int]]],None]¡
+)Tuple[Any,TypeAlias[Tuple[builtins.int]]]
+Anyi
+TypeAlias[Tuple[builtins.int]]5
+Tuple[builtins.int]
+builtins.int"builtins.int"os.sched_param
+None §$
+posix_spawnpos.posix_spawnp"
+builtins.int"builtins.int*Á
+path¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath*ô
+argvé
+¾TypeAlias[Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]]”
+³Union[builtins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],builtins.list[builtins.bytes],builtins.list[builtins.str],builtins.list[os.PathLike[Any]],builtins.list[Union[builtins.bytes,builtins.str]],builtins.list[Union[builtins.bytes,os.PathLike[Any]]],builtins.list[Union[builtins.str,os.PathLike[Any]]],builtins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]]¾
+sbuiltins.tuple[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"builtins.tupleP
+builtins.list[builtins.bytes] 
+builtins.bytes"builtins.bytes"builtins.listJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.listZ
+builtins.list[os.PathLike[Any]](
+os.PathLike[Any]
+Any"os.PathLike"builtins.listª
+1builtins.list[Union[builtins.bytes,builtins.str]]f
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"builtins.list¾
+5builtins.list[Union[builtins.bytes,os.PathLike[Any]]]v
+&Union[builtins.bytes,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list¶
+3builtins.list[Union[builtins.str,os.PathLike[Any]]]p
+$Union[builtins.str,os.PathLike[Any]]
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list÷
+Bbuiltins.list[Union[builtins.bytes,builtins.str,os.PathLike[Any]]]¡
+3Union[builtins.bytes,builtins.str,os.PathLike[Any]] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str(
+os.PathLike[Any]
+Any"os.PathLike"builtins.list"os._ExecVArgs*ù
+envï
+“TypeAlias[Union[typing.Mapping[builtins.bytes,Union[builtins.bytes,builtins.str]],typing.Mapping[builtins.str,Union[builtins.bytes,builtins.str]]]]Ç
+ˆUnion[typing.Mapping[builtins.bytes,Union[builtins.bytes,builtins.str]],typing.Mapping[builtins.str,Union[builtins.bytes,builtins.str]]]İ
+Atyping.Mapping[builtins.bytes,Union[builtins.bytes,builtins.str]] 
+builtins.bytes"builtins.bytesf
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"typing.Mapping×
+?typing.Mapping[builtins.str,Union[builtins.bytes,builtins.str]]
+builtins.str"builtins.strf
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str"typing.Mapping"os._ExecEnv*¼
+file_actions§
+0Union[typing.Sequence[builtins.tuple[Any]],None]g
+$typing.Sequence[builtins.tuple[Any]].
+builtins.tuple[Any]
+Any"builtins.tuple"typing.Sequence
+None *U
+	setpgroupD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *.
+resetids
+builtins.bool"builtins.bool *,
+setsid
+builtins.bool"builtins.bool *`
+
+setsigmaskN
+typing.Iterable[builtins.int]
+builtins.int"builtins.int"typing.Iterable *_
+	setsigdefN
+typing.Iterable[builtins.int]
+builtins.int"builtins.int"typing.Iterable *ù
+	schedulerç
+5Union[Tuple[Any,TypeAlias[Tuple[builtins.int]]],None]¡
+)Tuple[Any,TypeAlias[Tuple[builtins.int]]]
+Anyi
+TypeAlias[Tuple[builtins.int]]5
+Tuple[builtins.int]
+builtins.int"builtins.int"os.sched_param
+None {
+sched_get_priority_minos.sched_get_priority_min"
+builtins.int"builtins.int*(
+policy
+builtins.int"builtins.int{
+sched_get_priority_maxos.sched_get_priority_max"
+builtins.int"builtins.int*(
+policy
+builtins.int"builtins.int'
+sched_yieldos.sched_yield"
+Noneâ
+sched_setscheduleros.sched_setscheduler"
+None*
+builtins.int"builtins.int*
+builtins.int"builtins.int*ki
+TypeAlias[Tuple[builtins.int]]5
+Tuple[builtins.int]
+builtins.int"builtins.int"os.sched_parami
+sched_getscheduleros.sched_getscheduler"
+builtins.int"builtins.int*
+builtins.int"builtins.ints
+sched_rr_get_intervalos.sched_rr_get_interval" 
+builtins.float"builtins.float*
+builtins.int"builtins.intº
+sched_setparamos.sched_setparam"
+None*
+builtins.int"builtins.int*ki
+TypeAlias[Tuple[builtins.int]]5
+Tuple[builtins.int]
+builtins.int"builtins.int"os.sched_param®
+sched_getparamos.sched_getparam"i
+TypeAlias[Tuple[builtins.int]]5
+Tuple[builtins.int]
+builtins.int"builtins.int"os.sched_param*
+builtins.int"builtins.int¥
+sched_setaffinityos.sched_setaffinity"
+None*
+builtins.int"builtins.int*PN
+typing.Iterable[builtins.int]
+builtins.int"builtins.int"typing.Iterable“
+sched_getaffinityos.sched_getaffinity"H
+builtins.set[builtins.int]
+builtins.int"builtins.int"builtins.set*
+builtins.int"builtins.int_
+	cpu_countos.cpu_count"D
+Union[builtins.int,None]
+builtins.int"builtins.int
+None¿
+confstr
+os.confstr"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*b`
+ Union[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int»
+
+getloadavgos.getloadavg"
+3Tuple[builtins.float,builtins.float,builtins.float] 
+builtins.float"builtins.float 
+builtins.float"builtins.float 
+builtins.float"builtins.float—
+sysconf
+os.sysconf"
+builtins.int"builtins.int*b`
+ Union[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int
+	getrandomos.getrandom" 
+builtins.bytes"builtins.bytes*&
+size
+builtins.int"builtins.int*)
+flags
+builtins.int"builtins.int W
+urandom
+os.urandom" 
+builtins.bytes"builtins.bytes*
+builtins.int"builtins.intŠ
+register_at_forkos.register_at_fork"
+None*•
+before†
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None *
+after_in_parent†
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None *
+after_in_child†
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None 
+memfd_createos.memfd_create"
+builtins.int"builtins.int*&
+name
+builtins.str"builtins.str*)
+flags
+builtins.int"builtins.int ê
+copy_file_rangeos.copy_file_range"
+builtins.int"builtins.int*%
+src
+builtins.int"builtins.int*%
+dst
+builtins.int"builtins.int*'
+count
+builtins.int"builtins.int*V
+
+offset_srcD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *V
+
+offset_dstD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None "‡
+listdir
+os.listdirÄ
+listdir
+os.listdir"J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*Ë
+path¾
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]é
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None 0:typing.overloadX‡
+listdir
+os.listdir"P
+builtins.list[builtins.bytes] 
+builtins.bytes"builtins.bytes"builtins.list*ˆ
+pathı
+<TypeAlias[Union[builtins.bytes,os.PathLike[builtins.bytes]]]¥
+1Union[builtins.bytes,os.PathLike[builtins.bytes]] 
+builtins.bytes"builtins.bytesL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.BytesPath0:typing.overloadX
+listdir
+os.listdir"J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*&
+path
+builtins.int"builtins.int0:typing.overloadX"ë
+fspath	os.fspathn
+fspath	os.fspath"
+builtins.str"builtins.str*&
+path
+builtins.str"builtins.str0:typing.overloadXv
+fspath	os.fspath" 
+builtins.bytes"builtins.bytes**
+path 
+builtins.bytes"builtins.bytes0:typing.overloadXí
+fspath	os.fspath"F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*{
+pathq
+os.PathLike[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os.PathLike0:typing.overloadX"Ç
+getenv	os.getenv•
+getenv	os.getenv"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*%
+key
+builtins.str"builtins.str0:typing.overloadX™
+getenv	os.getenv"{
+Union[builtins.str,os._T]
+builtins.str"builtins.str>
+os._T"
+builtins.object"builtins.object"builtins.object*%
+key
+builtins.str"builtins.str*K
+default>
+os._T"
+builtins.object"builtins.object"builtins.object0:typing.overloadX"â
+getenvb
+os.getenvb¡
+getenvb
+os.getenvb"J
+Union[builtins.bytes,None] 
+builtins.bytes"builtins.bytes
+None*)
+key 
+builtins.bytes"builtins.bytes0:typing.overloadX¦
+getenvb
+os.getenvb"
+Union[builtins.bytes,os._T] 
+builtins.bytes"builtins.bytes>
+os._T"
+builtins.object"builtins.object"builtins.object*)
+key 
+builtins.bytes"builtins.bytes*K
+default>
+os._T"
+builtins.object"builtins.object"builtins.object0:typing.overloadX"’Ş
+fdopen	os.fdopenÁD
+fdopen	os.fdopen"$
+io.TextIOWrapper"io.TextIOWrapper*$
+fd
+builtins.int"builtins.int*?
+mode€?
+Õ	TypeAlias[Union[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]]]‹5
+Ê	Union[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]]ä
+ÑTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]ë
+ÆUnion[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"_typeshed.OpenTextModeUpdatingĞ
+×TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]Ò
+ÌUnion[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"_typeshed.OpenTextModeWritingÿ	
+™TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]¿
+Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"_typeshed.OpenTextModeReading"_typeshed.OpenTextMode *-
+	buffering
+builtins.int"builtins.int *T
+encodingD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *R
+errorsD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *S
+newlineD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *-
+closefd
+builtins.bool"builtins.bool *İ
+openerÎ
+6Union[TypeAlias[CallableType[builtins.function]],None]‡
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"
+os._Opener
+None 0:typing.overloadXŸ2
+fdopen	os.fdopen"
+	io.FileIO"	io.FileIO*$
+fd
+builtins.int"builtins.int*”.
+mode‰.
+‹TypeAlias[Union[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]]]Ü&
+€Union[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]]¾
+¡TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]ó
+–Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str" _typeshed.OpenBinaryModeUpdatingí
+ÁTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]ƒ
+¶Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"_typeshed.OpenBinaryModeReading£
+•TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]å
+ŠUnion[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"_typeshed.OpenBinaryModeWriting"_typeshed.OpenBinaryMode*F
+	buffering7
+Literal[builtins.int]	
+builtins.int"builtins.int*
+encoding
+None *
+errors
+None *
+newline
+None *-
+closefd
+builtins.bool"builtins.bool *İ
+openerÎ
+6Union[TypeAlias[CallableType[builtins.function]],None]‡
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"
+os._Opener
+None 0:typing.overloadXÙ
+fdopen	os.fdopen"&
+io.BufferedRandom"io.BufferedRandom*$
+fd
+builtins.int"builtins.int*É
+mode¾
+¡TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]ó
+–Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str" _typeshed.OpenBinaryModeUpdating*º
+	buffering¨
+2Union[Literal[builtins.int],Literal[builtins.int]]7
+Literal[builtins.int]	
+builtins.int"builtins.int7
+Literal[builtins.int]	
+builtins.int"builtins.int *
+encoding
+None *
+errors
+None *
+newline
+None *-
+closefd
+builtins.bool"builtins.bool *İ
+openerÎ
+6Union[TypeAlias[CallableType[builtins.function]],None]‡
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"
+os._Opener
+None 0:typing.overloadX¾
+
+fdopen	os.fdopen"&
+io.BufferedWriter"io.BufferedWriter*$
+fd
+builtins.int"builtins.int*®
+mode£
+•TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]å
+ŠUnion[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"_typeshed.OpenBinaryModeWriting*º
+	buffering¨
+2Union[Literal[builtins.int],Literal[builtins.int]]7
+Literal[builtins.int]	
+builtins.int"builtins.int7
+Literal[builtins.int]	
+builtins.int"builtins.int *
+encoding
+None *
+errors
+None *
+newline
+None *-
+closefd
+builtins.bool"builtins.bool *İ
+openerÎ
+6Union[TypeAlias[CallableType[builtins.function]],None]‡
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"
+os._Opener
+None 0:typing.overloadXˆ
+fdopen	os.fdopen"&
+io.BufferedReader"io.BufferedReader*$
+fd
+builtins.int"builtins.int*ø
+modeí
+ÁTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]ƒ
+¶Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"_typeshed.OpenBinaryModeReading*º
+	buffering¨
+2Union[Literal[builtins.int],Literal[builtins.int]]7
+Literal[builtins.int]	
+builtins.int"builtins.int7
+Literal[builtins.int]	
+builtins.int"builtins.int *
+encoding
+None *
+errors
+None *
+newline
+None *-
+closefd
+builtins.bool"builtins.bool *İ
+openerÎ
+6Union[TypeAlias[CallableType[builtins.function]],None]‡
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"
+os._Opener
+None 0:typing.overloadX’2
+fdopen	os.fdopen""
+typing.BinaryIO"typing.BinaryIO*$
+fd
+builtins.int"builtins.int*”.
+mode‰.
+‹TypeAlias[Union[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]]]Ü&
+€Union[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]]¾
+¡TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]ó
+–Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str" _typeshed.OpenBinaryModeUpdatingí
+ÁTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]ƒ
+¶Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"_typeshed.OpenBinaryModeReading£
+•TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]å
+ŠUnion[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"_typeshed.OpenBinaryModeWriting"_typeshed.OpenBinaryMode*-
+	buffering
+builtins.int"builtins.int *
+encoding
+None *
+errors
+None *
+newline
+None *-
+closefd
+builtins.bool"builtins.bool *İ
+openerÎ
+6Union[TypeAlias[CallableType[builtins.function]],None]‡
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"
+os._Opener
+None 0:typing.overloadXÙ
+fdopen	os.fdopen"$
+typing.IO[Any]
+Any"	typing.IO*$
+fd
+builtins.int"builtins.int*&
+mode
+builtins.str"builtins.str*-
+	buffering
+builtins.int"builtins.int *T
+encodingD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *R
+errorsD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *S
+newlineD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *-
+closefd
+builtins.bool"builtins.bool *İ
+openerÎ
+6Union[TypeAlias[CallableType[builtins.function]],None]‡
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"
+os._Opener
+None 0:typing.overloadX"Ÿ
+sendfileos.sendfile˜
+sendfileos.sendfile"
+builtins.int"builtins.int*(
+out_fd
+builtins.int"builtins.int*'
+in_fd
+builtins.int"builtins.int*P
+offsetD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None*'
+count
+builtins.int"builtins.int0:typing.overloadXê
+sendfileos.sendfile"
+builtins.int"builtins.int*(
+out_fd
+builtins.int"builtins.int*'
+in_fd
+builtins.int"builtins.int*(
+offset
+builtins.int"builtins.int*'
+count
+builtins.int"builtins.int*¤
+headers”
+§typing.Sequence[TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]]Ö
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer"typing.Sequence *¥
+trailers”
+§typing.Sequence[TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]]Ö
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer"typing.Sequence *)
+flags
+builtins.int"builtins.int 0:typing.overloadX"â
+scandir
+os.scandir˜
+scandir
+os.scandir"V
+!os._ScandirIterator[builtins.str]
+builtins.str"builtins.str"os._ScandirIterator*
+path
+None 0:typing.overloadXª
+scandir
+os.scandir"V
+!os._ScandirIterator[builtins.str]
+builtins.str"builtins.str"os._ScandirIterator*&
+path
+builtins.int"builtins.int0:typing.overloadX‚
+scandir
+os.scandir"
+"os._ScandirIterator[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os._ScandirIterator*Ñ
+pathÆ
+:TypeAlias[Union[typing.AnyStr,os.PathLike[typing.AnyStr]]]î
+/Union[typing.AnyStr,os.PathLike[typing.AnyStr]]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.objectq
+os.PathLike[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"os.PathLike"_typeshed.GenericPath0:typing.overloadX"
+fwalkos.fwalkì
+fwalkos.fwalk"¯
+ityping.Iterator[Tuple[builtins.str,builtins.list[builtins.str],builtins.list[builtins.str],builtins.int]]°
+XTuple[builtins.str,builtins.list[builtins.str],builtins.list[builtins.str],builtins.int]
+builtins.str"builtins.strJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.listJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+builtins.int"builtins.int"typing.Iterator*õ
+topé
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]—
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath *-
+topdown
+builtins.bool"builtins.bool *ß
+onerrorÏ
+6Union[TypeAlias[CallableType[builtins.function]],None]ˆ
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"os._OnError
+None *5
+follow_symlinks
+builtins.bool"builtins.bool *R
+dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None 0:typing.overloadXš	
+fwalkos.fwalk"Ë
+otyping.Iterator[Tuple[builtins.bytes,builtins.list[builtins.bytes],builtins.list[builtins.bytes],builtins.int]]Æ
+^Tuple[builtins.bytes,builtins.list[builtins.bytes],builtins.list[builtins.bytes],builtins.int] 
+builtins.bytes"builtins.bytesP
+builtins.list[builtins.bytes] 
+builtins.bytes"builtins.bytes"builtins.listP
+builtins.list[builtins.bytes] 
+builtins.bytes"builtins.bytes"builtins.list
+builtins.int"builtins.int"typing.Iterator*‡
+topı
+<TypeAlias[Union[builtins.bytes,os.PathLike[builtins.bytes]]]¥
+1Union[builtins.bytes,os.PathLike[builtins.bytes]] 
+builtins.bytes"builtins.bytesL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.BytesPath*-
+topdown
+builtins.bool"builtins.bool *ß
+onerrorÏ
+6Union[TypeAlias[CallableType[builtins.function]],None]ˆ
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"os._OnError
+None *5
+follow_symlinks
+builtins.bool"builtins.bool *R
+dir_fdD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None 0:typing.overloadX*c
+__path__os.__path__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*~
+__annotations__os.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*
+_pathos.path *
+pathos.path *S
+supports_bytes_environos.supports_bytes_environ
+builtins.bool"builtins.bool*²
+supports_dir_fdos.supports_dir_fdŠ
+-builtins.set[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"builtins.set*ª
+supports_fdos.supports_fdŠ
+-builtins.set[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"builtins.set*À
+supports_effective_idsos.supports_effective_idsŠ
+-builtins.set[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"builtins.set*Ä
+supports_follow_symlinksos.supports_follow_symlinksŠ
+-builtins.set[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"builtins.set*=
+PRIO_PROCESSos.PRIO_PROCESS
+builtins.int"builtins.int*7
+	PRIO_PGRPos.PRIO_PGRP
+builtins.int"builtins.int*7
+	PRIO_USERos.PRIO_USER
+builtins.int"builtins.int*1
+F_LOCK	os.F_LOCK
+builtins.int"builtins.int*3
+F_TLOCK
+os.F_TLOCK
+builtins.int"builtins.int*3
+F_ULOCK
+os.F_ULOCK
+builtins.int"builtins.int*1
+F_TEST	os.F_TEST
+builtins.int"builtins.int*G
+POSIX_FADV_NORMALos.POSIX_FADV_NORMAL
+builtins.int"builtins.int*O
+POSIX_FADV_SEQUENTIALos.POSIX_FADV_SEQUENTIAL
+builtins.int"builtins.int*G
+POSIX_FADV_RANDOMos.POSIX_FADV_RANDOM
+builtins.int"builtins.int*I
+POSIX_FADV_NOREUSEos.POSIX_FADV_NOREUSE
+builtins.int"builtins.int*K
+POSIX_FADV_WILLNEEDos.POSIX_FADV_WILLNEED
+builtins.int"builtins.int*K
+POSIX_FADV_DONTNEEDos.POSIX_FADV_DONTNEED
+builtins.int"builtins.int*;
+SF_NODISKIOos.SF_NODISKIO
+builtins.int"builtins.int*9
+
+SF_MNOWAITos.SF_MNOWAIT
+builtins.int"builtins.int*3
+SF_SYNC
+os.SF_SYNC
+builtins.int"builtins.int*A
+XATTR_SIZE_MAXos.XATTR_SIZE_MAX
+builtins.int"builtins.int*=
+XATTR_CREATEos.XATTR_CREATE
+builtins.int"builtins.int*?
+XATTR_REPLACEos.XATTR_REPLACE
+builtins.int"builtins.int*/
+P_PIDos.P_PID
+builtins.int"builtins.int*1
+P_PGID	os.P_PGID
+builtins.int"builtins.int*/
+P_ALLos.P_ALL
+builtins.int"builtins.int*3
+WEXITED
+os.WEXITED
+builtins.int"builtins.int*5
+WSTOPPEDos.WSTOPPED
+builtins.int"builtins.int*3
+WNOWAIT
+os.WNOWAIT
+builtins.int"builtins.int*9
+
+CLD_EXITEDos.CLD_EXITED
+builtins.int"builtins.int*9
+
+CLD_DUMPEDos.CLD_DUMPED
+builtins.int"builtins.int*;
+CLD_TRAPPEDos.CLD_TRAPPED
+builtins.int"builtins.int*?
+CLD_CONTINUEDos.CLD_CONTINUED
+builtins.int"builtins.int*;
+SCHED_OTHERos.SCHED_OTHER
+builtins.int"builtins.int*;
+SCHED_BATCHos.SCHED_BATCH
+builtins.int"builtins.int*9
+
+SCHED_IDLEos.SCHED_IDLE
+builtins.int"builtins.int*A
+SCHED_SPORADICos.SCHED_SPORADIC
+builtins.int"builtins.int*9
+
+SCHED_FIFOos.SCHED_FIFO
+builtins.int"builtins.int*5
+SCHED_RRos.SCHED_RR
+builtins.int"builtins.int*K
+SCHED_RESET_ON_FORKos.SCHED_RESET_ON_FORK
+builtins.int"builtins.int*7
+	RTLD_LAZYos.RTLD_LAZY
+builtins.int"builtins.int*5
+RTLD_NOWos.RTLD_NOW
+builtins.int"builtins.int*;
+RTLD_GLOBALos.RTLD_GLOBAL
+builtins.int"builtins.int*9
+
+RTLD_LOCALos.RTLD_LOCAL
+builtins.int"builtins.int*?
+RTLD_NODELETEos.RTLD_NODELETE
+builtins.int"builtins.int*;
+RTLD_NOLOADos.RTLD_NOLOAD
+builtins.int"builtins.int*?
+RTLD_DEEPBINDos.RTLD_DEEPBIND
+builtins.int"builtins.int*?
+GRND_NONBLOCKos.GRND_NONBLOCK
+builtins.int"builtins.int*;
+GRND_RANDOMos.GRND_RANDOM
+builtins.int"builtins.int*5
+SEEK_SETos.SEEK_SET
+builtins.int"builtins.int*5
+SEEK_CURos.SEEK_CUR
+builtins.int"builtins.int*5
+SEEK_ENDos.SEEK_END
+builtins.int"builtins.int*7
+	SEEK_DATAos.SEEK_DATA
+builtins.int"builtins.int*7
+	SEEK_HOLEos.SEEK_HOLE
+builtins.int"builtins.int*5
+O_RDONLYos.O_RDONLY
+builtins.int"builtins.int*5
+O_WRONLYos.O_WRONLY
+builtins.int"builtins.int*1
+O_RDWR	os.O_RDWR
+builtins.int"builtins.int*5
+O_APPENDos.O_APPEND
+builtins.int"builtins.int*3
+O_CREAT
+os.O_CREAT
+builtins.int"builtins.int*1
+O_EXCL	os.O_EXCL
+builtins.int"builtins.int*3
+O_TRUNC
+os.O_TRUNC
+builtins.int"builtins.int*3
+O_DSYNC
+os.O_DSYNC
+builtins.int"builtins.int*3
+O_RSYNC
+os.O_RSYNC
+builtins.int"builtins.int*1
+O_SYNC	os.O_SYNC
+builtins.int"builtins.int*5
+O_NDELAYos.O_NDELAY
+builtins.int"builtins.int*9
+
+O_NONBLOCKos.O_NONBLOCK
+builtins.int"builtins.int*5
+O_NOCTTYos.O_NOCTTY
+builtins.int"builtins.int*7
+	O_CLOEXECos.O_CLOEXEC
+builtins.int"builtins.int*5
+O_SHLOCKos.O_SHLOCK
+builtins.int"builtins.int*5
+O_EXLOCKos.O_EXLOCK
+builtins.int"builtins.int*5
+O_BINARYos.O_BINARY
+builtins.int"builtins.int*;
+O_NOINHERITos.O_NOINHERIT
+builtins.int"builtins.int*?
+O_SHORT_LIVEDos.O_SHORT_LIVED
+builtins.int"builtins.int*;
+O_TEMPORARYos.O_TEMPORARY
+builtins.int"builtins.int*5
+O_RANDOMos.O_RANDOM
+builtins.int"builtins.int*=
+O_SEQUENTIALos.O_SEQUENTIAL
+builtins.int"builtins.int*1
+O_TEXT	os.O_TEXT
+builtins.int"builtins.int*3
+O_ASYNC
+os.O_ASYNC
+builtins.int"builtins.int*5
+O_DIRECTos.O_DIRECT
+builtins.int"builtins.int*;
+O_DIRECTORYos.O_DIRECTORY
+builtins.int"builtins.int*9
+
+O_NOFOLLOWos.O_NOFOLLOW
+builtins.int"builtins.int*7
+	O_NOATIMEos.O_NOATIME
+builtins.int"builtins.int*1
+O_PATH	os.O_PATH
+builtins.int"builtins.int*7
+	O_TMPFILEos.O_TMPFILE
+builtins.int"builtins.int*;
+O_LARGEFILEos.O_LARGEFILE
+builtins.int"builtins.int*7
+	O_ACCMODEos.O_ACCMODE
+builtins.int"builtins.int*7
+	ST_APPENDos.ST_APPEND
+builtins.int"builtins.int*;
+ST_MANDLOCKos.ST_MANDLOCK
+builtins.int"builtins.int*9
+
+ST_NOATIMEos.ST_NOATIME
+builtins.int"builtins.int*5
+ST_NODEVos.ST_NODEV
+builtins.int"builtins.int*?
+ST_NODIRATIMEos.ST_NODIRATIME
+builtins.int"builtins.int*7
+	ST_NOEXECos.ST_NOEXEC
+builtins.int"builtins.int*;
+ST_RELATIMEos.ST_RELATIME
+builtins.int"builtins.int*A
+ST_SYNCHRONOUSos.ST_SYNCHRONOUS
+builtins.int"builtins.int*5
+ST_WRITEos.ST_WRITE
+builtins.int"builtins.int*;
+NGROUPS_MAXos.NGROUPS_MAX
+builtins.int"builtins.int*7
+	ST_NOSUIDos.ST_NOSUID
+builtins.int"builtins.int*7
+	ST_RDONLYos.ST_RDONLY
+builtins.int"builtins.int*1
+curdir	os.curdir
+builtins.str"builtins.str*1
+pardir	os.pardir
+builtins.str"builtins.str*+
+sepos.sep
+builtins.str"builtins.str*Y
+altsep	os.altsepD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*1
+extsep	os.extsep
+builtins.str"builtins.str*3
+pathsep
+os.pathsep
+builtins.str"builtins.str*3
+defpath
+os.defpath
+builtins.str"builtins.str*3
+linesep
+os.linesep
+builtins.str"builtins.str*3
+devnull
+os.devnull
+builtins.str"builtins.str*-
+nameos.name
+builtins.str"builtins.str*-
+F_OKos.F_OK
+builtins.int"builtins.int*-
+R_OKos.R_OK
+builtins.int"builtins.int*-
+W_OKos.W_OK
+builtins.int"builtins.int*-
+X_OKos.X_OK
+builtins.int"builtins.int*]
+environ
+os.environF
+os._Environ[builtins.str]
+builtins.str"builtins.str"os._Environ*e
+environbos.environbL
+os._Environ[builtins.bytes] 
+builtins.bytes"builtins.bytes"os._Environ*˜
+confstr_namesos.confstr_namesu
+(builtins.dict[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int"builtins.dict*š
+pathconf_namesos.pathconf_namesu
+(builtins.dict[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int"builtins.dict*˜
+sysconf_namesos.sysconf_namesu
+(builtins.dict[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int"builtins.dict*/
+EX_OKos.EX_OK
+builtins.int"builtins.int*5
+EX_USAGEos.EX_USAGE
+builtins.int"builtins.int*9
+
+EX_DATAERRos.EX_DATAERR
+builtins.int"builtins.int*9
+
+EX_NOINPUTos.EX_NOINPUT
+builtins.int"builtins.int*7
+	EX_NOUSERos.EX_NOUSER
+builtins.int"builtins.int*7
+	EX_NOHOSTos.EX_NOHOST
+builtins.int"builtins.int*A
+EX_UNAVAILABLEos.EX_UNAVAILABLE
+builtins.int"builtins.int*;
+EX_SOFTWAREos.EX_SOFTWARE
+builtins.int"builtins.int*5
+EX_OSERRos.EX_OSERR
+builtins.int"builtins.int*7
+	EX_OSFILEos.EX_OSFILE
+builtins.int"builtins.int*=
+EX_CANTCREATos.EX_CANTCREAT
+builtins.int"builtins.int*5
+EX_IOERRos.EX_IOERR
+builtins.int"builtins.int*;
+EX_TEMPFAILos.EX_TEMPFAIL
+builtins.int"builtins.int*;
+EX_PROTOCOLos.EX_PROTOCOL
+builtins.int"builtins.int*7
+	EX_NOPERMos.EX_NOPERM
+builtins.int"builtins.int*7
+	EX_CONFIGos.EX_CONFIG
+builtins.int"builtins.int*;
+EX_NOTFOUNDos.EX_NOTFOUND
+builtins.int"builtins.int*5
+P_NOWAITos.P_NOWAIT
+builtins.int"builtins.int*7
+	P_NOWAITOos.P_NOWAITO
+builtins.int"builtins.int*1
+P_WAIT	os.P_WAIT
+builtins.int"builtins.int*3
+WNOHANG
+os.WNOHANG
+builtins.int"builtins.int*9
+
+WCONTINUEDos.WCONTINUED
+builtins.int"builtins.int*7
+	WUNTRACEDos.WUNTRACED
+builtins.int"builtins.int*3
+TMP_MAX
+os.TMP_MAX
+builtins.int"builtins.int*7
+	RWF_DSYNCos.RWF_DSYNC
+builtins.int"builtins.int*5
+RWF_SYNCos.RWF_SYNC
+builtins.int"builtins.int*7
+	RWF_HIPRIos.RWF_HIPRI
+builtins.int"builtins.int*9
+
+RWF_NOWAITos.RWF_NOWAIT
+builtins.int"builtins.int*E
+POSIX_SPAWN_OPENos.POSIX_SPAWN_OPEN
+builtins.int"builtins.int*G
+POSIX_SPAWN_CLOSEos.POSIX_SPAWN_CLOSE
+builtins.int"builtins.int*E
+POSIX_SPAWN_DUP2os.POSIX_SPAWN_DUP2
+builtins.int"builtins.int*;
+MFD_CLOEXECos.MFD_CLOEXEC
+builtins.int"builtins.int*G
+MFD_ALLOW_SEALINGos.MFD_ALLOW_SEALING
+builtins.int"builtins.int*;
+MFD_HUGETLBos.MFD_HUGETLB
+builtins.int"builtins.int*A
+MFD_HUGE_SHIFTos.MFD_HUGE_SHIFT
+builtins.int"builtins.int*?
+MFD_HUGE_MASKos.MFD_HUGE_MASK
+builtins.int"builtins.int*?
+MFD_HUGE_64KBos.MFD_HUGE_64KB
+builtins.int"builtins.int*A
+MFD_HUGE_512KBos.MFD_HUGE_512KB
+builtins.int"builtins.int*=
+MFD_HUGE_1MBos.MFD_HUGE_1MB
+builtins.int"builtins.int*=
+MFD_HUGE_2MBos.MFD_HUGE_2MB
+builtins.int"builtins.int*=
+MFD_HUGE_8MBos.MFD_HUGE_8MB
+builtins.int"builtins.int*?
+MFD_HUGE_16MBos.MFD_HUGE_16MB
+builtins.int"builtins.int*?
+MFD_HUGE_32MBos.MFD_HUGE_32MB
+builtins.int"builtins.int*A
+MFD_HUGE_256MBos.MFD_HUGE_256MB
+builtins.int"builtins.int*A
+MFD_HUGE_512MBos.MFD_HUGE_512MB
+builtins.int"builtins.int*=
+MFD_HUGE_1GBos.MFD_HUGE_1GB
+builtins.int"builtins.int*=
+MFD_HUGE_2GBos.MFD_HUGE_2GB
+builtins.int"builtins.int*?
+MFD_HUGE_16GBos.MFD_HUGE_16GB
+builtins.int"builtins.int

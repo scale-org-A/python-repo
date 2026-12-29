@@ -1,0 +1,83 @@
+
+_weakrefﬁ
+CallableProxyType_weakref.CallableProxyType"builtins.object*á
+__getattr__&_weakref.CallableProxyType.__getattr__"
+Any*¶£
+'_weakref.CallableProxyType[_weakref._C]\
+_weakref._CK
+CallableType[builtins.function]&
+builtins.function"builtins.function"_weakref.CallableProxyType*
+builtins.str"builtins.str8Prç
+__call__#_weakref.CallableProxyType.__call__\
+_weakref._CK
+CallableType[builtins.function]&
+builtins.function"builtins.functionå
+	ProxyType_weakref.ProxyType"builtins.object*’
+__getattr___weakref.ProxyType.__getattr__"
+Any*}{
+_weakref.ProxyType[_weakref._T]D
+_weakref._T"
+builtins.object"builtins.object"builtins.object"_weakref.ProxyType*
+builtins.str"builtins.str8P£	
+ReferenceType_weakref.ReferenceType"builtins.object*∑
+__new___weakref.ReferenceType.__new__"Ω
+_weakref.ReferenceType.SelfÉ
+#_weakref.ReferenceType[_weakref._T]D
+_weakref._T"
+builtins.object"builtins.object"builtins.object"_weakref.ReferenceType"_weakref.ReferenceType*ı
+clsÎ
+!Type[_weakref.ReferenceType.Self]Ω
+_weakref.ReferenceType.SelfÉ
+#_weakref.ReferenceType[_weakref._T]D
+_weakref._T"
+builtins.object"builtins.object"builtins.object"_weakref.ReferenceType"_weakref.ReferenceType"type*FD
+_weakref._T"
+builtins.object"builtins.object"builtins.object*ãÜ
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None *©
+__call___weakref.ReferenceType.__call__"k
+Union[_weakref._T,None]D
+_weakref._T"
+builtins.object"builtins.object"builtins.object
+None*é
+selfÉ
+#_weakref.ReferenceType[_weakref._T]D
+_weakref._T"
+builtins.object"builtins.object"builtins.object"_weakref.ReferenceTypePrÄ
+__callback__#_weakref.ReferenceType.__callback__K
+CallableType[builtins.function]&
+builtins.function"builtins.functionT
+getweakrefcount_weakref.getweakrefcount"
+builtins.int"builtins.int*	
+Any\
+getweakrefs_weakref.getweakrefs",
+builtins.list[Any]
+Any"builtins.list*	
+Any"Ë
+proxy_weakref.proxy¿
+proxy_weakref.proxy"£
+'_weakref.CallableProxyType[_weakref._C]\
+_weakref._CK
+CallableType[builtins.function]&
+builtins.function"builtins.function"_weakref.CallableProxyType*^\
+_weakref._CK
+CallableType[builtins.function]&
+builtins.function"builtins.function*ãÜ
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None 0:typing.overloadXã
+proxy_weakref.proxy"
+Any*FD
+_weakref._T"
+builtins.object"builtins.object"builtins.object*ãÜ
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None 0:typing.overloadX*Ñ
+__annotations___weakref.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict

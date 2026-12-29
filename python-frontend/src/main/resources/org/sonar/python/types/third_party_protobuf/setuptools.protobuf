@@ -1,0 +1,745 @@
+
+
+setuptoolsÏI
+_Command!setuptools._distutils.cmd.Command"builtins.object*Œ
+__init__*setuptools._distutils.cmd.Command.__init__"
+None*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*\
+distR
+'setuptools._distutils.dist.Distribution"'setuptools._distutils.dist.Distributionz38z39z310z311z312z313*Ú
+initialize_options4setuptools._distutils.cmd.Command.initialize_options"
+None*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command0:abc.abstractmethod@z38z39z310z311z312z313*Ö
+finalize_options2setuptools._distutils.cmd.Command.finalize_options"
+None*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command0:abc.abstractmethod@z38z39z310z311z312z313*¼
+run%setuptools._distutils.cmd.Command.run"
+None*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command0:abc.abstractmethod@z38z39z310z311z312z313*€
+announce*setuptools._distutils.cmd.Command.announce"
+None*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*%
+msg
+builtins.str"builtins.str*)
+level
+builtins.int"builtins.int z38z39z310z311z312z313*Û
+debug_print-setuptools._distutils.cmd.Command.debug_print"
+None*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*%
+msg
+builtins.str"builtins.strz38z39z310z311z312z313*·
+ensure_string/setuptools._distutils.cmd.Command.ensure_string"
+None*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*(
+option
+builtins.str"builtins.str*S
+defaultD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None z38z39z310z311z312z313*ï
+ensure_string_list4setuptools._distutils.cmd.Command.ensure_string_list"
+None*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*ª
+option
+/Union[builtins.str,builtins.list[builtins.str]]
+builtins.str"builtins.strJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.listz38z39z310z311z312z313*æ
+ensure_filename1setuptools._distutils.cmd.Command.ensure_filename"
+None*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*(
+option
+builtins.str"builtins.strz38z39z310z311z312z313*ä
+ensure_dirname0setuptools._distutils.cmd.Command.ensure_dirname"
+None*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*(
+option
+builtins.str"builtins.strz38z39z310z311z312z313*Ò
+get_command_name2setuptools._distutils.cmd.Command.get_command_name"
+builtins.str"builtins.str*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Commandz38z39z310z311z312z313*ç
+set_undefined_options7setuptools._distutils.cmd.Command.set_undefined_options"
+None*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*)
+src_cmd
+builtins.str"builtins.str*r
+option_pairs`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.strz38z39z310z311z312z313*İ
+get_finalized_command7setuptools._distutils.cmd.Command.get_finalized_command"F
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*)
+command
+builtins.str"builtins.str**
+create
+builtins.int"builtins.int z38z39z310z311z312z313*ì
+reinitialize_command6setuptools._distutils.cmd.Command.reinitialize_command"F
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*­
+commandŸ
+5Union[setuptools._distutils.cmd.Command,builtins.str]F
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command
+builtins.str"builtins.str*6
+reinit_subcommands
+builtins.int"builtins.int z38z39z310z311z312z313*ß
+run_command-setuptools._distutils.cmd.Command.run_command"
+None*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*)
+command
+builtins.str"builtins.strz38z39z310z311z312z313*€
+get_sub_commands2setuptools._distutils.cmd.Command.get_sub_commands"J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Commandz38z39z310z311z312z313*Í
+warn&setuptools._distutils.cmd.Command.warn"
+None*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*%
+msg
+builtins.str"builtins.strz38z39z310z311z312z313*ğ
+execute)setuptools._distutils.cmd.Command.execute"
+None*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*U
+funcK
+CallableType[builtins.function]&
+builtins.function"builtins.function*o
+argse
+typing.Iterable[TypeAlias[Any]]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete"typing.Iterable*O
+msgD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *)
+level
+builtins.int"builtins.int z38z39z310z311z312z313*ü
+mkpath(setuptools._distutils.cmd.Command.mkpath"
+None*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*&
+name
+builtins.str"builtins.str*(
+mode
+builtins.int"builtins.int z38z39z310z311z312z313*Ä
+	copy_file+setuptools._distutils.cmd.Command.copy_file"c
+!Tuple[builtins.str,builtins.bool]
+builtins.str"builtins.str
+builtins.bool"builtins.bool*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*(
+infile
+builtins.str"builtins.str*)
+outfile
+builtins.str"builtins.str*1
+preserve_mode
+builtins.int"builtins.int *2
+preserve_times
+builtins.int"builtins.int *P
+linkD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *)
+level
+builtins.int"builtins.int z38z39z310z311z312z313*
+	copy_tree+setuptools._distutils.cmd.Command.copy_tree"J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*(
+infile
+builtins.str"builtins.str*)
+outfile
+builtins.str"builtins.str*1
+preserve_mode
+builtins.int"builtins.int *2
+preserve_times
+builtins.int"builtins.int *5
+preserve_symlinks
+builtins.int"builtins.int *)
+level
+builtins.int"builtins.int z38z39z310z311z312z313*½
+	move_file+setuptools._distutils.cmd.Command.move_file"
+builtins.str"builtins.str*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*%
+src
+builtins.str"builtins.str*%
+dst
+builtins.str"builtins.str*)
+level
+builtins.int"builtins.int z38z39z310z311z312z313*İ
+spawn'setuptools._distutils.cmd.Command.spawn"
+None*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*W
+cmdN
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable*/
+search_path
+builtins.int"builtins.int *)
+level
+builtins.int"builtins.int z38z39z310z311z312z313*ó
+make_archive.setuptools._distutils.cmd.Command.make_archive"
+builtins.str"builtins.str*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*+
+	base_name
+builtins.str"builtins.str*(
+format
+builtins.str"builtins.str*T
+root_dirD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *T
+base_dirD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *Q
+ownerD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *Q
+groupD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None z38z39z310z311z312z313*
+	make_file+setuptools._distutils.cmd.Command.make_file"
+None*P
+selfF
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*–
+infilesˆ
+LUnion[builtins.str,builtins.list[builtins.str],builtins.tuple[builtins.str]]
+builtins.str"builtins.strJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.listL
+builtins.tuple[builtins.str]
+builtins.str"builtins.str"builtins.tuple*)
+outfile
+builtins.str"builtins.str*U
+funcK
+CallableType[builtins.function]&
+builtins.function"builtins.function*k
+argsa
+builtins.list[TypeAlias[Any]]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete"builtins.list*T
+exec_msgD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *T
+skip_msgD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *)
+level
+builtins.int"builtins.int z38z39z310z311z312z313j38j39j310j311j312j313r®
+distribution.setuptools._distutils.cmd.Command.distributionR
+'setuptools._distutils.dist.Distribution"'setuptools._distutils.dist.Distribution*38*39*310*311*312*313r©
+sub_commands.setuptools._distutils.cmd.Command.sub_commandsÌ
+Nbuiltins.list[Tuple[builtins.str,Union[CallableType[builtins.function],None]]]ê
+?Tuple[builtins.str,Union[CallableType[builtins.function],None]]
+builtins.str"builtins.str†
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None"builtins.list*38*39*310*311*312*313È
+Requiresetuptools.depends.Require"builtins.object*è
+__init__#setuptools.depends.Require.__init__"
+None*B
+self8
+setuptools.depends.Require"setuptools.depends.Require*
+name
+Any*
+requested_version
+Any*
+module
+Any*,
+homepage
+builtins.str"builtins.str *l
+	attribute[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *i
+format[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*W
+	full_name$setuptools.depends.Require.full_name*
+selfz38z39z310z311z312z313*f
+
+version_ok%setuptools.depends.Require.version_ok*
+self*
+versionz38z39z310z311z312z313*µ
+get_version&setuptools.depends.Require.get_version"
+Any*B
+self8
+setuptools.depends.Require"setuptools.depends.Require*h
+paths[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *+
+default
+builtins.str"builtins.str z38z39z310z311z312z313*†
+
+is_present%setuptools.depends.Require.is_present"
+Any*B
+self8
+setuptools.depends.Require"setuptools.depends.Require*h
+paths[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*†
+
+is_current%setuptools.depends.Require.is_current"
+Any*B
+self8
+setuptools.depends.Require"setuptools.depends.Require*h
+paths[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313j38j39j310j311j312j313¸&
+Distributionsetuptools.dist.Distribution"'setuptools._distutils.dist.Distribution*¡
+patch_missing_pkg_info3setuptools.dist.Distribution.patch_missing_pkg_info"
+None*F
+self<
+setuptools.dist.Distribution"setuptools.dist.Distribution*d
+attrsY
+ typing.Mapping[builtins.str,Any]
+builtins.str"builtins.str
+Any"typing.Mappingz38z39z310z311z312z313*Ú
+__init__%setuptools.dist.Distribution.__init__"
+None*F
+self<
+setuptools.dist.Distribution"setuptools.dist.Distribution*¸
+attrsª
+3Union[typing.MutableMapping[builtins.str,Any],None]g
+'typing.MutableMapping[builtins.str,Any]
+builtins.str"builtins.str
+Any"typing.MutableMapping
+None z38z39z310z311z312z313*Ÿ
+warn_dash_deprecation2setuptools.dist.Distribution.warn_dash_deprecation"
+builtins.str"builtins.str*F
+self<
+setuptools.dist.Distribution"setuptools.dist.Distribution*%
+opt
+builtins.str"builtins.str*)
+section
+builtins.str"builtins.strz38z39z310z311z312z313*Ÿ
+make_option_lowercase2setuptools.dist.Distribution.make_option_lowercase"
+builtins.str"builtins.str*F
+self<
+setuptools.dist.Distribution"setuptools.dist.Distribution*%
+opt
+builtins.str"builtins.str*)
+section
+builtins.str"builtins.strz38z39z310z311z312z313*‹
+parse_config_files/setuptools.dist.Distribution.parse_config_files"
+None*F
+self<
+setuptools.dist.Distribution"setuptools.dist.Distribution*™
+	filenames‡
+)Union[typing.Iterable[builtins.str],None]N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable
+None *:
+ignore_option_errors
+builtins.bool"builtins.bool z38z39z310z311z312z313*ã
+fetch_build_eggs-setuptools.dist.Distribution.fetch_build_eggs"
+Any*F
+self<
+setuptools.dist.Distribution"setuptools.dist.Distribution*²
+requires£
+1Union[builtins.str,typing.Iterable[builtins.str]]
+builtins.str"builtins.strN
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterablez38z39z310z311z312z313*Å
+get_egg_cache_dir.setuptools.dist.Distribution.get_egg_cache_dir"
+builtins.str"builtins.str*F
+self<
+setuptools.dist.Distribution"setuptools.dist.Distributionz38z39z310z311z312z313*n
+fetch_build_egg,setuptools.dist.Distribution.fetch_build_egg*
+self*
+reqz38z39z310z311z312z313* 
+get_command_class.setuptools.dist.Distribution.get_command_class"L
+Type[setuptools.Command](
+setuptools.Command"setuptools.Command"type*F
+self<
+setuptools.dist.Distribution"setuptools.dist.Distribution*)
+command
+builtins.str"builtins.strz38z39z310z311z312z313*±
+include$setuptools.dist.Distribution.include"
+None*F
+self<
+setuptools.dist.Distribution"setuptools.dist.Distribution*
+attrs
+Anyz38z39z310z311z312z313*Ø
+exclude_package,setuptools.dist.Distribution.exclude_package"
+None*F
+self<
+setuptools.dist.Distribution"setuptools.dist.Distribution*)
+package
+builtins.str"builtins.strz38z39z310z311z312z313*™
+has_contents_for-setuptools.dist.Distribution.has_contents_for"G
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None*F
+self<
+setuptools.dist.Distribution"setuptools.dist.Distribution*)
+package
+builtins.str"builtins.strz38z39z310z311z312z313*±
+exclude$setuptools.dist.Distribution.exclude"
+None*F
+self<
+setuptools.dist.Distribution"setuptools.dist.Distribution*
+attrs
+Anyz38z39z310z311z312z313*Ù
+get_cmdline_options0setuptools.dist.Distribution.get_cmdline_options"«
+Pbuiltins.dict[builtins.str,builtins.dict[builtins.str,Union[builtins.str,None]]]
+builtins.str"builtins.str©
+4builtins.dict[builtins.str,Union[builtins.str,None]]
+builtins.str"builtins.strD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None"builtins.dict"builtins.dict*F
+self<
+setuptools.dist.Distribution"setuptools.dist.Distributionz38z39z310z311z312z313*ƒ
+iter_distribution_names4setuptools.dist.Distribution.iter_distribution_names"N
+typing.Iterator[builtins.str]
+builtins.str"builtins.str"typing.Iterator*F
+self<
+setuptools.dist.Distribution"setuptools.dist.Distributionz38z39z310z311z312z313*…
+handle_display_options3setuptools.dist.Distribution.handle_display_options*
+self*
+option_orderz38z39z310z311z312z313j38j39j310j311j312j313r“
+src_root%setuptools.dist.Distribution.src_rootD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*38*39*310*311*312*313r©
+dependency_links-setuptools.dist.Distribution.dependency_linksJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313r¥
+setup_requires+setuptools.dist.Distribution.setup_requiresJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313í
+	Extensionsetuptools.extension.Extension")setuptools._distutils.extension.Extension*û
+__init__'setuptools.extension.Extension.__init__"
+None*J
+self@
+setuptools.extension.Extension"setuptools.extension.Extension*&
+name
+builtins.str"builtins.str*W
+sourcesJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*–
+include_dirs
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None *Ñ
+define_macros»
+GUnion[builtins.list[Tuple[builtins.str,Union[builtins.str,None]]],None]ã
+;builtins.list[Tuple[builtins.str,Union[builtins.str,None]]]”
+,Tuple[builtins.str,Union[builtins.str,None]]
+builtins.str"builtins.strD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None"builtins.list
+None *–
+undef_macros
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None *–
+library_dirs
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None *“
+	libraries
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None *
+runtime_library_dirs
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None *—
+extra_objects
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None *œ
+extra_compile_args
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None *™
+extra_link_args
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None *˜
+export_symbols
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None *“
+	swig_opts
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None *‘
+depends
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None *T
+languageD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *W
+optionalG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *4
+py_limited_api
+builtins.bool"builtins.bool z38z39z310z311z312z313j38j39j310j311j312j313r{
+py_limited_api-setuptools.extension.Extension.py_limited_api
+builtins.bool"builtins.bool*38*39*310*311*312*313“
+SetuptoolsDeprecationWarning0setuptools.warnings.SetuptoolsDeprecationWarning"%setuptools.warnings.SetuptoolsWarningj38j39j310j311j312j313É
+Commandsetuptools.Command"!setuptools._distutils.cmd.Command*Ú
+__init__setuptools.Command.__init__"
+None*2
+self(
+setuptools.Command"setuptools.Command*F
+dist<
+setuptools.dist.Distribution"setuptools.dist.Distribution*
+kw
+Anyz38z39z310z311z312z313*Â
+ensure_string_list%setuptools.Command.ensure_string_list"
+None*2
+self(
+setuptools.Command"setuptools.Command*ª
+option
+/Union[builtins.str,builtins.list[builtins.str]]
+builtins.str"builtins.strJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.listz38z39z310z311z312z313*Ğ
+reinitialize_command'setuptools.Command.reinitialize_command"F
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command*2
+self(
+setuptools.Command"setuptools.Command*­
+commandŸ
+5Union[setuptools._distutils.cmd.Command,builtins.str]F
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command
+builtins.str"builtins.str*6
+reinit_subcommands
+builtins.int"builtins.int *
+kw
+Anyz38z39z310z311z312z313*­
+initialize_options%setuptools.Command.initialize_options"
+None*2
+self(
+setuptools.Command"setuptools.Command0:abc.abstractmethod@z38z39z310z311z312z313*©
+finalize_options#setuptools.Command.finalize_options"
+None*2
+self(
+setuptools.Command"setuptools.Command0:abc.abstractmethod@z38z39z310z311z312z313*
+runsetuptools.Command.run"
+None*2
+self(
+setuptools.Command"setuptools.Command0:abc.abstractmethod@z38z39z310z311z312z313j38j39j310j311j312j313r‡
+command_consumes_arguments-setuptools.Command.command_consumes_arguments
+builtins.bool"builtins.bool*38*39*310*311*312*313?
+sicsetuptools.sic"builtins.strj38j39j310j311j312j313í
+find_packagessetuptools.find_packages"J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*›
+where
+:TypeAlias[Union[builtins.str,os.PathLike[TypeAlias[Any]]]]°
+/Union[builtins.str,os.PathLike[TypeAlias[Any]]]
+builtins.str"builtins.str]
+os.PathLike[TypeAlias[Any]]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete"os.PathLike"setuptools.discovery._Path *]
+excludeN
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable *]
+includeN
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable z38z39z310z311z312z313
+find_namespace_packages"setuptools.find_namespace_packages"J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*›
+where
+:TypeAlias[Union[builtins.str,os.PathLike[TypeAlias[Any]]]]°
+/Union[builtins.str,os.PathLike[TypeAlias[Any]]]
+builtins.str"builtins.str]
+os.PathLike[TypeAlias[Any]]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete"os.PathLike"setuptools.discovery._Path *]
+excludeN
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable *]
+includeN
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable z38z39z310z311z312z313˜
+setupsetuptools.setup"
+None*(
+name
+builtins.str"builtins.str *+
+version
+builtins.str"builtins.str */
+description
+builtins.str"builtins.str *4
+long_description
+builtins.str"builtins.str **
+author
+builtins.str"builtins.str *0
+author_email
+builtins.str"builtins.str *.
+
+maintainer
+builtins.str"builtins.str *4
+maintainer_email
+builtins.str"builtins.str *'
+url
+builtins.str"builtins.str *0
+download_url
+builtins.str"builtins.str *Z
+packagesJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list *\
+
+py_modulesJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list *Y
+scriptsJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list *˜
+ext_modules„
+/typing.Sequence[setuptools.extension.Extension]@
+setuptools.extension.Extension"setuptools.extension.Extension"typing.Sequence *]
+classifiersJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list *{
+	distclassj
+"Type[setuptools.dist.Distribution]<
+setuptools.dist.Distribution"setuptools.dist.Distribution"type */
+script_name
+builtins.str"builtins.str *]
+script_argsJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list *h
+optionsY
+ typing.Mapping[builtins.str,Any]
+builtins.str"builtins.str
+Any"typing.Mapping *+
+license
+builtins.str"builtins.str *®
+keywords
+/Union[builtins.list[builtins.str],builtins.str]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+builtins.str"builtins.str *¯
+	platforms
+/Union[builtins.list[builtins.str],builtins.str]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+builtins.str"builtins.str *€
+cmdclassï
+Dtyping.Mapping[builtins.str,Type[setuptools._distutils.cmd.Command]]
+builtins.str"builtins.stry
+'Type[setuptools._distutils.cmd.Command]F
+!setuptools._distutils.cmd.Command"!setuptools._distutils.cmd.Command"type"typing.Mapping *‚
+
+data_filesï
+>builtins.list[Tuple[builtins.str,builtins.list[builtins.str]]]
+/Tuple[builtins.str,builtins.list[builtins.str]]
+builtins.str"builtins.strJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list"builtins.list *Š
+package_dirw
+)typing.Mapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.Mapping *[
+	obsoletesJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list *Z
+providesJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list *Z
+requiresJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list *b
+command_packagesJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list *”
+command_optionsü
+Htyping.Mapping[builtins.str,typing.Mapping[builtins.str,Tuple[Any,Any]]]
+builtins.str"builtins.str
++typing.Mapping[builtins.str,Tuple[Any,Any]]
+builtins.str"builtins.str$
+Tuple[Any,Any]
+Any
+Any"typing.Mapping"typing.Mapping *É
+package_data´
+8typing.Mapping[builtins.str,builtins.list[builtins.str]]
+builtins.str"builtins.strJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list"typing.Mapping *:
+include_package_data
+builtins.bool"builtins.bool *[
+	librariesJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list *Y
+headersJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list */
+ext_package
+builtins.str"builtins.str *^
+include_dirsJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list *,
+password
+builtins.str"builtins.str *,
+fullname
+builtins.str"builtins.str *
+attrs
+Anyz38z39z310z311z312z313*‡
+__path__setuptools.__path__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313*¢
+__annotations__setuptools.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*…
+__all__setuptools.__all__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313*_
+__version__setuptools.__version__
+builtins.str"builtins.str*38*39*310*311*312*313

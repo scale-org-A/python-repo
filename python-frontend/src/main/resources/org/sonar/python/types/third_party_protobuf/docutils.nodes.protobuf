@@ -1,0 +1,487 @@
+
+docutils.nodesÉ
+
+_DomModuledocutils.nodes._DomModule"builtins.objectXj38j39j310j311j312j313r™
+Document"docutils.nodes._DomModule.Document^
+Type[xml.dom.minidom.Document]4
+xml.dom.minidom.Document"xml.dom.minidom.Document"type*38*39*310*311*312*313Â3
+Nodedocutils.nodes.Node"builtins.object*∂
+__bool__docutils.nodes.Node.__bool__":
+Literal[builtins.bool]	
+builtins.bool"builtins.bool*4
+self*
+docutils.nodes.Node"docutils.nodes.Nodez38z39z310z311z312z313*†
+asdomdocutils.nodes.Node.asdom"2
+xml.dom.minidom.Element"xml.dom.minidom.Element*4
+self*
+docutils.nodes.Node"docutils.nodes.Node*v
+domk
+%Union[docutils.nodes._DomModule,None]6
+docutils.nodes._DomModule"docutils.nodes._DomModule
+None z38z39z310z311z312z313*ú
+copydocutils.nodes.Node.copy"]
+docutils.nodes.Node.Self*
+docutils.nodes.Node"docutils.nodes.Node"docutils.nodes.Node*g
+self]
+docutils.nodes.Node.Self*
+docutils.nodes.Node"docutils.nodes.Node"docutils.nodes.Node0:abc.abstractmethod@z38z39z310z311z312z313*§
+deepcopydocutils.nodes.Node.deepcopy"]
+docutils.nodes.Node.Self*
+docutils.nodes.Node"docutils.nodes.Node"docutils.nodes.Node*g
+self]
+docutils.nodes.Node.Self*
+docutils.nodes.Node"docutils.nodes.Node"docutils.nodes.Node0:abc.abstractmethod@z38z39z310z311z312z313*Ö
+pformatdocutils.nodes.Node.pformat"
+builtins.str"builtins.str*4
+self*
+docutils.nodes.Node"docutils.nodes.Node**
+indent
+builtins.str"builtins.str *)
+level
+builtins.int"builtins.int 0:abc.abstractmethod@z38z39z310z311z312z313*¨
+astextdocutils.nodes.Node.astext"
+builtins.str"builtins.str*4
+self*
+docutils.nodes.Node"docutils.nodes.Node0:abc.abstractmethod@z38z39z310z311z312z313*¡
+setup_childdocutils.nodes.Node.setup_child"
+None*4
+self*
+docutils.nodes.Node"docutils.nodes.Node*5
+child*
+docutils.nodes.Node"docutils.nodes.Nodez38z39z310z311z312z313*Ÿ
+walkdocutils.nodes.Node.walk"
+builtins.bool"builtins.bool*4
+self*
+docutils.nodes.Node"docutils.nodes.Node*E
+visitor8
+docutils.nodes.NodeVisitor"docutils.nodes.NodeVisitorz38z39z310z311z312z313*„
+	walkaboutdocutils.nodes.Node.walkabout"
+builtins.bool"builtins.bool*4
+self*
+docutils.nodes.Node"docutils.nodes.Node*E
+visitor8
+docutils.nodes.NodeVisitor"docutils.nodes.NodeVisitorz38z39z310z311z312z3132à
+
+findalldocutils.nodes.Node.findallÌ
+findalldocutils.nodes.Node.findall"≠
+-typing.Generator[docutils.nodes._N,None,None]V
+docutils.nodes._N*
+docutils.nodes.Node"docutils.nodes.Node"docutils.nodes.Node
+None
+None"typing.Generator*4
+self*
+docutils.nodes.Node"docutils.nodes.Node*à
+	conditiony
+Type[docutils.nodes._N]V
+docutils.nodes._N*
+docutils.nodes.Node"docutils.nodes.Node"docutils.nodes.Node"type*2
+include_self
+builtins.bool"builtins.bool *-
+descend
+builtins.bool"builtins.bool *.
+siblings
+builtins.bool"builtins.bool *,
+ascend
+builtins.bool"builtins.bool 0:typing.overloadX”
+findalldocutils.nodes.Node.findall"É
+/typing.Generator[docutils.nodes.Node,None,None]*
+docutils.nodes.Node"docutils.nodes.Node
+None
+None"typing.Generator*4
+self*
+docutils.nodes.Node"docutils.nodes.Node*ò
+	conditionÜ
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None *2
+include_self
+builtins.bool"builtins.bool *-
+descend
+builtins.bool"builtins.bool *.
+siblings
+builtins.bool"builtins.bool *,
+ascend
+builtins.bool"builtins.bool 0:typing.overloadX"38"39"310"311"312"3132≈	
+traversedocutils.nodes.Node.traverseÀ
+traversedocutils.nodes.Node.traverse"â
+ builtins.list[docutils.nodes._N]V
+docutils.nodes._N*
+docutils.nodes.Node"docutils.nodes.Node"docutils.nodes.Node"builtins.list*4
+self*
+docutils.nodes.Node"docutils.nodes.Node*à
+	conditiony
+Type[docutils.nodes._N]V
+docutils.nodes._N*
+docutils.nodes.Node"docutils.nodes.Node"docutils.nodes.Node"type*2
+include_self
+builtins.bool"builtins.bool *-
+descend
+builtins.bool"builtins.bool *.
+siblings
+builtins.bool"builtins.bool *,
+ascend
+builtins.bool"builtins.bool 0:typing.overloadX∞
+traversedocutils.nodes.Node.traverse"_
+"builtins.list[docutils.nodes.Node]*
+docutils.nodes.Node"docutils.nodes.Node"builtins.list*4
+self*
+docutils.nodes.Node"docutils.nodes.Node*ò
+	conditionÜ
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None *2
+include_self
+builtins.bool"builtins.bool *-
+descend
+builtins.bool"builtins.bool *.
+siblings
+builtins.bool"builtins.bool *,
+ascend
+builtins.bool"builtins.bool 0:typing.overloadX"38"39"310"311"312"3132‚
+	next_nodedocutils.nodes.Node.next_nodeô
+	next_nodedocutils.nodes.Node.next_node"V
+docutils.nodes._N*
+docutils.nodes.Node"docutils.nodes.Node"docutils.nodes.Node*4
+self*
+docutils.nodes.Node"docutils.nodes.Node*à
+	conditiony
+Type[docutils.nodes._N]V
+docutils.nodes._N*
+docutils.nodes.Node"docutils.nodes.Node"docutils.nodes.Node"type*2
+include_self
+builtins.bool"builtins.bool *-
+descend
+builtins.bool"builtins.bool *.
+siblings
+builtins.bool"builtins.bool *,
+ascend
+builtins.bool"builtins.bool 0:typing.overloadX˝
+	next_nodedocutils.nodes.Node.next_node"*
+docutils.nodes.Node"docutils.nodes.Node*4
+self*
+docutils.nodes.Node"docutils.nodes.Node*ò
+	conditionÜ
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None *2
+include_self
+builtins.bool"builtins.bool *-
+descend
+builtins.bool"builtins.bool *.
+siblings
+builtins.bool"builtins.bool *,
+ascend
+builtins.bool"builtins.bool 0:typing.overloadX"38"39"310"311"312"313j38j39j310j311j312j313r©
+childrendocutils.nodes.Node.childrenc
+$typing.Sequence[docutils.nodes.Node]*
+docutils.nodes.Node"docutils.nodes.Node"typing.Sequence*38*39*310*311*312*313rõ
+parentdocutils.nodes.Node.parentY
+Union[docutils.nodes.Node,None]*
+docutils.nodes.Node"docutils.nodes.Node
+None*38*39*310*311*312*313rÜ
+sourcedocutils.nodes.Node.sourceD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*38*39*310*311*312*313rÇ
+linedocutils.nodes.Node.lineD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None*38*39*310*311*312*313r´
+documentdocutils.nodes.Node.documente
+#Union[docutils.nodes.document,None]2
+docutils.nodes.document"docutils.nodes.document
+None*38*39*310*311*312*313≈3
+Elementdocutils.nodes.Element"docutils.nodes.Node*è
+__init__docutils.nodes.Element.__init__"
+None*:
+self0
+docutils.nodes.Element"docutils.nodes.Element*-
+	rawsource
+builtins.str"builtins.str *8
+children*
+docutils.nodes.Node"docutils.nodes.Node*
+
+attributes
+Anyz38z39z310z311z312z313*ó
+__len__docutils.nodes.Element.__len__"
+builtins.int"builtins.int*20
+docutils.nodes.Element"docutils.nodes.Elementz38z39z310z311z312z313*ú
+__contains__#docutils.nodes.Element.__contains__"
+builtins.bool"builtins.bool*20
+docutils.nodes.Element"docutils.nodes.Element*wu
+'Union[builtins.str,docutils.nodes.Node]
+builtins.str"builtins.str*
+docutils.nodes.Node"docutils.nodes.Nodez38z39z310z311z312z313*‡
+__iter__docutils.nodes.Element.__iter__"c
+$typing.Iterator[docutils.nodes.Node]*
+docutils.nodes.Node"docutils.nodes.Node"typing.Iterator*20
+docutils.nodes.Element"docutils.nodes.Elementz38z39z310z311z312z313*¢
+__delitem__"docutils.nodes.Element.__delitem__"
+None*20
+docutils.nodes.Element"docutils.nodes.Element*îë
+/Union[builtins.str,builtins.int,builtins.slice]
+builtins.str"builtins.str
+builtins.int"builtins.int 
+builtins.slice"builtins.slicez38z39z310z311z312z313*Ω
+__add__docutils.nodes.Element.__add__"_
+"builtins.list[docutils.nodes.Node]*
+docutils.nodes.Node"docutils.nodes.Node"builtins.list*20
+docutils.nodes.Element"docutils.nodes.Element*a_
+"builtins.list[docutils.nodes.Node]*
+docutils.nodes.Node"docutils.nodes.Node"builtins.listz38z39z310z311z312z313*ø
+__radd__docutils.nodes.Element.__radd__"_
+"builtins.list[docutils.nodes.Node]*
+docutils.nodes.Node"docutils.nodes.Node"builtins.list*20
+docutils.nodes.Element"docutils.nodes.Element*a_
+"builtins.list[docutils.nodes.Node]*
+docutils.nodes.Node"docutils.nodes.Node"builtins.listz38z39z310z311z312z313*˘
+__iadd__docutils.nodes.Element.__iadd__"i
+docutils.nodes.Element.Self0
+docutils.nodes.Element"docutils.nodes.Element"docutils.nodes.Element*ki
+docutils.nodes.Element.Self0
+docutils.nodes.Element"docutils.nodes.Element"docutils.nodes.Element*◊‘
+?Union[docutils.nodes.Node,typing.Iterable[docutils.nodes.Node]]*
+docutils.nodes.Node"docutils.nodes.Nodec
+$typing.Iterable[docutils.nodes.Node]*
+docutils.nodes.Node"docutils.nodes.Node"typing.Iterablez38z39z310z311z312z313*ü
+copydocutils.nodes.Element.copy"i
+docutils.nodes.Element.Self0
+docutils.nodes.Element"docutils.nodes.Element"docutils.nodes.Element*s
+selfi
+docutils.nodes.Element.Self0
+docutils.nodes.Element"docutils.nodes.Element"docutils.nodes.Elementz38z39z310z311z312z313*ß
+deepcopydocutils.nodes.Element.deepcopy"i
+docutils.nodes.Element.Self0
+docutils.nodes.Element"docutils.nodes.Element"docutils.nodes.Element*s
+selfi
+docutils.nodes.Element.Self0
+docutils.nodes.Element"docutils.nodes.Element"docutils.nodes.Elementz38z39z310z311z312z313*ˆ
+pformatdocutils.nodes.Element.pformat"
+builtins.str"builtins.str*:
+self0
+docutils.nodes.Element"docutils.nodes.Element**
+indent
+builtins.str"builtins.str *)
+level
+builtins.int"builtins.int z38z39z310z311z312z313*ù
+astextdocutils.nodes.Element.astext"
+builtins.str"builtins.str*:
+self0
+docutils.nodes.Element"docutils.nodes.Elementz38z39z310z311z312z313*¶
+indexdocutils.nodes.Element.index"
+builtins.int"builtins.int*:
+self0
+docutils.nodes.Element"docutils.nodes.Element*4
+item*
+docutils.nodes.Node"docutils.nodes.Node*)
+start
+builtins.int"builtins.int *(
+stop
+builtins.int"builtins.int z38z39z310z311z312z313*ø
+removedocutils.nodes.Element.remove"
+None*:
+self0
+docutils.nodes.Element"docutils.nodes.Element*4
+item*
+docutils.nodes.Node"docutils.nodes.Nodez38z39z310z311z312z313*…
+insertdocutils.nodes.Element.insert"
+None*:
+self0
+docutils.nodes.Element"docutils.nodes.Element*M
+indexB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex*Ó
+item„
+DUnion[docutils.nodes.Node,typing.Iterable[docutils.nodes.Node],None]*
+docutils.nodes.Node"docutils.nodes.Nodec
+$typing.Iterable[docutils.nodes.Node]*
+docutils.nodes.Node"docutils.nodes.Node"typing.Iterable
+Nonez38z39z310z311z312z313*Ó
+previous_sibling'docutils.nodes.Element.previous_sibling"Y
+Union[docutils.nodes.Node,None]*
+docutils.nodes.Node"docutils.nodes.Node
+None*:
+self0
+docutils.nodes.Element"docutils.nodes.Elementz38z39z310z311z312z313*‘
+__getattr__"docutils.nodes.Element.__getattr__"1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*20
+docutils.nodes.Element"docutils.nodes.Element*
+builtins.str"builtins.strz38z39z310z311z312z3132æ
+__getitem__"docutils.nodes.Element.__getitem__£
+__getitem__"docutils.nodes.Element.__getitem__"
+Any*20
+docutils.nodes.Element"docutils.nodes.Element*
+builtins.str"builtins.str0:typing.overloadX∆
+__getitem__"docutils.nodes.Element.__getitem__"*
+docutils.nodes.Node"docutils.nodes.Node*20
+docutils.nodes.Element"docutils.nodes.Element*
+builtins.int"builtins.int0:typing.overloadXˇ
+__getitem__"docutils.nodes.Element.__getitem__"_
+"builtins.list[docutils.nodes.Node]*
+docutils.nodes.Node"docutils.nodes.Node"builtins.list*20
+docutils.nodes.Element"docutils.nodes.Element*" 
+builtins.slice"builtins.slice0:typing.overloadX"38"39"310"311"312"3132Ê
+__setitem__"docutils.nodes.Element.__setitem__Ø
+__setitem__"docutils.nodes.Element.__setitem__"
+None*20
+docutils.nodes.Element"docutils.nodes.Element*
+builtins.str"builtins.str*	
+Any0:typing.overloadX“
+__setitem__"docutils.nodes.Element.__setitem__"
+None*20
+docutils.nodes.Element"docutils.nodes.Element*
+builtins.int"builtins.int*,*
+docutils.nodes.Node"docutils.nodes.Node0:typing.overloadXè
+__setitem__"docutils.nodes.Element.__setitem__"
+None*20
+docutils.nodes.Element"docutils.nodes.Element*" 
+builtins.slice"builtins.slice*ec
+$typing.Iterable[docutils.nodes.Node]*
+docutils.nodes.Node"docutils.nodes.Node"typing.Iterable0:typing.overloadX"38"39"310"311"312"313j38j39j310j311j312j313r®
+childrendocutils.nodes.Element.children_
+"builtins.list[docutils.nodes.Node]*
+docutils.nodes.Node"docutils.nodes.Node"builtins.list*38*39*310*311*312*313rg
+	rawsource docutils.nodes.Element.rawsource
+builtins.str"builtins.str*38*39*310*311*312*313•
+TextElementdocutils.nodes.TextElement"docutils.nodes.Element*≈
+__init__#docutils.nodes.TextElement.__init__"
+None*B
+self8
+docutils.nodes.TextElement"docutils.nodes.TextElement*-
+	rawsource
+builtins.str"builtins.str *(
+text
+builtins.str"builtins.str *8
+children*
+docutils.nodes.Node"docutils.nodes.Node*
+
+attributes
+Anyz38z39z310z311z312z313j38j39j310j311j312j313ÿ
+Textdocutils.nodes.Text"docutils.nodes.Node"builtins.str*›
+__new__docutils.nodes.Text.__new__"]
+docutils.nodes.Text.Self*
+docutils.nodes.Text"docutils.nodes.Text"docutils.nodes.Text*ë
+clsá
+Type[docutils.nodes.Text.Self]]
+docutils.nodes.Text.Self*
+docutils.nodes.Text"docutils.nodes.Text"docutils.nodes.Text"type*&
+data
+builtins.str"builtins.strz38z39z310z311z312z313*¨
+__init__docutils.nodes.Text.__init__"
+None*4
+self*
+docutils.nodes.Text"docutils.nodes.Text*&
+data
+builtins.str"builtins.strz38z39z310z311z312z313*∆
+	shortreprdocutils.nodes.Text.shortrepr"
+builtins.str"builtins.str*4
+self*
+docutils.nodes.Text"docutils.nodes.Text**
+maxlen
+builtins.int"builtins.int z38z39z310z311z312z313*Ñ
+copydocutils.nodes.Text.copy"]
+docutils.nodes.Text.Self*
+docutils.nodes.Text"docutils.nodes.Text"docutils.nodes.Text*g
+self]
+docutils.nodes.Text.Self*
+docutils.nodes.Text"docutils.nodes.Text"docutils.nodes.Textz38z39z310z311z312z313*å
+deepcopydocutils.nodes.Text.deepcopy"]
+docutils.nodes.Text.Self*
+docutils.nodes.Text"docutils.nodes.Text"docutils.nodes.Text*g
+self]
+docutils.nodes.Text.Self*
+docutils.nodes.Text"docutils.nodes.Text"docutils.nodes.Textz38z39z310z311z312z313*Ì
+pformatdocutils.nodes.Text.pformat"
+builtins.str"builtins.str*4
+self*
+docutils.nodes.Text"docutils.nodes.Text**
+indent
+builtins.str"builtins.str *)
+level
+builtins.int"builtins.int z38z39z310z311z312z313*î
+astextdocutils.nodes.Text.astext"
+builtins.str"builtins.str*4
+self*
+docutils.nodes.Text"docutils.nodes.Textz38z39z310z311z312z313*Á
+rstripdocutils.nodes.Text.rstrip"
+builtins.str"builtins.str*4
+self*
+docutils.nodes.Text"docutils.nodes.Text*Q
+charsD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None z38z39z310z311z312z313*Á
+lstripdocutils.nodes.Text.lstrip"
+builtins.str"builtins.str*4
+self*
+docutils.nodes.Text"docutils.nodes.Text*Q
+charsD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None z38z39z310z311z312z313j38j39j310j311j312j313r`
+tagnamedocutils.nodes.Text.tagname
+builtins.str"builtins.str*38*39*310*311*312*313rQ
+childrendocutils.nodes.Text.children
+Tuple[]*38*39*310*311*312*313T
+
+Structuraldocutils.nodes.Structural"builtins.objectj38j39j310j311j312j313H
+Bodydocutils.nodes.Body"builtins.objectj38j39j310j311j312j313R
+Generaldocutils.nodes.General"docutils.nodes.Bodyj38j39j310j311j312j313H
+Rootdocutils.nodes.Root"builtins.objectj38j39j310j311j312j313Û
+documentdocutils.nodes.document"docutils.nodes.Root"docutils.nodes.Structural"docutils.nodes.Element*®
+copydocutils.nodes.document.copy"m
+docutils.nodes.document.Self2
+docutils.nodes.document"docutils.nodes.document"docutils.nodes.document*w
+selfm
+docutils.nodes.document.Self2
+docutils.nodes.document"docutils.nodes.document"docutils.nodes.documentz38z39z310z311z312z313*∞
+deepcopy docutils.nodes.document.deepcopy"m
+docutils.nodes.document.Self2
+docutils.nodes.document"docutils.nodes.document"docutils.nodes.document*w
+selfm
+docutils.nodes.document.Self2
+docutils.nodes.document"docutils.nodes.document"docutils.nodes.documentz38z39z310z311z312z313*˘
+pformatdocutils.nodes.document.pformat"
+builtins.str"builtins.str*<
+self2
+docutils.nodes.document"docutils.nodes.document**
+indent
+builtins.str"builtins.str *)
+level
+builtins.int"builtins.int z38z39z310z311z312z313*†
+astextdocutils.nodes.document.astext"
+builtins.str"builtins.str*<
+self2
+docutils.nodes.document"docutils.nodes.documentz38z39z310z311z312z313*◊
+__getattr__#docutils.nodes.document.__getattr__"1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*42
+docutils.nodes.document"docutils.nodes.document*
+builtins.str"builtins.strz38z39z310z311z312z313j38j39j310j311j312j313rí
+transformer#docutils.nodes.document.transformerB
+docutils.transforms.Transformer"docutils.transforms.Transformer*38*39*310*311*312*313u
+	paragraphdocutils.nodes.paragraph"docutils.nodes.General"docutils.nodes.TextElementj38j39j310j311j312j313ó
+NodeVisitordocutils.nodes.NodeVisitor"builtins.object*€
+__init__#docutils.nodes.NodeVisitor.__init__"
+None*B
+self8
+docutils.nodes.NodeVisitor"docutils.nodes.NodeVisitor*@
+document2
+docutils.nodes.document"docutils.nodes.documentz38z39z310z311z312z313*‡
+__getattr__&docutils.nodes.NodeVisitor.__getattr__"1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*:8
+docutils.nodes.NodeVisitor"docutils.nodes.NodeVisitor*
+builtins.str"builtins.strz38z39z310z311z312z313j38j39j310j311j312j313ò
+__getattr__docutils.nodes.__getattr__"1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*
+builtins.str"builtins.strz38z39z310z311z312z313*¶
+__annotations__docutils.nodes.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*(
+xmlxml *38*39*310*311*312*313

@@ -1,0 +1,23 @@
+{
+  "title": "\"pass\" should not be used needlessly",
+  "type": "CODE_SMELL",
+  "code": {
+    "impacts": {
+      "MAINTAINABILITY": "LOW"
+    },
+    "attribute": "CLEAR"
+  },
+  "status": "ready",
+  "remediation": {
+    "func": "Constant\/Issue",
+    "constantCost": "2min"
+  },
+  "tags": [
+    "confusing"
+  ],
+  "defaultSeverity": "Minor",
+  "ruleSpecification": "RSPEC-2772",
+  "sqKey": "S2772",
+  "scope": "Main",
+  "quickfix": "covered"
+}

@@ -1,0 +1,1340 @@
+
+sys∑
+_objectbuiltins.object*\
+__init__builtins.object.__init__"
+None*,
+self"
+builtins.object"builtins.object*Ô
+__new__builtins.object.__new__"M
+builtins.object.Self"
+builtins.object"builtins.object"builtins.object*|
+clss
+Type[builtins.object.Self]M
+builtins.object.Self"
+builtins.object"builtins.object"builtins.object"type*ç
+__setattr__builtins.object.__setattr__"
+None*,
+self"
+builtins.object"builtins.object*
+builtins.str"builtins.str*	
+Any*z
+__delattr__builtins.object.__delattr__"
+None*$"
+builtins.object"builtins.object*
+builtins.str"builtins.str*å
+__eq__builtins.object.__eq__"
+builtins.bool"builtins.bool*$"
+builtins.object"builtins.object*$"
+builtins.object"builtins.object*å
+__ne__builtins.object.__ne__"
+builtins.bool"builtins.bool*$"
+builtins.object"builtins.object*$"
+builtins.object"builtins.object*f
+__str__builtins.object.__str__"
+builtins.str"builtins.str*$"
+builtins.object"builtins.object*h
+__repr__builtins.object.__repr__"
+builtins.str"builtins.str*$"
+builtins.object"builtins.object*p
+__hash__builtins.object.__hash__"
+builtins.int"builtins.int*,
+self"
+builtins.object"builtins.object*î
+
+__format__builtins.object.__format__"
+builtins.str"builtins.str*,
+self"
+builtins.object"builtins.object*
+builtins.str"builtins.str*É
+__getattribute__ builtins.object.__getattribute__"
+Any*$"
+builtins.object"builtins.object*
+builtins.str"builtins.str*t
+
+__sizeof__builtins.object.__sizeof__"
+builtins.int"builtins.int*,
+self"
+builtins.object"builtins.object*—
+
+__reduce__builtins.object.__reduce__"y
+'Union[builtins.str,builtins.tuple[Any]]
+builtins.str"builtins.str.
+builtins.tuple[Any]
+Any"builtins.tuple*,
+self"
+builtins.object"builtins.object*ù
+__reduce_ex__builtins.object.__reduce_ex__"y
+'Union[builtins.str,builtins.tuple[Any]]
+builtins.str"builtins.str.
+builtins.tuple[Any]
+Any"builtins.tuple*,
+self"
+builtins.object"builtins.object*DB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex*†
+__dir__builtins.object.__dir__"N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable*,
+self"
+builtins.object"builtins.object*ê
+__init_subclass__!builtins.object.__init_subclass__"
+None*L
+clsC
+Type[builtins.object]"
+builtins.object"builtins.object"typep*ﬁ
+__subclasshook__ builtins.object.__subclasshook__"
+builtins.bool"builtins.bool*L
+clsC
+Type[builtins.object]"
+builtins.object"builtins.object"type* 
+builtins.type"builtins.type0:builtins.classmethodp2È
+	__class__builtins.object.__class__ç
+	__class__builtins.object.__class__"s
+Type[builtins.object.Self]M
+builtins.object.Self"
+builtins.object"builtins.object"builtins.object"type*W
+selfM
+builtins.object.Self"
+builtins.object"builtins.object"builtins.object0:builtins.propertyX`∞
+	__class__builtins.object.__class__"
+None*,
+self"
+builtins.object"builtins.object*EC
+Type[builtins.object]"
+builtins.object"builtins.object"type0:.setterr}
+__dict__builtins.object.__dict__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dictrF
+
+__module__builtins.object.__module__
+builtins.str"builtins.strrã
+__annotations__builtins.object.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dictπ
+_MetaPathFindersys._MetaPathFinder"builtins.object*˝
+	find_specsys._MetaPathFinder.find_spec"z
+*Union[importlib.machinery.ModuleSpec,None]@
+importlib.machinery.ModuleSpec"importlib.machinery.ModuleSpec
+None*4
+self*
+sys._MetaPathFinder"sys._MetaPathFinder**
+fullname
+builtins.str"builtins.str*í
+pathá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None*^
+targetP
+Union[types.ModuleType,None]$
+types.ModuleType"types.ModuleType
+None XãZ
+_flags
+sys._flags"_typeshed.structseq"builtins.tuple*Ô
+debugsys._flags.debug"
+builtins.int"builtins.int*û
+selfì
+ Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.bool,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.bool"builtins.bool
+builtins.int"builtins.int0:builtins.property`*Û
+inspectsys._flags.inspect"
+builtins.int"builtins.int*û
+selfì
+ Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.bool,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.bool"builtins.bool
+builtins.int"builtins.int0:builtins.property`*˚
+interactivesys._flags.interactive"
+builtins.int"builtins.int*û
+selfì
+ Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.bool,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.bool"builtins.bool
+builtins.int"builtins.int0:builtins.property`*ı
+optimizesys._flags.optimize"
+builtins.int"builtins.int*û
+selfì
+ Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.bool,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.bool"builtins.bool
+builtins.int"builtins.int0:builtins.property`*ã
+dont_write_bytecodesys._flags.dont_write_bytecode"
+builtins.int"builtins.int*û
+selfì
+ Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.bool,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.bool"builtins.bool
+builtins.int"builtins.int0:builtins.property`*˝
+no_user_sitesys._flags.no_user_site"
+builtins.int"builtins.int*û
+selfì
+ Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.bool,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.bool"builtins.bool
+builtins.int"builtins.int0:builtins.property`*Û
+no_sitesys._flags.no_site"
+builtins.int"builtins.int*û
+selfì
+ Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.bool,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.bool"builtins.bool
+builtins.int"builtins.int0:builtins.property`*â
+ignore_environmentsys._flags.ignore_environment"
+builtins.int"builtins.int*û
+selfì
+ Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.bool,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.bool"builtins.bool
+builtins.int"builtins.int0:builtins.property`*Û
+verbosesys._flags.verbose"
+builtins.int"builtins.int*û
+selfì
+ Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.bool,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.bool"builtins.bool
+builtins.int"builtins.int0:builtins.property`*ˇ
+bytes_warningsys._flags.bytes_warning"
+builtins.int"builtins.int*û
+selfì
+ Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.bool,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.bool"builtins.bool
+builtins.int"builtins.int0:builtins.property`*Ô
+quietsys._flags.quiet"
+builtins.int"builtins.int*û
+selfì
+ Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.bool,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.bool"builtins.bool
+builtins.int"builtins.int0:builtins.property`*â
+hash_randomizationsys._flags.hash_randomization"
+builtins.int"builtins.int*û
+selfì
+ Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.bool,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.bool"builtins.bool
+builtins.int"builtins.int0:builtins.property`*ı
+isolatedsys._flags.isolated"
+builtins.int"builtins.int*û
+selfì
+ Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.bool,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.bool"builtins.bool
+builtins.int"builtins.int0:builtins.property`*˜
+dev_modesys._flags.dev_mode"
+builtins.bool"builtins.bool*û
+selfì
+ Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.bool,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.bool"builtins.bool
+builtins.int"builtins.int0:builtins.property`*˜
+	utf8_modesys._flags.utf8_mode"
+builtins.int"builtins.int*û
+selfì
+ Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.bool,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.bool"builtins.bool
+builtins.int"builtins.int0:builtins.property`8À4
+_float_infosys._float_info"_typeshed.structseq"builtins.tuple*◊
+maxsys._float_info.max" 
+builtins.float"builtins.float*Å
+selfˆ
+õTuple[builtins.float,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int] 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*€
+max_expsys._float_info.max_exp"
+builtins.int"builtins.int*Å
+selfˆ
+õTuple[builtins.float,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int] 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*·
+
+max_10_expsys._float_info.max_10_exp"
+builtins.int"builtins.int*Å
+selfˆ
+õTuple[builtins.float,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int] 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*◊
+minsys._float_info.min" 
+builtins.float"builtins.float*Å
+selfˆ
+õTuple[builtins.float,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int] 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*€
+min_expsys._float_info.min_exp"
+builtins.int"builtins.int*Å
+selfˆ
+õTuple[builtins.float,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int] 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*·
+
+min_10_expsys._float_info.min_10_exp"
+builtins.int"builtins.int*Å
+selfˆ
+õTuple[builtins.float,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int] 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*”
+digsys._float_info.dig"
+builtins.int"builtins.int*Å
+selfˆ
+õTuple[builtins.float,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int] 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*›
+mant_digsys._float_info.mant_dig"
+builtins.int"builtins.int*Å
+selfˆ
+õTuple[builtins.float,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int] 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*ﬂ
+epsilonsys._float_info.epsilon" 
+builtins.float"builtins.float*Å
+selfˆ
+õTuple[builtins.float,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int] 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*◊
+radixsys._float_info.radix"
+builtins.int"builtins.int*Å
+selfˆ
+õTuple[builtins.float,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int] 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*Ÿ
+roundssys._float_info.rounds"
+builtins.int"builtins.int*Å
+selfˆ
+õTuple[builtins.float,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int] 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`8«#
+
+_hash_infosys._hash_info"_typeshed.structseq"builtins.tuple*Ì
+widthsys._hash_info.width"
+builtins.int"builtins.int*ò
+selfç
+{Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.str,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.str"builtins.str
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*Ò
+modulussys._hash_info.modulus"
+builtins.int"builtins.int*ò
+selfç
+{Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.str,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.str"builtins.str
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*È
+infsys._hash_info.inf"
+builtins.int"builtins.int*ò
+selfç
+{Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.str,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.str"builtins.str
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*È
+nansys._hash_info.nan"
+builtins.int"builtins.int*ò
+selfç
+{Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.str,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.str"builtins.str
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*Î
+imagsys._hash_info.imag"
+builtins.int"builtins.int*ò
+selfç
+{Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.str,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.str"builtins.str
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*ı
+	algorithmsys._hash_info.algorithm"
+builtins.str"builtins.str*ò
+selfç
+{Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.str,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.str"builtins.str
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*ı
+	hash_bitssys._hash_info.hash_bits"
+builtins.int"builtins.int*ò
+selfç
+{Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.str,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.str"builtins.str
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*ı
+	seed_bitssys._hash_info.seed_bits"
+builtins.int"builtins.int*ò
+selfç
+{Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.str,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.str"builtins.str
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*Ô
+cutoffsys._hash_info.cutoff"
+builtins.int"builtins.int*ò
+selfç
+{Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.str,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.str"builtins.str
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`8é
+_implementationsys._implementation"builtins.object*Ö
+__getattr__sys._implementation.__getattr__"
+Any*,*
+sys._implementation"sys._implementation*
+builtins.str"builtins.strr>
+namesys._implementation.name
+builtins.str"builtins.strrˆ
+versionsys._implementation.versionÕ
+RTypeAlias[Tuple[builtins.int,builtins.int,builtins.int,builtins.str,builtins.int]]·
+GTuple[builtins.int,builtins.int,builtins.int,builtins.str,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.str"builtins.str
+builtins.int"builtins.int"sys._version_inforJ
+
+hexversionsys._implementation.hexversion
+builtins.int"builtins.intrH
+	cache_tagsys._implementation.cache_tag
+builtins.str"builtins.strç
+
+	_int_infosys._int_info"_typeshed.structseq"builtins.tuple*ß
+bits_per_digitsys._int_info.bits_per_digit"
+builtins.int"builtins.int*¡
+self∂
+:Tuple[builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*£
+sizeof_digitsys._int_info.sizeof_digit"
+builtins.int"builtins.int*¡
+self∂
+:Tuple[builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*∑
+default_max_str_digits$sys._int_info.default_max_str_digits"
+builtins.int"builtins.int*¡
+self∂
+:Tuple[builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`*ø
+str_digits_check_threshold(sys._int_info.str_digits_check_threshold"
+builtins.int"builtins.int*¡
+self∂
+:Tuple[builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int0:builtins.property`8ø 
+_thread_infosys._thread_info"_typeshed.structseq"builtins.tuple*ç
+namesys._thread_info.name"À
+iTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]∆
+^Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"sys._ThreadInfoName*à
+self˝
+ÃTuple[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],None]],Union[builtins.str,None]]À
+iTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]∆
+^Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"sys._ThreadInfoNameï
+BTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],None]]∑
+7Union[Literal[builtins.str],Literal[builtins.str],None]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str
+None"sys._ThreadInfoLockD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None0:builtins.property`*◊
+
+locksys._thread_info.lock"ï
+BTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],None]]∑
+7Union[Literal[builtins.str],Literal[builtins.str],None]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str
+None"sys._ThreadInfoLock*à
+self˝
+ÃTuple[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],None]],Union[builtins.str,None]]À
+iTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]∆
+^Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"sys._ThreadInfoNameï
+BTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],None]]∑
+7Union[Literal[builtins.str],Literal[builtins.str],None]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str
+None"sys._ThreadInfoLockD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None0:builtins.property`*ã	
+versionsys._thread_info.version"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*à
+self˝
+ÃTuple[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],None]],Union[builtins.str,None]]À
+iTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]∆
+^Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"sys._ThreadInfoNameï
+BTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],None]]∑
+7Union[Literal[builtins.str],Literal[builtins.str],None]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str
+None"sys._ThreadInfoLockD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None0:builtins.property`8º
+_version_infosys._version_info"_typeshed.structseq"builtins.tuple*ƒ
+majorsys._version_info.major"
+builtins.int"builtins.int*Ï
+self·
+GTuple[builtins.int,builtins.int,builtins.int,builtins.str,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.str"builtins.str
+builtins.int"builtins.int0:builtins.property`*ƒ
+minorsys._version_info.minor"
+builtins.int"builtins.int*Ï
+self·
+GTuple[builtins.int,builtins.int,builtins.int,builtins.str,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.str"builtins.str
+builtins.int"builtins.int0:builtins.property`*ƒ
+microsys._version_info.micro"
+builtins.int"builtins.int*Ï
+self·
+GTuple[builtins.int,builtins.int,builtins.int,builtins.str,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.str"builtins.str
+builtins.int"builtins.int0:builtins.property`*“
+releaselevelsys._version_info.releaselevel"
+builtins.str"builtins.str*Ï
+self·
+GTuple[builtins.int,builtins.int,builtins.int,builtins.str,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.str"builtins.str
+builtins.int"builtins.int0:builtins.property`*∆
+serialsys._version_info.serial"
+builtins.int"builtins.int*Ï
+self·
+GTuple[builtins.int,builtins.int,builtins.int,builtins.str,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.str"builtins.str
+builtins.int"builtins.int0:builtins.property`8™
+UnraisableHookArgssys.UnraisableHookArgs"builtins.objectrÖ
+exc_typesys.UnraisableHookArgs.exc_typeX
+Type[builtins.BaseException]0
+builtins.BaseException"builtins.BaseException"typerë
+	exc_value sys.UnraisableHookArgs.exc_valueb
+"Union[builtins.BaseException,None]0
+builtins.BaseException"builtins.BaseException
+Nonerê
+exc_traceback$sys.UnraisableHookArgs.exc_tracebackY
+Union[types.TracebackType,None]*
+types.TracebackType"types.TracebackType
+Nonero
+err_msgsys.UnraisableHookArgs.err_msgD
+Union[builtins.str,None]
+builtins.str"builtins.str
+NonerK
+objectsys.UnraisableHookArgs.object"
+builtins.object"builtins.objectü
+_asyncgen_hookssys._asyncgen_hooks"_typeshed.structseq"builtins.tuple*¶
+	firstitersys._asyncgen_hooks.firstiter"÷
+6TypeAlias[Union[CallableType[builtins.function],None]]Ü
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None"sys._AsyncgenHook*
+
+self 0:builtins.property`*¶
+	finalizersys._asyncgen_hooks.finalizer"÷
+6TypeAlias[Union[CallableType[builtins.function],None]]Ü
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None"sys._AsyncgenHook*
+
+self 0:builtins.property`8ª
+call_tracingsys.call_tracing"?
+sys._T"
+builtins.object"builtins.object"builtins.object*MK
+CallableType[builtins.function]&
+builtins.function"builtins.function*	
+Any4
+_clear_type_cachesys._clear_type_cache"
+None¶
+_current_framessys._current_frames"~
++builtins.dict[builtins.int,types.FrameType]
+builtins.int"builtins.int"
+types.FrameType"types.FrameType"builtins.dict`
+	_getframesys._getframe""
+types.FrameType"types.FrameType* 
+builtins.int"builtins.int 4
+_debugmallocstatssys._debugmallocstats"
+NoneV
+__displayhook__sys.__displayhook__"
+None*$"
+builtins.object"builtins.objectõ
+__excepthook__sys.__excepthook__"
+None*ZX
+Type[builtins.BaseException]0
+builtins.BaseException"builtins.BaseException"type*20
+builtins.BaseException"builtins.BaseException*[Y
+Union[types.TracebackType,None]*
+types.TracebackType"types.TracebackType
+NoneÌ
+exc_infosys.exc_info"“
+ÅTypeAlias[Union[TypeAlias[Tuple[Type[builtins.BaseException],builtins.BaseException,types.TracebackType]],Tuple[None,None,None]]]≥
+vUnion[TypeAlias[Tuple[Type[builtins.BaseException],builtins.BaseException,types.TracebackType]],Tuple[None,None,None]]˝
+YTypeAlias[Tuple[Type[builtins.BaseException],builtins.BaseException,types.TracebackType]]ä
+NTuple[Type[builtins.BaseException],builtins.BaseException,types.TracebackType]X
+Type[builtins.BaseException]0
+builtins.BaseException"builtins.BaseException"type0
+builtins.BaseException"builtins.BaseException*
+types.TracebackType"types.TracebackType"_typeshed.ExcInfo7
+Tuple[None,None,None]
+None
+None
+None"_typeshed.OptExcInfo⁄
+exitsys.exit"
+NoReturn
+*π¥
+0TypeAlias[Union[builtins.str,builtins.int,None]]o
+%Union[builtins.str,builtins.int,None]
+builtins.str"builtins.str
+builtins.int"builtins.int
+None"sys._ExitCode J
+getallocatedblockssys.getallocatedblocks"
+builtins.int"builtins.intJ
+getdefaultencodingsys.getdefaultencoding"
+builtins.str"builtins.strB
+getdlopenflagssys.getdlopenflags"
+builtins.int"builtins.intP
+getfilesystemencodingsys.getfilesystemencoding"
+builtins.str"builtins.strX
+getfilesystemencodeerrorssys.getfilesystemencodeerrors"
+builtins.str"builtins.strG
+getrefcountsys.getrefcount"
+builtins.int"builtins.int*	
+AnyH
+getrecursionlimitsys.getrecursionlimit"
+builtins.int"builtins.intí
+	getsizeofsys.getsizeof"
+builtins.int"builtins.int*+
+obj"
+builtins.object"builtins.object*+
+default
+builtins.int"builtins.int L
+getswitchintervalsys.getswitchinterval" 
+builtins.float"builtins.float¸
+
+getprofilesys.getprofile"›
+6Union[TypeAlias[CallableType[builtins.function]],None]ñ
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"_typeshed.ProfileFunction
+Noneò
+
+setprofilesys.setprofile"
+None*Ô
+profilefunc›
+6Union[TypeAlias[CallableType[builtins.function]],None]ñ
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"_typeshed.ProfileFunction
+Noneˆ
+gettracesys.gettrace"€
+6Union[TypeAlias[CallableType[builtins.function]],None]î
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"_typeshed.TraceFunction
+Noneê
+settracesys.settrace"
+None*Î
+	tracefunc€
+6Union[TypeAlias[CallableType[builtins.function]],None]î
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"_typeshed.TraceFunction
+NoneR
+intern
+sys.intern"
+builtins.str"builtins.str*
+builtins.str"builtins.strB
+is_finalizingsys.is_finalizing"
+builtins.bool"builtins.boolU
+breakpointhooksys.breakpointhook"
+Any*
+args
+Any*
+kwargs
+AnyN
+setdlopenflagssys.setdlopenflags"
+None*
+builtins.int"builtins.intT
+setrecursionlimitsys.setrecursionlimit"
+None*
+builtins.int"builtins.intX
+setswitchintervalsys.setswitchinterval"
+None*" 
+builtins.float"builtins.floatF
+gettotalrefcountsys.gettotalrefcount"
+builtins.int"builtins.intF
+getcheckintervalsys.getcheckinterval"
+builtins.int"builtins.intR
+setcheckintervalsys.setcheckinterval"
+None*
+builtins.int"builtins.int¥
+	callstatssys.callstats"ó
+°Union[Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int],None]‰
+ïTuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+Nonei
+__unraisablehook__sys.__unraisablehook__"
+Any*20
+sys.UnraisableHookArgs"sys.UnraisableHookArgsÅ
+addaudithooksys.addaudithook"
+None*U
+hookK
+CallableType[builtins.function]&
+builtins.function"builtins.functionO
+audit	sys.audit"
+None*
+builtins.str"builtins.str*
+args
+Any[
+get_asyncgen_hookssys.get_asyncgen_hooks"-
+TypeAlias[Unknown] "sys._asyncgen_hookså
+set_asyncgen_hookssys.set_asyncgen_hooks"
+None*Ë
+	firstiter÷
+6TypeAlias[Union[CallableType[builtins.function],None]]Ü
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None"sys._AsyncgenHook *Ë
+	finalizer÷
+6TypeAlias[Union[CallableType[builtins.function],None]]Ü
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None"sys._AsyncgenHook l
+#get_coroutine_origin_tracking_depth'sys.get_coroutine_origin_tracking_depth"
+builtins.int"builtins.intÅ
+#set_coroutine_origin_tracking_depth'sys.set_coroutine_origin_tracking_depth"
+None*'
+depth
+builtins.int"builtins.intk
+set_int_max_str_digitssys.set_int_max_str_digits"
+None*+
+	maxdigits
+builtins.int"builtins.intR
+get_int_max_str_digitssys.get_int_max_str_digits"
+builtins.int"builtins.int*
+__annotations__sys.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*
+syssys *6
+abiflagssys.abiflags
+builtins.str"builtins.str*\
+argvsys.argvJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*F
+base_exec_prefixsys.base_exec_prefix
+builtins.str"builtins.str*<
+base_prefixsys.base_prefix
+builtins.str"builtins.str*≈
+	byteordersys.byteorder®
+2Union[Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str*Ä
+builtin_module_namessys.builtin_module_namesN
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence*8
+	copyrightsys.copyright
+builtins.str"builtins.str*N
+dont_write_bytecodesys.dont_write_bytecode
+builtins.bool"builtins.bool*k
+displayhooksys.displayhookK
+CallableType[builtins.function]&
+builtins.function"builtins.function*i
+
+excepthooksys.excepthookK
+CallableType[builtins.function]&
+builtins.function"builtins.function*<
+exec_prefixsys.exec_prefix
+builtins.str"builtins.str*:
+
+executablesys.executable
+builtins.str"builtins.str*”
+float_repr_stylesys.float_repr_style®
+2Union[Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str*:
+
+hexversionsys.hexversion
+builtins.int"builtins.int*≠
+	last_typesys.last_typeê
+(Union[Type[builtins.BaseException],None]X
+Type[builtins.BaseException]0
+builtins.BaseException"builtins.BaseException"type
+None*Ä
+
+last_valuesys.last_valueb
+"Union[builtins.BaseException,None]0
+builtins.BaseException"builtins.BaseException
+None*
+last_tracebacksys.last_tracebackY
+Union[types.TracebackType,None]*
+types.TracebackType"types.TracebackType
+None*4
+maxsizesys.maxsize
+builtins.int"builtins.int*:
+
+maxunicodesys.maxunicode
+builtins.int"builtins.int*{
+	meta_pathsys.meta_path_
+"builtins.list[sys._MetaPathFinder]*
+sys._MetaPathFinder"sys._MetaPathFinder"builtins.list*ö
+modulessys.modulesÅ
+,builtins.dict[builtins.str,types.ModuleType]
+builtins.str"builtins.str$
+types.ModuleType"types.ModuleType"builtins.dict*\
+pathsys.pathJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*´
+
+path_hookssys.path_hookså
+.builtins.list[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"builtins.list*û
+path_importer_cachesys.path_importer_cacheÌ
+Ebuiltins.dict[builtins.str,Union[importlib.abc.PathEntryFinder,None]]
+builtins.str"builtins.strw
+)Union[importlib.abc.PathEntryFinder,None]>
+importlib.abc.PathEntryFinder"importlib.abc.PathEntryFinder
+None"builtins.dict*6
+platformsys.platform
+builtins.str"builtins.str*2
+prefix
+sys.prefix
+builtins.str"builtins.str*j
+pycache_prefixsys.pycache_prefixD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*2
+ps1sys.ps1"
+builtins.object"builtins.object*2
+ps2sys.ps2"
+builtins.object"builtins.object*2
+stdin	sys.stdin
+typing.TextIO"typing.TextIO*4
+stdout
+sys.stdout
+typing.TextIO"typing.TextIO*4
+stderr
+sys.stderr
+typing.TextIO"typing.TextIO*@
+	__stdin__sys.__stdin__$
+io.TextIOWrapper"io.TextIOWrapper*B
+
+__stdout__sys.__stdout__$
+io.TextIOWrapper"io.TextIOWrapper*B
+
+__stderr__sys.__stderr__$
+io.TextIOWrapper"io.TextIOWrapper*B
+tracebacklimitsys.tracebacklimit
+builtins.int"builtins.int*4
+versionsys.version
+builtins.str"builtins.str*<
+api_versionsys.api_version
+builtins.int"builtins.int*'
+warnoptionssys.warnoptions
+Any*U
+	_xoptionssys._xoptions9
+builtins.dict[Any,Any]
+Any
+Any"builtins.dict*ë
+flags	sys.flags¸
+’TypeAlias[Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.bool,builtins.int]]ì
+ Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.bool,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.bool"builtins.bool
+builtins.int"builtins.int"
+sys._flags*‘
+
+float_infosys.float_infoµ
+¶TypeAlias[Tuple[builtins.float,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int]]ˆ
+õTuple[builtins.float,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int,builtins.int,builtins.int,builtins.float,builtins.int,builtins.int] 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int 
+builtins.float"builtins.float
+builtins.int"builtins.int
+builtins.int"builtins.int"sys._float_info*»
+	hash_infosys.hash_info´
+ÜTypeAlias[Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.str,builtins.int,builtins.int,builtins.int]]ç
+{Tuple[builtins.int,builtins.int,builtins.int,builtins.int,builtins.int,builtins.str,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.str"builtins.str
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int"sys._hash_info*P
+implementationsys.implementation*
+sys._implementation"sys._implementation*¨
+int_infosys.int_infoë
+ETypeAlias[Tuple[builtins.int,builtins.int,builtins.int,builtins.int]]∂
+:Tuple[builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int"sys._int_info*è
+
+thread_infosys.thread_infoÓ	
+◊TypeAlias[Tuple[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],None]],Union[builtins.str,None]]]˝
+ÃTuple[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],None]],Union[builtins.str,None]]À
+iTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]∆
+^Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"sys._ThreadInfoNameï
+BTypeAlias[Union[Literal[builtins.str],Literal[builtins.str],None]]∑
+7Union[Literal[builtins.str],Literal[builtins.str],None]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str
+None"sys._ThreadInfoLockD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None"sys._thread_info*
+version_infosys.version_infoÕ
+RTypeAlias[Tuple[builtins.int,builtins.int,builtins.int,builtins.str,builtins.int]]·
+GTuple[builtins.int,builtins.int,builtins.int,builtins.str,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.str"builtins.str
+builtins.int"builtins.int"sys._version_info*y
+__breakpointhook__sys.__breakpointhook__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*q
+unraisablehooksys.unraisablehookK
+CallableType[builtins.function]&
+builtins.function"builtins.function

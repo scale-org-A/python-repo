@@ -1,0 +1,253 @@
+
+google.protobuf.struct_pb2`
+
+_NullValue%google.protobuf.struct_pb2._NullValue"builtins.objectj38j39j310j311j312j313¿
+_NullValueEnumTypeWrapper4google.protobuf.struct_pb2._NullValueEnumTypeWrapper"builtins.typej38j39j310j311j312j313rr
+
+DESCRIPTOR?google.protobuf.struct_pb2._NullValueEnumTypeWrapper.DESCRIPTOR
+Any*38*39*310*311*312*313rÕ
+
+NULL_VALUE?google.protobuf.struct_pb2._NullValueEnumTypeWrapper.NULL_VALUEb
+/google.protobuf.struct_pb2._NullValue.ValueType"/google.protobuf.struct_pb2._NullValue.ValueType*38*39*310*311*312*313¨
+	NullValue$google.protobuf.struct_pb2.NullValue"%google.protobuf.struct_pb2._NullValue@b4google.protobuf.struct_pb2._NullValueEnumTypeWrapperj38j39j310j311j312j313–
+
+Struct!google.protobuf.struct_pb2.Struct"builtins.object*¿
+fields(google.protobuf.struct_pb2.Struct.fields"
+Any*P
+selfF
+!google.protobuf.struct_pb2.Struct"!google.protobuf.struct_pb2.Struct0:builtins.property`z38z39z310z311z312z313*Õ
+__init__*google.protobuf.struct_pb2.Struct.__init__"
+None*P
+selfF
+!google.protobuf.struct_pb2.Struct"!google.protobuf.struct_pb2.Struct*ú
+fieldsç
+IUnion[typing.Mapping[builtins.str,google.protobuf.struct_pb2.Value],None]≥
+=typing.Mapping[builtins.str,google.protobuf.struct_pb2.Value]
+builtins.str"builtins.strD
+ google.protobuf.struct_pb2.Value" google.protobuf.struct_pb2.Value"typing.Mapping
+None z38z39z310z311z312z313*ˆ
+
+ClearField,google.protobuf.struct_pb2.Struct.ClearField"
+None*P
+selfF
+!google.protobuf.struct_pb2.Struct"!google.protobuf.struct_pb2.Struct*¡
+
+field_name∞
+4Union[Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z3138j38j39j310j311j312j313r_
+
+DESCRIPTOR,google.protobuf.struct_pb2.Struct.DESCRIPTOR
+Any*38*39*310*311*312*313rÜ
+FIELDS_FIELD_NUMBER5google.protobuf.struct_pb2.Struct.FIELDS_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313‘4
+Value google.protobuf.struct_pb2.Value"builtins.object*à
+struct_value-google.protobuf.struct_pb2.Value.struct_value"F
+!google.protobuf.struct_pb2.Struct"!google.protobuf.struct_pb2.Struct*N
+selfD
+ google.protobuf.struct_pb2.Value" google.protobuf.struct_pb2.Value0:builtins.property`z38z39z310z311z312z313*ä
+
+list_value+google.protobuf.struct_pb2.Value.list_value"L
+$google.protobuf.struct_pb2.ListValue"$google.protobuf.struct_pb2.ListValue*N
+selfD
+ google.protobuf.struct_pb2.Value" google.protobuf.struct_pb2.Value0:builtins.property`z38z39z310z311z312z313*¿
+__init__)google.protobuf.struct_pb2.Value.__init__"
+None*N
+selfD
+ google.protobuf.struct_pb2.Value" google.protobuf.struct_pb2.Value*¿
+
+null_value≠
+;Union[google.protobuf.struct_pb2._NullValue.ValueType,None]b
+/google.protobuf.struct_pb2._NullValue.ValueType"/google.protobuf.struct_pb2._NullValue.ValueType
+None *^
+number_valueJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None *X
+string_valueD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *Y
+
+bool_valueG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *ò
+struct_valueÉ
+-Union[google.protobuf.struct_pb2.Struct,None]F
+!google.protobuf.struct_pb2.Struct"!google.protobuf.struct_pb2.Struct
+None *ü
+
+list_valueå
+0Union[google.protobuf.struct_pb2.ListValue,None]L
+$google.protobuf.struct_pb2.ListValue"$google.protobuf.struct_pb2.ListValue
+None z38z39z310z311z312z313*Í
+
+HasField)google.protobuf.struct_pb2.Value.HasField"
+builtins.bool"builtins.bool*N
+selfD
+ google.protobuf.struct_pb2.Value" google.protobuf.struct_pb2.Value*¶	
+
+field_nameï	
+»Union[Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z313*ÿ
+
+
+ClearField+google.protobuf.struct_pb2.Value.ClearField"
+None*N
+selfD
+ google.protobuf.struct_pb2.Value" google.protobuf.struct_pb2.Value*¶	
+
+field_nameï	
+»Union[Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z313*·
+
+WhichOneof+google.protobuf.struct_pb2.Value.WhichOneof"Ù
+èUnion[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],None]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str
+None*N
+selfD
+ google.protobuf.struct_pb2.Value" google.protobuf.struct_pb2.Value*¬
+oneof_group∞
+4Union[Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z3138j38j39j310j311j312j313r^
+
+DESCRIPTOR+google.protobuf.struct_pb2.Value.DESCRIPTOR
+Any*38*39*310*311*312*313rç
+NULL_VALUE_FIELD_NUMBER8google.protobuf.struct_pb2.Value.NULL_VALUE_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rë
+NUMBER_VALUE_FIELD_NUMBER:google.protobuf.struct_pb2.Value.NUMBER_VALUE_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rë
+STRING_VALUE_FIELD_NUMBER:google.protobuf.struct_pb2.Value.STRING_VALUE_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rç
+BOOL_VALUE_FIELD_NUMBER8google.protobuf.struct_pb2.Value.BOOL_VALUE_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rë
+STRUCT_VALUE_FIELD_NUMBER:google.protobuf.struct_pb2.Value.STRUCT_VALUE_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rç
+LIST_VALUE_FIELD_NUMBER8google.protobuf.struct_pb2.Value.LIST_VALUE_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rπ
+
+null_value+google.protobuf.struct_pb2.Value.null_valueb
+/google.protobuf.struct_pb2._NullValue.ValueType"/google.protobuf.struct_pb2._NullValue.ValueType*38*39*310*311*312*313r{
+number_value-google.protobuf.struct_pb2.Value.number_value 
+builtins.float"builtins.float*38*39*310*311*312*313rw
+string_value-google.protobuf.struct_pb2.Value.string_value
+builtins.str"builtins.str*38*39*310*311*312*313ru
+
+bool_value+google.protobuf.struct_pb2.Value.bool_value
+builtins.bool"builtins.bool*38*39*310*311*312*313¬
+
+	ListValue$google.protobuf.struct_pb2.ListValue"builtins.object*…
+values+google.protobuf.struct_pb2.ListValue.values"
+Any*V
+selfL
+$google.protobuf.struct_pb2.ListValue"$google.protobuf.struct_pb2.ListValue0:builtins.property`z38z39z310z311z312z313*°
+__init__-google.protobuf.struct_pb2.ListValue.__init__"
+None*V
+selfL
+$google.protobuf.struct_pb2.ListValue"$google.protobuf.struct_pb2.ListValue*Á
+valuesÿ
+=Union[typing.Iterable[google.protobuf.struct_pb2.Value],None]ä
+1typing.Iterable[google.protobuf.struct_pb2.Value]D
+ google.protobuf.struct_pb2.Value" google.protobuf.struct_pb2.Value"typing.Iterable
+None z38z39z310z311z312z313*ˇ
+
+ClearField/google.protobuf.struct_pb2.ListValue.ClearField"
+None*V
+selfL
+$google.protobuf.struct_pb2.ListValue"$google.protobuf.struct_pb2.ListValue*¡
+
+field_name∞
+4Union[Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z3138j38j39j310j311j312j313rb
+
+DESCRIPTOR/google.protobuf.struct_pb2.ListValue.DESCRIPTOR
+Any*38*39*310*311*312*313râ
+VALUES_FIELD_NUMBER8google.protobuf.struct_pb2.ListValue.VALUES_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313*≤
+__annotations__*google.protobuf.struct_pb2.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*8
+collectionscollections *38*39*310*311*312*313*P
+google!google.protobuf.struct_pb2.google
+Any*38*39*310*311*312*313*X
+
+DESCRIPTOR%google.protobuf.struct_pb2.DESCRIPTOR
+Any*38*39*310*311*312*313*≥
+
+NULL_VALUE%google.protobuf.struct_pb2.NULL_VALUEb
+/google.protobuf.struct_pb2._NullValue.ValueType"/google.protobuf.struct_pb2._NullValue.ValueType*38*39*310*311*312*313

@@ -1,0 +1,22 @@
+
+asyncio.runnersê
+runasyncio.runners.run"K
+asyncio.runners._T"
+builtins.object"builtins.object"builtins.object*ª
+mainŸ
+,typing.Coroutine[Any,Any,asyncio.runners._T]
+Any
+AnyK
+asyncio.runners._T"
+builtins.object"builtins.object"builtins.object"typing.Coroutine*T
+debugG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *‹
+__annotations__asyncio.runners.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*Y
+__all__asyncio.runners.__all__5
+Tuple[builtins.str]
+builtins.str"builtins.str

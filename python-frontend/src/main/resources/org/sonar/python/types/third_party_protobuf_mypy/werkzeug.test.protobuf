@@ -1,0 +1,849 @@
+
+werkzeug.testíu
+EnvironBuilderwerkzeug.test.EnvironBuilder"builtins.object*ä
+__init__%werkzeug.test.EnvironBuilder.__init__"
+None*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder*(
+path
+builtins.str"builtins.str *T
+base_urlD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *ü
+query_stringç
+BUnion[typing.Mapping[builtins.str,builtins.str],builtins.str,None]w
+)typing.Mapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.Mapping
+builtins.str"builtins.str
+None **
+method
+builtins.str"builtins.str *‘
+input_stream}
+%Union[typing.IO[builtins.bytes],None]H
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO
+None *X
+content_typeD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *Z
+content_lengthD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *Š
+errors_streamu
+#Union[typing.IO[builtins.str],None]B
+typing.IO[builtins.str]
+builtins.str"builtins.str"	typing.IO
+None *1
+multithread
+builtins.bool"builtins.bool *2
+multiprocess
+builtins.bool"builtins.bool *.
+run_once
+builtins.bool"builtins.bool *€
+headersð
+eUnion[werkzeug.datastructures.headers.Headers,typing.Iterable[Tuple[builtins.str,builtins.str]],None]R
+'werkzeug.datastructures.headers.Headers"'werkzeug.datastructures.headers.Headers¦
+1typing.Iterable[Tuple[builtins.str,builtins.str]]`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.Iterable
+None *â
+dataÕ
+bUnion[None,typing.IO[builtins.bytes],builtins.str,builtins.bytes,typing.Mapping[builtins.str,Any]]
+NoneH
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesY
+ typing.Mapping[builtins.str,Any]
+builtins.str"builtins.str
+Any"typing.Mapping *ª
+environ_base•
+,Union[typing.Mapping[builtins.str,Any],None]Y
+ typing.Mapping[builtins.str,Any]
+builtins.str"builtins.str
+Any"typing.Mapping
+None *¯
+environ_overrides•
+,Union[typing.Mapping[builtins.str,Any],None]Y
+ typing.Mapping[builtins.str,Any]
+builtins.str"builtins.str
+Any"typing.Mapping
+None *S
+charsetD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *T
+mimetypeD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *¢
+json•
+,Union[typing.Mapping[builtins.str,Any],None]Y
+ typing.Mapping[builtins.str,Any]
+builtins.str"builtins.str
+Any"typing.Mapping
+None *®
+auth¡
+WUnion[werkzeug.datastructures.auth.Authorization,Tuple[builtins.str,builtins.str],None]X
+*werkzeug.datastructures.auth.Authorization"*werkzeug.datastructures.auth.Authorization`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+None *Ó
+from_environ)werkzeug.test.EnvironBuilder.from_environ"<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder*s
+clsj
+"Type[werkzeug.test.EnvironBuilder]<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder"type*µ
+environ§
+*TypeAlias[builtins.dict[builtins.str,Any]]W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict"_typeshed.wsgi.WSGIEnvironment*
+kwargs
+Any0:builtins.classmethodp*Š
+_add_file_from_data0werkzeug.test.EnvironBuilder._add_file_from_data"
+None*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder*%
+key
+builtins.str"builtins.str*Ç
+value»
+‰Union[typing.IO[builtins.bytes],Tuple[typing.IO[builtins.bytes],builtins.str],Tuple[typing.IO[builtins.bytes],builtins.str,builtins.str]]H
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO™
+-Tuple[typing.IO[builtins.bytes],builtins.str]H
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO
+builtins.str"builtins.strÄ
+:Tuple[typing.IO[builtins.bytes],builtins.str,builtins.str]H
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO
+builtins.str"builtins.str
+builtins.str"builtins.str*÷
+_make_base_url+werkzeug.test.EnvironBuilder._make_base_url"
+builtins.str"builtins.str*(
+scheme
+builtins.str"builtins.str*&
+host
+builtins.str"builtins.str*-
+script_root
+builtins.str"builtins.str0:builtins.staticmethodh*—
+mimetype_params,werkzeug.test.EnvironBuilder.mimetype_params"w
+)typing.Mapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.Mapping*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder0:builtins.property`*ô
+	_get_form&werkzeug.test.EnvironBuilder._get_form"Ç
+werkzeug.test._TAnyMultiDictw
+5werkzeug.datastructures.structures.MultiDict[Any,Any]
+Any
+Any",werkzeug.datastructures.structures.MultiDict",werkzeug.datastructures.structures.MultiDict*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder*&
+name
+builtins.str"builtins.str*„
+storageö
+"Type[werkzeug.test._TAnyMultiDict]Ç
+werkzeug.test._TAnyMultiDictw
+5werkzeug.datastructures.structures.MultiDict[Any,Any]
+Any
+Any",werkzeug.datastructures.structures.MultiDict",werkzeug.datastructures.structures.MultiDict"type*²
+	_set_form&werkzeug.test.EnvironBuilder._set_form"
+None*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder*&
+name
+builtins.str"builtins.str*‚
+valuew
+5werkzeug.datastructures.structures.MultiDict[Any,Any]
+Any
+Any",werkzeug.datastructures.structures.MultiDict*´
+server_name(werkzeug.test.EnvironBuilder.server_name"
+builtins.str"builtins.str*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder0:builtins.property`*´
+server_port(werkzeug.test.EnvironBuilder.server_port"
+builtins.int"builtins.int*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder0:builtins.property`*y
+__del__$werkzeug.test.EnvironBuilder.__del__"
+None*><
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder*}
+close"werkzeug.test.EnvironBuilder.close"
+None*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder*©
+get_environ(werkzeug.test.EnvironBuilder.get_environ"§
+*TypeAlias[builtins.dict[builtins.str,Any]]W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict"_typeshed.wsgi.WSGIEnvironment*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder*’
+get_request(werkzeug.test.EnvironBuilder.get_request"F
+!werkzeug.wrappers.request.Request"!werkzeug.wrappers.request.Request*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder*È
+cls¼
+3Union[Type[werkzeug.wrappers.request.Request],None]y
+'Type[werkzeug.wrappers.request.Request]F
+!werkzeug.wrappers.request.Request"!werkzeug.wrappers.request.Request"type
+None 2Æ
+base_url%werkzeug.test.EnvironBuilder.base_url°
+base_url%werkzeug.test.EnvironBuilder.base_url"
+builtins.str"builtins.str*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder0:builtins.propertyX`ß
+base_url%werkzeug.test.EnvironBuilder.base_url"
+None*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder*O
+valueD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None0:.setter2†
+content_type)werkzeug.test.EnvironBuilder.content_typeà
+content_type)werkzeug.test.EnvironBuilder.content_type"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder0:builtins.propertyX`ç
+content_type)werkzeug.test.EnvironBuilder.content_type"
+None*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder*O
+valueD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None0:.setter2Æ
+mimetype%werkzeug.test.EnvironBuilder.mimetypeØ
+mimetype%werkzeug.test.EnvironBuilder.mimetype"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder0:builtins.propertyX`·
+mimetype%werkzeug.test.EnvironBuilder.mimetype"
+None*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder*'
+value
+builtins.str"builtins.str0:.setter2’
+content_length+werkzeug.test.EnvironBuilder.content_lengthä
+content_length+werkzeug.test.EnvironBuilder.content_length"D
+Union[builtins.int,None]
+builtins.int"builtins.int
+None*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder0:builtins.propertyX`ë
+content_length+werkzeug.test.EnvironBuilder.content_length"
+None*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder*O
+valueD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None0:.setter2½
+form!werkzeug.test.EnvironBuilder.formƒ
+form!werkzeug.test.EnvironBuilder.form"w
+5werkzeug.datastructures.structures.MultiDict[Any,Any]
+Any
+Any",werkzeug.datastructures.structures.MultiDict*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder0:builtins.propertyX`‹
+form!werkzeug.test.EnvironBuilder.form"
+None*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder*‚
+valuew
+5werkzeug.datastructures.structures.MultiDict[Any,Any]
+Any
+Any",werkzeug.datastructures.structures.MultiDict0:.setter2¤
+files"werkzeug.test.EnvironBuilder.filesö
+files"werkzeug.test.EnvironBuilder.files"h
+2werkzeug.datastructures.file_storage.FileMultiDict"2werkzeug.datastructures.file_storage.FileMultiDict*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder0:builtins.propertyX`ý
+files"werkzeug.test.EnvironBuilder.files"
+None*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder*s
+valueh
+2werkzeug.datastructures.file_storage.FileMultiDict"2werkzeug.datastructures.file_storage.FileMultiDict0:.setter2ù
+input_stream)werkzeug.test.EnvironBuilder.input_stream™
+input_stream)werkzeug.test.EnvironBuilder.input_stream"}
+%Union[typing.IO[builtins.bytes],None]H
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO
+None*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder0:builtins.propertyX`¡
+input_stream)werkzeug.test.EnvironBuilder.input_stream"
+None*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder*ˆ
+value}
+%Union[typing.IO[builtins.bytes],None]H
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO
+None0:.setter2Þ
+query_string)werkzeug.test.EnvironBuilder.query_string¸
+query_string)werkzeug.test.EnvironBuilder.query_string"
+builtins.str"builtins.str*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder0:builtins.propertyX`ç
+query_string)werkzeug.test.EnvironBuilder.query_string"
+None*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder*O
+valueD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None0:.setter2
+args!werkzeug.test.EnvironBuilder.argsƒ
+args!werkzeug.test.EnvironBuilder.args"w
+5werkzeug.datastructures.structures.MultiDict[Any,Any]
+Any
+Any",werkzeug.datastructures.structures.MultiDict*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder0:builtins.propertyX`Ý
+args!werkzeug.test.EnvironBuilder.args"
+None*F
+self<
+werkzeug.test.EnvironBuilder"werkzeug.test.EnvironBuilder*Ô
+valueÈ
+AUnion[werkzeug.datastructures.structures.MultiDict[Any,Any],None]w
+5werkzeug.datastructures.structures.MultiDict[Any,Any]
+Any
+Any",werkzeug.datastructures.structures.MultiDict
+None0:.setterr]
+server_protocol,werkzeug.test.EnvironBuilder.server_protocol
+builtins.str"builtins.strr›
+wsgi_version)werkzeug.test.EnvironBuilder.wsgi_version`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.intr|
+request_class*werkzeug.test.EnvironBuilder.request_class?
+CallableType[builtins.type]
+builtins.type"builtins.typer›
+
+json_dumps'werkzeug.test.EnvironBuilder.json_dumpsd
++builtins.staticmethod[Unknown,builtins.str] 
+builtins.str"builtins.str"builtins.staticmethodrö
+_args"werkzeug.test.EnvironBuilder._argsÈ
+AUnion[werkzeug.datastructures.structures.MultiDict[Any,Any],None]w
+5werkzeug.datastructures.structures.MultiDict[Any,Any]
+Any
+Any",werkzeug.datastructures.structures.MultiDict
+Noner
+_query_string*werkzeug.test.EnvironBuilder._query_stringD
+Union[builtins.str,None]
+builtins.str"builtins.str
+Nonerº
+_input_stream*werkzeug.test.EnvironBuilder._input_stream}
+%Union[typing.IO[builtins.bytes],None]H
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO
+Nonerö
+_form"werkzeug.test.EnvironBuilder._formÈ
+AUnion[werkzeug.datastructures.structures.MultiDict[Any,Any],None]w
+5werkzeug.datastructures.structures.MultiDict[Any,Any]
+Any
+Any",werkzeug.datastructures.structures.MultiDict
+Noneræ
+_files#werkzeug.test.EnvironBuilder._files¶
+>Union[werkzeug.datastructures.file_storage.FileMultiDict,None]h
+2werkzeug.datastructures.file_storage.FileMultiDict"2werkzeug.datastructures.file_storage.FileMultiDict
+NonerM
+charset$werkzeug.test.EnvironBuilder.charset
+builtins.str"builtins.strrG
+path!werkzeug.test.EnvironBuilder.path
+builtins.str"builtins.strrU
+request_uri(werkzeug.test.EnvironBuilder.request_uri
+builtins.str"builtins.strrK
+method#werkzeug.test.EnvironBuilder.method
+builtins.str"builtins.strrƒ
+headers$werkzeug.test.EnvironBuilder.headersR
+'werkzeug.datastructures.headers.Headers"'werkzeug.datastructures.headers.Headersr
+errors_stream*werkzeug.test.EnvironBuilder.errors_streamB
+typing.IO[builtins.str]
+builtins.str"builtins.str"	typing.IOrW
+multithread(werkzeug.test.EnvironBuilder.multithread
+builtins.bool"builtins.boolrY
+multiprocess)werkzeug.test.EnvironBuilder.multiprocess
+builtins.bool"builtins.boolrQ
+run_once%werkzeug.test.EnvironBuilder.run_once
+builtins.bool"builtins.boolrÑ
+environ_base)werkzeug.test.EnvironBuilder.environ_base•
+,Union[typing.Mapping[builtins.str,Any],None]Y
+ typing.Mapping[builtins.str,Any]
+builtins.str"builtins.str
+Any"typing.Mapping
+NonerÛ
+environ_overrides.werkzeug.test.EnvironBuilder.environ_overrides•
+,Union[typing.Mapping[builtins.str,Any],None]Y
+ typing.Mapping[builtins.str,Any]
+builtins.str"builtins.str
+Any"typing.Mapping
+NonerM
+closed#werkzeug.test.EnvironBuilder.closed
+builtins.bool"builtins.boolrU
+script_root(werkzeug.test.EnvironBuilder.script_root
+builtins.str"builtins.strrG
+host!werkzeug.test.EnvironBuilder.host
+builtins.str"builtins.strrS
+
+url_scheme'werkzeug.test.EnvironBuilder.url_scheme
+builtins.str"builtins.strL
+ClientRedirectError!werkzeug.test.ClientRedirectError"builtins.ExceptionŠ1
+Clientwerkzeug.test.Client"builtins.object*ï
+__init__werkzeug.test.Client.__init__"
+None*6
+self,
+werkzeug.test.Client"werkzeug.test.Client*­
+application›
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"_typeshed.wsgi.WSGIApplication*Ý
+response_wrapperÄ
+5Union[Type[werkzeug.wrappers.response.Response],None]
+)Type[werkzeug.wrappers.response.Response]J
+#werkzeug.wrappers.response.Response"#werkzeug.wrappers.response.Response"type
+None *1
+use_cookies
+builtins.bool"builtins.bool *?
+allow_subdomain_redirects
+builtins.bool"builtins.bool *¦
+
+cookie_jarwerkzeug.test.Client.cookie_jar"§
+1Union[typing.Iterable[werkzeug.test.Cookie],None]f
+%typing.Iterable[werkzeug.test.Cookie],
+werkzeug.test.Cookie"werkzeug.test.Cookie"typing.Iterable
+None*6
+self,
+werkzeug.test.Client"werkzeug.test.Client0:builtins.property`*À
+
+get_cookiewerkzeug.test.Client.get_cookie"\
+ Union[werkzeug.test.Cookie,None],
+werkzeug.test.Cookie"werkzeug.test.Cookie
+None*6
+self,
+werkzeug.test.Client"werkzeug.test.Client*%
+key
+builtins.str"builtins.str**
+domain
+builtins.str"builtins.str *(
+path
+builtins.str"builtins.str *ò
+
+set_cookiewerkzeug.test.Client.set_cookie"
+None*6
+self,
+werkzeug.test.Client"werkzeug.test.Client*%
+key
+builtins.str"builtins.str*)
+value
+builtins.str"builtins.str *
+args
+Any**
+domain
+builtins.str"builtins.str *1
+origin_only
+builtins.bool"builtins.bool *(
+path
+builtins.str"builtins.str *
+kwargs
+Any*š
+delete_cookie"werkzeug.test.Client.delete_cookie"
+None*6
+self,
+werkzeug.test.Client"werkzeug.test.Client*%
+key
+builtins.str"builtins.str*
+args
+Any**
+domain
+builtins.str"builtins.str *(
+path
+builtins.str"builtins.str *
+kwargs
+Any*»
+_add_cookies_to_wsgi)werkzeug.test.Client._add_cookies_to_wsgi"
+None*6
+self,
+werkzeug.test.Client"werkzeug.test.Client*µ
+environ§
+*TypeAlias[builtins.dict[builtins.str,Any]]W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict"_typeshed.wsgi.WSGIEnvironment*Å
+_update_cookies_from_response2werkzeug.test.Client._update_cookies_from_response"
+None*6
+self,
+werkzeug.test.Client"werkzeug.test.Client*-
+server_name
+builtins.str"builtins.str*&
+path
+builtins.str"builtins.str*W
+headersJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*û
+run_wsgi_app!werkzeug.test.Client.run_wsgi_app"§
+[Tuple[typing.Iterable[builtins.bytes],builtins.str,werkzeug.datastructures.headers.Headers]T
+typing.Iterable[builtins.bytes] 
+builtins.bytes"builtins.bytes"typing.Iterable
+builtins.str"builtins.strR
+'werkzeug.datastructures.headers.Headers"'werkzeug.datastructures.headers.Headers*6
+self,
+werkzeug.test.Client"werkzeug.test.Client*µ
+environ§
+*TypeAlias[builtins.dict[builtins.str,Any]]W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict"_typeshed.wsgi.WSGIEnvironment*.
+buffered
+builtins.bool"builtins.bool *£
+resolve_redirect%werkzeug.test.Client.resolve_redirect"8
+werkzeug.test.TestResponse"werkzeug.test.TestResponse*6
+self,
+werkzeug.test.Client"werkzeug.test.Client*F
+response8
+werkzeug.test.TestResponse"werkzeug.test.TestResponse*.
+buffered
+builtins.bool"builtins.bool *£
+openwerkzeug.test.Client.open"8
+werkzeug.test.TestResponse"werkzeug.test.TestResponse*6
+self,
+werkzeug.test.Client"werkzeug.test.Client*
+args
+Any*.
+buffered
+builtins.bool"builtins.bool *6
+follow_redirects
+builtins.bool"builtins.bool *
+kwargs
+Any*µ
+getwerkzeug.test.Client.get"8
+werkzeug.test.TestResponse"werkzeug.test.TestResponse*6
+self,
+werkzeug.test.Client"werkzeug.test.Client*
+args
+Any*
+kw
+Any*·
+postwerkzeug.test.Client.post"8
+werkzeug.test.TestResponse"werkzeug.test.TestResponse*6
+self,
+werkzeug.test.Client"werkzeug.test.Client*
+args
+Any*
+kw
+Any*µ
+putwerkzeug.test.Client.put"8
+werkzeug.test.TestResponse"werkzeug.test.TestResponse*6
+self,
+werkzeug.test.Client"werkzeug.test.Client*
+args
+Any*
+kw
+Any*»
+deletewerkzeug.test.Client.delete"8
+werkzeug.test.TestResponse"werkzeug.test.TestResponse*6
+self,
+werkzeug.test.Client"werkzeug.test.Client*
+args
+Any*
+kw
+Any*¹
+patchwerkzeug.test.Client.patch"8
+werkzeug.test.TestResponse"werkzeug.test.TestResponse*6
+self,
+werkzeug.test.Client"werkzeug.test.Client*
+args
+Any*
+kw
+Any*½
+optionswerkzeug.test.Client.options"8
+werkzeug.test.TestResponse"werkzeug.test.TestResponse*6
+self,
+werkzeug.test.Client"werkzeug.test.Client*
+args
+Any*
+kw
+Any*·
+headwerkzeug.test.Client.head"8
+werkzeug.test.TestResponse"werkzeug.test.TestResponse*6
+self,
+werkzeug.test.Client"werkzeug.test.Client*
+args
+Any*
+kw
+Any*¹
+tracewerkzeug.test.Client.trace"8
+werkzeug.test.TestResponse"werkzeug.test.TestResponse*6
+self,
+werkzeug.test.Client"werkzeug.test.Client*
+args
+Any*
+kw
+Any*w
+__repr__werkzeug.test.Client.__repr__"
+builtins.str"builtins.str*.,
+werkzeug.test.Client"werkzeug.test.Clientr|
+application werkzeug.test.Client.applicationK
+CallableType[builtins.function]&
+builtins.function"builtins.functionrŸ
+response_wrapper%werkzeug.test.Client.response_wrapperd
+ Type[werkzeug.test.TestResponse]8
+werkzeug.test.TestResponse"werkzeug.test.TestResponse"typer¸
+_cookieswerkzeug.test.Client._cookiesŒ
+]Union[builtins.dict[Tuple[builtins.str,builtins.str,builtins.str],werkzeug.test.Cookie],None]ž
+Qbuiltins.dict[Tuple[builtins.str,builtins.str,builtins.str],werkzeug.test.Cookie]‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str,
+werkzeug.test.Cookie"werkzeug.test.Cookie"builtins.dict
+Nonerk
+allow_subdomain_redirects.werkzeug.test.Client.allow_subdomain_redirects
+builtins.bool"builtins.boolç
+TestResponsewerkzeug.test.TestResponse"#werkzeug.wrappers.response.Response*Æ
+__init__#werkzeug.test.TestResponse.__init__"
+None*B
+self8
+werkzeug.test.TestResponse"werkzeug.test.TestResponse*b
+responseT
+typing.Iterable[builtins.bytes] 
+builtins.bytes"builtins.bytes"typing.Iterable*(
+status
+builtins.str"builtins.str*_
+headersR
+'werkzeug.datastructures.headers.Headers"'werkzeug.datastructures.headers.Headers*S
+requestF
+!werkzeug.wrappers.request.Request"!werkzeug.wrappers.request.Request*n
+history_
+!Tuple[werkzeug.test.TestResponse]8
+werkzeug.test.TestResponse"werkzeug.test.TestResponse *
+kwargs
+Any*«
+textwerkzeug.test.TestResponse.text"
+builtins.str"builtins.str*B
+self8
+werkzeug.test.TestResponse"werkzeug.test.TestResponse0:werkzeug.utils.cached_propertyrI
+default_mimetype+werkzeug.test.TestResponse.default_mimetype
+Noneru
+request"werkzeug.test.TestResponse.requestF
+!werkzeug.wrappers.request.Request"!werkzeug.wrappers.request.Requestr¥
+history"werkzeug.test.TestResponse.historyv
+*builtins.tuple[werkzeug.test.TestResponse]8
+werkzeug.test.TestResponse"werkzeug.test.TestResponse"builtins.tuplerO
+__test__#werkzeug.test.TestResponse.__test__
+builtins.bool"builtins.boolrã
+_compat_tuple(werkzeug.test.TestResponse._compat_tuple§
+[Tuple[typing.Iterable[builtins.bytes],builtins.str,werkzeug.datastructures.headers.Headers]T
+typing.Iterable[builtins.bytes] 
+builtins.bytes"builtins.bytes"typing.Iterable
+builtins.str"builtins.strR
+'werkzeug.datastructures.headers.Headers"'werkzeug.datastructures.headers.Headers¾
+Cookiewerkzeug.test.Cookie"builtins.object*è
+_matches_request%werkzeug.test.Cookie._matches_request"
+builtins.bool"builtins.bool*6
+self,
+werkzeug.test.Cookie"werkzeug.test.Cookie*-
+server_name
+builtins.str"builtins.str*&
+path
+builtins.str"builtins.str*“
+_to_request_header'werkzeug.test.Cookie._to_request_header"
+builtins.str"builtins.str*6
+self,
+werkzeug.test.Cookie"werkzeug.test.Cookie*Ú
+_from_response_header*werkzeug.test.Cookie._from_response_header"a
+werkzeug.test.Cookie.Self,
+werkzeug.test.Cookie"werkzeug.test.Cookie"werkzeug.test.Cookie*–
+clsŒ
+Type[werkzeug.test.Cookie.Self]a
+werkzeug.test.Cookie.Self,
+werkzeug.test.Cookie"werkzeug.test.Cookie"werkzeug.test.Cookie"type*-
+server_name
+builtins.str"builtins.str*&
+path
+builtins.str"builtins.str*(
+header
+builtins.str"builtins.str0:builtins.classmethodp*Ž
+_storage_key!werkzeug.test.Cookie._storage_key"‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*6
+self,
+werkzeug.test.Cookie"werkzeug.test.Cookie0:builtins.property`*¤
+_should_delete#werkzeug.test.Cookie._should_delete"
+builtins.bool"builtins.bool*6
+self,
+werkzeug.test.Cookie"werkzeug.test.Cookie0:builtins.property`*Õ
+__init__werkzeug.test.Cookie.__init__"
+None*6
+self,
+werkzeug.test.Cookie"werkzeug.test.Cookie*%
+key
+builtins.str"builtins.str*'
+value
+builtins.str"builtins.str*-
+decoded_key
+builtins.str"builtins.str*/
+decoded_value
+builtins.str"builtins.str*`
+expiresS
+Union[datetime.datetime,None]&
+datetime.datetime"datetime.datetime
+None*Q
+max_ageD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None*(
+domain
+builtins.str"builtins.str*/
+origin_only
+builtins.bool"builtins.bool*&
+path
+builtins.str"builtins.str*S
+secureG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None*V
+	http_onlyG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None*S
+	same_siteD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None8r=
+keywerkzeug.test.Cookie.key
+builtins.str"builtins.strrA
+valuewerkzeug.test.Cookie.value
+builtins.str"builtins.strrM
+decoded_key werkzeug.test.Cookie.decoded_key
+builtins.str"builtins.strrQ
+decoded_value"werkzeug.test.Cookie.decoded_value
+builtins.str"builtins.strr|
+expireswerkzeug.test.Cookie.expiresS
+Union[datetime.datetime,None]&
+datetime.datetime"datetime.datetime
+Nonerm
+max_agewerkzeug.test.Cookie.max_ageD
+Union[builtins.int,None]
+builtins.int"builtins.int
+NonerC
+domainwerkzeug.test.Cookie.domain
+builtins.str"builtins.strrO
+origin_only werkzeug.test.Cookie.origin_only
+builtins.bool"builtins.boolr?
+pathwerkzeug.test.Cookie.path
+builtins.str"builtins.strrn
+securewerkzeug.test.Cookie.secureG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+Nonert
+	http_onlywerkzeug.test.Cookie.http_onlyG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+Nonerq
+	same_sitewerkzeug.test.Cookie.same_siteD
+Union[builtins.str,None]
+builtins.str"builtins.str
+NonerÛ
+__dataclass_fields__)werkzeug.test.Cookie.__dataclass_fields__—
+2builtins.dict[builtins.str,dataclasses.Field[Any]]
+builtins.str"builtins.str4
+dataclasses.Field[Any]
+Any"dataclasses.Field"builtins.dictú
+stream_encode_multipart%werkzeug.test.stream_encode_multipart"Ä
+:Tuple[typing.IO[builtins.bytes],builtins.int,builtins.str]H
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO
+builtins.int"builtins.int
+builtins.str"builtins.str*c
+dataY
+ typing.Mapping[builtins.str,Any]
+builtins.str"builtins.str
+Any"typing.Mapping*2
+use_tempfile
+builtins.bool"builtins.bool *-
+	threshold
+builtins.int"builtins.int *T
+boundaryD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *S
+charsetD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None ¬
+encode_multipartwerkzeug.test.encode_multipart"f
+"Tuple[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*e
+valuesY
+ typing.Mapping[builtins.str,Any]
+builtins.str"builtins.str
+Any"typing.Mapping*T
+boundaryD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *S
+charsetD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None Œ
+
+_iter_datawerkzeug.test._iter_data"
+(typing.Iterator[Tuple[builtins.str,Any]]B
+Tuple[builtins.str,Any]
+builtins.str"builtins.str
+Any"typing.Iterator*c
+dataY
+ typing.Mapping[builtins.str,Any]
+builtins.str"builtins.str
+Any"typing.Mapping€
+create_environwerkzeug.test.create_environ"§
+*TypeAlias[builtins.dict[builtins.str,Any]]W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict"_typeshed.wsgi.WSGIEnvironment*
+args
+Any*
+kwargs
+Anyä
+run_wsgi_appwerkzeug.test.run_wsgi_app"§
+[Tuple[typing.Iterable[builtins.bytes],builtins.str,werkzeug.datastructures.headers.Headers]T
+typing.Iterable[builtins.bytes] 
+builtins.bytes"builtins.bytes"typing.Iterable
+builtins.str"builtins.strR
+'werkzeug.datastructures.headers.Headers"'werkzeug.datastructures.headers.Headers*¥
+app›
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"_typeshed.wsgi.WSGIApplication*µ
+environ§
+*TypeAlias[builtins.dict[builtins.str,Any]]W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict"_typeshed.wsgi.WSGIEnvironment*.
+buffered
+builtins.bool"builtins.bool *‰
+__annotations__werkzeug.test.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*
+ttyping *
+tetyping_extensions 

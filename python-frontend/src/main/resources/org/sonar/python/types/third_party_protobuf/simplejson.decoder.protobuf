@@ -1,0 +1,40 @@
+
+simplejson.decoderù
+JSONDecodersimplejson.decoder.JSONDecoder"builtins.object*º
+__init__'simplejson.decoder.JSONDecoder.__init__"
+None*J
+self@
+simplejson.decoder.JSONDecoder"simplejson.decoder.JSONDecoder*
+kwargs
+Anyz38z39z310z311z312z313*¹
+decode%simplejson.decoder.JSONDecoder.decode"
+Any*J
+self@
+simplejson.decoder.JSONDecoder"simplejson.decoder.JSONDecoder*#
+s
+builtins.str"builtins.str*H
+_w@
+re.Match[builtins.str]
+builtins.str"builtins.str"re.Match*(
+_PY3
+builtins.bool"builtins.boolz38z39z310z311z312z313*£
+
+raw_decode)simplejson.decoder.JSONDecoder.raw_decode"B
+Tuple[Any,builtins.int]
+Any
+builtins.int"builtins.int*J
+self@
+simplejson.decoder.JSONDecoder"simplejson.decoder.JSONDecoder*#
+s
+builtins.str"builtins.str*%
+idx
+builtins.int"builtins.int*H
+_w@
+re.Match[builtins.str]
+builtins.str"builtins.str"re.Match*(
+_PY3
+builtins.bool"builtins.boolz38z39z310z311z312z313j38j39j310j311j312j313*ª
+__annotations__"simplejson.decoder.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

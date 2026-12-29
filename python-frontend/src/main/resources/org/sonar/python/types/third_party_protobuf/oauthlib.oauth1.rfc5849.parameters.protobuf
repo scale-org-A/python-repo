@@ -1,0 +1,26 @@
+
+"oauthlib.oauth1.rfc5849.parametersÛ
+prepare_headers2oauthlib.oauth1.rfc5849.parameters.prepare_headers"
+Any*
+oauth_params
+Any*j
+headers[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *h
+realm[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313‘
+prepare_form_encoded_body<oauthlib.oauth1.rfc5849.parameters.prepare_form_encoded_body*
+oauth_params*
+bodyz38z39z310z311z312z313
+prepare_request_uri_query<oauthlib.oauth1.rfc5849.parameters.prepare_request_uri_query*
+oauth_params*
+uriz38z39z310z311z312z313*º
+__annotations__2oauthlib.oauth1.rfc5849.parameters.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

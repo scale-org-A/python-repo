@@ -1,0 +1,36 @@
+
+fpdf.errorsZ
+FPDFExceptionfpdf.errors.FPDFException"builtins.Exceptionj38j39j310j311j312j313®
+FPDFPageFormatException#fpdf.errors.FPDFPageFormatException"fpdf.errors.FPDFException*¥
+__init__,fpdf.errors.FPDFPageFormatException.__init__"
+None*T
+selfJ
+#fpdf.errors.FPDFPageFormatException"#fpdf.errors.FPDFPageFormatException*
+argument
+Any*-
+unknown
+builtins.bool"builtins.bool *)
+one
+builtins.bool"builtins.bool z38z39z310z311z312z313j38j39j310j311j312j313r]
+argument,fpdf.errors.FPDFPageFormatException.argument
+Any*38*39*310*311*312*313r[
+unknown+fpdf.errors.FPDFPageFormatException.unknown
+Any*38*39*310*311*312*313rS
+one'fpdf.errors.FPDFPageFormatException.one
+Any*38*39*310*311*312*313Ž
+FPDFUnicodeEncodingException(fpdf.errors.FPDFUnicodeEncodingException"fpdf.errors.FPDFException*Œ
+__init__1fpdf.errors.FPDFUnicodeEncodingException.__init__"
+None*^
+selfT
+(fpdf.errors.FPDFUnicodeEncodingException"(fpdf.errors.FPDFUnicodeEncodingException*
+
+text_index
+Any*
+	character
+Any*
+	font_name
+Anyz38z39z310z311z312z313j38j39j310j311j312j313*£
+__annotations__fpdf.errors.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

@@ -1,0 +1,16 @@
+<profile>
+  <name>nosonar</name>
+  <language>py</language>
+  <rules>
+    <rule>
+      <repositoryKey>python</repositoryKey>
+      <key>PrintStatementUsage</key>
+      <priority>INFO</priority>
+    </rule>
+    <rule>
+      <repositoryKey>python</repositoryKey>
+      <key>NoSonar</key>
+      <priority>INFO</priority>
+    </rule>
+  </rules>
+</profile>

@@ -1,0 +1,28 @@
+
+distutils.spawnª
+spawndistutils.spawn.spawn"
+None*S
+cmdJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*1
+search_path
+builtins.bool"builtins.bool *-
+verbose
+builtins.bool"builtins.bool *-
+dry_run
+builtins.bool"builtins.bool z38z39z310z311z312z313”
+find_executabledistutils.spawn.find_executable"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*,
+
+executable
+builtins.str"builtins.str*P
+pathD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None z38z39z310z311z312z313*§
+__annotations__distutils.spawn.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

@@ -1,0 +1,23 @@
+{
+  "title": "\"isinstance()\" should be preferred to direct type comparisons",
+  "type": "CODE_SMELL",
+  "code": {
+    "impacts": {
+      "MAINTAINABILITY": "MEDIUM"
+    },
+    "attribute": "CONVENTIONAL"
+  },
+  "status": "ready",
+  "remediation": {
+    "func": "Constant\/Issue",
+    "constantCost": "2min"
+  },
+  "tags": [
+    "typing"
+  ],
+  "defaultSeverity": "Minor",
+  "ruleSpecification": "RSPEC-6660",
+  "sqKey": "S6660",
+  "scope": "All",
+  "quickfix": "unknown"
+}

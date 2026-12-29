@@ -1,0 +1,320 @@
+
+werkzeug.datastructures.authë
+Authorization*werkzeug.datastructures.auth.Authorization"builtins.object*ˆ
+__init__3werkzeug.datastructures.auth.Authorization.__init__"
+None*b
+selfX
+*werkzeug.datastructures.auth.Authorization"*werkzeug.datastructures.auth.Authorization*+
+	auth_type
+builtins.str"builtins.str*∆
+dataπ
+4Union[builtins.dict[builtins.str,builtins.str],None]u
+(builtins.dict[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"builtins.dict
+None *Q
+tokenD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *á
+__getattr__6werkzeug.datastructures.auth.Authorization.__getattr__"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*ZX
+*werkzeug.datastructures.auth.Authorization"*werkzeug.datastructures.auth.Authorization*
+builtins.str"builtins.str*á
+__getitem__6werkzeug.datastructures.auth.Authorization.__getitem__"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*ZX
+*werkzeug.datastructures.auth.Authorization"*werkzeug.datastructures.auth.Authorization*
+builtins.str"builtins.str*€
+get.werkzeug.datastructures.auth.Authorization.get"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*b
+selfX
+*werkzeug.datastructures.auth.Authorization"*werkzeug.datastructures.auth.Authorization*%
+key
+builtins.str"builtins.str*S
+defaultD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *„
+__contains__7werkzeug.datastructures.auth.Authorization.__contains__"
+builtins.bool"builtins.bool*ZX
+*werkzeug.datastructures.auth.Authorization"*werkzeug.datastructures.auth.Authorization*
+builtins.str"builtins.str*›
+__eq__1werkzeug.datastructures.auth.Authorization.__eq__"
+builtins.bool"builtins.bool*ZX
+*werkzeug.datastructures.auth.Authorization"*werkzeug.datastructures.auth.Authorization*$"
+builtins.object"builtins.object*¿
+from_header6werkzeug.datastructures.auth.Authorization.from_header"Ö
+;Union[werkzeug.datastructures.auth.Authorization.Self,None]π
+/werkzeug.datastructures.auth.Authorization.SelfX
+*werkzeug.datastructures.auth.Authorization"*werkzeug.datastructures.auth.Authorization"*werkzeug.datastructures.auth.Authorization
+None*Ö
+cls˚
+5Type[werkzeug.datastructures.auth.Authorization.Self]π
+/werkzeug.datastructures.auth.Authorization.SelfX
+*werkzeug.datastructures.auth.Authorization"*werkzeug.datastructures.auth.Authorization"*werkzeug.datastructures.auth.Authorization"type*O
+valueD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None0:builtins.classmethodp*√
+	to_header4werkzeug.datastructures.auth.Authorization.to_header"
+builtins.str"builtins.str*b
+selfX
+*werkzeug.datastructures.auth.Authorization"*werkzeug.datastructures.auth.Authorization*∑
+__str__2werkzeug.datastructures.auth.Authorization.__str__"
+builtins.str"builtins.str*ZX
+*werkzeug.datastructures.auth.Authorization"*werkzeug.datastructures.auth.Authorization*π
+__repr__3werkzeug.datastructures.auth.Authorization.__repr__"
+builtins.str"builtins.str*ZX
+*werkzeug.datastructures.auth.Authorization"*werkzeug.datastructures.auth.AuthorizationrU
+type/werkzeug.datastructures.auth.Authorization.type
+builtins.str"builtins.strr∫
+
+parameters5werkzeug.datastructures.auth.Authorization.parametersu
+(builtins.dict[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"builtins.dictr
+token0werkzeug.datastructures.auth.Authorization.tokenD
+Union[builtins.str,None]
+builtins.str"builtins.str
+NoneÆE
+WWWAuthenticate,werkzeug.datastructures.auth.WWWAuthenticate"builtins.object*®
+__init__5werkzeug.datastructures.auth.WWWAuthenticate.__init__"
+None*f
+self\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*U
+	auth_typeD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *»
+valuesπ
+4Union[builtins.dict[builtins.str,builtins.str],None]u
+(builtins.dict[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"builtins.dict
+None *Q
+tokenD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *«
+_trigger_on_update?werkzeug.datastructures.auth.WWWAuthenticate._trigger_on_update"
+None*f
+self\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*‡
+	set_basic6werkzeug.datastructures.auth.WWWAuthenticate.set_basic"
+None*f
+self\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*)
+realm
+builtins.str"builtins.str *º
+
+set_digest7werkzeug.datastructures.auth.WWWAuthenticate.set_digest"
+None*f
+self\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*'
+realm
+builtins.str"builtins.str*'
+nonce
+builtins.str"builtins.str*Y
+qopN
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence *R
+opaqueD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *U
+	algorithmD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *+
+stale
+builtins.bool"builtins.bool *ç
+__getitem__8werkzeug.datastructures.auth.WWWAuthenticate.__getitem__"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*^\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*
+builtins.str"builtins.str*ô
+__setitem__8werkzeug.datastructures.auth.WWWAuthenticate.__setitem__"
+None*^\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*
+builtins.str"builtins.str*FD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*—
+__delitem__8werkzeug.datastructures.auth.WWWAuthenticate.__delitem__"
+None*^\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*
+builtins.str"builtins.str*ç
+__getattr__8werkzeug.datastructures.auth.WWWAuthenticate.__getattr__"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*^\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*
+builtins.str"builtins.str*≤
+__setattr__8werkzeug.datastructures.auth.WWWAuthenticate.__setattr__"
+None*f
+self\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*&
+name
+builtins.str"builtins.str*O
+valueD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*—
+__delattr__8werkzeug.datastructures.auth.WWWAuthenticate.__delattr__"
+None*^\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*
+builtins.str"builtins.str*È
+__contains__9werkzeug.datastructures.auth.WWWAuthenticate.__contains__"
+builtins.bool"builtins.bool*^\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*
+builtins.str"builtins.str*„
+__eq__3werkzeug.datastructures.auth.WWWAuthenticate.__eq__"
+builtins.bool"builtins.bool*^\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*$"
+builtins.object"builtins.object*·
+get0werkzeug.datastructures.auth.WWWAuthenticate.get"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*f
+self\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*%
+key
+builtins.str"builtins.str*S
+defaultD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *÷
+from_header8werkzeug.datastructures.auth.WWWAuthenticate.from_header"è
+=Union[werkzeug.datastructures.auth.WWWAuthenticate.Self,None]¡
+1werkzeug.datastructures.auth.WWWAuthenticate.Self\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate
+None*è
+clsÖ
+7Type[werkzeug.datastructures.auth.WWWAuthenticate.Self]¡
+1werkzeug.datastructures.auth.WWWAuthenticate.Self\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate"type*O
+valueD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None0:builtins.classmethodp*…
+	to_header6werkzeug.datastructures.auth.WWWAuthenticate.to_header"
+builtins.str"builtins.str*f
+self\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*Ω
+__str__4werkzeug.datastructures.auth.WWWAuthenticate.__str__"
+builtins.str"builtins.str*^\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*ø
+__repr__5werkzeug.datastructures.auth.WWWAuthenticate.__repr__"
+builtins.str"builtins.str*^\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*Ä
+qop0werkzeug.datastructures.auth.WWWAuthenticate.qop"H
+builtins.set[builtins.str]
+builtins.str"builtins.str"builtins.set*f
+self\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate0:builtins.property`2ˆ
+type1werkzeug.datastructures.auth.WWWAuthenticate.typeÿ
+type1werkzeug.datastructures.auth.WWWAuthenticate.type"
+builtins.str"builtins.str*f
+self\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate0:builtins.propertyX`ﬂ
+type1werkzeug.datastructures.auth.WWWAuthenticate.type"
+None*f
+self\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*'
+value
+builtins.str"builtins.str0:.setter2Õ
+
+parameters7werkzeug.datastructures.auth.WWWAuthenticate.parametersΩ
+
+parameters7werkzeug.datastructures.auth.WWWAuthenticate.parameters"u
+(builtins.dict[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"builtins.dict*f
+self\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate0:builtins.propertyX`≈
+
+parameters7werkzeug.datastructures.auth.WWWAuthenticate.parameters"
+None*f
+self\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*Ä
+valueu
+(builtins.dict[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"builtins.dict0:.setter2Ã
+token2werkzeug.datastructures.auth.WWWAuthenticate.tokenÇ
+token2werkzeug.datastructures.auth.WWWAuthenticate.token"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*f
+self\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate0:builtins.propertyX`â
+token2werkzeug.datastructures.auth.WWWAuthenticate.token"
+None*f
+self\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*O
+valueD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None0:.setter2˝
+stale2werkzeug.datastructures.auth.WWWAuthenticate.staleÖ
+stale2werkzeug.datastructures.auth.WWWAuthenticate.stale"G
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None*f
+self\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate0:builtins.propertyX`∑
+stale2werkzeug.datastructures.auth.WWWAuthenticate.stale"
+None*f
+self\
+,werkzeug.datastructures.auth.WWWAuthenticate",werkzeug.datastructures.auth.WWWAuthenticate*}
+valuer
+&Union[builtins.bool,builtins.str,None]
+builtins.bool"builtins.bool
+builtins.str"builtins.str
+None0:.setterr¿
+auth_property:werkzeug.datastructures.auth.WWWAuthenticate.auth_propertys
+0builtins.staticmethod[Unknown,builtins.property] &
+builtins.property"builtins.property"builtins.staticmethodrY
+_type2werkzeug.datastructures.auth.WWWAuthenticate._type
+builtins.str"builtins.strræ
+_parameters8werkzeug.datastructures.auth.WWWAuthenticate._parametersu
+(builtins.dict[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"builtins.dictrÉ
+_token3werkzeug.datastructures.auth.WWWAuthenticate._tokenD
+Union[builtins.str,None]
+builtins.str"builtins.str
+NonerŒ
+
+_on_update7werkzeug.datastructures.auth.WWWAuthenticate._on_updateÜ
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None‹
+auth_property*werkzeug.datastructures.auth.auth_property"&
+builtins.property"builtins.property*&
+name
+builtins.str"builtins.str*O
+docD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None V
+_deprecated_dict_method4werkzeug.datastructures.auth._deprecated_dict_method*
+f*ò
+__annotations__,werkzeug.datastructures.auth.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*
+ttyping *
+tetyping_extensions *G
+name!werkzeug.datastructures.auth.name
+builtins.str"builtins.str*,
+fwerkzeug.datastructures.auth.f
+Any

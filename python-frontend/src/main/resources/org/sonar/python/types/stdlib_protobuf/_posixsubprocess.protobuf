@@ -1,0 +1,58 @@
+
+_posixsubprocess´
+cloexec_pipe_posixsubprocess.cloexec_pipe"`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.intz38z39z310z311z312z313≤
+	fork_exec_posixsubprocess.fork_exec"
+builtins.int"builtins.int*’“
+ÄUnion[typing.Sequence[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]],None]¿
+ttyping.Sequence[TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]∂
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]≤
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"typing.Sequence
+None*VT
+typing.Sequence[builtins.bytes] 
+builtins.bytes"builtins.bytes"typing.Sequence* 
+builtins.bool"builtins.bool*NL
+builtins.tuple[builtins.int]
+builtins.int"builtins.int"builtins.tuple*
+builtins.str"builtins.str*íè
++Union[typing.Sequence[builtins.bytes],None]T
+typing.Sequence[builtins.bytes] 
+builtins.bytes"builtins.bytes"typing.Sequence
+None*
+builtins.int"builtins.int*
+builtins.int"builtins.int*
+builtins.int"builtins.int*
+builtins.int"builtins.int*
+builtins.int"builtins.int*
+builtins.int"builtins.int*
+builtins.int"builtins.int*
+builtins.int"builtins.int*
+builtins.int"builtins.int*
+builtins.int"builtins.int*
+builtins.int"builtins.int*}
++Union[typing_extensions.SupportsIndex,None]B
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex
+None*ÑÅ
+'Union[builtins.list[builtins.int],None]J
+builtins.list[builtins.int]
+builtins.int"builtins.int"builtins.list
+None*}
++Union[typing_extensions.SupportsIndex,None]B
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex
+None*
+builtins.int"builtins.int*MK
+CallableType[builtins.function]&
+builtins.function"builtins.function* 
+builtins.bool"builtins.boolz38z39z310z311z312z313*®
+__annotations__ _posixsubprocess.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

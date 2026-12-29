@@ -1,0 +1,41 @@
+
+_heapqo
+heapify_heapq.heapify"
+None*.,
+builtins.list[Any]
+Any"builtins.listz38z39z310z311z312z313ê
+heappop_heapq.heappop"B
+	_heapq._T"
+builtins.object"builtins.object"builtins.object*om
+builtins.list[_heapq._T]B
+	_heapq._T"
+builtins.object"builtins.object"builtins.object"builtins.listz38z39z310z311z312z313ø
+heappush_heapq.heappush"
+None*om
+builtins.list[_heapq._T]B
+	_heapq._T"
+builtins.object"builtins.object"builtins.object"builtins.list*DB
+	_heapq._T"
+builtins.object"builtins.object"builtins.objectz38z39z310z311z312z313¸
+heappushpop_heapq.heappushpop"B
+	_heapq._T"
+builtins.object"builtins.object"builtins.object*om
+builtins.list[_heapq._T]B
+	_heapq._T"
+builtins.object"builtins.object"builtins.object"builtins.list*DB
+	_heapq._T"
+builtins.object"builtins.object"builtins.objectz38z39z310z311z312z313¸
+heapreplace_heapq.heapreplace"B
+	_heapq._T"
+builtins.object"builtins.object"builtins.object*om
+builtins.list[_heapq._T]B
+	_heapq._T"
+builtins.object"builtins.object"builtins.object"builtins.list*DB
+	_heapq._T"
+builtins.object"builtins.object"builtins.objectz38z39z310z311z312z313*ž
+__annotations___heapq.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*W
+	__about___heapq.__about__
+builtins.str"builtins.str*38*39*310*311*312*313

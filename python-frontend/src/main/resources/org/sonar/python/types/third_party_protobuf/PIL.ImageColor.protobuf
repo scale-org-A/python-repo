@@ -1,0 +1,73 @@
+
+PIL.ImageColor
+getrgbPIL.ImageColor.getrgb"Ğ
+zTypeAlias[Union[Tuple[builtins.int,builtins.int,builtins.int],Tuple[builtins.int,builtins.int,builtins.int,builtins.int]]]º
+oUnion[Tuple[builtins.int,builtins.int,builtins.int],Tuple[builtins.int,builtins.int,builtins.int,builtins.int]]‹
+-Tuple[builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int¶
+:Tuple[builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int"PIL.ImageColor._RGB*ş
+colorò
+¦TypeAlias[Union[builtins.str,builtins.int,TypeAlias[Union[Tuple[builtins.int,builtins.int,builtins.int],Tuple[builtins.int,builtins.int,builtins.int,builtins.int]]]]]¯
+›Union[builtins.str,builtins.int,TypeAlias[Union[Tuple[builtins.int,builtins.int,builtins.int],Tuple[builtins.int,builtins.int,builtins.int,builtins.int]]]]
+builtins.str"builtins.str
+builtins.int"builtins.intĞ
+zTypeAlias[Union[Tuple[builtins.int,builtins.int,builtins.int],Tuple[builtins.int,builtins.int,builtins.int,builtins.int]]]º
+oUnion[Tuple[builtins.int,builtins.int,builtins.int],Tuple[builtins.int,builtins.int,builtins.int,builtins.int]]‹
+-Tuple[builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int¶
+:Tuple[builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int"PIL.ImageColor._RGB"PIL.ImageColor._Inkz38z39z310z311z312z313Ÿ
+getcolorPIL.ImageColor.getcolor"´
+­Union[TypeAlias[Union[Tuple[builtins.int,builtins.int,builtins.int],Tuple[builtins.int,builtins.int,builtins.int,builtins.int]]],TypeAlias[Tuple[builtins.int,builtins.int]]]Ğ
+zTypeAlias[Union[Tuple[builtins.int,builtins.int,builtins.int],Tuple[builtins.int,builtins.int,builtins.int,builtins.int]]]º
+oUnion[Tuple[builtins.int,builtins.int,builtins.int],Tuple[builtins.int,builtins.int,builtins.int,builtins.int]]‹
+-Tuple[builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int¶
+:Tuple[builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int"PIL.ImageColor._RGB¬
++TypeAlias[Tuple[builtins.int,builtins.int]]`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int"PIL.ImageColor._GreyScale*ş
+colorò
+¦TypeAlias[Union[builtins.str,builtins.int,TypeAlias[Union[Tuple[builtins.int,builtins.int,builtins.int],Tuple[builtins.int,builtins.int,builtins.int,builtins.int]]]]]¯
+›Union[builtins.str,builtins.int,TypeAlias[Union[Tuple[builtins.int,builtins.int,builtins.int],Tuple[builtins.int,builtins.int,builtins.int,builtins.int]]]]
+builtins.str"builtins.str
+builtins.int"builtins.intĞ
+zTypeAlias[Union[Tuple[builtins.int,builtins.int,builtins.int],Tuple[builtins.int,builtins.int,builtins.int,builtins.int]]]º
+oUnion[Tuple[builtins.int,builtins.int,builtins.int],Tuple[builtins.int,builtins.int,builtins.int,builtins.int]]‹
+-Tuple[builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int¶
+:Tuple[builtins.int,builtins.int,builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int"PIL.ImageColor._RGB"PIL.ImageColor._Ink*&
+mode
+builtins.str"builtins.strz38z39z310z311z312z313*¦
+__annotations__PIL.ImageColor.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*¶
+colormapPIL.ImageColor.colormapu
+(builtins.dict[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"builtins.dict*38*39*310*311*312*313

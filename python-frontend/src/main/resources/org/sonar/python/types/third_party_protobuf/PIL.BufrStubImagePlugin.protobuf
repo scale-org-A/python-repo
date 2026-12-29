@@ -1,0 +1,16 @@
+
+PIL.BufrStubImagePluginò
+BufrStubImageFile)PIL.BufrStubImagePlugin.BufrStubImageFile"PIL.ImageFile.StubImageFilej38j39j310j311j312j313rè
+format0PIL.BufrStubImagePlugin.BufrStubImageFile.format7
+Literal[builtins.str]	
+builtins.str"builtins.str*38*39*310*311*312*313rå
+format_description<PIL.BufrStubImagePlugin.BufrStubImageFile.format_description
+builtins.str"builtins.str*38*39*310*311*312*313x
+register_handler(PIL.BufrStubImagePlugin.register_handler"
+None*
+handler
+Anyz38z39z310z311z312z313*Ø
+__annotations__'PIL.BufrStubImagePlugin.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

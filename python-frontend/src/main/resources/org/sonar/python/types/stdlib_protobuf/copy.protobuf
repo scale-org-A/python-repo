@@ -1,0 +1,33 @@
+
+copyC
+Error
+copy.Error"builtins.Exceptionj38j39j310j311j312j313÷
+deepcopycopy.deepcopy"@
+copy._T"
+builtins.object"builtins.object"builtins.object*G
+x@
+copy._T"
+builtins.object"builtins.object"builtins.object*Ÿ
+memo’
++Union[builtins.dict[builtins.int,Any],None]W
+builtins.dict[builtins.int,Any]
+builtins.int"builtins.int
+Any"builtins.dict
+None *
+_nil
+Any z38z39z310z311z312z313¸
+copy	copy.copy"@
+copy._T"
+builtins.object"builtins.object"builtins.object*G
+x@
+copy._T"
+builtins.object"builtins.object"builtins.objectz38z39z310z311z312z313*œ
+__annotations__copy.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*
+__all__copy.__all__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313*D
+PyStringMapcopy.PyStringMap
+Any*38*39*310*311*312*313

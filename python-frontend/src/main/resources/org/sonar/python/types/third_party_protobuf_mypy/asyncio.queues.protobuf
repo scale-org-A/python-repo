@@ -1,0 +1,140 @@
+
+asyncio.queues;
+
+QueueEmptyasyncio.queues.QueueEmpty"builtins.Exception9
+	QueueFullasyncio.queues.QueueFull"builtins.Exception¶ 
+Queueasyncio.queues.Queue"builtins.object*â
+__init__asyncio.queues.Queue.__init__"
+None*ñ
+selfã
+'asyncio.queues.Queue[asyncio.queues._T]J
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object"asyncio.queues.Queue*+
+maxsize
+builtins.int"builtins.int *ç
+loopÄ
+,Union[asyncio.events.AbstractEventLoop,None]D
+ asyncio.events.AbstractEventLoop" asyncio.events.AbstractEventLoop
+None *Ò
+_initasyncio.queues.Queue._init"
+None*ñ
+selfã
+'asyncio.queues.Queue[asyncio.queues._T]J
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object"asyncio.queues.Queue*)
+maxsize
+builtins.int"builtins.int*Ü
+_getasyncio.queues.Queue._get"J
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object*ñ
+selfã
+'asyncio.queues.Queue[asyncio.queues._T]J
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object"asyncio.queues.Queue*ö
+_putasyncio.queues.Queue._put"
+None*ñ
+selfã
+'asyncio.queues.Queue[asyncio.queues._T]J
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object"asyncio.queues.Queue*T
+itemJ
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object*ﬁ
+_formatasyncio.queues.Queue._format"
+builtins.str"builtins.str*ñ
+selfã
+'asyncio.queues.Queue[asyncio.queues._T]J
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object"asyncio.queues.Queue*⁄
+qsizeasyncio.queues.Queue.qsize"
+builtins.int"builtins.int*ñ
+selfã
+'asyncio.queues.Queue[asyncio.queues._T]J
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object"asyncio.queues.Queue*ı
+maxsizeasyncio.queues.Queue.maxsize"
+builtins.int"builtins.int*ñ
+selfã
+'asyncio.queues.Queue[asyncio.queues._T]J
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object"asyncio.queues.Queue0:builtins.property`*‹
+emptyasyncio.queues.Queue.empty"
+builtins.bool"builtins.bool*ñ
+selfã
+'asyncio.queues.Queue[asyncio.queues._T]J
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object"asyncio.queues.Queue*⁄
+fullasyncio.queues.Queue.full"
+builtins.bool"builtins.bool*ñ
+selfã
+'asyncio.queues.Queue[asyncio.queues._T]J
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object"asyncio.queues.Queue*‡
+putasyncio.queues.Queue.put"N
+typing.Coroutine[Any,Any,None]
+Any
+Any
+None"typing.Coroutine*ñ
+selfã
+'asyncio.queues.Queue[asyncio.queues._T]J
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object"asyncio.queues.Queue*T
+itemJ
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.objectH*¶
+
+put_nowaitasyncio.queues.Queue.put_nowait"
+None*ñ
+selfã
+'asyncio.queues.Queue[asyncio.queues._T]J
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object"asyncio.queues.Queue*T
+itemJ
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object*⁄
+getasyncio.queues.Queue.get"ù
++typing.Coroutine[Any,Any,asyncio.queues._T]
+Any
+AnyJ
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object"typing.Coroutine*ñ
+selfã
+'asyncio.queues.Queue[asyncio.queues._T]J
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object"asyncio.queues.QueueH*í
+
+get_nowaitasyncio.queues.Queue.get_nowait"J
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object*ñ
+selfã
+'asyncio.queues.Queue[asyncio.queues._T]J
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object"asyncio.queues.Queue*å
+joinasyncio.queues.Queue.join"N
+typing.Coroutine[Any,Any,None]
+Any
+Any
+None"typing.Coroutine*ñ
+selfã
+'asyncio.queues.Queue[asyncio.queues._T]J
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object"asyncio.queues.QueueH*Œ
+	task_doneasyncio.queues.Queue.task_done"
+None*ñ
+selfã
+'asyncio.queues.Queue[asyncio.queues._T]J
+asyncio.queues._T"
+builtins.object"builtins.object"builtins.object"asyncio.queues.QueuePE
+PriorityQueueasyncio.queues.PriorityQueue"asyncio.queues.QueueP=
+	LifoQueueasyncio.queues.LifoQueue"asyncio.queues.QueueP*ä
+__annotations__asyncio.queues.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*Ö
+__all__asyncio.queues.__all__·
+GTuple[builtins.str,builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str

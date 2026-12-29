@@ -1,0 +1,216 @@
+
+queue(
+Emptyqueue.Empty"builtins.Exception&
+Full
+queue.Full"builtins.ExceptionÞ
+Queuequeue.Queue"builtins.object*Ê
+__init__queue.Queue.__init__"
+None*q
+selfg
+queue.Queue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.Queue*+
+maxsize
+builtins.int"builtins.int *Â
+_initqueue.Queue._init"
+None*q
+selfg
+queue.Queue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.Queue*)
+maxsize
+builtins.int"builtins.int*­
+emptyqueue.Queue.empty"
+builtins.bool"builtins.bool*q
+selfg
+queue.Queue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.Queue*«
+fullqueue.Queue.full"
+builtins.bool"builtins.bool*q
+selfg
+queue.Queue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.Queue*Ô
+getqueue.Queue.get"A
+queue._T"
+builtins.object"builtins.object"builtins.object*q
+selfg
+queue.Queue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.Queue*+
+block
+builtins.bool"builtins.bool *Y
+timeoutJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None *Ú
+
+get_nowaitqueue.Queue.get_nowait"A
+queue._T"
+builtins.object"builtins.object"builtins.object*q
+selfg
+queue.Queue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.Queue*Î
+_getqueue.Queue._get"A
+queue._T"
+builtins.object"builtins.object"builtins.object*q
+selfg
+queue.Queue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.Queue*è
+putqueue.Queue.put"
+None*q
+selfg
+queue.Queue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.Queue*K
+itemA
+queue._T"
+builtins.object"builtins.object"builtins.object*+
+block
+builtins.bool"builtins.bool *Y
+timeoutJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None *î
+
+put_nowaitqueue.Queue.put_nowait"
+None*q
+selfg
+queue.Queue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.Queue*K
+itemA
+queue._T"
+builtins.object"builtins.object"builtins.object*â
+_putqueue.Queue._put"
+None*q
+selfg
+queue.Queue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.Queue*K
+itemA
+queue._T"
+builtins.object"builtins.object"builtins.object*•
+joinqueue.Queue.join"
+None*q
+selfg
+queue.Queue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.Queue*«
+qsizequeue.Queue.qsize"
+builtins.int"builtins.int*q
+selfg
+queue.Queue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.Queue*­
+_qsizequeue.Queue._qsize"
+builtins.int"builtins.int*q
+selfg
+queue.Queue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.Queue*Ÿ
+	task_donequeue.Queue.task_done"
+None*q
+selfg
+queue.Queue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.QueuePr<
+maxsizequeue.Queue.maxsize
+builtins.int"builtins.intr<
+mutexqueue.Queue.mutex 
+threading.Lock"threading.LockrN
+	not_emptyqueue.Queue.not_empty*
+threading.Condition"threading.ConditionrL
+not_fullqueue.Queue.not_full*
+threading.Condition"threading.ConditionrX
+all_tasks_donequeue.Queue.all_tasks_done*
+threading.Condition"threading.ConditionrN
+unfinished_tasksqueue.Queue.unfinished_tasks
+builtins.int"builtins.intr#
+queuequeue.Queue.queue
+AnyÅ
+PriorityQueuequeue.PriorityQueue"queue.QueuePr
+queuequeue.PriorityQueue.queuek
+builtins.list[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"builtins.list¹
+	LifoQueuequeue.LifoQueue"queue.QueuePr‹
+queuequeue.LifoQueue.queuek
+builtins.list[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"builtins.list¿
+SimpleQueuequeue.SimpleQueue"builtins.object*¯
+__init__queue.SimpleQueue.__init__"
+None*}
+selfs
+queue.SimpleQueue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.SimpleQueue*¿
+emptyqueue.SimpleQueue.empty"
+builtins.bool"builtins.bool*}
+selfs
+queue.SimpleQueue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.SimpleQueue*æ
+getqueue.SimpleQueue.get"A
+queue._T"
+builtins.object"builtins.object"builtins.object*}
+selfs
+queue.SimpleQueue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.SimpleQueue*+
+block
+builtins.bool"builtins.bool *Y
+timeoutJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None *ì
+
+get_nowaitqueue.SimpleQueue.get_nowait"A
+queue._T"
+builtins.object"builtins.object"builtins.object*}
+selfs
+queue.SimpleQueue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.SimpleQueue*ú
+putqueue.SimpleQueue.put"
+None*}
+selfs
+queue.SimpleQueue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.SimpleQueue*K
+itemA
+queue._T"
+builtins.object"builtins.object"builtins.object*+
+block
+builtins.bool"builtins.bool *Y
+timeoutJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None *€
+
+put_nowaitqueue.SimpleQueue.put_nowait"
+None*}
+selfs
+queue.SimpleQueue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.SimpleQueue*K
+itemA
+queue._T"
+builtins.object"builtins.object"builtins.object*½
+qsizequeue.SimpleQueue.qsize"
+builtins.int"builtins.int*}
+selfs
+queue.SimpleQueue[queue._T]A
+queue._T"
+builtins.object"builtins.object"builtins.object"queue.SimpleQueueP*
+__annotations__queue.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*d
+__all__queue.__all__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list

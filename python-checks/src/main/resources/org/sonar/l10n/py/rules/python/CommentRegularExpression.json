@@ -1,0 +1,23 @@
+{
+  "title": "Track comments matching a regular expression",
+  "type": "CODE_SMELL",
+  "code": {
+    "impacts": {
+      "MAINTAINABILITY": "MEDIUM"
+    },
+    "attribute": "CONVENTIONAL"
+  },
+  "status": "ready",
+  "remediation": {
+    "func": "Constant\/Issue",
+    "constantCost": "0min"
+  },
+  "tags": [
+    "convention"
+  ],
+  "defaultSeverity": "Major",
+  "ruleSpecification": "RSPEC-124",
+  "sqKey": "CommentRegularExpression",
+  "scope": "Main",
+  "quickfix": "unknown"
+}

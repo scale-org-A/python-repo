@@ -1,0 +1,62 @@
+
+glob¥
+glob0
+glob.glob0"u
+builtins.list[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"builtins.list*S
+dirnameF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*S
+patternF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object¥
+glob1
+glob.glob1"u
+builtins.list[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"builtins.list*S
+dirnameF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*S
+patternF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.objectè
+glob	glob.glob"u
+builtins.list[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"builtins.list*T
+pathnameF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*/
+	recursive
+builtins.bool"builtins.bool ï
+iglob
+glob.iglob"y
+typing.Iterator[typing.AnyStr]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object"typing.Iterator*T
+pathnameF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*/
+	recursive
+builtins.bool"builtins.bool ≥
+escapeglob.escape"F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object*T
+pathnameF
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object™
+	has_magicglob.has_magic"
+builtins.bool"builtins.bool*m
+sf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*Ä
+__annotations__glob.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*c
+__all__glob.__all__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list

@@ -1,0 +1,364 @@
+
+sqlalchemy.orm.mapper¨_
+Mappersqlalchemy.orm.mapper.Mapper"+sqlalchemy.orm.interfaces.ORMFromClauseRole"4sqlalchemy.orm.interfaces.ORMEntityColumnsClauseRole"-sqlalchemy.sql.traversals.MemoizedHasCacheKey""sqlalchemy.orm.base.InspectionAttr*Ç
+__init__%sqlalchemy.orm.mapper.Mapper.__init__"
+None*F
+self<
+sqlalchemy.orm.mapper.Mapper"sqlalchemy.orm.mapper.Mapper*
+class_
+Any*n
+local_table[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *m
+
+properties[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *n
+primary_key[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *1
+non_primary
+builtins.bool"builtins.bool *k
+inherits[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *t
+inherit_condition[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *w
+inherit_foreign_keys[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *4
+always_refresh
+builtins.bool"builtins.bool *q
+version_id_col[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *w
+version_id_generator[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *q
+polymorphic_on[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *s
+_polymorphic_map[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *w
+polymorphic_identity[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *.
+concrete
+builtins.bool"builtins.bool *s
+with_polymorphic[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *s
+polymorphic_load[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *7
+allow_partial_pks
+builtins.bool"builtins.bool *+
+batch
+builtins.bool"builtins.bool *p
+column_prefix[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *u
+include_properties[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *u
+exclude_properties[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *5
+passive_updates
+builtins.bool"builtins.bool *5
+passive_deletes
+builtins.bool"builtins.bool *:
+confirm_deleted_rows
+builtins.bool"builtins.bool *4
+eager_defaults
+builtins.bool"builtins.bool *6
+legacy_is_orphan
+builtins.bool"builtins.bool *8
+_compiled_cache_size
+builtins.int"builtins.int z38z39z310z311z312z313*j
+mapper#sqlalchemy.orm.mapper.Mapper.mapper*
+self0:builtins.property`z38z39z310z311z312z313*j
+entity#sqlalchemy.orm.mapper.Mapper.entity*
+self0:builtins.property`z38z39z310z311z312z313*v
+mapped_table)sqlalchemy.orm.mapper.Mapper.mapped_table*
+self0:builtins.property`z38z39z310z311z312z313*Ì
+add_properties+sqlalchemy.orm.mapper.Mapper.add_properties"
+None*F
+self<
+sqlalchemy.orm.mapper.Mapper"sqlalchemy.orm.mapper.Mapper*
+dict_of_properties
+Anyz38z39z310z311z312z313*Ì
+add_property)sqlalchemy.orm.mapper.Mapper.add_property"
+None*F
+self<
+sqlalchemy.orm.mapper.Mapper"sqlalchemy.orm.mapper.Mapper*
+key
+Any*
+prop
+Anyz38z39z310z311z312z313*h
+has_property)sqlalchemy.orm.mapper.Mapper.has_property*
+self*
+keyz38z39z310z311z312z313*ò
+get_property)sqlalchemy.orm.mapper.Mapper.get_property"
+Any*F
+self<
+sqlalchemy.orm.mapper.Mapper"sqlalchemy.orm.mapper.Mapper*
+key
+Any*8
+_configure_mappers
+builtins.bool"builtins.bool z38z39z310z311z312z313*
+get_property_by_column3sqlalchemy.orm.mapper.Mapper.get_property_by_column*
+self*
+
+columnz38z39z310z311z312z313*‚
+iterate_properties/sqlalchemy.orm.mapper.Mapper.iterate_properties*
+self0:builtins.property`z38z39z310z311z312z313*k
+__clause_element__/sqlalchemy.orm.mapper.Mapper.__clause_element__*
+selfz38z39z310z311z312z313*¢
+select_identity_token2sqlalchemy.orm.mapper.Mapper.select_identity_token*
+self0:-sqlalchemy.util.langhelpers.memoized_propertyz38z39z310z311z312z313*r
+
+selectable'sqlalchemy.orm.mapper.Mapper.selectable*
+self0:builtins.property`z38z39z310z311z312z313*
+attrs"sqlalchemy.orm.mapper.Mapper.attrs*
+self0::sqlalchemy.util.langhelpers.HasMemoized.memoized_attributez38z39z310z311z312z313*«
+all_orm_descriptors0sqlalchemy.orm.mapper.Mapper.all_orm_descriptors*
+self0::sqlalchemy.util.langhelpers.HasMemoized.memoized_attributez38z39z310z311z312z313*•
+synonyms%sqlalchemy.orm.mapper.Mapper.synonyms*
+self0::sqlalchemy.util.langhelpers.HasMemoized.memoized_attributez38z39z310z311z312z313*~
+entity_namespace-sqlalchemy.orm.mapper.Mapper.entity_namespace*
+self0:builtins.property`z38z39z310z311z312z313*
+column_attrs)sqlalchemy.orm.mapper.Mapper.column_attrs*
+self0::sqlalchemy.util.langhelpers.HasMemoized.memoized_attributez38z39z310z311z312z313*Ÿ
+relationships*sqlalchemy.orm.mapper.Mapper.relationships*
+self0::sqlalchemy.util.langhelpers.HasMemoized.memoized_attributez38z39z310z311z312z313*™
+
+composites'sqlalchemy.orm.mapper.Mapper.composites*
+self0::sqlalchemy.util.langhelpers.HasMemoized.memoized_attributez38z39z310z311z312z313*l
+common_parent*sqlalchemy.orm.mapper.Mapper.common_parent*
+self*	
+otherz38z39z310z311z312z313*f
+
+is_sibling'sqlalchemy.orm.mapper.Mapper.is_sibling*
+self*	
+otherz38z39z310z311z312z313*X
+isa sqlalchemy.orm.mapper.Mapper.isa*
+self*	
+otherz38z39z310z311z312z313*­
+iterate_to_root,sqlalchemy.orm.mapper.Mapper.iterate_to_root"
+None*F
+self<
+sqlalchemy.orm.mapper.Mapper"sqlalchemy.orm.mapper.Mapperz38z39z310z311z312z313*­
+self_and_descendants1sqlalchemy.orm.mapper.Mapper.self_and_descendants*
+self0::sqlalchemy.util.langhelpers.HasMemoized.memoized_attributez38z39z310z311z312z313*o
+polymorphic_iterator1sqlalchemy.orm.mapper.Mapper.polymorphic_iterator*
+selfz38z39z310z311z312z313*c
+primary_mapper+sqlalchemy.orm.mapper.Mapper.primary_mapper*
+selfz38z39z310z311z312z313*„
+primary_base_mapper0sqlalchemy.orm.mapper.Mapper.primary_base_mapper*
+self0:builtins.property`z38z39z310z311z312z313*©
+identity_key_from_row2sqlalchemy.orm.mapper.Mapper.identity_key_from_row"
+Any*F
+self<
+sqlalchemy.orm.mapper.Mapper"sqlalchemy.orm.mapper.Mapper*
+row
+Any*q
+identity_token[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *j
+adapter[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*Õ
+identity_key_from_primary_key:sqlalchemy.orm.mapper.Mapper.identity_key_from_primary_key"
+Any*F
+self<
+sqlalchemy.orm.mapper.Mapper"sqlalchemy.orm.mapper.Mapper*
+primary_key
+Any*q
+identity_token[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*‰
+identity_key_from_instance7sqlalchemy.orm.mapper.Mapper.identity_key_from_instance*
+self*
+instancez38z39z310z311z312z313*‡
+primary_key_from_instance6sqlalchemy.orm.mapper.Mapper.primary_key_from_instance*
+self*
+instancez38z39z310z311z312z313*Ã
+cascade_iterator-sqlalchemy.orm.mapper.Mapper.cascade_iterator"
+None*F
+self<
+sqlalchemy.orm.mapper.Mapper"sqlalchemy.orm.mapper.Mapper*
+type_
+Any*
+state
+Any*j
+halt_on[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313j38j39j310j311j312j313rR
+logger#sqlalchemy.orm.mapper.Mapper.logger
+Any*38*39*310*311*312*313rR
+class_#sqlalchemy.orm.mapper.Mapper.class_
+Any*38*39*310*311*312*313r`
+class_manager*sqlalchemy.orm.mapper.Mapper.class_manager
+Any*38*39*310*311*312*313r\
+non_primary(sqlalchemy.orm.mapper.Mapper.non_primary
+Any*38*39*310*311*312*313rb
+always_refresh+sqlalchemy.orm.mapper.Mapper.always_refresh
+Any*38*39*310*311*312*313rd
+version_id_prop,sqlalchemy.orm.mapper.Mapper.version_id_prop
+Any*38*39*310*311*312*313rb
+version_id_col+sqlalchemy.orm.mapper.Mapper.version_id_col
+Any*38*39*310*311*312*313r…
+version_id_generator1sqlalchemy.orm.mapper.Mapper.version_id_generator
+builtins.bool"builtins.bool*38*39*310*311*312*313rV
+concrete%sqlalchemy.orm.mapper.Mapper.concrete
+Any*38*39*310*311*312*313ri
+single#sqlalchemy.orm.mapper.Mapper.single
+builtins.bool"builtins.bool*38*39*310*311*312*313rV
+inherits%sqlalchemy.orm.mapper.Mapper.inherits
+Any*38*39*310*311*312*313r\
+local_table(sqlalchemy.orm.mapper.Mapper.local_table
+Any*38*39*310*311*312*313rh
+inherit_condition.sqlalchemy.orm.mapper.Mapper.inherit_condition
+Any*38*39*310*311*312*313rn
+inherit_foreign_keys1sqlalchemy.orm.mapper.Mapper.inherit_foreign_keys
+Any*38*39*310*311*312*313rP
+batch"sqlalchemy.orm.mapper.Mapper.batch
+Any*38*39*310*311*312*313rb
+eager_defaults+sqlalchemy.orm.mapper.Mapper.eager_defaults
+Any*38*39*310*311*312*313r`
+column_prefix*sqlalchemy.orm.mapper.Mapper.column_prefix
+Any*38*39*310*311*312*313rb
+polymorphic_on+sqlalchemy.orm.mapper.Mapper.polymorphic_on
+Any*38*39*310*311*312*313rZ
+
+validators'sqlalchemy.orm.mapper.Mapper.validators
+Any*38*39*310*311*312*313rd
+passive_updates,sqlalchemy.orm.mapper.Mapper.passive_updates
+Any*38*39*310*311*312*313rd
+passive_deletes,sqlalchemy.orm.mapper.Mapper.passive_deletes
+Any*38*39*310*311*312*313rf
+legacy_is_orphan-sqlalchemy.orm.mapper.Mapper.legacy_is_orphan
+Any*38*39*310*311*312*313rh
+allow_partial_pks.sqlalchemy.orm.mapper.Mapper.allow_partial_pks
+Any*38*39*310*311*312*313r…
+confirm_deleted_rows1sqlalchemy.orm.mapper.Mapper.confirm_deleted_rows
+builtins.bool"builtins.bool*38*39*310*311*312*313rf
+polymorphic_load-sqlalchemy.orm.mapper.Mapper.polymorphic_load
+Any*38*39*310*311*312*313rn
+polymorphic_identity1sqlalchemy.orm.mapper.Mapper.polymorphic_identity
+Any*38*39*310*311*312*313rd
+polymorphic_map,sqlalchemy.orm.mapper.Mapper.polymorphic_map
+Any*38*39*310*311*312*313rj
+include_properties/sqlalchemy.orm.mapper.Mapper.include_properties
+Any*38*39*310*311*312*313rj
+exclude_properties/sqlalchemy.orm.mapper.Mapper.exclude_properties
+Any*38*39*310*311*312*313r€
+dispatch%sqlalchemy.orm.mapper.Mapper.dispatch1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313ro
+	is_mapper&sqlalchemy.orm.mapper.Mapper.is_mapper
+builtins.bool"builtins.bool*38*39*310*311*312*313r‡
+represents_outer_join2sqlalchemy.orm.mapper.Mapper.represents_outer_join
+builtins.bool"builtins.bool*38*39*310*311*312*313rj
+persist_selectable/sqlalchemy.orm.mapper.Mapper.persist_selectable
+Any*38*39*310*311*312*313rq
+
+configured'sqlalchemy.orm.mapper.Mapper.configured
+builtins.bool"builtins.bool*38*39*310*311*312*313rR
+tables#sqlalchemy.orm.mapper.Mapper.tables
+Any*38*39*310*311*312*313r\
+primary_key(sqlalchemy.orm.mapper.Mapper.primary_key
+Any*38*39*310*311*312*313r\
+base_mapper(sqlalchemy.orm.mapper.Mapper.base_mapper
+Any*38*39*310*311*312*313rT
+columns$sqlalchemy.orm.mapper.Mapper.columns
+Any*38*39*310*311*312*313rH
+csqlalchemy.orm.mapper.Mapper.c
+Any*38*39*310*311*312*313rv
+with_polymorphic_mappers5sqlalchemy.orm.mapper.Mapper.with_polymorphic_mappers
+Any*38*39*310*311*312*313~
+_OptGetColumnsNotAvailable0sqlalchemy.orm.mapper._OptGetColumnsNotAvailable"builtins.Exceptionj38j39j310j311j312j313á
+_ColumnMapping$sqlalchemy.orm.mapper._ColumnMapping"builtins.dict*Ì
+__init__-sqlalchemy.orm.mapper._ColumnMapping.__init__"
+None*V
+selfL
+$sqlalchemy.orm.mapper._ColumnMapping"$sqlalchemy.orm.mapper._ColumnMapping*
+mapper
+Anyz38z39z310z311z312z313*Ò
+__missing__0sqlalchemy.orm.mapper._ColumnMapping.__missing__"
+None*V
+selfL
+$sqlalchemy.orm.mapper._ColumnMapping"$sqlalchemy.orm.mapper._ColumnMapping*
+column
+Anyz38z39z310z311z312z313j38j39j310j311j312j313rZ
+mapper+sqlalchemy.orm.mapper._ColumnMapping.mapper
+Any*38*39*310*311*312*313i
+_class_to_mapper$sqlalchemy.orm.base._class_to_mapper*
+class_or_mapperz38z39z310z311z312z313›
+class_mapper sqlalchemy.orm.base.class_mapper"
+Any*
+class_
+Any*/
+	configure
+builtins.bool"builtins.bool z38z39z310z311z312z313Q
+	state_strsqlalchemy.orm.base.state_str*	
+statez38z39z310z311z312z313b
+configure_mappers'sqlalchemy.orm.mapper.configure_mappers"
+Nonez38z39z310z311z312z313X
+reconstructor#sqlalchemy.orm.mapper.reconstructor*
+fnz38z39z310z311z312z313[
+	validatessqlalchemy.orm.mapper.validates*	
+names*
+kwz38z39z310z311z312z313*­
+__annotations__%sqlalchemy.orm.mapper.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*=
+sql_basesqlalchemy.sql.base *38*39*310*311*312*313*W
+_state_mapper!sqlalchemy.orm.base._state_mapper
+Any*38*39*310*311*312*313*W
+NO_ATTRIBUTE"sqlalchemy.orm.mapper.NO_ATTRIBUTE
+Any*38*39*310*311*312*313

@@ -1,0 +1,16 @@
+<h2>Why is this an issue?</h2>
+<p>Shared naming conventions allow teams to collaborate efficiently.</p>
+<p>This rule raises an issue when a method name does not match a provided regular expression.</p>
+<p>For example, with the default provided regular expression <code>^[a-z_][a-z0-9_]*$</code>, the method:</p>
+<pre>
+class MyClass:
+    def MyMethod(a,b): # Noncompliant
+        ...
+</pre>
+<p>should be renamed to</p>
+<pre>
+class MyClass:
+    def my_method(a,b):
+        ...
+</pre>
+

@@ -1,0 +1,24 @@
+
+paramiko.clientþ
+	SSHClientparamiko.client.SSHClient"*SonarPythonAnalyzerFakeStub.CustomStubBase*Ð
+exec_command&paramiko.client.SSHClient.exec_command".
+builtins.tuple[Any]
+Any"builtins.tuple*@
+self6
+paramiko.client.SSHClient"paramiko.client.SSHClient*
+args
+Any*
+kwargs
+Any*Ö
+invoke_shell&paramiko.client.SSHClient.invoke_shell"4
+paramiko.channel.Channel"paramiko.channel.Channel*@
+self6
+paramiko.client.SSHClient"paramiko.client.SSHClient*
+args
+Any*
+kwargs
+Any*‹
+__annotations__paramiko.client.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict

@@ -1,0 +1,32 @@
+
+ldap3.operation.modify­
+modify_operation'ldap3.operation.modify.modify_operation"
+Any*
+dn
+Any*
+changes
+Any*
+auto_encode
+Any*i
+schema[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *l
+	validator[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *1
+check_names
+builtins.bool"builtins.bool z38z39z310z311z312z313p
+modify_request_to_dict-ldap3.operation.modify.modify_request_to_dict*
+requestz38z39z310z311z312z313s
+modify_response_to_dict.ldap3.operation.modify.modify_response_to_dict*
+responsez38z39z310z311z312z313*®
+__annotations__&ldap3.operation.modify.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*X
+change_table#ldap3.operation.modify.change_table
+Any*38*39*310*311*312*313

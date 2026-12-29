@@ -1,0 +1,207 @@
+
+asyncio.transportsË
+
+BaseTransport asyncio.transports.BaseTransport"builtins.object*µ
+__init__)asyncio.transports.BaseTransport.__init__"
+None*N
+selfD
+ asyncio.transports.BaseTransport" asyncio.transports.BaseTransport*£
+extra•
+,Union[typing.Mapping[builtins.str,Any],None]Y
+ typing.Mapping[builtins.str,Any]
+builtins.str"builtins.str
+Any"typing.Mapping
+None *Ú
+get_extra_info/asyncio.transports.BaseTransport.get_extra_info"
+Any*N
+selfD
+ asyncio.transports.BaseTransport" asyncio.transports.BaseTransport*&
+name
+builtins.str"builtins.str*
+default
+Any *©
+
+is_closing+asyncio.transports.BaseTransport.is_closing"
+builtins.bool"builtins.bool*N
+selfD
+ asyncio.transports.BaseTransport" asyncio.transports.BaseTransport*‰
+close&asyncio.transports.BaseTransport.close"
+None*N
+selfD
+ asyncio.transports.BaseTransport" asyncio.transports.BaseTransport*ç
+set_protocol-asyncio.transports.BaseTransport.set_protocol"
+None*N
+selfD
+ asyncio.transports.BaseTransport" asyncio.transports.BaseTransport*N
+protocol@
+asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol*Ï
+get_protocol-asyncio.transports.BaseTransport.get_protocol"@
+asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol*N
+selfD
+ asyncio.transports.BaseTransport" asyncio.transports.BaseTransport¹
+ReadTransport asyncio.transports.ReadTransport" asyncio.transports.BaseTransport*©
+
+is_reading+asyncio.transports.ReadTransport.is_reading"
+builtins.bool"builtins.bool*N
+selfD
+ asyncio.transports.ReadTransport" asyncio.transports.ReadTransport*™
+pause_reading.asyncio.transports.ReadTransport.pause_reading"
+None*N
+selfD
+ asyncio.transports.ReadTransport" asyncio.transports.ReadTransport*›
+resume_reading/asyncio.transports.ReadTransport.resume_reading"
+None*N
+selfD
+ asyncio.transports.ReadTransport" asyncio.transports.ReadTransportó
+WriteTransport!asyncio.transports.WriteTransport" asyncio.transports.BaseTransport*Ó
+set_write_buffer_limits9asyncio.transports.WriteTransport.set_write_buffer_limits"
+None*P
+selfF
+!asyncio.transports.WriteTransport"!asyncio.transports.WriteTransport*P
+highD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *O
+lowD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *À
+get_write_buffer_size7asyncio.transports.WriteTransport.get_write_buffer_size"
+builtins.int"builtins.int*P
+selfF
+!asyncio.transports.WriteTransport"!asyncio.transports.WriteTransport*ˆ
+get_write_buffer_limits9asyncio.transports.WriteTransport.get_write_buffer_limits"`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int*P
+selfF
+!asyncio.transports.WriteTransport"!asyncio.transports.WriteTransport*Ò
+write'asyncio.transports.WriteTransport.write"
+None*P
+selfF
+!asyncio.transports.WriteTransport"!asyncio.transports.WriteTransport*Ã
+data¸
+<Union[builtins.bytes,builtins.bytearray,builtins.memoryview] 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview*Ç
+
+writelines,asyncio.transports.WriteTransport.writelines"
+None*P
+selfF
+!asyncio.transports.WriteTransport"!asyncio.transports.WriteTransport*®
+list_of_data›
+Mtyping.Iterable[Union[builtins.bytes,builtins.bytearray,builtins.memoryview]]¸
+<Union[builtins.bytes,builtins.bytearray,builtins.memoryview] 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview"typing.Iterable*”
+	write_eof+asyncio.transports.WriteTransport.write_eof"
+None*P
+selfF
+!asyncio.transports.WriteTransport"!asyncio.transports.WriteTransport*²
+can_write_eof/asyncio.transports.WriteTransport.can_write_eof"
+builtins.bool"builtins.bool*P
+selfF
+!asyncio.transports.WriteTransport"!asyncio.transports.WriteTransport*Œ
+abort'asyncio.transports.WriteTransport.abort"
+None*P
+selfF
+!asyncio.transports.WriteTransport"!asyncio.transports.WriteTransportn
+	Transportasyncio.transports.Transport" asyncio.transports.ReadTransport"!asyncio.transports.WriteTransport—
+DatagramTransport$asyncio.transports.DatagramTransport" asyncio.transports.BaseTransport*¡
+sendto+asyncio.transports.DatagramTransport.sendto"
+None*V
+selfL
+$asyncio.transports.DatagramTransport"$asyncio.transports.DatagramTransport*Ã
+data¸
+<Union[builtins.bytes,builtins.bytearray,builtins.memoryview] 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview*Á
+addr´
+ÕUnion[TypeAlias[Union[builtins.tuple[Any],builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]]],None]Í
+
+ÉTypeAlias[Union[builtins.tuple[Any],builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]]]ê
+¾Union[builtins.tuple[Any],builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]].
+builtins.tuple[Any]
+Any"builtins.tuple
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]ž
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer"_socket._Address
+None *•
+abort*asyncio.transports.DatagramTransport.abort"
+None*V
+selfL
+$asyncio.transports.DatagramTransport"$asyncio.transports.DatagramTransportî
+
+SubprocessTransport&asyncio.transports.SubprocessTransport" asyncio.transports.BaseTransport*³
+get_pid.asyncio.transports.SubprocessTransport.get_pid"
+builtins.int"builtins.int*Z
+selfP
+&asyncio.transports.SubprocessTransport"&asyncio.transports.SubprocessTransport*é
+get_returncode5asyncio.transports.SubprocessTransport.get_returncode"D
+Union[builtins.int,None]
+builtins.int"builtins.int
+None*Z
+selfP
+&asyncio.transports.SubprocessTransport"&asyncio.transports.SubprocessTransport*Ô
+get_pipe_transport9asyncio.transports.SubprocessTransport.get_pipe_transport"€
+,Union[asyncio.transports.BaseTransport,None]D
+ asyncio.transports.BaseTransport" asyncio.transports.BaseTransport
+None*Z
+selfP
+&asyncio.transports.SubprocessTransport"&asyncio.transports.SubprocessTransport*$
+fd
+builtins.int"builtins.int*Ñ
+send_signal2asyncio.transports.SubprocessTransport.send_signal"
+None*Z
+selfP
+&asyncio.transports.SubprocessTransport"&asyncio.transports.SubprocessTransport*(
+signal
+builtins.int"builtins.int*£
+	terminate0asyncio.transports.SubprocessTransport.terminate"
+None*Z
+selfP
+&asyncio.transports.SubprocessTransport"&asyncio.transports.SubprocessTransport*™
+kill+asyncio.transports.SubprocessTransport.kill"
+None*Z
+selfP
+&asyncio.transports.SubprocessTransport"&asyncio.transports.SubprocessTransport«
+_FlowControlMixin$asyncio.transports._FlowControlMixin"asyncio.transports.Transport*Ñ
+__init__-asyncio.transports._FlowControlMixin.__init__"
+None*V
+selfL
+$asyncio.transports._FlowControlMixin"$asyncio.transports._FlowControlMixin*£
+extra•
+,Union[typing.Mapping[builtins.str,Any],None]Y
+ typing.Mapping[builtins.str,Any]
+builtins.str"builtins.str
+Any"typing.Mapping
+None *
+loop€
+,Union[asyncio.events.AbstractEventLoop,None]D
+ asyncio.events.AbstractEventLoop" asyncio.events.AbstractEventLoop
+None *Ž
+__annotations__"asyncio.transports.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*´
+__all__asyncio.transports.__all__Œ
+TTuple[builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str

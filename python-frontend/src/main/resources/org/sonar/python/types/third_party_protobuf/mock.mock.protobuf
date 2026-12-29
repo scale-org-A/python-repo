@@ -1,0 +1,1191 @@
+
+	mock.mock^
+InvalidSpecErrormock.mock.InvalidSpecError"builtins.Exceptionj38j39j310j311j312j313¸
+_SentinelObjectmock.mock._SentinelObject"builtins.object*æ
+__init__"mock.mock._SentinelObject.__init__"
+None*@
+self6
+mock.mock._SentinelObject"mock.mock._SentinelObject*&
+name
+builtins.str"builtins.strz38z39z310z311z312z313j38j39j310j311j312j313r`
+namemock.mock._SentinelObject.name
+builtins.str"builtins.str*38*39*310*311*312*313†
+	_Sentinelmock.mock._Sentinel"builtins.object*–
+__getattr__mock.mock._Sentinel.__getattr__"6
+mock.mock._SentinelObject"mock.mock._SentinelObject*,*
+mock.mock._Sentinel"mock.mock._Sentinel*
+builtins.str"builtins.strz38z39z310z311z312z313j38j39j310j311j312j313á
+_Callmock.mock._Call"builtins.tuple*—
+__new__mock.mock._Call.__new__"M
+mock.mock._Call.Self"
+mock.mock._Call"mock.mock._Call"mock.mock._Call*|
+clss
+Type[mock.mock._Call.Self]M
+mock.mock._Call.Self"
+mock.mock._Call"mock.mock._Call"mock.mock._Call"type*
+value
+Any *g
+name[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *i
+parent[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *)
+two
+builtins.bool"builtins.bool */
+	from_kall
+builtins.bool"builtins.bool z38z39z310z311z312z313*æ
+__init__mock.mock._Call.__init__"
+None*,
+self"
+mock.mock._Call"mock.mock._Call*
+value
+Any *g
+name[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *i
+parent[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *)
+two
+builtins.bool"builtins.bool */
+	from_kall
+builtins.bool"builtins.bool z38z39z310z311z312z313*®
+__eq__mock.mock._Call.__eq__"
+builtins.bool"builtins.bool*$"
+mock.mock._Call"mock.mock._Call*$"
+builtins.object"builtins.objectz38z39z310z311z312z313*®
+__ne__mock.mock._Call.__ne__"
+builtins.bool"builtins.bool*$"
+mock.mock._Call"mock.mock._Call*$"
+builtins.object"builtins.objectz38z39z310z311z312z313*∫
+__call__mock.mock._Call.__call__""
+mock.mock._Call"mock.mock._Call*,
+self"
+mock.mock._Call"mock.mock._Call*
+args
+Any*
+kwargs
+Anyz38z39z310z311z312z313*ï
+__getattr__mock.mock._Call.__getattr__"
+Any*$"
+mock.mock._Call"mock.mock._Call*
+builtins.str"builtins.strz38z39z310z311z312z313*≠
+argsmock.mock._Call.args".
+builtins.tuple[Any]
+Any"builtins.tuple*,
+self"
+mock.mock._Call"mock.mock._Call0:builtins.property`z38z39z310z311z312z313*⁄
+kwargsmock.mock._Call.kwargs"W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*,
+self"
+mock.mock._Call"mock.mock._Call0:builtins.property`z38z39z310z311z312z313*ú
+	call_listmock.mock._Call.call_list"*
+mock.mock._CallList"mock.mock._CallList*,
+self"
+mock.mock._Call"mock.mock._Callz38z39z310z311z312z313j38j39j310j311j312j313rA
+namemock.mock._Call.name
+Any*38*39*310*311*312*313rE
+parentmock.mock._Call.parent
+Any*38*39*310*311*312*313rK
+	from_kallmock.mock._Call.from_kall
+Any*38*39*310*311*312*313Û
+	_CallListmock.mock._CallList"builtins.list*•
+__contains__ mock.mock._CallList.__contains__"
+builtins.bool"builtins.bool*,*
+mock.mock._CallList"mock.mock._CallList*	
+Anyz38z39z310z311z312z313j38j39j310j311j312j313„
+Basemock.mock.Base"builtins.object*ù
+__init__mock.mock.Base.__init__"
+None**
+self 
+mock.mock.Base"mock.mock.Base*
+args
+Any*
+kwargs
+Anyz38z39z310z311z312z313j38j39j310j311j312j313ûC
+NonCallableMockmock.mock.NonCallableMock"mock.mock.Base*·
+__new__!mock.mock.NonCallableMock.__new__"u
+mock.mock.NonCallableMock.Self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock"mock.mock.NonCallableMock*Ø
+cls•
+$Type[mock.mock.NonCallableMock.Self]u
+mock.mock.NonCallableMock.Self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock"mock.mock.NonCallableMock"type*ù
+specê
+MUnion[builtins.list[builtins.str],builtins.object,Type[builtins.object],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list"
+builtins.object"builtins.objectC
+Type[builtins.object]"
+builtins.object"builtins.object"type
+None *h
+wraps[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *°
+spec_setê
+MUnion[builtins.list[builtins.str],builtins.object,Type[builtins.object],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list"
+builtins.object"builtins.objectC
+Type[builtins.object]"
+builtins.object"builtins.object"type
+None *y
+parentk
+%Union[mock.mock.NonCallableMock,None]6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock
+None *n
+_spec_state[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *-
+	_new_name
+builtins.str"builtins.str *~
+_new_parentk
+%Union[mock.mock.NonCallableMock,None]6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock
+None *7
+_spec_as_instance
+builtins.bool"builtins.bool *X
+	_eat_selfG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *,
+unsafe
+builtins.bool"builtins.bool *
+kwargs
+Anyz38z39z310z311z312z313*Ü
+__init__"mock.mock.NonCallableMock.__init__"
+None*@
+self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock*ù
+specê
+MUnion[builtins.list[builtins.str],builtins.object,Type[builtins.object],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list"
+builtins.object"builtins.objectC
+Type[builtins.object]"
+builtins.object"builtins.object"type
+None *h
+wraps[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *°
+spec_setê
+MUnion[builtins.list[builtins.str],builtins.object,Type[builtins.object],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list"
+builtins.object"builtins.objectC
+Type[builtins.object]"
+builtins.object"builtins.object"type
+None *y
+parentk
+%Union[mock.mock.NonCallableMock,None]6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock
+None *n
+_spec_state[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *-
+	_new_name
+builtins.str"builtins.str *~
+_new_parentk
+%Union[mock.mock.NonCallableMock,None]6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock
+None *7
+_spec_as_instance
+builtins.bool"builtins.bool *X
+	_eat_selfG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *,
+unsafe
+builtins.bool"builtins.bool *
+kwargs
+Anyz38z39z310z311z312z313*≥
+__getattr__%mock.mock.NonCallableMock.__getattr__"
+Any*86
+mock.mock.NonCallableMock"mock.mock.NonCallableMock*
+builtins.str"builtins.strz38z39z310z311z312z313*‹
+_calls_repr%mock.mock.NonCallableMock._calls_repr"
+builtins.str"builtins.str*@
+self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock**
+prefix
+builtins.str"builtins.str z38z39z310z311z312z313*ÿ
+assert_called_with,mock.mock.NonCallableMock.assert_called_with"
+None*F
+
+_mock_self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock*
+args
+Any*
+kwargs
+Anyz38z39z310z311z312z313*Æ
+assert_not_called+mock.mock.NonCallableMock.assert_not_called"
+None*F
+
+_mock_self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMockz38z39z310z311z312z313*‚
+assert_called_once_with1mock.mock.NonCallableMock.assert_called_once_with"
+None*F
+
+_mock_self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock*
+args
+Any*
+kwargs
+Anyz38z39z310z311z312z313*¶
+_format_mock_failure_message6mock.mock.NonCallableMock._format_mock_failure_message"
+builtins.str"builtins.str*@
+self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock*
+args
+Any*
+kwargs
+Any**
+action
+builtins.str"builtins.str z38z39z310z311z312z313*¶
+assert_called'mock.mock.NonCallableMock.assert_called"
+None*F
+
+_mock_self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMockz38z39z310z311z312z313*∞
+assert_called_once,mock.mock.NonCallableMock.assert_called_once"
+None*F
+
+_mock_self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMockz38z39z310z311z312z313*ô
+
+reset_mock$mock.mock.NonCallableMock.reset_mock"
+None*@
+self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock*
+visited
+Any *2
+return_value
+builtins.bool"builtins.bool *1
+side_effect
+builtins.bool"builtins.bool z38z39z310z311z312z313*æ
+_extract_mock_name,mock.mock.NonCallableMock._extract_mock_name"
+builtins.str"builtins.str*@
+self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMockz38z39z310z311z312z313*Ã
+assert_any_call)mock.mock.NonCallableMock.assert_any_call"
+None*@
+self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock*
+args
+Any*
+kwargs
+Anyz38z39z310z311z312z313*ª
+assert_has_calls*mock.mock.NonCallableMock.assert_has_calls"
+None*@
+self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock*b
+callsW
+ typing.Sequence[mock.mock._Call]"
+mock.mock._Call"mock.mock._Call"typing.Sequence*/
+	any_order
+builtins.bool"builtins.bool z38z39z310z311z312z313*„
+mock_add_spec'mock.mock.NonCallableMock.mock_add_spec"
+None*@
+self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock*
+spec
+Any*.
+spec_set
+builtins.bool"builtins.bool z38z39z310z311z312z313*Õ
+_mock_add_spec(mock.mock.NonCallableMock._mock_add_spec"
+None*@
+self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock*
+spec
+Any*,
+spec_set
+builtins.bool"builtins.bool*7
+_spec_as_instance
+builtins.bool"builtins.bool */
+	_eat_self
+builtins.bool"builtins.bool z38z39z310z311z312z313*ã
+attach_mock%mock.mock.NonCallableMock.attach_mock"
+None*@
+self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock*@
+mock6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock*+
+	attribute
+builtins.str"builtins.strz38z39z310z311z312z313*∑
+configure_mock(mock.mock.NonCallableMock.configure_mock"
+None*@
+self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock*
+kwargs
+Anyz38z39z310z311z312z313*¯
+_format_mock_call_signature5mock.mock.NonCallableMock._format_mock_call_signature"
+builtins.str"builtins.str*@
+self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock*
+args
+Any*
+kwargs
+Anyz38z39z310z311z312z313*ú
+_call_matcher'mock.mock.NonCallableMock._call_matcher""
+mock.mock._Call"mock.mock._Call*@
+self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock*`
+_callU
+builtins.tuple[mock.mock._Call]"
+mock.mock._Call"mock.mock._Call"builtins.tuplez38z39z310z311z312z313*„
+_get_child_mock)mock.mock.NonCallableMock._get_child_mock"6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock*@
+self6
+mock.mock.NonCallableMock"mock.mock.NonCallableMock*
+kw
+Anyz38z39z310z311z312z313j38j39j310j311j312j313r[
+return_value&mock.mock.NonCallableMock.return_value
+Any*38*39*310*311*312*313rY
+side_effect%mock.mock.NonCallableMock.side_effect
+Any*38*39*310*311*312*313rf
+called mock.mock.NonCallableMock.called
+builtins.bool"builtins.bool*38*39*310*311*312*313rl
+
+call_count$mock.mock.NonCallableMock.call_count
+builtins.int"builtins.int*38*39*310*311*312*313rU
+	call_args#mock.mock.NonCallableMock.call_args
+Any*38*39*310*311*312*313rÇ
+call_args_list(mock.mock.NonCallableMock.call_args_list*
+mock.mock._CallList"mock.mock._CallList*38*39*310*311*312*313rz
+
+mock_calls$mock.mock.NonCallableMock.mock_calls*
+mock.mock._CallList"mock.mock._CallList*38*39*310*311*312*313∞
+CallableMixinmock.mock.CallableMixin"mock.mock.Base*¿
+__init__ mock.mock.CallableMixin.__init__"
+None*<
+self2
+mock.mock.CallableMixin"mock.mock.CallableMixin*g
+spec[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *n
+side_effect[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *
+return_value
+Any *h
+wraps[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *g
+name[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *k
+spec_set[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *i
+parent[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *n
+_spec_state[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *
+	_new_name
+Any *n
+_new_parent[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *
+kwargs
+Anyz38z39z310z311z312z313*Ω
+__call__ mock.mock.CallableMixin.__call__"
+Any*B
+
+_mock_self2
+mock.mock.CallableMixin"mock.mock.CallableMixin*
+args
+Any*
+kwargs
+Anyz38z39z310z311z312z313j38j39j310j311j312j313rW
+side_effect#mock.mock.CallableMixin.side_effect
+Any*38*39*310*311*312*313f
+Mockmock.mock.Mock"mock.mock.CallableMixin"mock.mock.NonCallableMockj38j39j310j311j312j313”4
+_patchmock.mock._patch"builtins.object*î
+__init__mock.mock._patch.__init__"
+None*É
+selfy
+mock.mock._patch[mock.mock._T]E
+mock.mock._T"
+builtins.object"builtins.object"builtins.object"mock.mock._patch*W
+getterK
+CallableType[builtins.function]&
+builtins.function"builtins.function*+
+	attribute
+builtins.str"builtins.str*N
+newE
+mock.mock._T"
+builtins.object"builtins.object"builtins.object*e
+spec[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None**
+create
+builtins.bool"builtins.bool*i
+spec_set[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None*i
+autospec[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None*m
+new_callable[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None*e
+kwargsY
+ typing.Mapping[builtins.str,Any]
+builtins.str"builtins.str
+Any"typing.Mapping*,
+unsafe
+builtins.bool"builtins.bool z38z39z310z311z312z313*∫
+copymock.mock._patch.copy"y
+mock.mock._patch[mock.mock._T]E
+mock.mock._T"
+builtins.object"builtins.object"builtins.object"mock.mock._patch*É
+selfy
+mock.mock._patch[mock.mock._T]E
+mock.mock._T"
+builtins.object"builtins.object"builtins.object"mock.mock._patchz38z39z310z311z312z313*Î
+__call__mock.mock._patch.__call__"K
+CallableType[builtins.function]&
+builtins.function"builtins.function*É
+selfy
+mock.mock._patch[mock.mock._T]E
+mock.mock._T"
+builtins.object"builtins.object"builtins.object"mock.mock._patch*U
+funcK
+CallableType[builtins.function]&
+builtins.function"builtins.functionz38z39z310z311z312z313*Ã
+decorate_classmock.mock._patch.decorate_class"5
+mock.mock._TT
+	Type[Any]
+Any"type"type*É
+selfy
+mock.mock._patch[mock.mock._T]E
+mock.mock._T"
+builtins.object"builtins.object"builtins.object"mock.mock._patch*@
+klass5
+mock.mock._TT
+	Type[Any]
+Any"type"typez38z39z310z311z312z313*°
+decorate_callable"mock.mock._patch.decorate_callable"]
+mock.mock._FK
+CallableType[builtins.function]&
+builtins.function"builtins.function*É
+selfy
+mock.mock._patch[mock.mock._T]E
+mock.mock._T"
+builtins.object"builtins.object"builtins.object"mock.mock._patch*g
+func]
+mock.mock._FK
+CallableType[builtins.function]&
+builtins.function"builtins.functionz38z39z310z311z312z313*Ø
+decorate_async_callable(mock.mock._patch.decorate_async_callable"^
+mock.mock._AFK
+CallableType[builtins.function]&
+builtins.function"builtins.function*É
+selfy
+mock.mock._patch[mock.mock._T]E
+mock.mock._T"
+builtins.object"builtins.object"builtins.object"mock.mock._patch*h
+func^
+mock.mock._AFK
+CallableType[builtins.function]&
+builtins.function"builtins.functionz38z39z310z311z312z313*ﬂ
+decoration_helper"mock.mock._patch.decoration_helper"Ã
+]contextlib.AbstractContextManager[Tuple[builtins.tuple[Any],builtins.dict[builtins.str,Any]]]«
+:Tuple[builtins.tuple[Any],builtins.dict[builtins.str,Any]].
+builtins.tuple[Any]
+Any"builtins.tupleW
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict"!contextlib.AbstractContextManager*É
+selfy
+mock.mock._patch[mock.mock._T]E
+mock.mock._T"
+builtins.object"builtins.object"builtins.object"mock.mock._patch*
+patched
+Any*8
+args.
+builtins.tuple[Any]
+Any"builtins.tuple*e
+keywargsW
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dictz38z39z310z311z312z313*ñ
+get_originalmock.mock._patch.get_original"E
+Tuple[Any,builtins.bool]
+Any
+builtins.bool"builtins.bool*É
+selfy
+mock.mock._patch[mock.mock._T]E
+mock.mock._T"
+builtins.object"builtins.object"builtins.object"mock.mock._patchz38z39z310z311z312z313*á
+	__enter__mock.mock._patch.__enter__"E
+mock.mock._T"
+builtins.object"builtins.object"builtins.object*{y
+mock.mock._patch[mock.mock._T]E
+mock.mock._T"
+builtins.object"builtins.object"builtins.object"mock.mock._patchz38z39z310z311z312z313*°
+__exit__mock.mock._patch.__exit__"
+None*{y
+mock.mock._patch[mock.mock._T]E
+mock.mock._T"
+builtins.object"builtins.object"builtins.object"mock.mock._patch*ìê
+(Union[Type[builtins.BaseException],None]X
+Type[builtins.BaseException]0
+builtins.BaseException"builtins.BaseException"type
+None*db
+"Union[builtins.BaseException,None]0
+builtins.BaseException"builtins.BaseException
+None*[Y
+Union[types.TracebackType,None]*
+types.TracebackType"types.TracebackType
+Nonez38z39z310z311z312z313*à
+startmock.mock._patch.start"E
+mock.mock._T"
+builtins.object"builtins.object"builtins.object*É
+selfy
+mock.mock._patch[mock.mock._T]E
+mock.mock._T"
+builtins.object"builtins.object"builtins.object"mock.mock._patchz38z39z310z311z312z313*…
+stopmock.mock._patch.stop"
+None*É
+selfy
+mock.mock._patch[mock.mock._T]E
+mock.mock._T"
+builtins.object"builtins.object"builtins.object"mock.mock._patchz38z39z310z311z312z313Pj38j39j310j311j312j313rV
+attribute_namemock.mock._patch.attribute_name
+Any*38*39*310*311*312*313rä
+gettermock.mock._patch.getterK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313ra
+	attributemock.mock._patch.attribute
+builtins.str"builtins.str*38*39*310*311*312*313r~
+newmock.mock._patch.newE
+mock.mock._T"
+builtins.object"builtins.object"builtins.object*38*39*310*311*312*313rR
+new_callablemock.mock._patch.new_callable
+Any*38*39*310*311*312*313rB
+specmock.mock._patch.spec
+Any*38*39*310*311*312*313r]
+createmock.mock._patch.create
+builtins.bool"builtins.bool*38*39*310*311*312*313rL
+	has_localmock.mock._patch.has_local
+Any*38*39*310*311*312*313rJ
+spec_setmock.mock._patch.spec_set
+Any*38*39*310*311*312*313rJ
+autospecmock.mock._patch.autospec
+Any*38*39*310*311*312*313rò
+kwargsmock.mock._patch.kwargsY
+ typing.Mapping[builtins.str,Any]
+builtins.str"builtins.str
+Any"typing.Mapping*38*39*310*311*312*313r`
+additional_patchers$mock.mock._patch.additional_patchers
+Any*38*39*310*311*312*313rF
+targetmock.mock._patch.target
+Any*38*39*310*311*312*313rT
+temp_originalmock.mock._patch.temp_original
+Any*38*39*310*311*312*313ra
+is_localmock.mock._patch.is_local
+builtins.bool"builtins.bool*38*39*310*311*312*313Ì
+_patch_dictmock.mock._patch_dict"builtins.object*‚
+__init__mock.mock._patch_dict.__init__"
+None*8
+self.
+mock.mock._patch_dict"mock.mock._patch_dict*
+in_dict
+Any*
+values
+Any *
+clear
+Any *
+kwargs
+Anyz38z39z310z311z312z313*ô
+__call__mock.mock._patch_dict.__call__"
+Any*8
+self.
+mock.mock._patch_dict"mock.mock._patch_dict*
+f
+Anyz38z39z310z311z312z313*◊
+decorate_callable'mock.mock._patch_dict.decorate_callable"]
+mock.mock._FK
+CallableType[builtins.function]&
+builtins.function"builtins.function*8
+self.
+mock.mock._patch_dict"mock.mock._patch_dict*d
+f]
+mock.mock._FK
+CallableType[builtins.function]&
+builtins.function"builtins.functionz38z39z310z311z312z313*Â
+decorate_async_callable-mock.mock._patch_dict.decorate_async_callable"^
+mock.mock._AFK
+CallableType[builtins.function]&
+builtins.function"builtins.function*8
+self.
+mock.mock._patch_dict"mock.mock._patch_dict*e
+f^
+mock.mock._AFK
+CallableType[builtins.function]&
+builtins.function"builtins.functionz38z39z310z311z312z313*©
+decorate_class$mock.mock._patch_dict.decorate_class"
+Any*8
+self.
+mock.mock._patch_dict"mock.mock._patch_dict*
+klass
+Anyz38z39z310z311z312z313*É
+	__enter__mock.mock._patch_dict.__enter__"
+Any*0.
+mock.mock._patch_dict"mock.mock._patch_dictz38z39z310z311z312z313*©
+__exit__mock.mock._patch_dict.__exit__"
+Any*0.
+mock.mock._patch_dict"mock.mock._patch_dict*&"
+builtins.object"builtins.objectz38z39z310z311z312z313j38j39j310j311j312j313rM
+in_dictmock.mock._patch_dict.in_dict
+Any*38*39*310*311*312*313rK
+valuesmock.mock._patch_dict.values
+Any*38*39*310*311*312*313rI
+clearmock.mock._patch_dict.clear
+Any*38*39*310*311*312*313rI
+startmock.mock._patch_dict.start
+Any*38*39*310*311*312*313rG
+stopmock.mock._patch_dict.stop
+Any*38*39*310*311*312*313£(
+_patchermock.mock._patcher"builtins.object*Í
+multiplemock.mock._patcher.multiple"y
+mock.mock._patch[mock.mock._T]E
+mock.mock._T"
+builtins.object"builtins.object"builtins.object"mock.mock._patch*2
+self(
+mock.mock._patcher"mock.mock._patcher*
+target
+Any*g
+spec[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *,
+create
+builtins.bool"builtins.bool *k
+spec_set[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *k
+autospec[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *o
+new_callable[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *,
+unsafe
+builtins.bool"builtins.bool *Q
+kwargsE
+mock.mock._T"
+builtins.object"builtins.object"builtins.objectz38z39z310z311z312z313*
+stopallmock.mock._patcher.stopall"
+None*2
+self(
+mock.mock._patcher"mock.mock._patcherz38z39z310z311z312z3132Ã
+__call__mock.mock._patcher.__call__é
+__call__mock.mock._patcher.__call__"·
+@mock.mock._patch[Union[mock.mock.MagicMock,mock.mock.AsyncMock]]ä
+.Union[mock.mock.MagicMock,mock.mock.AsyncMock]*
+mock.mock.MagicMock"mock.mock.MagicMock*
+mock.mock.AsyncMock"mock.mock.AsyncMock"mock.mock._patch*2
+self(
+mock.mock._patcher"mock.mock._patcher*
+target
+Any*g
+spec[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *,
+create
+builtins.bool"builtins.bool *k
+spec_set[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *k
+autospec[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *o
+new_callable[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *,
+unsafe
+builtins.bool"builtins.bool *
+kwargs
+Any0:typing.overloadXı
+__call__mock.mock._patcher.__call__"y
+mock.mock._patch[mock.mock._T]E
+mock.mock._T"
+builtins.object"builtins.object"builtins.object"mock.mock._patch*2
+self(
+mock.mock._patcher"mock.mock._patcher*
+target
+Any*N
+newE
+mock.mock._T"
+builtins.object"builtins.object"builtins.object*g
+spec[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *,
+create
+builtins.bool"builtins.bool *k
+spec_set[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *k
+autospec[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *o
+new_callable[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *,
+unsafe
+builtins.bool"builtins.bool *
+kwargs
+Any0:typing.overloadX"38"39"310"311"312"3132ö
+objectmock.mock._patcher.object∑
+objectmock.mock._patcher.object"·
+@mock.mock._patch[Union[mock.mock.MagicMock,mock.mock.AsyncMock]]ä
+.Union[mock.mock.MagicMock,mock.mock.AsyncMock]*
+mock.mock.MagicMock"mock.mock.MagicMock*
+mock.mock.AsyncMock"mock.mock.AsyncMock"mock.mock._patch*2
+self(
+mock.mock._patcher"mock.mock._patcher*
+target
+Any*+
+	attribute
+builtins.str"builtins.str*g
+spec[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *,
+create
+builtins.bool"builtins.bool *k
+spec_set[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *k
+autospec[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *o
+new_callable[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *,
+unsafe
+builtins.bool"builtins.bool *
+kwargs
+Any0:typing.overloadXû
+objectmock.mock._patcher.object"y
+mock.mock._patch[mock.mock._T]E
+mock.mock._T"
+builtins.object"builtins.object"builtins.object"mock.mock._patch*2
+self(
+mock.mock._patcher"mock.mock._patcher*
+target
+Any*+
+	attribute
+builtins.str"builtins.str*N
+newE
+mock.mock._T"
+builtins.object"builtins.object"builtins.object*g
+spec[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *,
+create
+builtins.bool"builtins.bool *k
+spec_set[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *k
+autospec[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *o
+new_callable[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *,
+unsafe
+builtins.bool"builtins.bool *
+kwargs
+Any0:typing.overloadX"38"39"310"311"312"313j38j39j310j311j312j313rg
+TEST_PREFIXmock.mock._patcher.TEST_PREFIX
+builtins.str"builtins.str*38*39*310*311*312*313rí
+dictmock.mock._patcher.dictU
+Type[mock.mock._patch_dict].
+mock.mock._patch_dict"mock.mock._patch_dict"type*38*39*310*311*312*313˝
+
+MagicMixinmock.mock.MagicMixin"builtins.object*´
+__init__mock.mock.MagicMixin.__init__"
+None*6
+self,
+mock.mock.MagicMixin"mock.mock.MagicMixin*
+args
+Any*
+kw
+Anyz38z39z310z311z312z313j38j39j310j311j312j313¯
+NonCallableMagicMockmock.mock.NonCallableMagicMock"mock.mock.MagicMixin"mock.mock.NonCallableMock*Ú
+mock_add_spec,mock.mock.NonCallableMagicMock.mock_add_spec"
+None*J
+self@
+mock.mock.NonCallableMagicMock"mock.mock.NonCallableMagicMock*
+spec
+Any*.
+spec_set
+builtins.bool"builtins.bool z38z39z310z311z312z313j38j39j310j311j312j313∂
+	MagicMockmock.mock.MagicMock"mock.mock.MagicMixin"mock.mock.Mock*—
+mock_add_spec!mock.mock.MagicMock.mock_add_spec"
+None*4
+self*
+mock.mock.MagicMock"mock.mock.MagicMock*
+spec
+Any*.
+spec_set
+builtins.bool"builtins.bool z38z39z310z311z312z313j38j39j310j311j312j313¿
+AsyncMockMixinmock.mock.AsyncMockMixin"mock.mock.Base*ª
+__init__!mock.mock.AsyncMockMixin.__init__"
+None*>
+self4
+mock.mock.AsyncMockMixin"mock.mock.AsyncMockMixin*
+args
+Any*
+kwargs
+Anyz38z39z310z311z312z313*•
+assert_awaited'mock.mock.AsyncMockMixin.assert_awaited"
+None*D
+
+_mock_self4
+mock.mock.AsyncMockMixin"mock.mock.AsyncMockMixinz38z39z310z311z312z313*Ø
+assert_awaited_once,mock.mock.AsyncMockMixin.assert_awaited_once"
+None*D
+
+_mock_self4
+mock.mock.AsyncMockMixin"mock.mock.AsyncMockMixinz38z39z310z311z312z313*◊
+assert_awaited_with,mock.mock.AsyncMockMixin.assert_awaited_with"
+None*D
+
+_mock_self4
+mock.mock.AsyncMockMixin"mock.mock.AsyncMockMixin*
+args
+Any*
+kwargs
+Anyz38z39z310z311z312z313*·
+assert_awaited_once_with1mock.mock.AsyncMockMixin.assert_awaited_once_with"
+None*D
+
+_mock_self4
+mock.mock.AsyncMockMixin"mock.mock.AsyncMockMixin*
+args
+Any*
+kwargs
+Anyz38z39z310z311z312z313*—
+assert_any_await)mock.mock.AsyncMockMixin.assert_any_await"
+None*D
+
+_mock_self4
+mock.mock.AsyncMockMixin"mock.mock.AsyncMockMixin*
+args
+Any*
+kwargs
+Anyz38z39z310z311z312z313*ì
+assert_has_awaits*mock.mock.AsyncMockMixin.assert_has_awaits"
+None*D
+
+_mock_self4
+mock.mock.AsyncMockMixin"mock.mock.AsyncMockMixin*5
+calls*
+mock.mock._CallList"mock.mock._CallList*/
+	any_order
+builtins.bool"builtins.bool z38z39z310z311z312z313*≠
+assert_not_awaited+mock.mock.AsyncMockMixin.assert_not_awaited"
+None*D
+
+_mock_self4
+mock.mock.AsyncMockMixin"mock.mock.AsyncMockMixinz38z39z310z311z312z313*ø
+
+reset_mock#mock.mock.AsyncMockMixin.reset_mock"
+None*>
+self4
+mock.mock.AsyncMockMixin"mock.mock.AsyncMockMixin*
+args
+Any*
+kwargs
+Anyz38z39z310z311z312z313j38j39j310j311j312j313rm
+await_count$mock.mock.AsyncMockMixin.await_count
+builtins.int"builtins.int*38*39*310*311*312*313rú
+
+await_args#mock.mock.AsyncMockMixin.await_argsM
+Union[mock.mock._Call,None]"
+mock.mock._Call"mock.mock._Call
+None*38*39*310*311*312*313rÉ
+await_args_list(mock.mock.AsyncMockMixin.await_args_list*
+mock.mock._CallList"mock.mock._CallList*38*39*310*311*312*313rÅ
+__defaults__%mock.mock.AsyncMockMixin.__defaults__.
+builtins.tuple[Any]
+Any"builtins.tuple*38*39*310*311*312*313rÆ
+__kwdefaults__'mock.mock.AsyncMockMixin.__kwdefaults__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313rÏ
+__annotations__(mock.mock.AsyncMockMixin.__annotations__í
++Union[builtins.dict[builtins.str,Any],None]W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict
+None*38*39*310*311*312*313^
+AsyncMagicMixinmock.mock.AsyncMagicMixin"mock.mock.MagicMixinj38j39j310j311j312j313Å
+	AsyncMockmock.mock.AsyncMock"mock.mock.AsyncMockMixin"mock.mock.AsyncMagicMixin"mock.mock.Mockj38j39j310j311j312j313–
+
+MagicProxymock.mock.MagicProxy"mock.mock.Base*ƒ
+__init__mock.mock.MagicProxy.__init__"
+None*6
+self,
+mock.mock.MagicProxy"mock.mock.MagicProxy*&
+name
+builtins.str"builtins.str*
+parent
+Anyz38z39z310z311z312z313*å
+create_mock mock.mock.MagicProxy.create_mock"
+Any*6
+self,
+mock.mock.MagicProxy"mock.mock.MagicProxyz38z39z310z311z312z313*Ä
+__get__mock.mock.MagicProxy.__get__"
+Any*6
+self,
+mock.mock.MagicProxy"mock.mock.MagicProxy*
+obj
+Any*h
+_type[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313j38j39j310j311j312j313r[
+namemock.mock.MagicProxy.name
+builtins.str"builtins.str*38*39*310*311*312*313rJ
+parentmock.mock.MagicProxy.parent
+Any*38*39*310*311*312*313À
+_ANYmock.mock._ANY"builtins.object*¡
+__eq__mock.mock._ANY.__eq__":
+Literal[builtins.bool]	
+builtins.bool"builtins.bool*" 
+mock.mock._ANY"mock.mock._ANY*$"
+builtins.object"builtins.objectz38z39z310z311z312z313*¡
+__ne__mock.mock._ANY.__ne__":
+Literal[builtins.bool]	
+builtins.bool"builtins.bool*" 
+mock.mock._ANY"mock.mock._ANY*$"
+builtins.object"builtins.objectz38z39z310z311z312z313j38j39j310j311j312j313ú
+
+_SpecStatemock.mock._SpecState"builtins.object*à
+__init__mock.mock._SpecState.__init__"
+None*6
+self,
+mock.mock._SpecState"mock.mock._SpecState*
+spec
+Any*
+spec_set
+Any *i
+parent[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *g
+name[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *f
+ids[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *
+instance
+Any z38z39z310z311z312z313j38j39j310j311j312j313rF
+specmock.mock._SpecState.spec
+Any*38*39*310*311*312*313rD
+idsmock.mock._SpecState.ids
+Any*38*39*310*311*312*313rN
+spec_setmock.mock._SpecState.spec_set
+Any*38*39*310*311*312*313rJ
+parentmock.mock._SpecState.parent
+Any*38*39*310*311*312*313rN
+instancemock.mock._SpecState.instance
+Any*38*39*310*311*312*313rF
+namemock.mock._SpecState.name
+Any*38*39*310*311*312*313£
+PropertyMockmock.mock.PropertyMock"mock.mock.Mock*ö
+__get__mock.mock.PropertyMock.__get__"i
+mock.mock.PropertyMock.Self0
+mock.mock.PropertyMock"mock.mock.PropertyMock"mock.mock.PropertyMock*s
+selfi
+mock.mock.PropertyMock.Self0
+mock.mock.PropertyMock"mock.mock.PropertyMock"mock.mock.PropertyMock*N
+objE
+mock.mock._T"
+builtins.object"builtins.object"builtins.object*¢
+obj_typeë
+Union[Type[mock.mock._T],None]c
+Type[mock.mock._T]E
+mock.mock._T"
+builtins.object"builtins.object"builtins.object"type
+None z38z39z310z311z312z313*±
+__set__mock.mock.PropertyMock.__set__"
+None*:
+self0
+mock.mock.PropertyMock"mock.mock.PropertyMock*
+obj
+Any*
+value
+Anyz38z39z310z311z312z313j38j39j310j311j312j313Ø
+create_autospecmock.mock.create_autospec"
+Any*
+spec
+Any*
+spec_set
+Any *
+instance
+Any *j
+_parent[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *h
+_name[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *,
+unsafe
+builtins.bool"builtins.bool *
+kwargs
+Anyz38z39z310z311z312z313»
+	mock_openmock.mock.mock_open"
+Any*g
+mock[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *
+	read_data
+Any z38z39z310z311z312z313O
+sealmock.mock.seal"
+None*
+mock
+Anyz38z39z310z311z312z313*°
+__annotations__mock.mock.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*À
+__all__mock.mock.__all__ê
+…Tuple[builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*38*39*310*311*312*313*^
+
+FILTER_DIRmock.mock.FILTER_DIR
+builtins.bool"builtins.bool*38*39*310*311*312*313*f
+sentinelmock.mock.sentinel*
+mock.mock._Sentinel"mock.mock._Sentinel*38*39*310*311*312*313*p
+DEFAULTmock.mock.DEFAULT6
+mock.mock._SentinelObject"mock.mock._SentinelObject*38*39*310*311*312*313*V
+callmock.mock.call"
+mock.mock._Call"mock.mock._Call*38*39*310*311*312*313*^
+patchmock.mock.patch(
+mock.mock._patcher"mock.mock._patcher*38*39*310*311*312*313*9
+ANYmock.mock.ANY
+Any*38*39*310*311*312*313

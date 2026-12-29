@@ -1,0 +1,39 @@
+
+&torchvision.models.segmentation._utilsÖ
+_SimpleSegmentationModel?torchvision.models.segmentation._utils._SimpleSegmentationModel"torch.nn.modules.module.Module*£
+__init__Htorchvision.models.segmentation._utils._SimpleSegmentationModel.__init__"
+None*ç
+selfÇ
+?torchvision.models.segmentation._utils._SimpleSegmentationModel"?torchvision.models.segmentation._utils._SimpleSegmentationModel*N
+backbone@
+torch.nn.modules.module.Module"torch.nn.modules.module.Module*P
+
+classifier@
+torch.nn.modules.module.Module"torch.nn.modules.module.Module*ê
+aux_classifierz
+*Union[torch.nn.modules.module.Module,None]@
+torch.nn.modules.module.Module"torch.nn.modules.module.Module
+None *À
+forwardGtorchvision.models.segmentation._utils._SimpleSegmentationModel.forward"W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*ç
+selfÇ
+?torchvision.models.segmentation._utils._SimpleSegmentationModel"?torchvision.models.segmentation._utils._SimpleSegmentationModel*
+x
+Anyrg
+__constants__Mtorchvision.models.segmentation._utils._SimpleSegmentationModel.__constants__
+Anyr]
+backboneHtorchvision.models.segmentation._utils._SimpleSegmentationModel.backbone
+Anyra
+
+classifierJtorchvision.models.segmentation._utils._SimpleSegmentationModel.classifier
+Anyri
+aux_classifierNtorchvision.models.segmentation._utils._SimpleSegmentationModel.aux_classifier
+Any*¢
+__annotations__6torchvision.models.segmentation._utils.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*@
+Tensor-torchvision.models.segmentation._utils.Tensor
+Any

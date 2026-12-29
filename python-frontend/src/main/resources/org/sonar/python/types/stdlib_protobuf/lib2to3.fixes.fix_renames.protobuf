@@ -1,0 +1,47 @@
+
+lib2to3.fixes.fix_renamesÅ
+
+FixRenames$lib2to3.fixes.fix_renames.FixRenames"builtins.object*c
+match*lib2to3.fixes.fix_renames.FixRenames.match*
+self*
+nodez38z39z310z311z312z313*â
+	transform.lib2to3.fixes.fix_renames.FixRenames.transform"
+None*V
+selfL
+$lib2to3.fixes.fix_renames.FixRenames"$lib2to3.fixes.fix_renames.FixRenames*
+node
+Any*
+results
+Anyz38z39z310z311z312z313j38j39j310j311j312j313r›
+BM_compatible2lib2to3.fixes.fix_renames.FixRenames.BM_compatible:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool*38*39*310*311*312*313rˆ
+order*lib2to3.fixes.fix_renames.FixRenames.order7
+Literal[builtins.str]	
+builtins.str"builtins.str*38*39*310*311*312*313rq
+PATTERN,lib2to3.fixes.fix_renames.FixRenames.PATTERN
+builtins.str"builtins.str*38*39*310*311*312*313[
+
+alternates$lib2to3.fixes.fix_renames.alternates*
+membersz38z39z310z311z312z313Ä
+build_pattern'lib2to3.fixes.fix_renames.build_pattern"n
+(typing.Generator[builtins.str,None,None]
+builtins.str"builtins.str
+None
+None"typing.Generatorz38z39z310z311z312z313*±
+__annotations__)lib2to3.fixes.fix_renames.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*µ
+MAPPING!lib2to3.fixes.fix_renames.MAPPINGê
+Dbuiltins.dict[builtins.str,builtins.dict[builtins.str,builtins.str]]
+builtins.str"builtins.stru
+(builtins.dict[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"builtins.dict"builtins.dict*38*39*310*311*312*313*–
+LOOKUP lib2to3.fixes.fix_renames.LOOKUPÍ
+<builtins.dict[Tuple[builtins.str,builtins.str],builtins.str]`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str"builtins.dict*38*39*310*311*312*313

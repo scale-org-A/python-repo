@@ -1,0 +1,1066 @@
+
+_astş
+AST_ast.AST"builtins.object*‹
+__init___ast.AST.__init__"
+None*
+self
+_ast.AST"_ast.AST*
+args
+Any*
+kwargs
+Anyz38z39z310z311z312z313j38j39j310j311j312j313r
+_attributes_ast.AST._attributesL
+builtins.tuple[builtins.str]
+builtins.str"builtins.str"builtins.tuple*38*39*310*311*312*313r…
+_fields_ast.AST._fieldsL
+builtins.tuple[builtins.str]
+builtins.str"builtins.str"builtins.tuple*38*39*310*311*312*313rS
+lineno_ast.AST.lineno
+builtins.int"builtins.int*38*39*310*311*312*313r[
+
+col_offset_ast.AST.col_offset
+builtins.int"builtins.int*38*39*310*311*312*313rƒ
+
+end_lineno_ast.AST.end_linenoD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None*38*39*310*311*312*313r‹
+end_col_offset_ast.AST.end_col_offsetD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None*38*39*310*311*312*313r‡
+type_comment_ast.AST.type_commentD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*38*39*310*311*312*313rJ
+__match_args___ast.AST.__match_args__
+Tuple[]*310*311*312*3135
+mod_ast.mod"_ast.ASTj38j39j310j311j312j313E
+type_ignore_ast.type_ignore"_ast.ASTj38j39j310j311j312j313Ê
+
+TypeIgnore_ast.TypeIgnore"_ast.type_ignorej38j39j310j311j312j313rT
+tag_ast.TypeIgnore.tag
+builtins.str"builtins.str*38*39*310*311*312*313r¦
+__match_args___ast.TypeIgnore.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313Ô
+FunctionType_ast.FunctionType"_ast.modj38j39j310j311j312j313r…
+argtypes_ast.FunctionType.argtypesA
+builtins.list[_ast.expr]
+	_ast.expr"	_ast.expr"builtins.list*38*39*310*311*312*313rX
+returns_ast.FunctionType.returns
+	_ast.expr"	_ast.expr*38*39*310*311*312*313r¨
+__match_args__ _ast.FunctionType.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313õ
+Module_ast.Module"_ast.modj38j39j310j311j312j313rw
+body_ast.Module.bodyA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38*39*310*311*312*313r™
+type_ignores_ast.Module.type_ignoresS
+builtins.list[_ast.TypeIgnore]"
+_ast.TypeIgnore"_ast.TypeIgnore"builtins.list*38*39*310*311*312*313r¢
+__match_args___ast.Module.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313Á
+Interactive_ast.Interactive"_ast.modj38j39j310j311j312j313r|
+body_ast.Interactive.bodyA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38*39*310*311*312*313r|
+__match_args___ast.Interactive.__match_args__5
+Tuple[builtins.str]
+builtins.str"builtins.str*310*311*312*313’
+
+Expression_ast.Expression"_ast.modj38j39j310j311j312j313rP
+body_ast.Expression.body
+	_ast.expr"	_ast.expr*38*39*310*311*312*313r{
+__match_args___ast.Expression.__match_args__5
+Tuple[builtins.str]
+builtins.str"builtins.str*310*311*312*3137
+stmt	_ast.stmt"_ast.ASTj38j39j310j311j312j313â
+FunctionDef_ast.FunctionDef"	_ast.stmtj38j39j310j311j312j313rW
+name_ast.FunctionDef.name
+builtins.str"builtins.str*38*39*310*311*312*313r[
+args_ast.FunctionDef.args 
+_ast.arguments"_ast.arguments*38*39*310*311*312*313r|
+body_ast.FunctionDef.bodyA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38*39*310*311*312*313r
+decorator_list_ast.FunctionDef.decorator_listA
+builtins.list[_ast.expr]
+	_ast.expr"	_ast.expr"builtins.list*38*39*310*311*312*313r|
+returns_ast.FunctionDef.returns;
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None*38*39*310*311*312*313rÔ
+__match_args___ast.FunctionDef.__match_args__Œ
+TTuple[builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313Œ
+AsyncFunctionDef_ast.AsyncFunctionDef"	_ast.stmtj38j39j310j311j312j313r\
+name_ast.AsyncFunctionDef.name
+builtins.str"builtins.str*38*39*310*311*312*313r`
+args_ast.AsyncFunctionDef.args 
+_ast.arguments"_ast.arguments*38*39*310*311*312*313r
+body_ast.AsyncFunctionDef.bodyA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38*39*310*311*312*313r•
+decorator_list$_ast.AsyncFunctionDef.decorator_listA
+builtins.list[_ast.expr]
+	_ast.expr"	_ast.expr"builtins.list*38*39*310*311*312*313r
+returns_ast.AsyncFunctionDef.returns;
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None*38*39*310*311*312*313rÙ
+__match_args__$_ast.AsyncFunctionDef.__match_args__Œ
+TTuple[builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313Ô
+ClassDef_ast.ClassDef"	_ast.stmtj38j39j310j311j312j313rT
+name_ast.ClassDef.name
+builtins.str"builtins.str*38*39*310*311*312*313r{
+bases_ast.ClassDef.basesA
+builtins.list[_ast.expr]
+	_ast.expr"	_ast.expr"builtins.list*38*39*310*311*312*313rŠ
+keywords_ast.ClassDef.keywordsJ
+builtins.list[_ast.keyword]
+_ast.keyword"_ast.keyword"builtins.list*38*39*310*311*312*313ry
+body_ast.ClassDef.bodyA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38*39*310*311*312*313r
+decorator_list_ast.ClassDef.decorator_listA
+builtins.list[_ast.expr]
+	_ast.expr"	_ast.expr"builtins.list*38*39*310*311*312*313r¦
+__match_args___ast.ClassDef.__match_args__á
+GTuple[builtins.str,builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313ª
+Return_ast.Return"	_ast.stmtj38j39j310j311j312j313rs
+value_ast.Return.value;
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None*38*39*310*311*312*313rw
+__match_args___ast.Return.__match_args__5
+Tuple[builtins.str]
+builtins.str"builtins.str*310*311*312*313´
+Delete_ast.Delete"	_ast.stmtj38j39j310j311j312j313r}
+targets_ast.Delete.targetsA
+builtins.list[_ast.expr]
+	_ast.expr"	_ast.expr"builtins.list*38*39*310*311*312*313rw
+__match_args___ast.Delete.__match_args__5
+Tuple[builtins.str]
+builtins.str"builtins.str*310*311*312*313Ü
+Assign_ast.Assign"	_ast.stmtj38j39j310j311j312j313r}
+targets_ast.Assign.targetsA
+builtins.list[_ast.expr]
+	_ast.expr"	_ast.expr"builtins.list*38*39*310*311*312*313rN
+value_ast.Assign.value
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rÎ
+__match_args___ast.Assign.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313
+	AugAssign_ast.AugAssign"	_ast.stmtj38j39j310j311j312j313rÌ
+target_ast.AugAssign.target
+.Union[_ast.Name,_ast.Attribute,_ast.Subscript]
+	_ast.Name"	_ast.Name 
+_ast.Attribute"_ast.Attribute 
+_ast.Subscript"_ast.Subscript*38*39*310*311*312*313rS
+op_ast.AugAssign.op
+_ast.operator"_ast.operator*38*39*310*311*312*313rQ
+value_ast.AugAssign.value
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rÑ
+__match_args___ast.AugAssign.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313À
+	AnnAssign_ast.AnnAssign"	_ast.stmtj38j39j310j311j312j313rÌ
+target_ast.AnnAssign.target
+.Union[_ast.Name,_ast.Attribute,_ast.Subscript]
+	_ast.Name"	_ast.Name 
+_ast.Attribute"_ast.Attribute 
+_ast.Subscript"_ast.Subscript*38*39*310*311*312*313r[
+
+annotation_ast.AnnAssign.annotation
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rv
+value_ast.AnnAssign.value;
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None*38*39*310*311*312*313rY
+simple_ast.AnnAssign.simple
+builtins.int"builtins.int*38*39*310*311*312*313rü
+__match_args___ast.AnnAssign.__match_args__¶
+:Tuple[builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313ä
+For_ast.For"	_ast.stmtj38j39j310j311j312j313rM
+target_ast.For.target
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rI
+iter_ast.For.iter
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rt
+body_ast.For.bodyA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38*39*310*311*312*313rx
+orelse_ast.For.orelseA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38*39*310*311*312*313r¡
+__match_args___ast.For.__match_args__á
+GTuple[builtins.str,builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313‡
+AsyncFor_ast.AsyncFor"	_ast.stmtj38j39j310j311j312j313rR
+target_ast.AsyncFor.target
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rN
+iter_ast.AsyncFor.iter
+	_ast.expr"	_ast.expr*38*39*310*311*312*313ry
+body_ast.AsyncFor.bodyA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38*39*310*311*312*313r}
+orelse_ast.AsyncFor.orelseA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38*39*310*311*312*313r¦
+__match_args___ast.AsyncFor.__match_args__á
+GTuple[builtins.str,builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313Ë
+While
+_ast.While"	_ast.stmtj38j39j310j311j312j313rK
+test_ast.While.test
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rv
+body_ast.While.bodyA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38*39*310*311*312*313rz
+orelse_ast.While.orelseA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38*39*310*311*312*313rÍ
+__match_args___ast.While.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313¹
+If_ast.If"	_ast.stmtj38j39j310j311j312j313rH
+test_ast.If.test
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rs
+body_ast.If.bodyA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38*39*310*311*312*313rw
+orelse_ast.If.orelseA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38*39*310*311*312*313rÊ
+__match_args___ast.If.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313„
+With	_ast.With"	_ast.stmtj38j39j310j311j312j313rƒ
+items_ast.With.itemsM
+builtins.list[_ast.withitem]
+_ast.withitem"_ast.withitem"builtins.list*38*39*310*311*312*313ru
+body_ast.With.bodyA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38*39*310*311*312*313rÌ
+__match_args___ast.With.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313
+	AsyncWith_ast.AsyncWith"	_ast.stmtj38j39j310j311j312j313rˆ
+items_ast.AsyncWith.itemsM
+builtins.list[_ast.withitem]
+_ast.withitem"_ast.withitem"builtins.list*38*39*310*311*312*313rz
+body_ast.AsyncWith.bodyA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38*39*310*311*312*313rÑ
+__match_args___ast.AsyncWith.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313Â
+Raise
+_ast.Raise"	_ast.stmtj38j39j310j311j312j313rn
+exc_ast.Raise.exc;
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None*38*39*310*311*312*313rr
+cause_ast.Raise.cause;
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None*38*39*310*311*312*313r¡
+__match_args___ast.Raise.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313¹
+Try_ast.Try"	_ast.stmtj38j39j310j311j312j313rt
+body_ast.Try.bodyA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38*39*310*311*312*313r—
+handlers_ast.Try.handlers\
+!builtins.list[_ast.ExceptHandler](
+_ast.ExceptHandler"_ast.ExceptHandler"builtins.list*38*39*310*311*312*313rx
+orelse_ast.Try.orelseA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38*39*310*311*312*313r~
+	finalbody_ast.Try.finalbodyA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38*39*310*311*312*313rö
+__match_args___ast.Try.__match_args__¶
+:Tuple[builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313 
+Assert_ast.Assert"	_ast.stmtj38j39j310j311j312j313rL
+test_ast.Assert.test
+	_ast.expr"	_ast.expr*38*39*310*311*312*313ro
+msg_ast.Assert.msg;
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None*38*39*310*311*312*313r¢
+__match_args___ast.Assert.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313³
+Import_ast.Import"	_ast.stmtj38j39j310j311j312j313r|
+names_ast.Import.namesD
+builtins.list[_ast.alias]
+
+_ast.alias"
+_ast.alias"builtins.list*38*39*310*311*312*313rw
+__match_args___ast.Import.__match_args__5
+Tuple[builtins.str]
+builtins.str"builtins.str*310*311*312*313û
+
+ImportFrom_ast.ImportFrom"	_ast.stmtj38j39j310j311j312j313r‚
+module_ast.ImportFrom.moduleD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*38*39*310*311*312*313r€
+names_ast.ImportFrom.namesD
+builtins.list[_ast.alias]
+
+_ast.alias"
+_ast.alias"builtins.list*38*39*310*311*312*313rX
+level_ast.ImportFrom.level
+builtins.int"builtins.int*38*39*310*311*312*313rÒ
+__match_args___ast.ImportFrom.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313º
+Global_ast.Global"	_ast.stmtj38j39j310j311j312j313r‚
+names_ast.Global.namesJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313rw
+__match_args___ast.Global.__match_args__5
+Tuple[builtins.str]
+builtins.str"builtins.str*310*311*312*313Â
+Nonlocal_ast.Nonlocal"	_ast.stmtj38j39j310j311j312j313r„
+names_ast.Nonlocal.namesJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313ry
+__match_args___ast.Nonlocal.__match_args__5
+Tuple[builtins.str]
+builtins.str"builtins.str*310*311*312*313ı
+Expr	_ast.Expr"	_ast.stmtj38j39j310j311j312j313rL
+value_ast.Expr.value
+	_ast.expr"	_ast.expr*38*39*310*311*312*313ru
+__match_args___ast.Expr.__match_args__5
+Tuple[builtins.str]
+builtins.str"builtins.str*310*311*312*3138
+Pass	_ast.Pass"	_ast.stmtj38j39j310j311j312j313:
+Break
+_ast.Break"	_ast.stmtj38j39j310j311j312j313@
+Continue_ast.Continue"	_ast.stmtj38j39j310j311j312j3137
+expr	_ast.expr"_ast.ASTj38j39j310j311j312j313¬
+BoolOp_ast.BoolOp"	_ast.exprj38j39j310j311j312j313rL
+op_ast.BoolOp.op
+_ast.boolop"_ast.boolop*38*39*310*311*312*313r{
+values_ast.BoolOp.valuesA
+builtins.list[_ast.expr]
+	_ast.expr"	_ast.expr"builtins.list*38*39*310*311*312*313r¢
+__match_args___ast.BoolOp.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313÷
+BinOp
+_ast.BinOp"	_ast.exprj38j39j310j311j312j313rK
+left_ast.BinOp.left
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rO
+op_ast.BinOp.op
+_ast.operator"_ast.operator*38*39*310*311*312*313rM
+right_ast.BinOp.right
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rÍ
+__match_args___ast.BinOp.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313Š
+UnaryOp_ast.UnaryOp"	_ast.exprj38j39j310j311j312j313rO
+op_ast.UnaryOp.op
+_ast.unaryop"_ast.unaryop*38*39*310*311*312*313rS
+operand_ast.UnaryOp.operand
+	_ast.expr"	_ast.expr*38*39*310*311*312*313r£
+__match_args___ast.UnaryOp.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313‡
+Lambda_ast.Lambda"	_ast.exprj38j39j310j311j312j313rV
+args_ast.Lambda.args 
+_ast.arguments"_ast.arguments*38*39*310*311*312*313rL
+body_ast.Lambda.body
+	_ast.expr"	_ast.expr*38*39*310*311*312*313r¢
+__match_args___ast.Lambda.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313õ
+IfExp
+_ast.IfExp"	_ast.exprj38j39j310j311j312j313rK
+test_ast.IfExp.test
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rK
+body_ast.IfExp.body
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rO
+orelse_ast.IfExp.orelse
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rÍ
+__match_args___ast.IfExp.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313ÿ
+Dict	_ast.Dict"	_ast.exprj38j39j310j311j312j313r¦
+keys_ast.Dict.keysr
+$builtins.list[Union[_ast.expr,None]];
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None"builtins.list*38*39*310*311*312*313ry
+values_ast.Dict.valuesA
+builtins.list[_ast.expr]
+	_ast.expr"	_ast.expr"builtins.list*38*39*310*311*312*313r 
+__match_args___ast.Dict.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313¢
+Set_ast.Set"	_ast.exprj38j39j310j311j312j313rt
+elts_ast.Set.eltsA
+builtins.list[_ast.expr]
+	_ast.expr"	_ast.expr"builtins.list*38*39*310*311*312*313rt
+__match_args___ast.Set.__match_args__5
+Tuple[builtins.str]
+builtins.str"builtins.str*310*311*312*313Ø
+ListComp_ast.ListComp"	_ast.exprj38j39j310j311j312j313rL
+elt_ast.ListComp.elt
+	_ast.expr"	_ast.expr*38*39*310*311*312*313r 
+
+generators_ast.ListComp.generators\
+!builtins.list[_ast.comprehension](
+_ast.comprehension"_ast.comprehension"builtins.list*38*39*310*311*312*313r¤
+__match_args___ast.ListComp.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313Ó
+SetComp_ast.SetComp"	_ast.exprj38j39j310j311j312j313rK
+elt_ast.SetComp.elt
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rŸ
+
+generators_ast.SetComp.generators\
+!builtins.list[_ast.comprehension](
+_ast.comprehension"_ast.comprehension"builtins.list*38*39*310*311*312*313r£
+__match_args___ast.SetComp.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313Ö
+DictComp_ast.DictComp"	_ast.exprj38j39j310j311j312j313rL
+key_ast.DictComp.key
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rP
+value_ast.DictComp.value
+	_ast.expr"	_ast.expr*38*39*310*311*312*313r 
+
+generators_ast.DictComp.generators\
+!builtins.list[_ast.comprehension](
+_ast.comprehension"_ast.comprehension"builtins.list*38*39*310*311*312*313rĞ
+__match_args___ast.DictComp.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313ì
+GeneratorExp_ast.GeneratorExp"	_ast.exprj38j39j310j311j312j313rP
+elt_ast.GeneratorExp.elt
+	_ast.expr"	_ast.expr*38*39*310*311*312*313r¤
+
+generators_ast.GeneratorExp.generators\
+!builtins.list[_ast.comprehension](
+_ast.comprehension"_ast.comprehension"builtins.list*38*39*310*311*312*313r¨
+__match_args__ _ast.GeneratorExp.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313
+Await
+_ast.Await"	_ast.exprj38j39j310j311j312j313rM
+value_ast.Await.value
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rv
+__match_args___ast.Await.__match_args__5
+Tuple[builtins.str]
+builtins.str"builtins.str*310*311*312*313¦
+Yield
+_ast.Yield"	_ast.exprj38j39j310j311j312j313rr
+value_ast.Yield.value;
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None*38*39*310*311*312*313rv
+__match_args___ast.Yield.__match_args__5
+Tuple[builtins.str]
+builtins.str"builtins.str*310*311*312*313‘
+	YieldFrom_ast.YieldFrom"	_ast.exprj38j39j310j311j312j313rQ
+value_ast.YieldFrom.value
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rz
+__match_args___ast.YieldFrom.__match_args__5
+Tuple[builtins.str]
+builtins.str"builtins.str*310*311*312*313ã
+Compare_ast.Compare"	_ast.exprj38j39j310j311j312j313rM
+left_ast.Compare.left
+	_ast.expr"	_ast.expr*38*39*310*311*312*313ry
+ops_ast.Compare.opsD
+builtins.list[_ast.cmpop]
+
+_ast.cmpop"
+_ast.cmpop"builtins.list*38*39*310*311*312*313r†
+comparators_ast.Compare.comparatorsA
+builtins.list[_ast.expr]
+	_ast.expr"	_ast.expr"builtins.list*38*39*310*311*312*313rÏ
+__match_args___ast.Compare.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313Ó
+Call	_ast.Call"	_ast.exprj38j39j310j311j312j313rJ
+func_ast.Call.func
+	_ast.expr"	_ast.expr*38*39*310*311*312*313ru
+args_ast.Call.argsA
+builtins.list[_ast.expr]
+	_ast.expr"	_ast.expr"builtins.list*38*39*310*311*312*313r†
+keywords_ast.Call.keywordsJ
+builtins.list[_ast.keyword]
+_ast.keyword"_ast.keyword"builtins.list*38*39*310*311*312*313rÌ
+__match_args___ast.Call.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313ï
+FormattedValue_ast.FormattedValue"	_ast.exprj38j39j310j311j312j313rV
+value_ast.FormattedValue.value
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rf
+
+conversion_ast.FormattedValue.conversion
+builtins.int"builtins.int*38*39*310*311*312*313r‡
+format_spec_ast.FormattedValue.format_spec;
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None*38*39*310*311*312*313rÖ
+__match_args__"_ast.FormattedValue.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313¾
+	JoinedStr_ast.JoinedStr"	_ast.exprj38j39j310j311j312j313r~
+values_ast.JoinedStr.valuesA
+builtins.list[_ast.expr]
+	_ast.expr"	_ast.expr"builtins.list*38*39*310*311*312*313rz
+__match_args___ast.JoinedStr.__match_args__5
+Tuple[builtins.str]
+builtins.str"builtins.str*310*311*312*313¶
+Constant_ast.Constant"	_ast.exprj38j39j310j311j312j313rA
+value_ast.Constant.value
+Any*38*39*310*311*312*313r|
+kind_ast.Constant.kindD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*38*39*310*311*312*313r9
+s_ast.Constant.s
+Any*38*39*310*311*312*313rĞ
+n_ast.Constant.n
+3Union[builtins.int,builtins.float,builtins.complex]
+builtins.int"builtins.int 
+builtins.float"builtins.float$
+builtins.complex"builtins.complex*38*39*310*311*312*313r¤
+__match_args___ast.Constant.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313’
+	NamedExpr_ast.NamedExpr"	_ast.exprj38j39j310j311j312j313rS
+target_ast.NamedExpr.target
+	_ast.Name"	_ast.Name*38*39*310*311*312*313rQ
+value_ast.NamedExpr.value
+	_ast.expr"	_ast.expr*38*39*310*311*312*313r¥
+__match_args___ast.NamedExpr.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313Ÿ
+	Attribute_ast.Attribute"	_ast.exprj38j39j310j311j312j313rQ
+value_ast.Attribute.value
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rU
+attr_ast.Attribute.attr
+builtins.str"builtins.str*38*39*310*311*312*313r]
+ctx_ast.Attribute.ctx&
+_ast.expr_context"_ast.expr_context*38*39*310*311*312*313rÑ
+__match_args___ast.Attribute.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313!
+slice
+_ast.slice"_ast.ASTj38µ
+Slice
+_ast.Slice"
+_ast.slicej38rZ
+lower_ast.Slice.lower;
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None*38rZ
+upper_ast.Slice.upper;
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None*38rX
+step_ast.Slice.step;
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None*38Ô
+Slice
+_ast.Slice"	_ast.exprj39j310j311j312j313rn
+lower_ast.Slice.lower;
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None*39*310*311*312*313rn
+upper_ast.Slice.upper;
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None*39*310*311*312*313rl
+step_ast.Slice.step;
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None*39*310*311*312*313rÍ
+__match_args___ast.Slice.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313
+ExtSlice_ast.ExtSlice"
+_ast.slicej38rd
+dims_ast.ExtSlice.dimsD
+builtins.list[_ast.slice]
+
+_ast.slice"
+_ast.slice"builtins.list*38Z
+Index
+_ast.Index"
+_ast.slicej38r5
+value_ast.Index.value
+	_ast.expr"	_ast.expr*38Ô
+	Subscript_ast.Subscript"	_ast.exprj38j39j310j311j312j313rQ
+value_ast.Subscript.value
+	_ast.expr"	_ast.expr*38*39*310*311*312*313r;
+slice_ast.Subscript.slice
+
+_ast.slice"
+_ast.slice*38rM
+slice_ast.Subscript.slice
+	_ast.expr"	_ast.expr*39*310*311*312*313r]
+ctx_ast.Subscript.ctx&
+_ast.expr_context"_ast.expr_context*38*39*310*311*312*313rÑ
+__match_args___ast.Subscript.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313’
+Starred_ast.Starred"	_ast.exprj38j39j310j311j312j313rO
+value_ast.Starred.value
+	_ast.expr"	_ast.expr*38*39*310*311*312*313r[
+ctx_ast.Starred.ctx&
+_ast.expr_context"_ast.expr_context*38*39*310*311*312*313r£
+__match_args___ast.Starred.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313ƒ
+Name	_ast.Name"	_ast.exprj38j39j310j311j312j313rL
+id_ast.Name.id
+builtins.str"builtins.str*38*39*310*311*312*313rX
+ctx_ast.Name.ctx&
+_ast.expr_context"_ast.expr_context*38*39*310*311*312*313r 
+__match_args___ast.Name.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313¬
+List	_ast.List"	_ast.exprj38j39j310j311j312j313ru
+elts_ast.List.eltsA
+builtins.list[_ast.expr]
+	_ast.expr"	_ast.expr"builtins.list*38*39*310*311*312*313rX
+ctx_ast.List.ctx&
+_ast.expr_context"_ast.expr_context*38*39*310*311*312*313r 
+__match_args___ast.List.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313¥
+Tuple
+_ast.Tuple"	_ast.exprj38j39j310j311j312j313rv
+elts_ast.Tuple.eltsA
+builtins.list[_ast.expr]
+	_ast.expr"	_ast.expr"builtins.list*38*39*310*311*312*313rY
+ctx_ast.Tuple.ctx&
+_ast.expr_context"_ast.expr_context*38*39*310*311*312*313rr
+dims_ast.Tuple.dimsA
+builtins.list[_ast.expr]
+	_ast.expr"	_ast.expr"builtins.list*39*310*311*312*313r¡
+__match_args___ast.Tuple.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313G
+expr_context_ast.expr_context"_ast.ASTj38j39j310j311j312j313.
+AugLoad_ast.AugLoad"_ast.expr_contextj380
+AugStore_ast.AugStore"_ast.expr_contextj38*
+Param
+_ast.Param"_ast.expr_contextj38
+Suite
+_ast.Suite"_ast.modj38r^
+body_ast.Suite.bodyA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38>
+Del_ast.Del"_ast.expr_contextj38j39j310j311j312j313@
+Load	_ast.Load"_ast.expr_contextj38j39j310j311j312j313B
+Store
+_ast.Store"_ast.expr_contextj38j39j310j311j312j313;
+boolop_ast.boolop"_ast.ASTj38j39j310j311j312j3138
+And_ast.And"_ast.boolopj38j39j310j311j312j3136
+Or_ast.Or"_ast.boolopj38j39j310j311j312j313?
+operator_ast.operator"_ast.ASTj38j39j310j311j312j313:
+Add_ast.Add"_ast.operatorj38j39j310j311j312j313@
+BitAnd_ast.BitAnd"_ast.operatorj38j39j310j311j312j313>
+BitOr
+_ast.BitOr"_ast.operatorj38j39j310j311j312j313@
+BitXor_ast.BitXor"_ast.operatorj38j39j310j311j312j313:
+Div_ast.Div"_ast.operatorj38j39j310j311j312j313D
+FloorDiv_ast.FloorDiv"_ast.operatorj38j39j310j311j312j313@
+LShift_ast.LShift"_ast.operatorj38j39j310j311j312j313:
+Mod_ast.Mod"_ast.operatorj38j39j310j311j312j313<
+Mult	_ast.Mult"_ast.operatorj38j39j310j311j312j313B
+MatMult_ast.MatMult"_ast.operatorj38j39j310j311j312j313:
+Pow_ast.Pow"_ast.operatorj38j39j310j311j312j313@
+RShift_ast.RShift"_ast.operatorj38j39j310j311j312j313:
+Sub_ast.Sub"_ast.operatorj38j39j310j311j312j313=
+unaryop_ast.unaryop"_ast.ASTj38j39j310j311j312j313?
+Invert_ast.Invert"_ast.unaryopj38j39j310j311j312j3139
+Not_ast.Not"_ast.unaryopj38j39j310j311j312j313;
+UAdd	_ast.UAdd"_ast.unaryopj38j39j310j311j312j313;
+USub	_ast.USub"_ast.unaryopj38j39j310j311j312j3139
+cmpop
+_ast.cmpop"_ast.ASTj38j39j310j311j312j3135
+Eq_ast.Eq"
+_ast.cmpopj38j39j310j311j312j3135
+Gt_ast.Gt"
+_ast.cmpopj38j39j310j311j312j3137
+GtE_ast.GtE"
+_ast.cmpopj38j39j310j311j312j3135
+In_ast.In"
+_ast.cmpopj38j39j310j311j312j3135
+Is_ast.Is"
+_ast.cmpopj38j39j310j311j312j313;
+IsNot
+_ast.IsNot"
+_ast.cmpopj38j39j310j311j312j3135
+Lt_ast.Lt"
+_ast.cmpopj38j39j310j311j312j3137
+LtE_ast.LtE"
+_ast.cmpopj38j39j310j311j312j313;
+NotEq
+_ast.NotEq"
+_ast.cmpopj38j39j310j311j312j313;
+NotIn
+_ast.NotIn"
+_ast.cmpopj38j39j310j311j312j313Û
+comprehension_ast.comprehension"_ast.ASTj38j39j310j311j312j313rW
+target_ast.comprehension.target
+	_ast.expr"	_ast.expr*38*39*310*311*312*313rS
+iter_ast.comprehension.iter
+	_ast.expr"	_ast.expr*38*39*310*311*312*313r|
+ifs_ast.comprehension.ifsA
+builtins.list[_ast.expr]
+	_ast.expr"	_ast.expr"builtins.list*38*39*310*311*312*313ra
+is_async_ast.comprehension.is_async
+builtins.int"builtins.int*38*39*310*311*312*313r€
+__match_args__!_ast.comprehension.__match_args__¶
+:Tuple[builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313I
+excepthandler_ast.excepthandler"_ast.ASTj38j39j310j311j312j313©
+ExceptHandler_ast.ExceptHandler"_ast.excepthandlerj38j39j310j311j312j313rx
+type_ast.ExceptHandler.type;
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None*38*39*310*311*312*313r
+name_ast.ExceptHandler.nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*38*39*310*311*312*313r~
+body_ast.ExceptHandler.bodyA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*38*39*310*311*312*313rÕ
+__match_args__!_ast.ExceptHandler.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313õ
+
+	arguments_ast.arguments"_ast.ASTj38j39j310j311j312j313r…
+posonlyargs_ast.arguments.posonlyargs>
+builtins.list[_ast.arg]
+_ast.arg"_ast.arg"builtins.list*38*39*310*311*312*313rw
+args_ast.arguments.args>
+builtins.list[_ast.arg]
+_ast.arg"_ast.arg"builtins.list*38*39*310*311*312*313ru
+vararg_ast.arguments.vararg8
+Union[_ast.arg,None]
+_ast.arg"_ast.arg
+None*38*39*310*311*312*313rƒ
+
+kwonlyargs_ast.arguments.kwonlyargs>
+builtins.list[_ast.arg]
+_ast.arg"_ast.arg"builtins.list*38*39*310*311*312*313r¹
+kw_defaults_ast.arguments.kw_defaultsr
+$builtins.list[Union[_ast.expr,None]];
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None"builtins.list*38*39*310*311*312*313rs
+kwarg_ast.arguments.kwarg8
+Union[_ast.arg,None]
+_ast.arg"_ast.arg
+None*38*39*310*311*312*313r‚
+defaults_ast.arguments.defaultsA
+builtins.list[_ast.expr]
+	_ast.expr"	_ast.expr"builtins.list*38*39*310*311*312*313rı
+__match_args___ast.arguments.__match_args__·
+aTuple[builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313Î
+arg_ast.arg"_ast.ASTj38j39j310j311j312j313rM
+arg_ast.arg.arg
+builtins.str"builtins.str*38*39*310*311*312*313rz
+
+annotation_ast.arg.annotation;
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None*38*39*310*311*312*313rË
+__match_args___ast.arg.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313¯
+keyword_ast.keyword"_ast.ASTj38j39j310j311j312j313ry
+arg_ast.keyword.argD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*38*39*310*311*312*313rO
+value_ast.keyword.value
+	_ast.expr"	_ast.expr*38*39*310*311*312*313r£
+__match_args___ast.keyword.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313¯
+alias
+_ast.alias"_ast.ASTj38j39j310j311j312j313rQ
+name_ast.alias.name
+builtins.str"builtins.str*38*39*310*311*312*313r}
+asname_ast.alias.asnameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*38*39*310*311*312*313r¡
+__match_args___ast.alias.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313Î
+withitem_ast.withitem"_ast.ASTj38j39j310j311j312j313r^
+context_expr_ast.withitem.context_expr
+	_ast.expr"	_ast.expr*38*39*310*311*312*313r…
+optional_vars_ast.withitem.optional_vars;
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None*38*39*310*311*312*313r¤
+__match_args___ast.withitem.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313¦
+Match
+_ast.Match"	_ast.stmtj310j311j312j313r¡
+__match_args___ast.Match.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313rI
+subject_ast.Match.subject
+	_ast.expr"	_ast.expr*310*311*312*313r‚
+cases_ast.Match.casesS
+builtins.list[_ast.match_case]"
+_ast.match_case"_ast.match_case"builtins.list*310*311*312*3135
+pattern_ast.pattern"_ast.ASTj310j311j312j313Ì
+
+match_case_ast.match_case"_ast.ASTj310j311j312j313rÒ
+__match_args___ast.match_case.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313rT
+pattern_ast.match_case.pattern
+_ast.pattern"_ast.pattern*310*311*312*313ro
+guard_ast.match_case.guard;
+Union[_ast.expr,None]
+	_ast.expr"	_ast.expr
+None*310*311*312*313rs
+body_ast.match_case.bodyA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*310*311*312*313ˆ
+
+MatchValue_ast.MatchValue"_ast.patternj310j311j312j313r{
+__match_args___ast.MatchValue.__match_args__5
+Tuple[builtins.str]
+builtins.str"builtins.str*310*311*312*313rJ
+value_ast.MatchValue.value
+	_ast.expr"	_ast.expr*310*311*312*313Ã
+MatchSingleton_ast.MatchSingleton"_ast.patternj310j311j312j313r
+__match_args__"_ast.MatchSingleton.__match_args__5
+Tuple[builtins.str]
+builtins.str"builtins.str*310*311*312*313rø
+value_ast.MatchSingleton.value¿
+9Union[Literal[builtins.bool],Literal[builtins.bool],None]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool
+None*310*311*312*313Ï
+MatchSequence_ast.MatchSequence"_ast.patternj310j311j312j313r~
+__match_args__!_ast.MatchSequence.__match_args__5
+Tuple[builtins.str]
+builtins.str"builtins.str*310*311*312*313r‡
+patterns_ast.MatchSequence.patternsJ
+builtins.list[_ast.pattern]
+_ast.pattern"_ast.pattern"builtins.list*310*311*312*313°
+	MatchStar_ast.MatchStar"_ast.patternj310j311j312j313rz
+__match_args___ast.MatchStar.__match_args__5
+Tuple[builtins.str]
+builtins.str"builtins.str*310*311*312*313ru
+name_ast.MatchStar.nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*310*311*312*313”
+MatchMapping_ast.MatchMapping"_ast.patternj310j311j312j313rÔ
+__match_args__ _ast.MatchMapping.__match_args__‹
+-Tuple[builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313ru
+keys_ast.MatchMapping.keysA
+builtins.list[_ast.expr]
+	_ast.expr"	_ast.expr"builtins.list*310*311*312*313r†
+patterns_ast.MatchMapping.patternsJ
+builtins.list[_ast.pattern]
+_ast.pattern"_ast.pattern"builtins.list*310*311*312*313rx
+rest_ast.MatchMapping.restD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*310*311*312*313¦
+
+MatchClass_ast.MatchClass"_ast.patternj310j311j312j313rı
+__match_args___ast.MatchClass.__match_args__¶
+:Tuple[builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313rF
+cls_ast.MatchClass.cls
+	_ast.expr"	_ast.expr*310*311*312*313r„
+patterns_ast.MatchClass.patternsJ
+builtins.list[_ast.pattern]
+_ast.pattern"_ast.pattern"builtins.list*310*311*312*313r†
+	kwd_attrs_ast.MatchClass.kwd_attrsJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*310*311*312*313rŒ
+kwd_patterns_ast.MatchClass.kwd_patternsJ
+builtins.list[_ast.pattern]
+_ast.pattern"_ast.pattern"builtins.list*310*311*312*313Ï
+MatchAs_ast.MatchAs"_ast.patternj310j311j312j313r£
+__match_args___ast.MatchAs.__match_args__`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str*310*311*312*313ry
+pattern_ast.MatchAs.patternD
+Union[_ast.pattern,None]
+_ast.pattern"_ast.pattern
+None*310*311*312*313rs
+name_ast.MatchAs.nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*310*311*312*313·
+MatchOr_ast.MatchOr"_ast.patternj310j311j312j313rx
+__match_args___ast.MatchOr.__match_args__5
+Tuple[builtins.str]
+builtins.str"builtins.str*310*311*312*313r
+patterns_ast.MatchOr.patternsJ
+builtins.list[_ast.pattern]
+_ast.pattern"_ast.pattern"builtins.list*310*311*312*313
+TryStar_ast.TryStar"	_ast.stmtj311j312j313rõ
+__match_args___ast.TryStar.__match_args__¶
+:Tuple[builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str*311*312*313rk
+body_ast.TryStar.bodyA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*311*312*313r
+handlers_ast.TryStar.handlers\
+!builtins.list[_ast.ExceptHandler](
+_ast.ExceptHandler"_ast.ExceptHandler"builtins.list*311*312*313ro
+orelse_ast.TryStar.orelseA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*311*312*313ru
+	finalbody_ast.TryStar.finalbodyA
+builtins.list[_ast.stmt]
+	_ast.stmt"	_ast.stmt"builtins.list*311*312*313*œ
+__annotations___ast.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*x
+PyCF_ONLY_AST_ast.PyCF_ONLY_AST7
+Literal[builtins.int]	
+builtins.int"builtins.int*38*39*310*311*312*313*‚
+PyCF_TYPE_COMMENTS_ast.PyCF_TYPE_COMMENTS7
+Literal[builtins.int]	
+builtins.int"builtins.int*38*39*310*311*312*313*’
+PyCF_ALLOW_TOP_LEVEL_AWAIT_ast.PyCF_ALLOW_TOP_LEVEL_AWAIT7
+Literal[builtins.int]	
+builtins.int"builtins.int*38*39*310*311*312*313

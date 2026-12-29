@@ -1,0 +1,235 @@
+
+%tensorflow.core.protobuf.snapshot_pb2ç
+SnapshotRecord4tensorflow.core.protobuf.snapshot_pb2.SnapshotRecord"builtins.object*˘
+tensor;tensorflow.core.protobuf.snapshot_pb2.SnapshotRecord.tensor"
+Any*v
+selfl
+4tensorflow.core.protobuf.snapshot_pb2.SnapshotRecord"4tensorflow.core.protobuf.snapshot_pb2.SnapshotRecord0:builtins.property`z38z39z310z311z312z313*◊
+__init__=tensorflow.core.protobuf.snapshot_pb2.SnapshotRecord.__init__"
+None*v
+selfl
+4tensorflow.core.protobuf.snapshot_pb2.SnapshotRecord"4tensorflow.core.protobuf.snapshot_pb2.SnapshotRecord*n
+tensor`
+ Union[typing.Iterable[Any],None]0
+typing.Iterable[Any]
+Any"typing.Iterable
+None z38z39z310z311z312z313*Ø
+
+ClearField?tensorflow.core.protobuf.snapshot_pb2.SnapshotRecord.ClearField"
+None*v
+selfl
+4tensorflow.core.protobuf.snapshot_pb2.SnapshotRecord"4tensorflow.core.protobuf.snapshot_pb2.SnapshotRecord*¡
+
+field_name∞
+4Union[Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z3138j38j39j310j311j312j313rr
+
+DESCRIPTOR?tensorflow.core.protobuf.snapshot_pb2.SnapshotRecord.DESCRIPTOR
+Any*38*39*310*311*312*313rô
+TENSOR_FIELD_NUMBERHtensorflow.core.protobuf.snapshot_pb2.SnapshotRecord.TENSOR_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313Î&
+SnapshotMetadataRecord<tensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord"builtins.object*ê
+dtypeBtensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord.dtype"
+Any*Ü
+self|
+<tensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord"<tensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord0:builtins.property`z38z39z310z311z312z313*Ñ
+__init__Etensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord.__init__"
+None*Ü
+self|
+<tensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord"<tensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord*V
+
+graph_hashD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *R
+run_idD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *^
+creation_timestampD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *S
+versionD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *m
+dtype`
+ Union[typing.Iterable[Any],None]0
+typing.Iterable[Any]
+Any"typing.Iterable
+None *X
+num_elementsD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *X
+	finalizedG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None z38z39z310z311z312z313*≠
+
+ClearFieldGtensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord.ClearField"
+None*Ü
+self|
+<tensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord"<tensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord*¶	
+
+field_nameï	
+»Union[Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z3138j38j39j310j311j312j313rz
+
+DESCRIPTORGtensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord.DESCRIPTOR
+Any*38*39*310*311*312*313r©
+GRAPH_HASH_FIELD_NUMBERTtensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord.GRAPH_HASH_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313r°
+RUN_ID_FIELD_NUMBERPtensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord.RUN_ID_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rπ
+CREATION_TIMESTAMP_FIELD_NUMBER\tensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord.CREATION_TIMESTAMP_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313r£
+VERSION_FIELD_NUMBERQtensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord.VERSION_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rü
+DTYPE_FIELD_NUMBEROtensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord.DTYPE_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313r≠
+NUM_ELEMENTS_FIELD_NUMBERVtensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord.NUM_ELEMENTS_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rß
+FINALIZED_FIELD_NUMBERStensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord.FINALIZED_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rè
+
+graph_hashGtensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord.graph_hash
+builtins.str"builtins.str*38*39*310*311*312*313rá
+run_idCtensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord.run_id
+builtins.str"builtins.str*38*39*310*311*312*313rü
+creation_timestampOtensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord.creation_timestamp
+builtins.int"builtins.int*38*39*310*311*312*313râ
+versionDtensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord.version
+builtins.int"builtins.int*38*39*310*311*312*313rì
+num_elementsItensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord.num_elements
+builtins.int"builtins.int*38*39*310*311*312*313rè
+	finalizedFtensorflow.core.protobuf.snapshot_pb2.SnapshotMetadataRecord.finalized
+builtins.bool"builtins.bool*38*39*310*311*312*313Ñ
+TensorMetadata4tensorflow.core.protobuf.snapshot_pb2.TensorMetadata"builtins.object*Ö
+tensor_shapeAtensorflow.core.protobuf.snapshot_pb2.TensorMetadata.tensor_shape"
+Any*v
+selfl
+4tensorflow.core.protobuf.snapshot_pb2.TensorMetadata"4tensorflow.core.protobuf.snapshot_pb2.TensorMetadata0:builtins.property`z38z39z310z311z312z313*Ç
+__init__=tensorflow.core.protobuf.snapshot_pb2.TensorMetadata.__init__"
+None*v
+selfl
+4tensorflow.core.protobuf.snapshot_pb2.TensorMetadata"4tensorflow.core.protobuf.snapshot_pb2.TensorMetadata*:
+tensor_shape&
+Union[Any,None]
+Any
+None *]
+tensor_size_bytesD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None z38z39z310z311z312z313*¡
+HasField=tensorflow.core.protobuf.snapshot_pb2.TensorMetadata.HasField"
+builtins.bool"builtins.bool*v
+selfl
+4tensorflow.core.protobuf.snapshot_pb2.TensorMetadata"4tensorflow.core.protobuf.snapshot_pb2.TensorMetadata*¡
+
+field_name∞
+4Union[Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z313*’
+
+ClearField?tensorflow.core.protobuf.snapshot_pb2.TensorMetadata.ClearField"
+None*v
+selfl
+4tensorflow.core.protobuf.snapshot_pb2.TensorMetadata"4tensorflow.core.protobuf.snapshot_pb2.TensorMetadata*Á
+
+field_name÷
+bUnion[Literal[builtins.str],Literal[builtins.bytes],Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytes7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z3138j38j39j310j311j312j313rr
+
+DESCRIPTOR?tensorflow.core.protobuf.snapshot_pb2.TensorMetadata.DESCRIPTOR
+Any*38*39*310*311*312*313r•
+TENSOR_SHAPE_FIELD_NUMBERNtensorflow.core.protobuf.snapshot_pb2.TensorMetadata.TENSOR_SHAPE_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rØ
+TENSOR_SIZE_BYTES_FIELD_NUMBERStensorflow.core.protobuf.snapshot_pb2.TensorMetadata.TENSOR_SIZE_BYTES_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313rï
+tensor_size_bytesFtensorflow.core.protobuf.snapshot_pb2.TensorMetadata.tensor_size_bytes
+builtins.int"builtins.int*38*39*310*311*312*313Ô
+SnapshotTensorMetadata<tensorflow.core.protobuf.snapshot_pb2.SnapshotTensorMetadata"builtins.object*§
+tensor_metadataLtensorflow.core.protobuf.snapshot_pb2.SnapshotTensorMetadata.tensor_metadata"
+Any*Ü
+self|
+<tensorflow.core.protobuf.snapshot_pb2.SnapshotTensorMetadata"<tensorflow.core.protobuf.snapshot_pb2.SnapshotTensorMetadata0:builtins.property`z38z39z310z311z312z313*√
+__init__Etensorflow.core.protobuf.snapshot_pb2.SnapshotTensorMetadata.__init__"
+None*Ü
+self|
+<tensorflow.core.protobuf.snapshot_pb2.SnapshotTensorMetadata"<tensorflow.core.protobuf.snapshot_pb2.SnapshotTensorMetadata*¿
+tensor_metadata®
+QUnion[typing.Iterable[tensorflow.core.protobuf.snapshot_pb2.TensorMetadata],None]∆
+Etyping.Iterable[tensorflow.core.protobuf.snapshot_pb2.TensorMetadata]l
+4tensorflow.core.protobuf.snapshot_pb2.TensorMetadata"4tensorflow.core.protobuf.snapshot_pb2.TensorMetadata"typing.Iterable
+None z38z39z310z311z312z313*»
+
+ClearFieldGtensorflow.core.protobuf.snapshot_pb2.SnapshotTensorMetadata.ClearField"
+None*Ü
+self|
+<tensorflow.core.protobuf.snapshot_pb2.SnapshotTensorMetadata"<tensorflow.core.protobuf.snapshot_pb2.SnapshotTensorMetadata*¡
+
+field_name∞
+4Union[Literal[builtins.str],Literal[builtins.bytes]]7
+Literal[builtins.str]	
+builtins.str"builtins.str=
+Literal[builtins.bytes]	 
+builtins.bytes"builtins.bytesz38z39z310z311z312z3138j38j39j310j311j312j313rz
+
+DESCRIPTORGtensorflow.core.protobuf.snapshot_pb2.SnapshotTensorMetadata.DESCRIPTOR
+Any*38*39*310*311*312*313r≥
+TENSOR_METADATA_FIELD_NUMBERYtensorflow.core.protobuf.snapshot_pb2.SnapshotTensorMetadata.TENSOR_METADATA_FIELD_NUMBER
+builtins.int"builtins.int*38*39*310*311*312*313*Ω
+__annotations__5tensorflow.core.protobuf.snapshot_pb2.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*8
+collectionscollections *38*39*310*311*312*313*[
+google,tensorflow.core.protobuf.snapshot_pb2.google
+Any*38*39*310*311*312*313*6
+
+tensorflow
+tensorflow *38*39*310*311*312*313*c
+
+DESCRIPTOR0tensorflow.core.protobuf.snapshot_pb2.DESCRIPTOR
+Any*38*39*310*311*312*313

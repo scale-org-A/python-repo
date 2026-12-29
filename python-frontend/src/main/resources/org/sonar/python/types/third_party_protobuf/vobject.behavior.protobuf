@@ -1,0 +1,94 @@
+
+vobject.behavior∏
+Behaviorvobject.behavior.Behavior"builtins.object*›
+validate"vobject.behavior.Behavior.validate"
+Any*j
+clsa
+Type[vobject.behavior.Behavior]6
+vobject.behavior.Behavior"vobject.behavior.Behavior"type*
+obj
+Any*4
+raiseException
+builtins.bool"builtins.bool *:
+complainUnrecognized
+builtins.bool"builtins.bool 0:builtins.classmethodpz38z39z310z311z312z313*≠
+lineValidate&vobject.behavior.Behavior.lineValidate*
+cls*
+line*
+raiseException*
+complainUnrecognized0:builtins.classmethodpz38z39z310z311z312z313*È
+decode vobject.behavior.Behavior.decode"
+None*j
+clsa
+Type[vobject.behavior.Behavior]6
+vobject.behavior.Behavior"vobject.behavior.Behavior"type*
+line
+Any0:builtins.classmethodpz38z39z310z311z312z313*È
+encode vobject.behavior.Behavior.encode"
+None*j
+clsa
+Type[vobject.behavior.Behavior]6
+vobject.behavior.Behavior"vobject.behavior.Behavior"type*
+line
+Any0:builtins.classmethodpz38z39z310z311z312z313*à
+transformToNative+vobject.behavior.Behavior.transformToNative*
+cls*
+obj0:builtins.classmethodpz38z39z310z311z312z313*Ç
+transformFromNative-vobject.behavior.Behavior.transformFromNative"
+None*j
+clsa
+Type[vobject.behavior.Behavior]6
+vobject.behavior.Behavior"vobject.behavior.Behavior"type*
+obj
+Any0:builtins.classmethodpz38z39z310z311z312z313*ê
+generateImplicitParameters4vobject.behavior.Behavior.generateImplicitParameters"
+None*j
+clsa
+Type[vobject.behavior.Behavior]6
+vobject.behavior.Behavior"vobject.behavior.Behavior"type*
+obj
+Any0:builtins.classmethodpz38z39z310z311z312z313*»
+	serialize#vobject.behavior.Behavior.serialize"
+Any*j
+clsa
+Type[vobject.behavior.Behavior]6
+vobject.behavior.Behavior"vobject.behavior.Behavior"type*
+obj
+Any*
+buf
+Any*
+
+lineLength
+Any*.
+validate
+builtins.bool"builtins.bool 0:builtins.classmethodpz38z39z310z311z312z313*y
+	valueRepr#vobject.behavior.Behavior.valueRepr*
+cls*
+line0:builtins.classmethodpz38z39z310z311z312z313j38j39j310j311j312j313r`
+namevobject.behavior.Behavior.name
+builtins.str"builtins.str*38*39*310*311*312*313rn
+description%vobject.behavior.Behavior.description
+builtins.str"builtins.str*38*39*310*311*312*313rr
+versionString'vobject.behavior.Behavior.versionString
+builtins.str"builtins.str*38*39*310*311*312*313r]
+knownChildren'vobject.behavior.Behavior.knownChildren
+Any*38*39*310*311*312*313rx
+quotedPrintable)vobject.behavior.Behavior.quotedPrintable
+builtins.bool"builtins.bool*38*39*310*311*312*313ra
+defaultBehavior)vobject.behavior.Behavior.defaultBehavior
+Any*38*39*310*311*312*313rl
+	hasNative#vobject.behavior.Behavior.hasNative
+builtins.bool"builtins.bool*38*39*310*311*312*313rp
+isComponent%vobject.behavior.Behavior.isComponent
+builtins.bool"builtins.bool*38*39*310*311*312*313rn
+
+allowGroup$vobject.behavior.Behavior.allowGroup
+builtins.bool"builtins.bool*38*39*310*311*312*313rj
+forceUTC"vobject.behavior.Behavior.forceUTC
+builtins.bool"builtins.bool*38*39*310*311*312*313rU
+	sortFirst#vobject.behavior.Behavior.sortFirst
+Any*38*39*310*311*312*313*®
+__annotations__ vobject.behavior.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

@@ -1,0 +1,98 @@
+
+Xlib.ext.dpmsi
+DPMSGetVersionXlib.ext.dpms.DPMSGetVersion"Xlib.protocol.rq.ReplyRequestj38j39j310j311j312j313c
+DPMSCapableXlib.ext.dpms.DPMSCapable"Xlib.protocol.rq.ReplyRequestj38j39j310j311j312j313k
+DPMSGetTimeoutsXlib.ext.dpms.DPMSGetTimeouts"Xlib.protocol.rq.ReplyRequestj38j39j310j311j312j313f
+DPMSSetTimeoutsXlib.ext.dpms.DPMSSetTimeouts"Xlib.protocol.rq.Requestj38j39j310j311j312j313\
+
+DPMSEnableXlib.ext.dpms.DPMSEnable"Xlib.protocol.rq.Requestj38j39j310j311j312j313^
+DPMSDisableXlib.ext.dpms.DPMSDisable"Xlib.protocol.rq.Requestj38j39j310j311j312j313d
+DPMSForceLevelXlib.ext.dpms.DPMSForceLevel"Xlib.protocol.rq.Requestj38j39j310j311j312j313]
+DPMSInfoXlib.ext.dpms.DPMSInfo"Xlib.protocol.rq.ReplyRequestj38j39j310j311j312j313¾
+get_versionXlib.ext.dpms.get_version"<
+Xlib.ext.dpms.DPMSGetVersion"Xlib.ext.dpms.DPMSGetVersion*¹
+self®
+:Union[Xlib.display.Display,Xlib.xobject.resource.Resource],
+Xlib.display.Display"Xlib.display.Display@
+Xlib.xobject.resource.Resource"Xlib.xobject.resource.Resourcez38z39z310z311z312z313°
+capableXlib.ext.dpms.capable"6
+Xlib.ext.dpms.DPMSCapable"Xlib.ext.dpms.DPMSCapable*¹
+self®
+:Union[Xlib.display.Display,Xlib.xobject.resource.Resource],
+Xlib.display.Display"Xlib.display.Display@
+Xlib.xobject.resource.Resource"Xlib.xobject.resource.Resourcez38z39z310z311z312z313Â
+get_timeoutsXlib.ext.dpms.get_timeouts">
+Xlib.ext.dpms.DPMSGetTimeouts"Xlib.ext.dpms.DPMSGetTimeouts*¹
+self®
+:Union[Xlib.display.Display,Xlib.xobject.resource.Resource],
+Xlib.display.Display"Xlib.display.Display@
+Xlib.xobject.resource.Resource"Xlib.xobject.resource.Resourcez38z39z310z311z312z313×
+set_timeoutsXlib.ext.dpms.set_timeouts">
+Xlib.ext.dpms.DPMSSetTimeouts"Xlib.ext.dpms.DPMSSetTimeouts*¹
+self®
+:Union[Xlib.display.Display,Xlib.xobject.resource.Resource],
+Xlib.display.Display"Xlib.display.Display@
+Xlib.xobject.resource.Resource"Xlib.xobject.resource.Resource*1
+standby_timeout
+builtins.int"builtins.int*1
+suspend_timeout
+builtins.int"builtins.int*-
+off_timeout
+builtins.int"builtins.intz38z39z310z311z312z313¬
+enableXlib.ext.dpms.enable"4
+Xlib.ext.dpms.DPMSEnable"Xlib.ext.dpms.DPMSEnable*¹
+self®
+:Union[Xlib.display.Display,Xlib.xobject.resource.Resource],
+Xlib.display.Display"Xlib.display.Display@
+Xlib.xobject.resource.Resource"Xlib.xobject.resource.Resourcez38z39z310z311z312z313°
+disableXlib.ext.dpms.disable"6
+Xlib.ext.dpms.DPMSDisable"Xlib.ext.dpms.DPMSDisable*¹
+self®
+:Union[Xlib.display.Display,Xlib.xobject.resource.Resource],
+Xlib.display.Display"Xlib.display.Display@
+Xlib.xobject.resource.Resource"Xlib.xobject.resource.Resourcez38z39z310z311z312z313í
+force_levelXlib.ext.dpms.force_level"<
+Xlib.ext.dpms.DPMSForceLevel"Xlib.ext.dpms.DPMSForceLevel*¹
+self®
+:Union[Xlib.display.Display,Xlib.xobject.resource.Resource],
+Xlib.display.Display"Xlib.display.Display@
+Xlib.xobject.resource.Resource"Xlib.xobject.resource.Resource*-
+power_level
+builtins.int"builtins.intz38z39z310z311z312z313¤
+infoXlib.ext.dpms.info"0
+Xlib.ext.dpms.DPMSInfo"Xlib.ext.dpms.DPMSInfo*¹
+self®
+:Union[Xlib.display.Display,Xlib.xobject.resource.Resource],
+Xlib.display.Display"Xlib.display.Display@
+Xlib.xobject.resource.Resource"Xlib.xobject.resource.Resourcez38z39z310z311z312z313§
+initXlib.ext.dpms.init"
+None*6
+disp,
+Xlib.display.Display"Xlib.display.Display*-
+_info"
+builtins.object"builtins.objectz38z39z310z311z312z313*¥
+__annotations__Xlib.ext.dpms.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*Z
+extnameXlib.ext.dpms.extname
+builtins.str"builtins.str*38*39*310*311*312*313*`
+
+DPMSModeOnXlib.ext.dpms.DPMSModeOn
+builtins.int"builtins.int*38*39*310*311*312*313*j
+DPMSModeStandbyXlib.ext.dpms.DPMSModeStandby
+builtins.int"builtins.int*38*39*310*311*312*313*j
+DPMSModeSuspendXlib.ext.dpms.DPMSModeSuspend
+builtins.int"builtins.int*38*39*310*311*312*313*b
+DPMSModeOffXlib.ext.dpms.DPMSModeOff
+builtins.int"builtins.int*38*39*310*311*312*313*“
+DPMSPowerLevelXlib.ext.dpms.DPMSPowerLevelÆ
+^Tuple[Literal[builtins.int],Literal[builtins.int],Literal[builtins.int],Literal[builtins.int]]7
+Literal[builtins.int]	
+builtins.int"builtins.int7
+Literal[builtins.int]	
+builtins.int"builtins.int7
+Literal[builtins.int]	
+builtins.int"builtins.int7
+Literal[builtins.int]	
+builtins.int"builtins.int*38*39*310*311*312*313

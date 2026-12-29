@@ -1,0 +1,157 @@
+
+ pika.adapters.asyncio_connectionÆ
+AsyncioConnection2pika.adapters.asyncio_connection.AsyncioConnection",pika.adapters.base_connection.BaseConnection*¡	
+__init__;pika.adapters.asyncio_connection.AsyncioConnection.__init__"
+None*ä
+selfÙ
+7pika.adapters.asyncio_connection.AsyncioConnection.Selfh
+2pika.adapters.asyncio_connection.AsyncioConnection"2pika.adapters.asyncio_connection.AsyncioConnection"2pika.adapters.asyncio_connection.AsyncioConnection*€
+
+parametersn
+&Union[pika.connection.Parameters,None]8
+pika.connection.Parameters"pika.connection.Parameters
+None *Ÿ
+on_open_callback†
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None *¥
+on_open_error_callback†
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None * 
+on_close_callback†
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None *–
+custom_ioloop€
+,Union[asyncio.events.AbstractEventLoop,None]D
+ asyncio.events.AbstractEventLoop" asyncio.events.AbstractEventLoop
+None *B
+internal_connection_workflow
+builtins.bool"builtins.bool z38z39z310z311z312z313*Ž
+create_connectionDpika.adapters.asyncio_connection.AsyncioConnection.create_connection"
+Any*¶
+cls¬
+8Type[pika.adapters.asyncio_connection.AsyncioConnection]h
+2pika.adapters.asyncio_connection.AsyncioConnection"2pika.adapters.asyncio_connection.AsyncioConnection"type*
+connection_configs
+Any*
+on_done
+Any*–
+custom_ioloop€
+,Union[asyncio.events.AbstractEventLoop,None]D
+ asyncio.events.AbstractEventLoop" asyncio.events.AbstractEventLoop
+None *k
+workflow[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None 0:builtins.classmethodpz38z39z310z311z312z313j38j39j310j311j312j313Ú
+_AsyncioIOServicesAdapter:pika.adapters.asyncio_connection._AsyncioIOServicesAdapter";pika.adapters.utils.io_services_utils.SocketConnectionMixin">pika.adapters.utils.io_services_utils.StreamingConnectionMixin"5pika.adapters.utils.nbio_interface.AbstractIOServices"Apika.adapters.utils.nbio_interface.AbstractFileDescriptorServices*ã
+__init__Cpika.adapters.asyncio_connection._AsyncioIOServicesAdapter.__init__"
+None*‚
+selfx
+:pika.adapters.asyncio_connection._AsyncioIOServicesAdapter":pika.adapters.asyncio_connection._AsyncioIOServicesAdapter*g
+loop[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*‡
+get_native_ioloopLpika.adapters.asyncio_connection._AsyncioIOServicesAdapter.get_native_ioloop*
+selfz38z39z310z311z312z313*ô
+close@pika.adapters.asyncio_connection._AsyncioIOServicesAdapter.close"
+None*‚
+selfx
+:pika.adapters.asyncio_connection._AsyncioIOServicesAdapter":pika.adapters.asyncio_connection._AsyncioIOServicesAdapterz38z39z310z311z312z313*ð
+run>pika.adapters.asyncio_connection._AsyncioIOServicesAdapter.run"
+None*‚
+selfx
+:pika.adapters.asyncio_connection._AsyncioIOServicesAdapter":pika.adapters.asyncio_connection._AsyncioIOServicesAdapterz38z39z310z311z312z313*ò
+stop?pika.adapters.asyncio_connection._AsyncioIOServicesAdapter.stop"
+None*‚
+selfx
+:pika.adapters.asyncio_connection._AsyncioIOServicesAdapter":pika.adapters.asyncio_connection._AsyncioIOServicesAdapterz38z39z310z311z312z313*¯
+add_callback_threadsafeRpika.adapters.asyncio_connection._AsyncioIOServicesAdapter.add_callback_threadsafe"
+None*‚
+selfx
+:pika.adapters.asyncio_connection._AsyncioIOServicesAdapter":pika.adapters.asyncio_connection._AsyncioIOServicesAdapter*
+callback
+Anyz38z39z310z311z312z313*’
+
+call_laterEpika.adapters.asyncio_connection._AsyncioIOServicesAdapter.call_later*
+self*	
+delay*
+callbackz38z39z310z311z312z313*ë
+getaddrinfoFpika.adapters.asyncio_connection._AsyncioIOServicesAdapter.getaddrinfo"
+Any*‚
+selfx
+:pika.adapters.asyncio_connection._AsyncioIOServicesAdapter":pika.adapters.asyncio_connection._AsyncioIOServicesAdapter*
+host
+Any*
+port
+Any*
+on_done
+Any**
+family
+builtins.int"builtins.int *,
+socktype
+builtins.int"builtins.int *)
+proto
+builtins.int"builtins.int *)
+flags
+builtins.int"builtins.int z38z39z310z311z312z313*©
+
+set_readerEpika.adapters.asyncio_connection._AsyncioIOServicesAdapter.set_reader"
+None*‚
+selfx
+:pika.adapters.asyncio_connection._AsyncioIOServicesAdapter":pika.adapters.asyncio_connection._AsyncioIOServicesAdapter*
+fd
+Any*
+on_readable
+Anyz38z39z310z311z312z313*‡
+remove_readerHpika.adapters.asyncio_connection._AsyncioIOServicesAdapter.remove_reader*
+self*
+fdz38z39z310z311z312z313*©
+
+set_writerEpika.adapters.asyncio_connection._AsyncioIOServicesAdapter.set_writer"
+None*‚
+selfx
+:pika.adapters.asyncio_connection._AsyncioIOServicesAdapter":pika.adapters.asyncio_connection._AsyncioIOServicesAdapter*
+fd
+Any*
+on_writable
+Anyz38z39z310z311z312z313*‡
+remove_writerHpika.adapters.asyncio_connection._AsyncioIOServicesAdapter.remove_writer*
+self*
+fdz38z39z310z311z312z313j38j39j310j311j312j313Ï
+_TimerHandle-pika.adapters.asyncio_connection._TimerHandle"9pika.adapters.utils.nbio_interface.AbstractTimerReference*ç
+__init__6pika.adapters.asyncio_connection._TimerHandle.__init__"
+None*h
+self^
+-pika.adapters.asyncio_connection._TimerHandle"-pika.adapters.asyncio_connection._TimerHandle*
+handle
+Anyz38z39z310z311z312z313*Î
+cancel4pika.adapters.asyncio_connection._TimerHandle.cancel"
+None*h
+self^
+-pika.adapters.asyncio_connection._TimerHandle"-pika.adapters.asyncio_connection._TimerHandlez38z39z310z311z312z313j38j39j310j311j312j313¡
+_AsyncioIOReference4pika.adapters.asyncio_connection._AsyncioIOReference"6pika.adapters.utils.nbio_interface.AbstractIOReference*’
+__init__=pika.adapters.asyncio_connection._AsyncioIOReference.__init__"
+None*v
+selfl
+4pika.adapters.asyncio_connection._AsyncioIOReference"4pika.adapters.asyncio_connection._AsyncioIOReference*
+future
+Any*
+on_done
+Anyz38z39z310z311z312z313*k
+cancel;pika.adapters.asyncio_connection._AsyncioIOReference.cancel*
+selfz38z39z310z311z312z313j38j39j310j311j312j313*¸
+__annotations__0pika.adapters.asyncio_connection.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*o
+LOGGER'pika.adapters.asyncio_connection.LOGGER 
+logging.Logger"logging.Logger*38*39*310*311*312*313

@@ -1,0 +1,60 @@
+
+%aws_xray_sdk.core.models.trace_headerŠ
+TraceHeader1aws_xray_sdk.core.models.trace_header.TraceHeader"builtins.object*þ
+__init__:aws_xray_sdk.core.models.trace_header.TraceHeader.__init__"
+None*p
+selff
+1aws_xray_sdk.core.models.trace_header.TraceHeader"1aws_xray_sdk.core.models.trace_header.TraceHeader*P
+rootD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *R
+parentD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *V
+sampledG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *Ÿ
+data’
++Union[builtins.dict[builtins.str,Any],None]W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict
+None z38z39z310z311z312z313*¢
+from_header_strAaws_xray_sdk.core.models.trace_header.TraceHeader.from_header_str"Õ
+6aws_xray_sdk.core.models.trace_header.TraceHeader.Selff
+1aws_xray_sdk.core.models.trace_header.TraceHeader"1aws_xray_sdk.core.models.trace_header.TraceHeader"1aws_xray_sdk.core.models.trace_header.TraceHeader*¨
+clsž
+<Type[aws_xray_sdk.core.models.trace_header.TraceHeader.Self]Õ
+6aws_xray_sdk.core.models.trace_header.TraceHeader.Selff
+1aws_xray_sdk.core.models.trace_header.TraceHeader"1aws_xray_sdk.core.models.trace_header.TraceHeader"1aws_xray_sdk.core.models.trace_header.TraceHeader"type*
+header
+Any0:builtins.classmethodpz38z39z310z311z312z313*v
+to_header_str?aws_xray_sdk.core.models.trace_header.TraceHeader.to_header_str*
+selfz38z39z310z311z312z313*{
+root6aws_xray_sdk.core.models.trace_header.TraceHeader.root*
+self0:builtins.property`z38z39z310z311z312z313*
+parent8aws_xray_sdk.core.models.trace_header.TraceHeader.parent*
+self0:builtins.property`z38z39z310z311z312z313*
+sampled9aws_xray_sdk.core.models.trace_header.TraceHeader.sampled*
+self0:builtins.property`z38z39z310z311z312z313*{
+data6aws_xray_sdk.core.models.trace_header.TraceHeader.data*
+self0:builtins.property`z38z39z310z311z312z313j38j39j310j311j312j313*½
+__annotations__5aws_xray_sdk.core.models.trace_header.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*U
+log)aws_xray_sdk.core.models.trace_header.log
+Any*38*39*310*311*312*313*l
+ROOT*aws_xray_sdk.core.models.trace_header.ROOT
+builtins.str"builtins.str*38*39*310*311*312*313*p
+PARENT,aws_xray_sdk.core.models.trace_header.PARENT
+builtins.str"builtins.str*38*39*310*311*312*313*p
+SAMPLE,aws_xray_sdk.core.models.trace_header.SAMPLE
+builtins.str"builtins.str*38*39*310*311*312*313*l
+SELF*aws_xray_sdk.core.models.trace_header.SELF
+builtins.str"builtins.str*38*39*310*311*312*313*„
+HEADER_DELIMITER6aws_xray_sdk.core.models.trace_header.HEADER_DELIMITER
+builtins.str"builtins.str*38*39*310*311*312*313

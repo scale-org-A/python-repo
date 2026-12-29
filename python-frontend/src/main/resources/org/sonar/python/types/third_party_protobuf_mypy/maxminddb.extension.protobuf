@@ -1,0 +1,130 @@
+
+maxminddb.extensionT
+InvalidDatabaseError%maxminddb.errors.InvalidDatabaseError"builtins.RuntimeErrorÎ
+Readermaxminddb.extension.Reader"builtins.object*´
+__init__#maxminddb.extension.Reader.__init__"
+None*B
+self8
+maxminddb.extension.Reader"maxminddb.extension.Reader*Š
+databaseû
+AUnion[typing.AnyStr,builtins.int,os.PathLike[Any],typing.IO[Any]]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object
+builtins.int"builtins.int(
+os.PathLike[Any]
+Any"os.PathLike$
+typing.IO[Any]
+Any"	typing.IO*(
+mode
+builtins.int"builtins.int *w
+close maxminddb.extension.Reader.close"
+None*B
+self8
+maxminddb.extension.Reader"maxminddb.extension.Reader*§
+getmaxminddb.extension.Reader.get"æ
+‹Union[TypeAlias[Union[typing.AnyStr,builtins.bool,builtins.float,builtins.int]],maxminddb.types.RecordList,maxminddb.types.RecordDict,None]Õ
+ITypeAlias[Union[typing.AnyStr,builtins.bool,builtins.float,builtins.int]]ê
+>Union[typing.AnyStr,builtins.bool,builtins.float,builtins.int]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object
+builtins.bool"builtins.bool 
+builtins.float"builtins.float
+builtins.int"builtins.int"maxminddb.types.Primitive8
+maxminddb.types.RecordList"maxminddb.types.RecordList8
+maxminddb.types.RecordDict"maxminddb.types.RecordDict
+None*B
+self8
+maxminddb.extension.Reader"maxminddb.extension.Reader*Ò
+
+ip_addressÁ
+?Union[builtins.str,ipaddress.IPv6Address,ipaddress.IPv4Address]
+builtins.str"builtins.str.
+ipaddress.IPv6Address"ipaddress.IPv6Address.
+ipaddress.IPv4Address"ipaddress.IPv4Address*Œ	
+get_with_prefix_len.maxminddb.extension.Reader.get_with_prefix_len"«
+ŸTuple[Union[TypeAlias[Union[typing.AnyStr,builtins.bool,builtins.float,builtins.int]],maxminddb.types.RecordList,maxminddb.types.RecordDict,None],builtins.int]æ
+‹Union[TypeAlias[Union[typing.AnyStr,builtins.bool,builtins.float,builtins.int]],maxminddb.types.RecordList,maxminddb.types.RecordDict,None]Õ
+ITypeAlias[Union[typing.AnyStr,builtins.bool,builtins.float,builtins.int]]ê
+>Union[typing.AnyStr,builtins.bool,builtins.float,builtins.int]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object
+builtins.bool"builtins.bool 
+builtins.float"builtins.float
+builtins.int"builtins.int"maxminddb.types.Primitive8
+maxminddb.types.RecordList"maxminddb.types.RecordList8
+maxminddb.types.RecordDict"maxminddb.types.RecordDict
+None
+builtins.int"builtins.int*B
+self8
+maxminddb.extension.Reader"maxminddb.extension.Reader*Ò
+
+ip_addressÁ
+?Union[builtins.str,ipaddress.IPv6Address,ipaddress.IPv4Address]
+builtins.str"builtins.str.
+ipaddress.IPv6Address"ipaddress.IPv6Address.
+ipaddress.IPv4Address"ipaddress.IPv4Address*±
+metadata#maxminddb.extension.Reader.metadata"<
+maxminddb.extension.Metadata"maxminddb.extension.Metadata*B
+self8
+maxminddb.extension.Reader"maxminddb.extension.Reader*§
+	__enter__$maxminddb.extension.Reader.__enter__"8
+maxminddb.extension.Reader"maxminddb.extension.Reader*:8
+maxminddb.extension.Reader"maxminddb.extension.Reader*‚
+__exit__#maxminddb.extension.Reader.__exit__"
+None*:8
+maxminddb.extension.Reader"maxminddb.extension.Reader*
+AnyrK
+closed!maxminddb.extension.Reader.closed
+builtins.bool"builtins.boolŒ
+Metadatamaxminddb.extension.Metadata"builtins.object*²
+
+node_count'maxminddb.extension.Metadata.node_count"
+builtins.int"builtins.int*F
+self<
+maxminddb.extension.Metadata"maxminddb.extension.Metadata0:builtins.property`*´
+record_size(maxminddb.extension.Metadata.record_size"
+builtins.int"builtins.int*F
+self<
+maxminddb.extension.Metadata"maxminddb.extension.Metadata0:builtins.property`*²
+
+ip_version'maxminddb.extension.Metadata.ip_version"
+builtins.int"builtins.int*F
+self<
+maxminddb.extension.Metadata"maxminddb.extension.Metadata0:builtins.property`*¸
+database_type*maxminddb.extension.Metadata.database_type"
+builtins.str"builtins.str*F
+self<
+maxminddb.extension.Metadata"maxminddb.extension.Metadata0:builtins.property`*â
+	languages&maxminddb.extension.Metadata.languages"N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence*F
+self<
+maxminddb.extension.Metadata"maxminddb.extension.Metadata0:builtins.property`*Ô
+binary_format_major_version8maxminddb.extension.Metadata.binary_format_major_version"
+builtins.int"builtins.int*F
+self<
+maxminddb.extension.Metadata"maxminddb.extension.Metadata0:builtins.property`*Ô
+binary_format_minor_version8maxminddb.extension.Metadata.binary_format_minor_version"
+builtins.int"builtins.int*F
+self<
+maxminddb.extension.Metadata"maxminddb.extension.Metadata0:builtins.property`*´
+build_epoch(maxminddb.extension.Metadata.build_epoch"
+builtins.int"builtins.int*F
+self<
+maxminddb.extension.Metadata"maxminddb.extension.Metadata0:builtins.property`*
+description(maxminddb.extension.Metadata.description"w
+)typing.Mapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.Mapping*F
+self<
+maxminddb.extension.Metadata"maxminddb.extension.Metadata0:builtins.property`*˜
+__init__%maxminddb.extension.Metadata.__init__"
+None*F
+self<
+maxminddb.extension.Metadata"maxminddb.extension.Metadata*
+kwargs
+Any*
+__annotations__#maxminddb.extension.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict

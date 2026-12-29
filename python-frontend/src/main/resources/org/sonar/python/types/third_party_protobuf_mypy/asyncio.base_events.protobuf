@@ -1,0 +1,986 @@
+
+asyncio.base_eventsÄ
+Serverasyncio.base_events.Server"asyncio.events.AbstractServer*á
+__init__#asyncio.base_events.Server.__init__"
+None*B
+self8
+asyncio.base_events.Server"asyncio.base_events.Server*N
+loopD
+ asyncio.events.AbstractEventLoop" asyncio.events.AbstractEventLoop*^
+socketsQ
+typing.Iterable[socket.socket]
+socket.socket"socket.socket"typing.Iterable*¸
+protocol_factory¡
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"$asyncio.base_events._ProtocolFactory*ä
+ssl_contextÒ
+3TypeAlias[Union[builtins.bool,None,ssl.SSLContext]]x
+(Union[builtins.bool,None,ssl.SSLContext]
+builtins.bool"builtins.bool
+None 
+ssl.SSLContext"ssl.SSLContext"asyncio.base_events._SSLContext*)
+backlog
+builtins.int"builtins.int*e
+ssl_handshake_timeoutJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None*¹
+get_loop#asyncio.base_events.Server.get_loop"D
+ asyncio.events.AbstractEventLoop" asyncio.events.AbstractEventLoop*B
+self8
+asyncio.base_events.Server"asyncio.base_events.Server*—
+
+is_serving%asyncio.base_events.Server.is_serving"
+builtins.bool"builtins.bool*B
+self8
+asyncio.base_events.Server"asyncio.base_events.Server*Ï
+start_serving(asyncio.base_events.Server.start_serving"N
+typing.Coroutine[Any,Any,None]
+Any
+Any
+None"typing.Coroutine*B
+self8
+asyncio.base_events.Server"asyncio.base_events.ServerH*Ï
+serve_forever(asyncio.base_events.Server.serve_forever"N
+typing.Coroutine[Any,Any,None]
+Any
+Any
+None"typing.Coroutine*B
+self8
+asyncio.base_events.Server"asyncio.base_events.ServerH*Ù
+sockets"asyncio.base_events.Server.sockets"O
+builtins.tuple[socket.socket]
+socket.socket"socket.socket"builtins.tuple*B
+self8
+asyncio.base_events.Server"asyncio.base_events.Server0:builtins.property`*w
+close asyncio.base_events.Server.close"
+None*B
+self8
+asyncio.base_events.Server"asyncio.base_events.Server*Ë
+wait_closed&asyncio.base_events.Server.wait_closed"N
+typing.Coroutine[Any,Any,None]
+Any
+Any
+None"typing.Coroutine*B
+self8
+asyncio.base_events.Server"asyncio.base_events.ServerH‚ÿ
+BaseEventLoop!asyncio.base_events.BaseEventLoop" asyncio.events.AbstractEventLoop*˜
+run_forever-asyncio.base_events.BaseEventLoop.run_forever"
+None*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*Š
+stop&asyncio.base_events.BaseEventLoop.stop"
+None*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*¬
+
+is_running,asyncio.base_events.BaseEventLoop.is_running"
+builtins.bool"builtins.bool*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*ª
+	is_closed+asyncio.base_events.BaseEventLoop.is_closed"
+builtins.bool"builtins.bool*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*Œ
+close'asyncio.base_events.BaseEventLoop.close"
+None*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*î
+shutdown_asyncgens4asyncio.base_events.BaseEventLoop.shutdown_asyncgens"N
+typing.Coroutine[Any,Any,None]
+Any
+Any
+None"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoopH*’
+	call_soon+asyncio.base_events.BaseEventLoop.call_soon".
+asyncio.events.Handle"asyncio.events.Handle*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*Y
+callbackK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+args
+Any*h
+contextY
+Union[contextvars.Context,None]*
+contextvars.Context"contextvars.Context
+None *Ë
+
+call_later,asyncio.base_events.BaseEventLoop.call_later"8
+asyncio.events.TimerHandle"asyncio.events.TimerHandle*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*+
+delay 
+builtins.float"builtins.float*Y
+callbackK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+args
+Any*h
+contextY
+Union[contextvars.Context,None]*
+contextvars.Context"contextvars.Context
+None *Ä
+call_at)asyncio.base_events.BaseEventLoop.call_at"8
+asyncio.events.TimerHandle"asyncio.events.TimerHandle*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop**
+when 
+builtins.float"builtins.float*Y
+callbackK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+args
+Any*h
+contextY
+Union[contextvars.Context,None]*
+contextvars.Context"contextvars.Context
+None *¢
+time&asyncio.base_events.BaseEventLoop.time" 
+builtins.float"builtins.float*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*Ò
+create_future/asyncio.base_events.BaseEventLoop.create_future">
+asyncio.futures.Future[Any]
+Any"asyncio.futures.Future*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*£
+create_task-asyncio.base_events.BaseEventLoop.create_task"‘
+*asyncio.tasks.Task[asyncio.base_events._T]O
+asyncio.base_events._T"
+builtins.object"builtins.object"builtins.object"asyncio.tasks.Task*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*Î
+coroÃ
+iUnion[typing.Coroutine[Any,Any,asyncio.base_events._T],typing.Generator[Any,None,asyncio.base_events._T]]§
+0typing.Coroutine[Any,Any,asyncio.base_events._T]
+Any
+AnyO
+asyncio.base_events._T"
+builtins.object"builtins.object"builtins.object"typing.Coroutine©
+1typing.Generator[Any,None,asyncio.base_events._T]
+Any
+NoneO
+asyncio.base_events._T"
+builtins.object"builtins.object"builtins.object"typing.Generator*.
+name"
+builtins.object"builtins.object *¢
+set_task_factory2asyncio.base_events.BaseEventLoop.set_task_factory"
+None*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*~
+factoryq
+'Union[asyncio.events._TaskFactory,None]:
+asyncio.events._TaskFactory"asyncio.events._TaskFactory
+None*‹
+get_task_factory2asyncio.base_events.BaseEventLoop.get_task_factory"q
+'Union[asyncio.events._TaskFactory,None]:
+asyncio.events._TaskFactory"asyncio.events._TaskFactory
+None*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*¨
+call_soon_threadsafe6asyncio.base_events.BaseEventLoop.call_soon_threadsafe".
+asyncio.events.Handle"asyncio.events.Handle*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*Y
+callbackK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+args
+Any*h
+contextY
+Union[contextvars.Context,None]*
+contextvars.Context"contextvars.Context
+None *³
+run_in_executor1asyncio.base_events.BaseEventLoop.run_in_executor"™
+.asyncio.futures.Future[asyncio.base_events._T]O
+asyncio.base_events._T"
+builtins.object"builtins.object"builtins.object"asyncio.futures.Future*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*
+executor
+Any*U
+funcK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+args
+Any*Á
+set_default_executor6asyncio.base_events.BaseEventLoop.set_default_executor"
+None*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*
+executor
+Any*ş
+getaddrinfo-asyncio.base_events.BaseEventLoop.getaddrinfo"	
+Ótyping.Coroutine[Any,Any,builtins.list[Tuple[socket.AddressFamily,socket.SocketKind,builtins.int,builtins.str,Union[Tuple[builtins.str,builtins.int],Tuple[builtins.str,builtins.int,builtins.int,builtins.int]]]]]
+Any
+Any“
+¹builtins.list[Tuple[socket.AddressFamily,socket.SocketKind,builtins.int,builtins.str,Union[Tuple[builtins.str,builtins.int],Tuple[builtins.str,builtins.int,builtins.int,builtins.int]]]]Å
+ªTuple[socket.AddressFamily,socket.SocketKind,builtins.int,builtins.str,Union[Tuple[builtins.str,builtins.int],Tuple[builtins.str,builtins.int,builtins.int,builtins.int]]],
+socket.AddressFamily"socket.AddressFamily&
+socket.SocketKind"socket.SocketKind
+builtins.int"builtins.int
+builtins.str"builtins.str
+bUnion[Tuple[builtins.str,builtins.int],Tuple[builtins.str,builtins.int,builtins.int,builtins.int]]`
+ Tuple[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int¶
+:Tuple[builtins.str,builtins.int,builtins.int,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int"builtins.list"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*
+hostu
+'Union[builtins.bytes,builtins.str,None] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str
+None*«
+port 
+4Union[builtins.bytes,builtins.str,builtins.int,None] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str
+builtins.int"builtins.int
+None**
+family
+builtins.int"builtins.int *(
+type
+builtins.int"builtins.int *)
+proto
+builtins.int"builtins.int *)
+flags
+builtins.int"builtins.int H*“
+getnameinfo-asyncio.base_events.BaseEventLoop.getnameinfo"Â
+:typing.Coroutine[Any,Any,Tuple[builtins.str,builtins.str]]
+Any
+Any`
+ Tuple[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*
+sockaddr
+bUnion[Tuple[builtins.str,builtins.int],Tuple[builtins.str,builtins.int,builtins.int,builtins.int]]`
+ Tuple[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int¶
+:Tuple[builtins.str,builtins.int,builtins.int,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.int"builtins.int*)
+flags
+builtins.int"builtins.int H*ù
+	start_tls+asyncio.base_events.BaseEventLoop.start_tls"š
+6typing.Coroutine[Any,Any,asyncio.transports.Transport]
+Any
+Any<
+asyncio.transports.Transport"asyncio.transports.Transport"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*S
+	transportD
+ asyncio.transports.BaseTransport" asyncio.transports.BaseTransport*N
+protocol@
+asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol*0
+
+sslcontext 
+ssl.SSLContext"ssl.SSLContext*1
+server_side
+builtins.bool"builtins.bool *[
+server_hostnameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *g
+ssl_handshake_timeoutJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None H*’
+connect_accepted_socket9asyncio.base_events.BaseEventLoop.connect_accepted_socket"
+\typing.Coroutine[Any,Any,Tuple[asyncio.transports.Transport,asyncio.base_events._ProtocolT]]
+Any
+Any‹
+BTuple[asyncio.transports.Transport,asyncio.base_events._ProtocolT]<
+asyncio.transports.Transport"asyncio.transports.Transport„
+asyncio.base_events._ProtocolT@
+asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*a
+protocol_factoryK
+CallableType[builtins.function]&
+builtins.function"builtins.function*(
+sock
+socket.socket"socket.socket*Ş
+sslÒ
+3TypeAlias[Union[builtins.bool,None,ssl.SSLContext]]x
+(Union[builtins.bool,None,ssl.SSLContext]
+builtins.bool"builtins.bool
+None 
+ssl.SSLContext"ssl.SSLContext"asyncio.base_events._SSLContext *g
+ssl_handshake_timeoutJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None H*Ö
+sock_sendfile/asyncio.base_events.BaseEventLoop.sock_sendfile"j
+&typing.Coroutine[Any,Any,builtins.int]
+Any
+Any
+builtins.int"builtins.int"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*(
+sock
+socket.socket"socket.socket*R
+fileH
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO**
+offset
+builtins.int"builtins.int *Q
+countD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *W
+fallbackG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None H*Ğ
+sendfile*asyncio.base_events.BaseEventLoop.sendfile"j
+&typing.Coroutine[Any,Any,builtins.int]
+Any
+Any
+builtins.int"builtins.int"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*U
+	transportF
+!asyncio.transports.WriteTransport"!asyncio.transports.WriteTransport*R
+fileH
+typing.IO[builtins.bytes] 
+builtins.bytes"builtins.bytes"	typing.IO**
+offset
+builtins.int"builtins.int *Q
+countD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *.
+fallback
+builtins.bool"builtins.bool H*ë
+create_datagram_endpoint:asyncio.base_events.BaseEventLoop.create_datagram_endpoint"°
+dtyping.Coroutine[Any,Any,Tuple[asyncio.transports.DatagramTransport,asyncio.base_events._ProtocolT]]
+Any
+Any£
+JTuple[asyncio.transports.DatagramTransport,asyncio.base_events._ProtocolT]L
+$asyncio.transports.DatagramTransport"$asyncio.transports.DatagramTransport„
+asyncio.base_events._ProtocolT@
+asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*a
+protocol_factoryK
+CallableType[builtins.function]&
+builtins.function"builtins.function*Ú
+
+local_addrÇ
+9Union[Tuple[builtins.str,builtins.int],builtins.str,None]`
+ Tuple[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int
+builtins.str"builtins.str
+None *Û
+remote_addrÇ
+9Union[Tuple[builtins.str,builtins.int],builtins.str,None]`
+ Tuple[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int
+builtins.str"builtins.str
+None **
+family
+builtins.int"builtins.int *)
+proto
+builtins.int"builtins.int *)
+flags
+builtins.int"builtins.int *\
+reuse_addressG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *Y
+
+reuse_portG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *^
+allow_broadcastG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *S
+sockG
+Union[socket.socket,None]
+socket.socket"socket.socket
+None H*µ
+connect_read_pipe3asyncio.base_events.BaseEventLoop.connect_read_pipe" 
+`typing.Coroutine[Any,Any,Tuple[asyncio.transports.ReadTransport,asyncio.base_events._ProtocolT]]
+Any
+Any—
+FTuple[asyncio.transports.ReadTransport,asyncio.base_events._ProtocolT]D
+ asyncio.transports.ReadTransport" asyncio.transports.ReadTransport„
+asyncio.base_events._ProtocolT@
+asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*a
+protocol_factoryK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+pipe
+AnyH*»
+connect_write_pipe4asyncio.base_events.BaseEventLoop.connect_write_pipe"¤
+atyping.Coroutine[Any,Any,Tuple[asyncio.transports.WriteTransport,asyncio.base_events._ProtocolT]]
+Any
+Anyš
+GTuple[asyncio.transports.WriteTransport,asyncio.base_events._ProtocolT]F
+!asyncio.transports.WriteTransport"!asyncio.transports.WriteTransport„
+asyncio.base_events._ProtocolT@
+asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*a
+protocol_factoryK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+pipe
+AnyH*î
+subprocess_shell2asyncio.base_events.BaseEventLoop.subprocess_shell"¸
+ftyping.Coroutine[Any,Any,Tuple[asyncio.transports.SubprocessTransport,asyncio.base_events._ProtocolT]]
+Any
+Any©
+LTuple[asyncio.transports.SubprocessTransport,asyncio.base_events._ProtocolT]P
+&asyncio.transports.SubprocessTransport"&asyncio.transports.SubprocessTransport„
+asyncio.base_events._ProtocolT@
+asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*a
+protocol_factoryK
+CallableType[builtins.function]&
+builtins.function"builtins.function*o
+cmdf
+"Union[builtins.bytes,builtins.str] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str*†
+stdiny
+'Union[builtins.int,typing.IO[Any],None]
+builtins.int"builtins.int$
+typing.IO[Any]
+Any"	typing.IO
+None *‡
+stdouty
+'Union[builtins.int,typing.IO[Any],None]
+builtins.int"builtins.int$
+typing.IO[Any]
+Any"	typing.IO
+None *‡
+stderry
+'Union[builtins.int,typing.IO[Any],None]
+builtins.int"builtins.int$
+typing.IO[Any]
+Any"	typing.IO
+None *T
+universal_newlines:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool *G
+shell:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool *F
+bufsize7
+Literal[builtins.int]	
+builtins.int"builtins.int *
+encoding
+None *
+errors
+None *x
+textl
+"Union[Literal[builtins.bool],None]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool
+None *
+kwargs
+AnyH*ª
+subprocess_exec1asyncio.base_events.BaseEventLoop.subprocess_exec"¸
+ftyping.Coroutine[Any,Any,Tuple[asyncio.transports.SubprocessTransport,asyncio.base_events._ProtocolT]]
+Any
+Any©
+LTuple[asyncio.transports.SubprocessTransport,asyncio.base_events._ProtocolT]P
+&asyncio.transports.SubprocessTransport"&asyncio.transports.SubprocessTransport„
+asyncio.base_events._ProtocolT@
+asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*a
+protocol_factoryK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+program
+Any*
+args
+Any*†
+stdiny
+'Union[builtins.int,typing.IO[Any],None]
+builtins.int"builtins.int$
+typing.IO[Any]
+Any"	typing.IO
+None *‡
+stdouty
+'Union[builtins.int,typing.IO[Any],None]
+builtins.int"builtins.int$
+typing.IO[Any]
+Any"	typing.IO
+None *‡
+stderry
+'Union[builtins.int,typing.IO[Any],None]
+builtins.int"builtins.int$
+typing.IO[Any]
+Any"	typing.IO
+None *T
+universal_newlines:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool *G
+shell:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool *F
+bufsize7
+Literal[builtins.int]	
+builtins.int"builtins.int *
+encoding
+None *
+errors
+None *
+kwargs
+AnyH*Û
+
+add_reader,asyncio.base_events.BaseEventLoop.add_reader"
+None*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*Ô
+fdË
+2TypeAlias[Union[builtins.int,_typeshed.HasFileno]]u
+'Union[builtins.int,_typeshed.HasFileno]
+builtins.int"builtins.int*
+_typeshed.HasFileno"_typeshed.HasFileno"_typeshed.FileDescriptorLike*Y
+callbackK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+args
+Any*‰
+remove_reader/asyncio.base_events.BaseEventLoop.remove_reader"
+builtins.bool"builtins.bool*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*Ô
+fdË
+2TypeAlias[Union[builtins.int,_typeshed.HasFileno]]u
+'Union[builtins.int,_typeshed.HasFileno]
+builtins.int"builtins.int*
+_typeshed.HasFileno"_typeshed.HasFileno"_typeshed.FileDescriptorLike*Û
+
+add_writer,asyncio.base_events.BaseEventLoop.add_writer"
+None*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*Ô
+fdË
+2TypeAlias[Union[builtins.int,_typeshed.HasFileno]]u
+'Union[builtins.int,_typeshed.HasFileno]
+builtins.int"builtins.int*
+_typeshed.HasFileno"_typeshed.HasFileno"_typeshed.FileDescriptorLike*Y
+callbackK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+args
+Any*‰
+remove_writer/asyncio.base_events.BaseEventLoop.remove_writer"
+builtins.bool"builtins.bool*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*Ô
+fdË
+2TypeAlias[Union[builtins.int,_typeshed.HasFileno]]u
+'Union[builtins.int,_typeshed.HasFileno]
+builtins.int"builtins.int*
+_typeshed.HasFileno"_typeshed.HasFileno"_typeshed.FileDescriptorLike*Ò
+	sock_recv+asyncio.base_events.BaseEventLoop.sock_recv"p
+(typing.Coroutine[Any,Any,builtins.bytes]
+Any
+Any 
+builtins.bytes"builtins.bytes"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*(
+sock
+socket.socket"socket.socket*(
+nbytes
+builtins.int"builtins.intH*¢
+sock_recv_into0asyncio.base_events.BaseEventLoop.sock_recv_into"j
+&typing.Coroutine[Any,Any,builtins.int]
+Any
+Any
+builtins.int"builtins.int"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*(
+sock
+socket.socket"socket.socket*ó
+bufé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBufferH*ğ
+sock_sendall.asyncio.base_events.BaseEventLoop.sock_sendall"N
+typing.Coroutine[Any,Any,None]
+Any
+Any
+None"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*(
+sock
+socket.socket"socket.socket*á
+dataÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBufferH*ê
+sock_connect.asyncio.base_events.BaseEventLoop.sock_connect"N
+typing.Coroutine[Any,Any,None]
+Any
+Any
+None"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*(
+sock
+socket.socket"socket.socket*Û
+
+addressÍ
+
+ÉTypeAlias[Union[builtins.tuple[Any],builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]]]ê
+¾Union[builtins.tuple[Any],builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]].
+builtins.tuple[Any]
+Any"builtins.tuple
+builtins.str"builtins.strÖ
+–TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]
+‹Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesé
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]Ò
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer"_socket._AddressH*›
+sock_accept-asyncio.base_events.BaseEventLoop.sock_accept"Ş
+=typing.Coroutine[Any,Any,Tuple[socket.socket,TypeAlias[Any]]]
+Any
+Anyy
+#Tuple[socket.socket,TypeAlias[Any]]
+socket.socket"socket.socket0
+TypeAlias[Any]
+Any"_socket._RetAddress"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*(
+sock
+socket.socket"socket.socketH*»
+add_signal_handler4asyncio.base_events.BaseEventLoop.add_signal_handler"
+None*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*%
+sig
+builtins.int"builtins.int*Y
+callbackK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+args
+Any*é
+remove_signal_handler7asyncio.base_events.BaseEventLoop.remove_signal_handler"
+builtins.bool"builtins.bool*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*%
+sig
+builtins.int"builtins.int*¦
+set_exception_handler7asyncio.base_events.BaseEventLoop.set_exception_handler"
+None*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*÷
+handleré
+6Union[TypeAlias[CallableType[builtins.function]],None]¢
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"%asyncio.base_events._ExceptionHandler
+None*
+get_exception_handler7asyncio.base_events.BaseEventLoop.get_exception_handler"é
+6Union[TypeAlias[CallableType[builtins.function]],None]¢
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"%asyncio.base_events._ExceptionHandler
+None*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*ê
+default_exception_handler;asyncio.base_events.BaseEventLoop.default_exception_handler"
+None*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*³
+context¥
+*TypeAlias[builtins.dict[builtins.str,Any]]W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict"asyncio.base_events._Context*ä
+call_exception_handler8asyncio.base_events.BaseEventLoop.call_exception_handler"
+None*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*³
+context¥
+*TypeAlias[builtins.dict[builtins.str,Any]]W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict"asyncio.base_events._Context*ª
+	get_debug+asyncio.base_events.BaseEventLoop.get_debug"
+builtins.bool"builtins.bool*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*Á
+	set_debug+asyncio.base_events.BaseEventLoop.set_debug"
+None*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*+
+enabled
+builtins.bool"builtins.bool2ª
+run_until_complete4asyncio.base_events.BaseEventLoop.run_until_complete»
+run_until_complete4asyncio.base_events.BaseEventLoop.run_until_complete"O
+asyncio.base_events._T"
+builtins.object"builtins.object"builtins.object*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*¶
+future©
+1typing.Generator[Any,None,asyncio.base_events._T]
+Any
+NoneO
+asyncio.base_events._T"
+builtins.object"builtins.object"builtins.object"typing.Generator0:typing.overloadXŸ
+run_until_complete4asyncio.base_events.BaseEventLoop.run_until_complete"O
+asyncio.base_events._T"
+builtins.object"builtins.object"builtins.object*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*š
+future
+(typing.Awaitable[asyncio.base_events._T]O
+asyncio.base_events._T"
+builtins.object"builtins.object"builtins.object"typing.Awaitable0:typing.overloadX2ü
+create_connection3asyncio.base_events.BaseEventLoop.create_connection¬
+create_connection3asyncio.base_events.BaseEventLoop.create_connection"
+\typing.Coroutine[Any,Any,Tuple[asyncio.transports.Transport,asyncio.base_events._ProtocolT]]
+Any
+Any‹
+BTuple[asyncio.transports.Transport,asyncio.base_events._ProtocolT]<
+asyncio.transports.Transport"asyncio.transports.Transport„
+asyncio.base_events._ProtocolT@
+asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*a
+protocol_factoryK
+CallableType[builtins.function]&
+builtins.function"builtins.function*(
+host
+builtins.str"builtins.str *(
+port
+builtins.int"builtins.int *Ş
+sslÒ
+3TypeAlias[Union[builtins.bool,None,ssl.SSLContext]]x
+(Union[builtins.bool,None,ssl.SSLContext]
+builtins.bool"builtins.bool
+None 
+ssl.SSLContext"ssl.SSLContext"asyncio.base_events._SSLContext **
+family
+builtins.int"builtins.int *)
+proto
+builtins.int"builtins.int *)
+flags
+builtins.int"builtins.int *
+sock
+None *¯
+
+local_addrœ
+,Union[Tuple[builtins.str,builtins.int],None]`
+ Tuple[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int
+None *[
+server_hostnameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *g
+ssl_handshake_timeoutJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None *f
+happy_eyeballs_delayJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None *V
+
+interleaveD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None 0:typing.overloadHX‚
+create_connection3asyncio.base_events.BaseEventLoop.create_connection"
+\typing.Coroutine[Any,Any,Tuple[asyncio.transports.Transport,asyncio.base_events._ProtocolT]]
+Any
+Any‹
+BTuple[asyncio.transports.Transport,asyncio.base_events._ProtocolT]<
+asyncio.transports.Transport"asyncio.transports.Transport„
+asyncio.base_events._ProtocolT@
+asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*a
+protocol_factoryK
+CallableType[builtins.function]&
+builtins.function"builtins.function*
+host
+None *
+port
+None *Ş
+sslÒ
+3TypeAlias[Union[builtins.bool,None,ssl.SSLContext]]x
+(Union[builtins.bool,None,ssl.SSLContext]
+builtins.bool"builtins.bool
+None 
+ssl.SSLContext"ssl.SSLContext"asyncio.base_events._SSLContext **
+family
+builtins.int"builtins.int *)
+proto
+builtins.int"builtins.int *)
+flags
+builtins.int"builtins.int *(
+sock
+socket.socket"socket.socket*
+
+local_addr
+None *[
+server_hostnameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *g
+ssl_handshake_timeoutJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None *f
+happy_eyeballs_delayJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None *V
+
+interleaveD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None 0:typing.overloadHX2
+create_server/asyncio.base_events.BaseEventLoop.create_server¹
+create_server/asyncio.base_events.BaseEventLoop.create_server"”
+4typing.Coroutine[Any,Any,asyncio.base_events.Server]
+Any
+Any8
+asyncio.base_events.Server"asyncio.base_events.Server"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*¸
+protocol_factory¡
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"$asyncio.base_events._ProtocolFactory*¿
+host²
+6Union[builtins.str,typing.Sequence[builtins.str],None]
+builtins.str"builtins.strN
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *(
+port
+builtins.int"builtins.int **
+family
+builtins.int"builtins.int *)
+flags
+builtins.int"builtins.int *
+sock
+None *+
+backlog
+builtins.int"builtins.int *Ş
+sslÒ
+3TypeAlias[Union[builtins.bool,None,ssl.SSLContext]]x
+(Union[builtins.bool,None,ssl.SSLContext]
+builtins.bool"builtins.bool
+None 
+ssl.SSLContext"ssl.SSLContext"asyncio.base_events._SSLContext *\
+reuse_addressG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *Y
+
+reuse_portG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *g
+ssl_handshake_timeoutJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None *3
+start_serving
+builtins.bool"builtins.bool 0:typing.overloadHX
+
+create_server/asyncio.base_events.BaseEventLoop.create_server"”
+4typing.Coroutine[Any,Any,asyncio.base_events.Server]
+Any
+Any8
+asyncio.base_events.Server"asyncio.base_events.Server"typing.Coroutine*P
+selfF
+!asyncio.base_events.BaseEventLoop"!asyncio.base_events.BaseEventLoop*¸
+protocol_factory¡
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"$asyncio.base_events._ProtocolFactory*
+host
+None *
+port
+None **
+family
+builtins.int"builtins.int *)
+flags
+builtins.int"builtins.int **
+sock
+socket.socket"socket.socket *+
+backlog
+builtins.int"builtins.int *Ş
+sslÒ
+3TypeAlias[Union[builtins.bool,None,ssl.SSLContext]]x
+(Union[builtins.bool,None,ssl.SSLContext]
+builtins.bool"builtins.bool
+None 
+ssl.SSLContext"ssl.SSLContext"asyncio.base_events._SSLContext *\
+reuse_addressG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *Y
+
+reuse_portG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *g
+ssl_handshake_timeoutJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None *3
+start_serving
+builtins.bool"builtins.bool 0:typing.overloadHX*
+__annotations__#asyncio.base_events.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*]
+__all__asyncio.base_events.__all__5
+Tuple[builtins.str]
+builtins.str"builtins.str

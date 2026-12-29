@@ -1,0 +1,136 @@
+
+Xlib.ext.resd
+QueryVersionXlib.ext.res.QueryVersion"Xlib.protocol.rq.ReplyRequestj38j39j310j311j312j313d
+QueryClientsXlib.ext.res.QueryClients"Xlib.protocol.rq.ReplyRequestj38j39j310j311j312j313t
+QueryClientResources!Xlib.ext.res.QueryClientResources"Xlib.protocol.rq.ReplyRequestj38j39j310j311j312j313x
+QueryClientPixmapBytes#Xlib.ext.res.QueryClientPixmapBytes"Xlib.protocol.rq.ReplyRequestj38j39j310j311j312j313®
+SizeOfXlib.ext.res.SizeOf"Xlib.protocol.rq.LengthOf*Ô
+__init__Xlib.ext.res.SizeOf.__init__"
+None*4
+self*
+Xlib.ext.res.SizeOf"Xlib.ext.res.SizeOf*ì
+nameà
+LUnion[builtins.str,builtins.list[builtins.str],builtins.tuple[builtins.str]]
+builtins.str"builtins.strJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.listL
+builtins.tuple[builtins.str]
+builtins.str"builtins.str"builtins.tuple*&
+size
+builtins.int"builtins.int*+
+	item_size
+builtins.int"builtins.intz38z39z310z311z312z313*˘
+parse_valueXlib.ext.res.SizeOf.parse_value"
+builtins.int"builtins.int*4
+self*
+Xlib.ext.res.SizeOf"Xlib.ext.res.SizeOf*(
+length
+builtins.int"builtins.int*/
+display"
+builtins.object"builtins.objectz38z39z310z311z312z313j38j39j310j311j312j313rd
+	item_sizeXlib.ext.res.SizeOf.item_size
+builtins.int"builtins.int*38*39*310*311*312*313h
+QueryClientIdsXlib.ext.res.QueryClientIds"Xlib.protocol.rq.ReplyRequestj38j39j310j311j312j313p
+QueryResourceBytesXlib.ext.res.QueryResourceBytes"Xlib.protocol.rq.ReplyRequestj38j39j310j311j312j313ü
+query_versionXlib.ext.res.query_version"6
+Xlib.ext.res.QueryVersion"Xlib.ext.res.QueryVersion*π
+selfÆ
+:Union[Xlib.display.Display,Xlib.xobject.resource.Resource],
+Xlib.display.Display"Xlib.display.Display@
+Xlib.xobject.resource.Resource"Xlib.xobject.resource.Resource*0
+client_major
+builtins.int"builtins.int *0
+client_minor
+builtins.int"builtins.int z38z39z310z311z312z313ª
+query_clientsXlib.ext.res.query_clients"6
+Xlib.ext.res.QueryClients"Xlib.ext.res.QueryClients*π
+selfÆ
+:Union[Xlib.display.Display,Xlib.xobject.resource.Resource],
+Xlib.display.Display"Xlib.display.Display@
+Xlib.xobject.resource.Resource"Xlib.xobject.resource.Resourcez38z39z310z311z312z313á
+query_client_resources#Xlib.ext.res.query_client_resources"F
+!Xlib.ext.res.QueryClientResources"!Xlib.ext.res.QueryClientResources*π
+selfÆ
+:Union[Xlib.display.Display,Xlib.xobject.resource.Resource],
+Xlib.display.Display"Xlib.display.Display@
+Xlib.xobject.resource.Resource"Xlib.xobject.resource.Resource*(
+client
+builtins.int"builtins.intz38z39z310z311z312z313ë
+query_client_pixmap_bytes&Xlib.ext.res.query_client_pixmap_bytes"J
+#Xlib.ext.res.QueryClientPixmapBytes"#Xlib.ext.res.QueryClientPixmapBytes*π
+selfÆ
+:Union[Xlib.display.Display,Xlib.xobject.resource.Resource],
+Xlib.display.Display"Xlib.display.Display@
+Xlib.xobject.resource.Resource"Xlib.xobject.resource.Resource*(
+client
+builtins.int"builtins.intz38z39z310z311z312z313˙
+query_client_idsXlib.ext.res.query_client_ids":
+Xlib.ext.res.QueryClientIds"Xlib.ext.res.QueryClientIds*π
+selfÆ
+:Union[Xlib.display.Display,Xlib.xobject.resource.Resource],
+Xlib.display.Display"Xlib.display.Display@
+Xlib.xobject.resource.Resource"Xlib.xobject.resource.Resource*≤
+specs¶
+1typing.Sequence[Tuple[builtins.int,builtins.int]]`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int"typing.Sequencez38z39z310z311z312z313¥
+query_resource_bytes!Xlib.ext.res.query_resource_bytes"B
+Xlib.ext.res.QueryResourceBytes"Xlib.ext.res.QueryResourceBytes*π
+selfÆ
+:Union[Xlib.display.Display,Xlib.xobject.resource.Resource],
+Xlib.display.Display"Xlib.display.Display@
+Xlib.xobject.resource.Resource"Xlib.xobject.resource.Resource*(
+client
+builtins.int"builtins.int*≤
+specs¶
+1typing.Sequence[Tuple[builtins.int,builtins.int]]`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int"typing.Sequencez38z39z310z311z312z313•
+initXlib.ext.res.init"
+None*6
+disp,
+Xlib.display.Display"Xlib.display.Display*,
+info"
+builtins.object"builtins.objectz38z39z310z311z312z313*§
+__annotations__Xlib.ext.res.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*m
+RES_MAJOR_VERSIONXlib.ext.res.RES_MAJOR_VERSION
+builtins.int"builtins.int*38*39*310*311*312*313*m
+RES_MINOR_VERSIONXlib.ext.res.RES_MINOR_VERSION
+builtins.int"builtins.int*38*39*310*311*312*313*Y
+extnameXlib.ext.res.extname
+builtins.str"builtins.str*38*39*310*311*312*313*i
+ResQueryVersionXlib.ext.res.ResQueryVersion
+builtins.int"builtins.int*38*39*310*311*312*313*i
+ResQueryClientsXlib.ext.res.ResQueryClients
+builtins.int"builtins.int*38*39*310*311*312*313*y
+ResQueryClientResources$Xlib.ext.res.ResQueryClientResources
+builtins.int"builtins.int*38*39*310*311*312*313*}
+ResQueryClientPixmapBytes&Xlib.ext.res.ResQueryClientPixmapBytes
+builtins.int"builtins.int*38*39*310*311*312*313*m
+ResQueryClientIdsXlib.ext.res.ResQueryClientIds
+builtins.int"builtins.int*38*39*310*311*312*313*u
+ResQueryResourceBytes"Xlib.ext.res.ResQueryResourceBytes
+builtins.int"builtins.int*38*39*310*311*312*313*m
+ClientXlib.ext.res.Client2
+Xlib.protocol.rq.Struct"Xlib.protocol.rq.Struct*38*39*310*311*312*313*i
+TypeXlib.ext.res.Type2
+Xlib.protocol.rq.Struct"Xlib.protocol.rq.Struct*38*39*310*311*312*313*e
+ClientXIDMaskXlib.ext.res.ClientXIDMask
+builtins.int"builtins.int*38*39*310*311*312*313*o
+LocalClientPIDMaskXlib.ext.res.LocalClientPIDMask
+builtins.int"builtins.int*38*39*310*311*312*313*y
+ClientIdSpecXlib.ext.res.ClientIdSpec2
+Xlib.protocol.rq.Struct"Xlib.protocol.rq.Struct*38*39*310*311*312*313*{
+ClientIdValueXlib.ext.res.ClientIdValue2
+Xlib.protocol.rq.Struct"Xlib.protocol.rq.Struct*38*39*310*311*312*313*}
+ResourceIdSpecXlib.ext.res.ResourceIdSpec2
+Xlib.protocol.rq.Struct"Xlib.protocol.rq.Struct*38*39*310*311*312*313*Å
+ResourceSizeSpecXlib.ext.res.ResourceSizeSpec2
+Xlib.protocol.rq.Struct"Xlib.protocol.rq.Struct*38*39*310*311*312*313*É
+ResourceSizeValueXlib.ext.res.ResourceSizeValue2
+Xlib.protocol.rq.Struct"Xlib.protocol.rq.Struct*38*39*310*311*312*313

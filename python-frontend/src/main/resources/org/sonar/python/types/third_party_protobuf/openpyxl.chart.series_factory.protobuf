@@ -1,0 +1,27 @@
+
+openpyxl.chart.series_factoryï
+SeriesFactory+openpyxl.chart.series_factory.SeriesFactory"
+Any*
+values
+Any*j
+xvalues[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *j
+zvalues[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *h
+title[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *5
+title_from_data
+builtins.bool"builtins.bool z38z39z310z311z312z313*µ
+__annotations__-openpyxl.chart.series_factory.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

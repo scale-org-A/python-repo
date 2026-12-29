@@ -1,0 +1,99 @@
+
+8tensorflow.python.feature_column.sequence_feature_column»3
+SequenceNumericColumnNtensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn"Ftensorflow.python.feature_column.feature_column_v2.SequenceDenseColumn*á
+__new__Vtensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn.__new__"Ê
+Stensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn.Self 
+Ntensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn"Ntensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn"Ntensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn*»
+_cls°
+YType[tensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn.Self]Ê
+Stensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn.Self 
+Ntensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn"Ntensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn"Ntensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn"type*%
+key
+builtins.str"builtins.str*ž
+
+shape’
+
+ÍTypeAlias[Union[tensorflow.TensorShape,typing.Iterable[Union[TypeAlias[Union[tensorflow.Tensor,builtins.str,builtins.float,numpy.ndarray[Any,Any],numpy.number[Any]]],None]],builtins.int,tensorflow.Tensor]]¦
+ÂUnion[tensorflow.TensorShape,typing.Iterable[Union[TypeAlias[Union[tensorflow.Tensor,builtins.str,builtins.float,numpy.ndarray[Any,Any],numpy.number[Any]]],None]],builtins.int,tensorflow.Tensor]0
+tensorflow.TensorShape"tensorflow.TensorShapeä
+…typing.Iterable[Union[TypeAlias[Union[tensorflow.Tensor,builtins.str,builtins.float,numpy.ndarray[Any,Any],numpy.number[Any]]],None]]È
+tUnion[TypeAlias[Union[tensorflow.Tensor,builtins.str,builtins.float,numpy.ndarray[Any,Any],numpy.number[Any]]],None]Ã
+hTypeAlias[Union[tensorflow.Tensor,builtins.str,builtins.float,numpy.ndarray[Any,Any],numpy.number[Any]]]°
+]Union[tensorflow.Tensor,builtins.str,builtins.float,numpy.ndarray[Any,Any],numpy.number[Any]]&
+tensorflow.Tensor"tensorflow.Tensor
+builtins.str"builtins.str 
+builtins.float"builtins.float9
+numpy.ndarray[Any,Any]
+Any
+Any"numpy.ndarray*
+numpy.number[Any]
+Any"numpy.number""tensorflow._ScalarTensorCompatible
+None"typing.Iterable
+builtins.int"builtins.int&
+tensorflow.Tensor"tensorflow.Tensor"tensorflow._ShapeLike*3
+default_value 
+builtins.float"builtins.float*=
+dtype2
+tensorflow.dtypes.DType"tensorflow.dtypes.DType*š
+normalizer_fn†
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+Nonez38z39z310z311z312z313*Ú
+nameStensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn.name"
+builtins.str"builtins.str*«
+self 
+Ntensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn"Ntensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn0:builtins.property`z38z39z310z311z312z313*Ö
+parse_example_specatensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn.parse_example_spec"û
+5TypeAlias[builtins.dict[builtins.str,Union[Any,Any]]]
+*builtins.dict[builtins.str,Union[Any,Any]]
+builtins.str"builtins.str$
+Union[Any,Any]
+Any
+Any"builtins.dict"?tensorflow.python.feature_column.feature_column_v2._ExampleSpec*«
+self 
+Ntensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn"Ntensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn0:builtins.property`z38z39z310z311z312z313*¹
+parentsVtensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn.parents"ô
+cbuiltins.list[Union[tensorflow.python.feature_column.feature_column_v2.FeatureColumn,builtins.str]]ý
+TUnion[tensorflow.python.feature_column.feature_column_v2.FeatureColumn,builtins.str]„
+@tensorflow.python.feature_column.feature_column_v2.FeatureColumn"@tensorflow.python.feature_column.feature_column_v2.FeatureColumn
+builtins.str"builtins.str"builtins.list*«
+self 
+Ntensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn"Ntensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn0:builtins.property`z38z39z310z311z312z313j38j39j310j311j312j313r“
+keyRtensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn.key
+builtins.str"builtins.str*38*39*310*311*312*313rŽ
+shapeTtensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn.shape’
+
+ÍTypeAlias[Union[tensorflow.TensorShape,typing.Iterable[Union[TypeAlias[Union[tensorflow.Tensor,builtins.str,builtins.float,numpy.ndarray[Any,Any],numpy.number[Any]]],None]],builtins.int,tensorflow.Tensor]]¦
+ÂUnion[tensorflow.TensorShape,typing.Iterable[Union[TypeAlias[Union[tensorflow.Tensor,builtins.str,builtins.float,numpy.ndarray[Any,Any],numpy.number[Any]]],None]],builtins.int,tensorflow.Tensor]0
+tensorflow.TensorShape"tensorflow.TensorShapeä
+…typing.Iterable[Union[TypeAlias[Union[tensorflow.Tensor,builtins.str,builtins.float,numpy.ndarray[Any,Any],numpy.number[Any]]],None]]È
+tUnion[TypeAlias[Union[tensorflow.Tensor,builtins.str,builtins.float,numpy.ndarray[Any,Any],numpy.number[Any]]],None]Ã
+hTypeAlias[Union[tensorflow.Tensor,builtins.str,builtins.float,numpy.ndarray[Any,Any],numpy.number[Any]]]°
+]Union[tensorflow.Tensor,builtins.str,builtins.float,numpy.ndarray[Any,Any],numpy.number[Any]]&
+tensorflow.Tensor"tensorflow.Tensor
+builtins.str"builtins.str 
+builtins.float"builtins.float9
+numpy.ndarray[Any,Any]
+Any
+Any"numpy.ndarray*
+numpy.number[Any]
+Any"numpy.number""tensorflow._ScalarTensorCompatible
+None"typing.Iterable
+builtins.int"builtins.int&
+tensorflow.Tensor"tensorflow.Tensor"tensorflow._ShapeLike*38*39*310*311*312*313r«
+default_value\tensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn.default_value 
+builtins.float"builtins.float*38*39*310*311*312*313r­
+dtypeTtensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn.dtype2
+tensorflow.dtypes.DType"tensorflow.dtypes.DType*38*39*310*311*312*313r’
+normalizer_fn\tensorflow.python.feature_column.sequence_feature_column.SequenceNumericColumn.normalizer_fn†
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None*38*39*310*311*312*313*Ð
+__annotations__Htensorflow.python.feature_column.sequence_feature_column.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*.
+tf
+tensorflow *38*39*310*311*312*313

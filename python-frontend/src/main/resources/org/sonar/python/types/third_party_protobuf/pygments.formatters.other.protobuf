@@ -1,0 +1,64 @@
+
+pygments.formatters.otherê
+NullFormatter'pygments.formatters.other.NullFormatter"pygments.formatter.Formatter*„
+format.pygments.formatters.other.NullFormatter.format"
+None*“
+self«
+Epygments.formatters.other.NullFormatter[pygments.formatters.other._T]U
+pygments.formatters.other._T"
+builtins.object"builtins.object"builtins.object"'pygments.formatters.other.NullFormatter*
+tokensource
+Any*
+outfile
+Anyz38z39z310z311z312z313Pj38j39j310j311j312j313rn
+name,pygments.formatters.other.NullFormatter.name
+builtins.str"builtins.str*38*39*310*311*312*313r_
+aliases/pygments.formatters.other.NullFormatter.aliases
+Any*38*39*310*311*312*313rc
+	filenames1pygments.formatters.other.NullFormatter.filenames
+Any*38*39*310*311*312*313â
+
+RawTokenFormatter+pygments.formatters.other.RawTokenFormatter"pygments.formatter.Formatter*Ô
+format2pygments.formatters.other.RawTokenFormatter.format"
+None*⁄
+selfœ
+Ipygments.formatters.other.RawTokenFormatter[pygments.formatters.other._T]U
+pygments.formatters.other._T"
+builtins.object"builtins.object"builtins.object"+pygments.formatters.other.RawTokenFormatter*
+tokensource
+Any*
+outfile
+Anyz38z39z310z311z312z313Pj38j39j310j311j312j313rr
+name0pygments.formatters.other.RawTokenFormatter.name
+builtins.str"builtins.str*38*39*310*311*312*313rc
+aliases3pygments.formatters.other.RawTokenFormatter.aliases
+Any*38*39*310*311*312*313rg
+	filenames5pygments.formatters.other.RawTokenFormatter.filenames
+Any*38*39*310*311*312*313rÜ
+unicodeoutput9pygments.formatters.other.RawTokenFormatter.unicodeoutput
+builtins.bool"builtins.bool*38*39*310*311*312*313rz
+encoding4pygments.formatters.other.RawTokenFormatter.encoding
+builtins.str"builtins.str*38*39*310*311*312*313re
+compress4pygments.formatters.other.RawTokenFormatter.compress
+Any*38*39*310*311*312*313rk
+error_color7pygments.formatters.other.RawTokenFormatter.error_color
+Any*38*39*310*311*312*313«
+TestcaseFormatter+pygments.formatters.other.TestcaseFormatter"pygments.formatter.Formatter*Ô
+format2pygments.formatters.other.TestcaseFormatter.format"
+None*⁄
+selfœ
+Ipygments.formatters.other.TestcaseFormatter[pygments.formatters.other._T]U
+pygments.formatters.other._T"
+builtins.object"builtins.object"builtins.object"+pygments.formatters.other.TestcaseFormatter*
+tokensource
+Any*
+outfile
+Anyz38z39z310z311z312z313Pj38j39j310j311j312j313rr
+name0pygments.formatters.other.TestcaseFormatter.name
+builtins.str"builtins.str*38*39*310*311*312*313rc
+aliases3pygments.formatters.other.TestcaseFormatter.aliases
+Any*38*39*310*311*312*313*±
+__annotations__)pygments.formatters.other.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

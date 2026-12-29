@@ -1,0 +1,994 @@
+
+multiprocessing.managersÈ$
+_ShareableList+multiprocessing.shared_memory.ShareableList"builtins.object*§
+__getitem__7multiprocessing.shared_memory.ShareableList.__getitem__"[
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object*ﬁ€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList*
+builtins.int"builtins.int*∞
+__setitem__7multiprocessing.shared_memory.ShareableList.__setitem__"
+None*ﬁ€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList*
+builtins.int"builtins.int*][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object*Ë
+
+__reduce__6multiprocessing.shared_memory.ShareableList.__reduce__"‘
+jTuple[multiprocessing.shared_memory.ShareableList.Self,builtins.tuple[multiprocessing.shared_memory._SLT]]ø
+0multiprocessing.shared_memory.ShareableList.Self€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList"+multiprocessing.shared_memory.ShareableList°
+2builtins.tuple[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"builtins.tuple* 
+selfø
+0multiprocessing.shared_memory.ShareableList.Self€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList"+multiprocessing.shared_memory.ShareableList*Ω
+__len__3multiprocessing.shared_memory.ShareableList.__len__"
+builtins.int"builtins.int*ﬁ€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList*⁄
+format2multiprocessing.shared_memory.ShareableList.format"
+builtins.str"builtins.str*Ê
+self€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList0:builtins.property`*©
+count1multiprocessing.shared_memory.ShareableList.count"
+builtins.int"builtins.int*Ê
+self€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList*f
+value[
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object*©
+index1multiprocessing.shared_memory.ShareableList.index"
+builtins.int"builtins.int*Ê
+self€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList*f
+value[
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object2…
+__init__4multiprocessing.shared_memory.ShareableList.__init__¥
+__init__4multiprocessing.shared_memory.ShareableList.__init__"
+None*Ê
+self€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList*
+sequence
+None *P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadXœ
+__init__4multiprocessing.shared_memory.ShareableList.__init__"
+None*Ê
+self€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList*≤
+sequence£
+3typing.Iterable[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"typing.Iterable*P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadXPrê
+shm/multiprocessing.shared_memory.ShareableList.shmX
+*multiprocessing.shared_memory.SharedMemory"*multiprocessing.shared_memory.SharedMemoryÅ
+_SharedMemory*multiprocessing.shared_memory.SharedMemory"builtins.object*◊
+__init__3multiprocessing.shared_memory.SharedMemory.__init__"
+None*b
+selfX
+*multiprocessing.shared_memory.SharedMemory"*multiprocessing.shared_memory.SharedMemory*P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *,
+create
+builtins.bool"builtins.bool *(
+size
+builtins.int"builtins.int *‹
+buf.multiprocessing.shared_memory.SharedMemory.buf"*
+builtins.memoryview"builtins.memoryview*b
+selfX
+*multiprocessing.shared_memory.SharedMemory"*multiprocessing.shared_memory.SharedMemory0:builtins.property`*–
+name/multiprocessing.shared_memory.SharedMemory.name"
+builtins.str"builtins.str*b
+selfX
+*multiprocessing.shared_memory.SharedMemory"*multiprocessing.shared_memory.SharedMemory0:builtins.property`*–
+size/multiprocessing.shared_memory.SharedMemory.size"
+builtins.int"builtins.int*b
+selfX
+*multiprocessing.shared_memory.SharedMemory"*multiprocessing.shared_memory.SharedMemory0:builtins.property`*ß
+close0multiprocessing.shared_memory.SharedMemory.close"
+None*b
+selfX
+*multiprocessing.shared_memory.SharedMemory"*multiprocessing.shared_memory.SharedMemory*©
+unlink1multiprocessing.shared_memory.SharedMemory.unlink"
+None*b
+selfX
+*multiprocessing.shared_memory.SharedMemory"*multiprocessing.shared_memory.SharedMemoryÈ
+	Namespace"multiprocessing.managers.Namespace"builtins.object*®
+__init__+multiprocessing.managers.Namespace.__init__"
+None*R
+selfH
+"multiprocessing.managers.Namespace""multiprocessing.managers.Namespace*
+kwds
+Any*≤
+__getattr__.multiprocessing.managers.Namespace.__getattr__"
+Any*JH
+"multiprocessing.managers.Namespace""multiprocessing.managers.Namespace*
+builtins.str"builtins.str*∆
+__setattr__.multiprocessing.managers.Namespace.__setattr__"
+None*R
+selfH
+"multiprocessing.managers.Namespace""multiprocessing.managers.Namespace*
+builtins.str"builtins.str*	
+Any⁄
+Tokenmultiprocessing.managers.Token"builtins.object*ä
+__init__'multiprocessing.managers.Token.__init__"
+None*J
+self@
+multiprocessing.managers.Token"multiprocessing.managers.Token*Å
+typeidu
+'Union[builtins.bytes,builtins.str,None] 
+builtins.bytes"builtins.bytes
+builtins.str"builtins.str
+None*Œ
+address¿
+6Tuple[Union[builtins.str,builtins.bytes],builtins.int]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int*©
+id†
+4Union[builtins.str,builtins.bytes,builtins.int,None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int
+None*Ü
+__getstate__+multiprocessing.managers.Token.__getstate__"¸
+öTuple[Union[builtins.str,builtins.bytes,None],Tuple[Union[builtins.str,builtins.bytes],builtins.int],Union[builtins.str,builtins.bytes,builtins.int,None]]u
+'Union[builtins.str,builtins.bytes,None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+None¿
+6Tuple[Union[builtins.str,builtins.bytes],builtins.int]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int†
+4Union[builtins.str,builtins.bytes,builtins.int,None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int
+None*J
+self@
+multiprocessing.managers.Token"multiprocessing.managers.Token*ú
+__setstate__+multiprocessing.managers.Token.__setstate__"
+None*J
+self@
+multiprocessing.managers.Token"multiprocessing.managers.Token*à
+state¸
+öTuple[Union[builtins.str,builtins.bytes,None],Tuple[Union[builtins.str,builtins.bytes],builtins.int],Union[builtins.str,builtins.bytes,builtins.int,None]]u
+'Union[builtins.str,builtins.bytes,None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+None¿
+6Tuple[Union[builtins.str,builtins.bytes],builtins.int]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int†
+4Union[builtins.str,builtins.bytes,builtins.int,None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int
+Noner¶
+typeid%multiprocessing.managers.Token.typeidu
+'Union[builtins.str,builtins.bytes,None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+NonerÙ
+address&multiprocessing.managers.Token.address¿
+6Tuple[Union[builtins.str,builtins.bytes],builtins.int]f
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.intr 
+id!multiprocessing.managers.Token.id†
+4Union[builtins.str,builtins.bytes,builtins.int,None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+builtins.int"builtins.int
+NoneÆ
+	BaseProxy"multiprocessing.managers.BaseProxy"builtins.object*Í
+__init__+multiprocessing.managers.BaseProxy.__init__"
+None*R
+selfH
+"multiprocessing.managers.BaseProxy""multiprocessing.managers.BaseProxy*
+token
+Any*,
+
+serializer
+builtins.str"builtins.str*
+manager
+Any *~
+authkeyo
+Union[typing.AnyStr,None]F
+typing.AnyStr"
+builtins.object"builtins.object"builtins.object
+None *
+exposed
+Any *,
+incref
+builtins.bool"builtins.bool *3
+manager_owned
+builtins.bool"builtins.bool *Œ
+__deepcopy__/multiprocessing.managers.BaseProxy.__deepcopy__"
+Any*R
+selfH
+"multiprocessing.managers.BaseProxy""multiprocessing.managers.BaseProxy*0
+memo&
+Union[Any,None]
+Any
+None*Ã
+_callmethod.multiprocessing.managers.BaseProxy._callmethod"
+None*R
+selfH
+"multiprocessing.managers.BaseProxy""multiprocessing.managers.BaseProxy*,
+
+methodname
+builtins.str"builtins.str*:
+args.
+builtins.tuple[Any]
+Any"builtins.tuple *E
+kwds9
+builtins.dict[Any,Any]
+Any
+Any"builtins.dict *ñ
+	_getvalue,multiprocessing.managers.BaseProxy._getvalue"
+Any*R
+selfH
+"multiprocessing.managers.BaseProxy""multiprocessing.managers.BaseProxy*Ä
+
+__reduce__-multiprocessing.managers.BaseProxy.__reduce__"Ó
+=Tuple[Any,Tuple[Any,Any,builtins.str,builtins.dict[Any,Any]]]
+Any°
+2Tuple[Any,Any,builtins.str,builtins.dict[Any,Any]]
+Any
+Any
+builtins.str"builtins.str9
+builtins.dict[Any,Any]
+Any
+Any"builtins.dict*R
+selfH
+"multiprocessing.managers.BaseProxy""multiprocessing.managers.BaseProxyrÑ
+_address_to_local4multiprocessing.managers.BaseProxy._address_to_local9
+builtins.dict[Any,Any]
+Any
+Any"builtins.dictr<
+_mutex)multiprocessing.managers.BaseProxy._mutex
+Anyõ
+
+ValueProxy#multiprocessing.managers.ValueProxy""multiprocessing.managers.BaseProxy*œ
+get'multiprocessing.managers.ValueProxy.get"T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object*»
+selfΩ
+@multiprocessing.managers.ValueProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"#multiprocessing.managers.ValueProxy*‰
+set'multiprocessing.managers.ValueProxy.set"
+None*»
+selfΩ
+@multiprocessing.managers.ValueProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"#multiprocessing.managers.ValueProxy*_
+valueT
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.objectPrà
+value)multiprocessing.managers.ValueProxy.valueT
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object∏A
+	DictProxy"multiprocessing.managers.DictProxy""multiprocessing.managers.BaseProxy"typing.MutableMapping*ä
+__len__*multiprocessing.managers.DictProxy.__len__"
+builtins.int"builtins.int*¥±
+]multiprocessing.managers.DictProxy[multiprocessing.managers._KT,multiprocessing.managers._VT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.objectU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.DictProxy*§
+__getitem__.multiprocessing.managers.DictProxy.__getitem__"U
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object*¥±
+]multiprocessing.managers.DictProxy[multiprocessing.managers._KT,multiprocessing.managers._VT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.objectU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.DictProxy*WU
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.object*∞
+__setitem__.multiprocessing.managers.DictProxy.__setitem__"
+None*¥±
+]multiprocessing.managers.DictProxy[multiprocessing.managers._KT,multiprocessing.managers._VT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.objectU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.DictProxy*WU
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.object*WU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object*◊
+__delitem__.multiprocessing.managers.DictProxy.__delitem__"
+None*¥±
+]multiprocessing.managers.DictProxy[multiprocessing.managers._KT,multiprocessing.managers._VT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.objectU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.DictProxy*WU
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.object*à
+__iter__+multiprocessing.managers.DictProxy.__iter__"ó
+-typing.Iterator[multiprocessing.managers._KT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.object"typing.Iterator*¥±
+]multiprocessing.managers.DictProxy[multiprocessing.managers._KT,multiprocessing.managers._VT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.objectU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.DictProxy*¯
+copy'multiprocessing.managers.DictProxy.copy"á
+Hbuiltins.dict[multiprocessing.managers._KT,multiprocessing.managers._VT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.objectU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object"builtins.dict*º
+self±
+]multiprocessing.managers.DictProxy[multiprocessing.managers._KT,multiprocessing.managers._VT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.objectU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.DictProxy*Ñ
+keys'multiprocessing.managers.DictProxy.keys"ì
++builtins.list[multiprocessing.managers._KT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.object"builtins.list*º
+self±
+]multiprocessing.managers.DictProxy[multiprocessing.managers._KT,multiprocessing.managers._VT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.objectU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.DictProxy*»
+items(multiprocessing.managers.DictProxy.items"’
+Obuiltins.list[Tuple[multiprocessing.managers._KT,multiprocessing.managers._VT]]Ú
+@Tuple[multiprocessing.managers._KT,multiprocessing.managers._VT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.objectU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object"builtins.list*º
+self±
+]multiprocessing.managers.DictProxy[multiprocessing.managers._KT,multiprocessing.managers._VT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.objectU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.DictProxy*à
+values)multiprocessing.managers.DictProxy.values"ì
++builtins.list[multiprocessing.managers._VT]U
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object"builtins.list*º
+self±
+]multiprocessing.managers.DictProxy[multiprocessing.managers._KT,multiprocessing.managers._VT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.objectU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.DictProxy2‡
+get&multiprocessing.managers.DictProxy.getÍ
+get&multiprocessing.managers.DictProxy.get"ç
+(Union[multiprocessing.managers._VT,None]U
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object
+None*º
+self±
+]multiprocessing.managers.DictProxy[multiprocessing.managers._KT,multiprocessing.managers._VT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.objectU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.DictProxy*WU
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.object0:typing.overloadX√
+get&multiprocessing.managers.DictProxy.get"
+?Union[multiprocessing.managers._VT,multiprocessing.managers._T]U
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.objectT
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object*º
+self±
+]multiprocessing.managers.DictProxy[multiprocessing.managers._KT,multiprocessing.managers._VT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.objectU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.DictProxy*WU
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.object*Û
+?Union[multiprocessing.managers._VT,multiprocessing.managers._T]U
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.objectT
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object0:typing.overloadX2ß
+pop&multiprocessing.managers.DictProxy.pop±
+pop&multiprocessing.managers.DictProxy.pop"U
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object*º
+self±
+]multiprocessing.managers.DictProxy[multiprocessing.managers._KT,multiprocessing.managers._VT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.objectU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.DictProxy*WU
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.object0:typing.overloadX√
+pop&multiprocessing.managers.DictProxy.pop"
+?Union[multiprocessing.managers._VT,multiprocessing.managers._T]U
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.objectT
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object*º
+self±
+]multiprocessing.managers.DictProxy[multiprocessing.managers._KT,multiprocessing.managers._VT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.objectU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.DictProxy*WU
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.object*Û
+?Union[multiprocessing.managers._VT,multiprocessing.managers._T]U
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.objectT
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object0:typing.overloadXPrò
+__builtins__/multiprocessing.managers.DictProxy.__builtins__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dictÕE
+BaseListProxy&multiprocessing.managers.BaseListProxy""multiprocessing.managers.BaseProxy"typing.MutableSequence*†
+__len__.multiprocessing.managers.BaseListProxy.__len__"
+builtins.int"builtins.int*∆√
+Cmultiprocessing.managers.BaseListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"&multiprocessing.managers.BaseListProxy*≠
+__add__.multiprocessing.managers.BaseListProxy.__add__"ë
+*builtins.list[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"builtins.list*∆√
+Cmultiprocessing.managers.BaseListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"&multiprocessing.managers.BaseListProxy*îë
+*builtins.list[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"builtins.list*π
+__delitem__2multiprocessing.managers.BaseListProxy.__delitem__"
+None*∆√
+Cmultiprocessing.managers.BaseListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"&multiprocessing.managers.BaseListProxy*¢ü
+5Union[typing_extensions.SupportsIndex,builtins.slice]B
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex 
+builtins.slice"builtins.slice*‹
+__mul__.multiprocessing.managers.BaseListProxy.__mul__"ë
+*builtins.list[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"builtins.list*∆√
+Cmultiprocessing.managers.BaseListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"&multiprocessing.managers.BaseListProxy*DB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex*ﬁ
+__rmul__/multiprocessing.managers.BaseListProxy.__rmul__"ë
+*builtins.list[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"builtins.list*∆√
+Cmultiprocessing.managers.BaseListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"&multiprocessing.managers.BaseListProxy*DB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex*§
+__reversed__3multiprocessing.managers.BaseListProxy.__reversed__"ï
+,typing.Iterator[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"typing.Iterator*∆√
+Cmultiprocessing.managers.BaseListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"&multiprocessing.managers.BaseListProxy*Í
+append-multiprocessing.managers.BaseListProxy.append"
+None*Œ
+self√
+Cmultiprocessing.managers.BaseListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"&multiprocessing.managers.BaseListProxy*VT
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object*≠
+extend-multiprocessing.managers.BaseListProxy.extend"
+None*Œ
+self√
+Cmultiprocessing.managers.BaseListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"&multiprocessing.managers.BaseListProxy*òï
+,typing.Iterable[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"typing.Iterable*†
+pop*multiprocessing.managers.BaseListProxy.pop"T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object*Œ
+self√
+Cmultiprocessing.managers.BaseListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"&multiprocessing.managers.BaseListProxy*FB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex *å
+index,multiprocessing.managers.BaseListProxy.index"
+builtins.int"builtins.int*Œ
+self√
+Cmultiprocessing.managers.BaseListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"&multiprocessing.managers.BaseListProxy*VT
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object*FB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex *FB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex *¸
+count,multiprocessing.managers.BaseListProxy.count"
+builtins.int"builtins.int*Œ
+self√
+Cmultiprocessing.managers.BaseListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"&multiprocessing.managers.BaseListProxy*VT
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object*∞
+insert-multiprocessing.managers.BaseListProxy.insert"
+None*Œ
+self√
+Cmultiprocessing.managers.BaseListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"&multiprocessing.managers.BaseListProxy*DB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex*VT
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object*Í
+remove-multiprocessing.managers.BaseListProxy.remove"
+None*Œ
+self√
+Cmultiprocessing.managers.BaseListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"&multiprocessing.managers.BaseListProxy*VT
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object2Ÿ
+__getitem__2multiprocessing.managers.BaseListProxy.__getitem__ª
+__getitem__2multiprocessing.managers.BaseListProxy.__getitem__"T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object*∆√
+Cmultiprocessing.managers.BaseListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"&multiprocessing.managers.BaseListProxy*DB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex0:typing.overloadX◊
+__getitem__2multiprocessing.managers.BaseListProxy.__getitem__"ë
+*builtins.list[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"builtins.list*∆√
+Cmultiprocessing.managers.BaseListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"&multiprocessing.managers.BaseListProxy*" 
+builtins.slice"builtins.slice0:typing.overloadX2ˆ
+__setitem__2multiprocessing.managers.BaseListProxy.__setitem__«
+__setitem__2multiprocessing.managers.BaseListProxy.__setitem__"
+None*∆√
+Cmultiprocessing.managers.BaseListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"&multiprocessing.managers.BaseListProxy*DB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex*VT
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object0:typing.overloadXË
+__setitem__2multiprocessing.managers.BaseListProxy.__setitem__"
+None*∆√
+Cmultiprocessing.managers.BaseListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"&multiprocessing.managers.BaseListProxy*" 
+builtins.slice"builtins.slice*òï
+,typing.Iterable[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"typing.Iterable0:typing.overloadX2˝
+sort+multiprocessing.managers.BaseListProxy.sortú
+sort+multiprocessing.managers.BaseListProxy.sort"
+None*É
+self¯
+Imultiprocessing.managers.BaseListProxy[_typeshed.SupportsRichComparisonT]Ç
+!_typeshed.SupportsRichComparisonT⁄
+FUnion[_typeshed.SupportsDunderLT[Any],_typeshed.SupportsDunderGT[Any]]F
+_typeshed.SupportsDunderLT[Any]
+Any"_typeshed.SupportsDunderLTF
+_typeshed.SupportsDunderGT[Any]
+Any"_typeshed.SupportsDunderGT"&multiprocessing.managers.BaseListProxy*
+key
+None *-
+reverse
+builtins.bool"builtins.bool 0:typing.overloadX®
+sort+multiprocessing.managers.BaseListProxy.sort"
+None*Œ
+self√
+Cmultiprocessing.managers.BaseListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"&multiprocessing.managers.BaseListProxy*T
+keyK
+CallableType[builtins.function]&
+builtins.function"builtins.function*-
+reverse
+builtins.bool"builtins.bool 0:typing.overloadXPrú
+__builtins__3multiprocessing.managers.BaseListProxy.__builtins__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dictÙ
+	ListProxy"multiprocessing.managers.ListProxy"&multiprocessing.managers.BaseListProxy*ı
+__iadd__+multiprocessing.managers.ListProxy.__iadd__"ç
+'multiprocessing.managers.ListProxy.Selfª
+?multiprocessing.managers.ListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.ListProxy""multiprocessing.managers.ListProxy*êç
+'multiprocessing.managers.ListProxy.Selfª
+?multiprocessing.managers.ListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.ListProxy""multiprocessing.managers.ListProxy*òï
+,typing.Iterable[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"typing.Iterable*†
+__imul__+multiprocessing.managers.ListProxy.__imul__"ç
+'multiprocessing.managers.ListProxy.Selfª
+?multiprocessing.managers.ListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.ListProxy""multiprocessing.managers.ListProxy*êç
+'multiprocessing.managers.ListProxy.Selfª
+?multiprocessing.managers.ListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.ListProxy""multiprocessing.managers.ListProxy*DB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndexP‚
+Servermultiprocessing.managers.Server"builtins.object*Ø
+__init__(multiprocessing.managers.Server.__init__"
+None*L
+selfB
+multiprocessing.managers.Server"multiprocessing.managers.Server*≠
+registryû
+Nbuiltins.dict[builtins.str,Tuple[CallableType[builtins.function],Any,Any,Any]]
+builtins.str"builtins.strû
+2Tuple[CallableType[builtins.function],Any,Any,Any]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+Any
+Any
+Any"builtins.dict*
+address
+Any*-
+authkey 
+builtins.bytes"builtins.bytes*,
+
+serializer
+builtins.str"builtins.str*ñ
+serve_forever-multiprocessing.managers.Server.serve_forever"
+None*L
+selfB
+multiprocessing.managers.Server"multiprocessing.managers.Server*ù
+accept_connection1multiprocessing.managers.Server.accept_connection"
+None*L
+selfB
+multiprocessing.managers.Server"multiprocessing.managers.Server*U
+cN
+%multiprocessing.connection.Connection"%multiprocessing.connection.Connection*&
+name
+builtins.str"builtins.strr;
+address'multiprocessing.managers.Server.address
+Anyÿ
+BaseManager$multiprocessing.managers.BaseManager"builtins.object*ı
+__init__-multiprocessing.managers.BaseManager.__init__"
+None*V
+selfL
+$multiprocessing.managers.BaseManager"$multiprocessing.managers.BaseManager*5
+address&
+Union[Any,None]
+Any
+None *Y
+authkeyJ
+Union[builtins.bytes,None] 
+builtins.bytes"builtins.bytes
+None *.
+
+serializer
+builtins.str"builtins.str *ï
+ctxâ
+/Union[multiprocessing.context.BaseContext,None]J
+#multiprocessing.context.BaseContext"#multiprocessing.context.BaseContext
+None *Ÿ
+
+get_server/multiprocessing.managers.BaseManager.get_server"B
+multiprocessing.managers.Server"multiprocessing.managers.Server*V
+selfL
+$multiprocessing.managers.BaseManager"$multiprocessing.managers.BaseManager*ô
+connect,multiprocessing.managers.BaseManager.connect"
+None*V
+selfL
+$multiprocessing.managers.BaseManager"$multiprocessing.managers.BaseManager*Ù
+start*multiprocessing.managers.BaseManager.start"
+None*V
+selfL
+$multiprocessing.managers.BaseManager"$multiprocessing.managers.BaseManager*ö
+initializerÜ
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None *@
+initargs0
+typing.Iterable[Any]
+Any"typing.Iterable *õ
+shutdown-multiprocessing.managers.BaseManager.shutdown"
+None*V
+selfL
+$multiprocessing.managers.BaseManager"$multiprocessing.managers.BaseManager*Ó
+join)multiprocessing.managers.BaseManager.join"
+None*V
+selfL
+$multiprocessing.managers.BaseManager"$multiprocessing.managers.BaseManager*Y
+timeoutJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None *Ø
+address,multiprocessing.managers.BaseManager.address"
+Any*V
+selfL
+$multiprocessing.managers.BaseManager"$multiprocessing.managers.BaseManager0:builtins.property`*Ò
+register-multiprocessing.managers.BaseManager.register"
+None*å
+clsÇ
+*Type[multiprocessing.managers.BaseManager]L
+$multiprocessing.managers.BaseManager"$multiprocessing.managers.BaseManager"type*(
+typeid
+builtins.str"builtins.str*ó
+callableÜ
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None *
+	proxytype
+Any *ó
+exposedá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *’
+method_to_typeidº
+5Union[typing.Mapping[builtins.str,builtins.str],None]w
+)typing.Mapping[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"typing.Mapping
+None *3
+create_method
+builtins.bool"builtins.bool 0:builtins.classmethodp*Ü
+	__enter__.multiprocessing.managers.BaseManager.__enter__"°
+)multiprocessing.managers.BaseManager.SelfL
+$multiprocessing.managers.BaseManager"$multiprocessing.managers.BaseManager"$multiprocessing.managers.BaseManager*§°
+)multiprocessing.managers.BaseManager.SelfL
+$multiprocessing.managers.BaseManager"$multiprocessing.managers.BaseManager"$multiprocessing.managers.BaseManager*Ï
+__exit__-multiprocessing.managers.BaseManager.__exit__"
+None*NL
+$multiprocessing.managers.BaseManager"$multiprocessing.managers.BaseManager*ìê
+(Union[Type[builtins.BaseException],None]X
+Type[builtins.BaseException]0
+builtins.BaseException"builtins.BaseException"type
+None*db
+"Union[builtins.BaseException,None]0
+builtins.BaseException"builtins.BaseException
+None*[Y
+Union[types.TracebackType,None]*
+types.TracebackType"types.TracebackType
+None≠=
+SyncManager$multiprocessing.managers.SyncManager"$multiprocessing.managers.BaseManager*Ò
+BoundedSemaphore5multiprocessing.managers.SyncManager.BoundedSemaphore"8
+threading.BoundedSemaphore"threading.BoundedSemaphore*V
+selfL
+$multiprocessing.managers.SyncManager"$multiprocessing.managers.SyncManager*
+value
+Any *‘
+	Condition.multiprocessing.managers.SyncManager.Condition"*
+threading.Condition"threading.Condition*V
+selfL
+$multiprocessing.managers.SyncManager"$multiprocessing.managers.SyncManager*
+lock
+Any *Ø
+Event*multiprocessing.managers.SyncManager.Event""
+threading.Event"threading.Event*V
+selfL
+$multiprocessing.managers.SyncManager"$multiprocessing.managers.SyncManager*´
+Lock)multiprocessing.managers.SyncManager.Lock" 
+threading.Lock"threading.Lock*V
+selfL
+$multiprocessing.managers.SyncManager"$multiprocessing.managers.SyncManager*›
+	Namespace.multiprocessing.managers.SyncManager.Namespace"H
+"multiprocessing.managers.Namespace""multiprocessing.managers.Namespace*V
+selfL
+$multiprocessing.managers.SyncManager"$multiprocessing.managers.SyncManager*‚
+Queue*multiprocessing.managers.SyncManager.Queue"(
+queue.Queue[Any]
+Any"queue.Queue*V
+selfL
+$multiprocessing.managers.SyncManager"$multiprocessing.managers.SyncManager*+
+maxsize
+builtins.int"builtins.int *±
+RLock*multiprocessing.managers.SyncManager.RLock"$
+threading._RLock"threading._RLock*V
+selfL
+$multiprocessing.managers.SyncManager"$multiprocessing.managers.SyncManager*’
+	Semaphore.multiprocessing.managers.SyncManager.Semaphore"*
+threading.Semaphore"threading.Semaphore*V
+selfL
+$multiprocessing.managers.SyncManager"$multiprocessing.managers.SyncManager*
+value
+Any *·
+Array*multiprocessing.managers.SyncManager.Array"ï
+,typing.Sequence[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"typing.Sequence*V
+selfL
+$multiprocessing.managers.SyncManager"$multiprocessing.managers.SyncManager*
+typecode
+Any*§
+sequenceï
+,typing.Sequence[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"typing.Sequence*√
+Value*multiprocessing.managers.SyncManager.Value"Ω
+@multiprocessing.managers.ValueProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"#multiprocessing.managers.ValueProxy*V
+selfL
+$multiprocessing.managers.SyncManager"$multiprocessing.managers.SyncManager*
+typecode
+Any*_
+valueT
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object2Ñ"
+dict)multiprocessing.managers.SyncManager.dictÉ
+dict)multiprocessing.managers.SyncManager.dict"c
++multiprocessing.managers.DictProxy[Any,Any]
+Any
+Any""multiprocessing.managers.DictProxy*V
+selfL
+$multiprocessing.managers.SyncManager"$multiprocessing.managers.SyncManager0:typing.overloadXÏ
+dict)multiprocessing.managers.SyncManager.dict"Ë
+Mmultiprocessing.managers.DictProxy[builtins.str,multiprocessing.managers._VT]
+builtins.str"builtins.strU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.DictProxy*V
+selfL
+$multiprocessing.managers.SyncManager"$multiprocessing.managers.SyncManager*a
+kwargsU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object0:typing.overloadXÖ
+dict)multiprocessing.managers.SyncManager.dict"±
+]multiprocessing.managers.DictProxy[multiprocessing.managers._KT,multiprocessing.managers._VT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.objectU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.DictProxy*V
+selfL
+$multiprocessing.managers.SyncManager"$multiprocessing.managers.SyncManager*∞≠
+[_typeshed.SupportsKeysAndGetItem[multiprocessing.managers._KT,multiprocessing.managers._VT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.objectU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object" _typeshed.SupportsKeysAndGetItem0:typing.overloadX÷
+dict)multiprocessing.managers.SyncManager.dict"Ë
+Mmultiprocessing.managers.DictProxy[builtins.str,multiprocessing.managers._VT]
+builtins.str"builtins.strU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.DictProxy*V
+selfL
+$multiprocessing.managers.SyncManager"$multiprocessing.managers.SyncManager*Á‰
+K_typeshed.SupportsKeysAndGetItem[builtins.str,multiprocessing.managers._VT]
+builtins.str"builtins.strU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object" _typeshed.SupportsKeysAndGetItem*a
+kwargsU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object0:typing.overloadX±
+dict)multiprocessing.managers.SyncManager.dict"±
+]multiprocessing.managers.DictProxy[multiprocessing.managers._KT,multiprocessing.managers._VT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.objectU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.DictProxy*V
+selfL
+$multiprocessing.managers.SyncManager"$multiprocessing.managers.SyncManager*‹Ÿ
+Qtyping.Iterable[Tuple[multiprocessing.managers._KT,multiprocessing.managers._VT]]Ú
+@Tuple[multiprocessing.managers._KT,multiprocessing.managers._VT]U
+multiprocessing.managers._KT"
+builtins.object"builtins.object"builtins.objectU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object"typing.Iterable0:typing.overloadXÚ
+dict)multiprocessing.managers.SyncManager.dict"Ë
+Mmultiprocessing.managers.DictProxy[builtins.str,multiprocessing.managers._VT]
+builtins.str"builtins.strU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.DictProxy*V
+selfL
+$multiprocessing.managers.SyncManager"$multiprocessing.managers.SyncManager*ÉÄ
+Atyping.Iterable[Tuple[builtins.str,multiprocessing.managers._VT]]©
+0Tuple[builtins.str,multiprocessing.managers._VT]
+builtins.str"builtins.strU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object"typing.Iterable*a
+kwargsU
+multiprocessing.managers._VT"
+builtins.object"builtins.object"builtins.object0:typing.overloadX—
+dict)multiprocessing.managers.SyncManager.dict"ü
+=multiprocessing.managers.DictProxy[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str""multiprocessing.managers.DictProxy*V
+selfL
+$multiprocessing.managers.SyncManager"$multiprocessing.managers.SyncManager*éã
+,typing.Iterable[builtins.list[builtins.str]]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list"typing.Iterable0:typing.overloadX2§
+list)multiprocessing.managers.SyncManager.list˜
+list)multiprocessing.managers.SyncManager.list"ª
+?multiprocessing.managers.ListProxy[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object""multiprocessing.managers.ListProxy*V
+selfL
+$multiprocessing.managers.SyncManager"$multiprocessing.managers.SyncManager*òï
+,typing.Sequence[multiprocessing.managers._T]T
+multiprocessing.managers._T"
+builtins.object"builtins.object"builtins.object"typing.Sequence0:typing.overloadXˆ
+list)multiprocessing.managers.SyncManager.list"V
+'multiprocessing.managers.ListProxy[Any]
+Any""multiprocessing.managers.ListProxy*V
+selfL
+$multiprocessing.managers.SyncManager"$multiprocessing.managers.SyncManager0:typing.overloadXG
+RemoteError$multiprocessing.managers.RemoteError"builtins.Exceptionb
+SharedMemoryServer+multiprocessing.managers.SharedMemoryServer"multiprocessing.managers.Serverƒ
+
+SharedMemoryManager,multiprocessing.managers.SharedMemoryManager"$multiprocessing.managers.BaseManager*â
+
+get_server7multiprocessing.managers.SharedMemoryManager.get_server"Z
++multiprocessing.managers.SharedMemoryServer"+multiprocessing.managers.SharedMemoryServer*f
+self\
+,multiprocessing.managers.SharedMemoryManager",multiprocessing.managers.SharedMemoryManager*≥
+SharedMemory9multiprocessing.managers.SharedMemoryManager.SharedMemory"X
+*multiprocessing.shared_memory.SharedMemory"*multiprocessing.shared_memory.SharedMemory*f
+self\
+,multiprocessing.managers.SharedMemoryManager",multiprocessing.managers.SharedMemoryManager*&
+size
+builtins.int"builtins.int*ñ
+ShareableList:multiprocessing.managers.SharedMemoryManager.ShareableList"€
+Omultiprocessing.shared_memory.ShareableList[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"+multiprocessing.shared_memory.ShareableList*f
+self\
+,multiprocessing.managers.SharedMemoryManager",multiprocessing.managers.SharedMemoryManager*Ç
+sequenceÛ
+?Union[typing.Iterable[multiprocessing.shared_memory._SLT],None]£
+3typing.Iterable[multiprocessing.shared_memory._SLT][
+"multiprocessing.shared_memory._SLT"
+builtins.object"builtins.object"builtins.object"typing.Iterable
+None*î
+__annotations__(multiprocessing.managers.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*w
+__all__ multiprocessing.managers.__all__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list

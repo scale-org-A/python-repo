@@ -1,0 +1,60 @@
+
+flake8_docstrings´
+pep257Checkerflake8_docstrings.pep257Checker"builtins.object*œ
+__init__(flake8_docstrings.pep257Checker.__init__"
+None*L
+selfB
+flake8_docstrings.pep257Checker"flake8_docstrings.pep257Checker*
+tree
+_ast.AST"_ast.AST**
+filename
+builtins.str"builtins.str*Y
+linesN
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterablez38z39z310z311z312z313*ç
+add_options+flake8_docstrings.pep257Checker.add_options"
+None*|
+clss
+%Type[flake8_docstrings.pep257Checker]B
+flake8_docstrings.pep257Checker"flake8_docstrings.pep257Checker"type*
+parser
+Any0:builtins.classmethodpz38z39z310z311z312z313*≥
+parse_options-flake8_docstrings.pep257Checker.parse_options"
+None*|
+clss
+%Type[flake8_docstrings.pep257Checker]B
+flake8_docstrings.pep257Checker"flake8_docstrings.pep257Checker"type*5
+options(
+argparse.Namespace"argparse.Namespace0:builtins.classmethodpz38z39z310z311z312z313*»
+run#flake8_docstrings.pep257Checker.run"±
+Styping.Generator[Tuple[builtins.int,builtins.int,builtins.str,Type[Any]],None,None]≥
+7Tuple[builtins.int,builtins.int,builtins.str,Type[Any]]
+builtins.int"builtins.int
+builtins.int"builtins.int
+builtins.str"builtins.str
+	Type[Any]
+Any"type
+None
+None"typing.Generator*L
+selfB
+flake8_docstrings.pep257Checker"flake8_docstrings.pep257Checkerz38z39z310z311z312z313j38j39j310j311j312j313rf
+name$flake8_docstrings.pep257Checker.name
+builtins.str"builtins.str*38*39*310*311*312*313rl
+version'flake8_docstrings.pep257Checker.version
+builtins.str"builtins.str*38*39*310*311*312*313r^
+tree$flake8_docstrings.pep257Checker.tree
+_ast.AST"_ast.AST*38*39*310*311*312*313rn
+filename(flake8_docstrings.pep257Checker.filename
+builtins.str"builtins.str*38*39*310*311*312*313rW
+checker'flake8_docstrings.pep257Checker.checker
+Any*38*39*310*311*312*313rj
+source&flake8_docstrings.pep257Checker.source
+builtins.str"builtins.str*38*39*310*311*312*313õ
+__getattr__flake8_docstrings.__getattr__"1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*
+builtins.str"builtins.strz38z39z310z311z312z313*©
+__annotations__!flake8_docstrings.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

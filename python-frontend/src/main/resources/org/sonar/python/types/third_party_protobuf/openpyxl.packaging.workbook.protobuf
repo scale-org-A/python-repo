@@ -1,0 +1,371 @@
+
+openpyxl.packaging.workbookî
+FileRecoveryProperties2openpyxl.packaging.workbook.FileRecoveryProperties".openpyxl.descriptors.serialisable.Serialisable*Í
+__init__;openpyxl.packaging.workbook.FileRecoveryProperties.__init__"
+None*r
+selfh
+2openpyxl.packaging.workbook.FileRecoveryProperties"2openpyxl.packaging.workbook.FileRecoveryProperties*ˇ
+autoRecoverÎ
+JUnion[TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]],None]ê
+>TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]]ù
+3Union[builtins.bool,builtins.str,builtins.int,None]
+builtins.bool"builtins.bool
+builtins.str"builtins.str
+builtins.int"builtins.int
+None",openpyxl.descriptors.base._ConvertibleToBool
+None *˝
+	crashSaveÎ
+JUnion[TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]],None]ê
+>TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]]ù
+3Union[builtins.bool,builtins.str,builtins.int,None]
+builtins.bool"builtins.bool
+builtins.str"builtins.str
+builtins.int"builtins.int
+None",openpyxl.descriptors.base._ConvertibleToBool
+None *É
+dataExtractLoadÎ
+JUnion[TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]],None]ê
+>TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]]ù
+3Union[builtins.bool,builtins.str,builtins.int,None]
+builtins.bool"builtins.bool
+builtins.str"builtins.str
+builtins.int"builtins.int
+None",openpyxl.descriptors.base._ConvertibleToBool
+None *˛
+
+repairLoadÎ
+JUnion[TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]],None]ê
+>TypeAlias[Union[builtins.bool,builtins.str,builtins.int,None]]ù
+3Union[builtins.bool,builtins.str,builtins.int,None]
+builtins.bool"builtins.bool
+builtins.str"builtins.str
+builtins.int"builtins.int
+None",openpyxl.descriptors.base._ConvertibleToBool
+None z38z39z310z311z312z313j38j39j310j311j312j313r
+tagname:openpyxl.packaging.workbook.FileRecoveryProperties.tagname
+builtins.str"builtins.str*38*39*310*311*312*313rÄ
+autoRecover>openpyxl.packaging.workbook.FileRecoveryProperties.autoRecoverî
+6openpyxl.descriptors.base.Bool[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Bool*38*39*310*311*312*313r¸
+	crashSave<openpyxl.packaging.workbook.FileRecoveryProperties.crashSaveî
+6openpyxl.descriptors.base.Bool[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Bool*38*39*310*311*312*313rà
+dataExtractLoadBopenpyxl.packaging.workbook.FileRecoveryProperties.dataExtractLoadî
+6openpyxl.descriptors.base.Bool[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Bool*38*39*310*311*312*313r˛
+
+repairLoad=openpyxl.packaging.workbook.FileRecoveryProperties.repairLoadî
+6openpyxl.descriptors.base.Bool[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Bool*38*39*310*311*312*313˙
+
+ChildSheet&openpyxl.packaging.workbook.ChildSheet".openpyxl.descriptors.serialisable.Serialisable*¨
+__init__/openpyxl.packaging.workbook.ChildSheet.__init__"
+None*Z
+selfP
+&openpyxl.packaging.workbook.ChildSheet"&openpyxl.packaging.workbook.ChildSheet*&
+name
+builtins.str"builtins.str*é
+sheetIdÄ
+çTypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]æ
+
+ÇUnion[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.str÷
+ñTypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]û
+ãUnion[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesÈ
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]“
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToInt*Ã
+stateæ
+uUnion[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]],Literal[builtins.str],None]ˇ
+STypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]˜
+HUnion[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str",openpyxl.packaging.workbook._ChildSheetState7
+Literal[builtins.str]	
+builtins.str"builtins.str
+None *e
+id[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313j38j39j310j311j312j313rs
+tagname.openpyxl.packaging.workbook.ChildSheet.tagname
+builtins.str"builtins.str*38*39*310*311*312*313rÍ
+name+openpyxl.packaging.workbook.ChildSheet.nameò
+8openpyxl.descriptors.base.String[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool" openpyxl.descriptors.base.String*38*39*310*311*312*313rÚ
+sheetId.openpyxl.packaging.workbook.ChildSheet.sheetIdö
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313rÒ
+state,openpyxl.packaging.workbook.ChildSheet.stateù
+vopenpyxl.descriptors.base.NoneSet[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]]ˇ
+STypeAlias[Union[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]]˜
+HUnion[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str",openpyxl.packaging.workbook._ChildSheetState"!openpyxl.descriptors.base.NoneSet*38*39*310*311*312*313r~
+id)openpyxl.packaging.workbook.ChildSheet.id1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313¢
+
+PivotCache&openpyxl.packaging.workbook.PivotCache".openpyxl.descriptors.serialisable.Serialisable*µ
+__init__/openpyxl.packaging.workbook.PivotCache.__init__"
+None*Z
+selfP
+&openpyxl.packaging.workbook.PivotCache"&openpyxl.packaging.workbook.PivotCache*é
+cacheIdÄ
+çTypeAlias[Union[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]]æ
+
+ÇUnion[builtins.int,builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]],typing.SupportsInt,typing_extensions.SupportsIndex,_typeshed.SupportsTrunc]
+builtins.int"builtins.int
+builtins.str"builtins.str÷
+ñTypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]û
+ãUnion[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesÈ
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]“
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBuffer(
+typing.SupportsInt"typing.SupportsIntB
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex2
+_typeshed.SupportsTrunc"_typeshed.SupportsTrunc"+openpyxl.descriptors.base._ConvertibleToInt*e
+id[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313j38j39j310j311j312j313rs
+tagname.openpyxl.packaging.workbook.PivotCache.tagname
+builtins.str"builtins.str*38*39*310*311*312*313rÚ
+cacheId.openpyxl.packaging.workbook.PivotCache.cacheIdö
+9openpyxl.descriptors.base.Integer[Literal[builtins.bool]]:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"!openpyxl.descriptors.base.Integer*38*39*310*311*312*313r~
+id)openpyxl.packaging.workbook.PivotCache.id1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313ÛT
+WorkbookPackage+openpyxl.packaging.workbook.WorkbookPackage".openpyxl.descriptors.serialisable.Serialisable*Ì
+__init__4openpyxl.packaging.workbook.WorkbookPackage.__init__"
+None*d
+selfZ
++openpyxl.packaging.workbook.WorkbookPackage"+openpyxl.packaging.workbook.WorkbookPackage*‚
+conformanceŒ
+_Union[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str]]],Literal[builtins.str],None]•
+=TypeAlias[Union[Literal[builtins.str],Literal[builtins.str]]]®
+2Union[Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"7openpyxl.packaging.workbook._WorkbookPackageConformance7
+Literal[builtins.str]	
+builtins.str"builtins.str
+None *¨
+fileVersionò
+4Union[openpyxl.workbook.properties.FileVersion,None]T
+(openpyxl.workbook.properties.FileVersion"(openpyxl.workbook.properties.FileVersion
+None *¨
+fileSharingò
+4Union[openpyxl.workbook.protection.FileSharing,None]T
+(openpyxl.workbook.protection.FileSharing"(openpyxl.workbook.protection.FileSharing
+None *¿
+
+workbookPr≠
+;Union[openpyxl.workbook.properties.WorkbookProperties,None]b
+/openpyxl.workbook.properties.WorkbookProperties"/openpyxl.workbook.properties.WorkbookProperties
+None *»
+workbookProtection≠
+;Union[openpyxl.workbook.protection.WorkbookProtection,None]b
+/openpyxl.workbook.protection.WorkbookProtection"/openpyxl.workbook.protection.WorkbookProtection
+None *
+	bookViews
+Any *
+sheets
+Any *Õ
+functionGroups∂
+>Union[openpyxl.workbook.function_group.FunctionGroupList,None]h
+2openpyxl.workbook.function_group.FunctionGroupList"2openpyxl.workbook.function_group.FunctionGroupList
+None *!
+externalReferences
+Any *ø
+definedNames™
+:Union[openpyxl.workbook.defined_name.DefinedNameList,None]`
+.openpyxl.workbook.defined_name.DefinedNameList".openpyxl.workbook.defined_name.DefinedNameList
+None *∞
+calcPr°
+7Union[openpyxl.workbook.properties.CalcProperties,None]Z
++openpyxl.workbook.properties.CalcProperties"+openpyxl.workbook.properties.CalcProperties
+None *j
+oleSize[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *"
+customWorkbookViews
+Any *
+pivotCaches
+Any *¿
+
+smartTagPr≠
+;Union[openpyxl.workbook.smart_tags.SmartTagProperties,None]b
+/openpyxl.workbook.smart_tags.SmartTagProperties"/openpyxl.workbook.smart_tags.SmartTagProperties
+None *±
+smartTagTypesõ
+5Union[openpyxl.workbook.smart_tags.SmartTagList,None]V
+)openpyxl.workbook.smart_tags.SmartTagList")openpyxl.workbook.smart_tags.SmartTagList
+None *ü
+webPublishingâ
+/Union[openpyxl.workbook.web.WebPublishing,None]J
+#openpyxl.workbook.web.WebPublishing"#openpyxl.workbook.web.WebPublishing
+None *Õ
+fileRecoveryPr∂
+>Union[openpyxl.packaging.workbook.FileRecoveryProperties,None]h
+2openpyxl.packaging.workbook.FileRecoveryProperties"2openpyxl.packaging.workbook.FileRecoveryProperties
+None *∏
+webPublishObjectsû
+6Union[openpyxl.workbook.web.WebPublishObjectList,None]X
+*openpyxl.workbook.web.WebPublishObjectList"*openpyxl.workbook.web.WebPublishObjectList
+None *0
+extLst"
+builtins.object"builtins.object *3
+	Ignorable"
+builtins.object"builtins.object z38z39z310z311z312z313*d
+to_tree3openpyxl.packaging.workbook.WorkbookPackage.to_tree*
+selfz38z39z310z311z312z313*y
+active2openpyxl.packaging.workbook.WorkbookPackage.active*
+self0:builtins.property`z38z39z310z311z312z313j38j39j310j311j312j313rx
+tagname3openpyxl.packaging.workbook.WorkbookPackage.tagname
+builtins.str"builtins.str*38*39*310*311*312*313rí
+conformance7openpyxl.packaging.workbook.WorkbookPackage.conformance≠
+`openpyxl.descriptors.base.NoneSet[TypeAlias[Union[Literal[builtins.str],Literal[builtins.str]]]]•
+=TypeAlias[Union[Literal[builtins.str],Literal[builtins.str]]]®
+2Union[Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str"7openpyxl.packaging.workbook._WorkbookPackageConformance"!openpyxl.descriptors.base.NoneSet*38*39*310*311*312*313r˙
+fileVersion7openpyxl.packaging.workbook.WorkbookPackage.fileVersionï
+`openpyxl.descriptors.base.Typed[openpyxl.workbook.properties.FileVersion,Literal[builtins.bool]]T
+(openpyxl.workbook.properties.FileVersion"(openpyxl.workbook.properties.FileVersion:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313r˙
+fileSharing7openpyxl.packaging.workbook.WorkbookPackage.fileSharingï
+`openpyxl.descriptors.base.Typed[openpyxl.workbook.protection.FileSharing,Literal[builtins.bool]]T
+(openpyxl.workbook.protection.FileSharing"(openpyxl.workbook.protection.FileSharing:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rç
+
+workbookPr6openpyxl.packaging.workbook.WorkbookPackage.workbookPr™
+gopenpyxl.descriptors.base.Typed[openpyxl.workbook.properties.WorkbookProperties,Literal[builtins.bool]]b
+/openpyxl.workbook.properties.WorkbookProperties"/openpyxl.workbook.properties.WorkbookProperties:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313r§
+
+properties6openpyxl.packaging.workbook.WorkbookPackage.propertiesB
+openpyxl.descriptors.base.Alias"openpyxl.descriptors.base.Alias*38*39*310*311*312*313rù
+workbookProtection>openpyxl.packaging.workbook.WorkbookPackage.workbookProtection™
+gopenpyxl.descriptors.base.Typed[openpyxl.workbook.protection.WorkbookProtection,Literal[builtins.bool]]b
+/openpyxl.workbook.protection.WorkbookProtection"/openpyxl.workbook.protection.WorkbookProtection:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rë
+	bookViews5openpyxl.packaging.workbook.WorkbookPackage.bookViews1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313rã
+sheets2openpyxl.packaging.workbook.WorkbookPackage.sheets1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313rû
+functionGroups:openpyxl.packaging.workbook.WorkbookPackage.functionGroups≥
+jopenpyxl.descriptors.base.Typed[openpyxl.workbook.function_group.FunctionGroupList,Literal[builtins.bool]]h
+2openpyxl.workbook.function_group.FunctionGroupList"2openpyxl.workbook.function_group.FunctionGroupList:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313r£
+externalReferences>openpyxl.packaging.workbook.WorkbookPackage.externalReferences1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313ré
+definedNames8openpyxl.packaging.workbook.WorkbookPackage.definedNamesß
+fopenpyxl.descriptors.base.Typed[openpyxl.workbook.defined_name.DefinedNameList,Literal[builtins.bool]]`
+.openpyxl.workbook.defined_name.DefinedNameList".openpyxl.workbook.defined_name.DefinedNameList:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313r˘
+calcPr2openpyxl.packaging.workbook.WorkbookPackage.calcPrû
+copenpyxl.descriptors.base.Typed[openpyxl.workbook.properties.CalcProperties,Literal[builtins.bool]]Z
++openpyxl.workbook.properties.CalcProperties"+openpyxl.workbook.properties.CalcProperties:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rç
+oleSize3openpyxl.packaging.workbook.WorkbookPackage.oleSize1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313r•
+customWorkbookViews?openpyxl.packaging.workbook.WorkbookPackage.customWorkbookViews1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313rï
+pivotCaches7openpyxl.packaging.workbook.WorkbookPackage.pivotCaches1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313rç
+
+smartTagPr6openpyxl.packaging.workbook.WorkbookPackage.smartTagPr™
+gopenpyxl.descriptors.base.Typed[openpyxl.workbook.smart_tags.SmartTagProperties,Literal[builtins.bool]]b
+/openpyxl.workbook.smart_tags.SmartTagProperties"/openpyxl.workbook.smart_tags.SmartTagProperties:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rÅ
+smartTagTypes9openpyxl.packaging.workbook.WorkbookPackage.smartTagTypesò
+aopenpyxl.descriptors.base.Typed[openpyxl.workbook.smart_tags.SmartTagList,Literal[builtins.bool]]V
+)openpyxl.workbook.smart_tags.SmartTagList")openpyxl.workbook.smart_tags.SmartTagList:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rÔ
+webPublishing9openpyxl.packaging.workbook.WorkbookPackage.webPublishingÜ
+[openpyxl.descriptors.base.Typed[openpyxl.workbook.web.WebPublishing,Literal[builtins.bool]]J
+#openpyxl.workbook.web.WebPublishing"#openpyxl.workbook.web.WebPublishing:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rû
+fileRecoveryPr:openpyxl.packaging.workbook.WorkbookPackage.fileRecoveryPr≥
+jopenpyxl.descriptors.base.Typed[openpyxl.packaging.workbook.FileRecoveryProperties,Literal[builtins.bool]]h
+2openpyxl.packaging.workbook.FileRecoveryProperties"2openpyxl.packaging.workbook.FileRecoveryProperties:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rå
+webPublishObjects=openpyxl.packaging.workbook.WorkbookPackage.webPublishObjectsõ
+bopenpyxl.descriptors.base.Typed[openpyxl.workbook.web.WebPublishObjectList,Literal[builtins.bool]]X
+*openpyxl.workbook.web.WebPublishObjectList"*openpyxl.workbook.web.WebPublishObjectList:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313r
+extLst2openpyxl.packaging.workbook.WorkbookPackage.extLstï
+`openpyxl.descriptors.base.Typed[openpyxl.descriptors.excel.ExtensionList,Literal[builtins.bool]]T
+(openpyxl.descriptors.excel.ExtensionList"(openpyxl.descriptors.excel.ExtensionList:
+Literal[builtins.bool]	
+builtins.bool"builtins.bool"openpyxl.descriptors.base.Typed*38*39*310*311*312*313rë
+	Ignorable5openpyxl.packaging.workbook.WorkbookPackage.Ignorable1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313r≤
+__elements__8openpyxl.packaging.workbook.WorkbookPackage.__elements__L
+builtins.tuple[builtins.str]
+builtins.str"builtins.str"builtins.tuple*38*39*310*311*312*313*≥
+__annotations__+openpyxl.packaging.workbook.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

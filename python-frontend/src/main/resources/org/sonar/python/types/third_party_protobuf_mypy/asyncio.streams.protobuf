@@ -1,0 +1,317 @@
+
+asyncio.streamsÚ
+FlowControlMixin asyncio.streams.FlowControlMixin"asyncio.protocols.Protocol*ü
+__init__)asyncio.streams.FlowControlMixin.__init__"
+None*N
+selfD
+ asyncio.streams.FlowControlMixin" asyncio.streams.FlowControlMixin*ç
+loopÄ
+,Union[asyncio.events.AbstractEventLoop,None]D
+ asyncio.events.AbstractEventLoop" asyncio.events.AbstractEventLoop
+None Ñ
+StreamReaderProtocol$asyncio.streams.StreamReaderProtocol" asyncio.streams.FlowControlMixin"asyncio.protocols.Protocol*á
+__init__-asyncio.streams.StreamReaderProtocol.__init__"
+None*V
+selfL
+$asyncio.streams.StreamReaderProtocol"$asyncio.streams.StreamReaderProtocol*O
+stream_reader<
+asyncio.streams.StreamReader"asyncio.streams.StreamReader*à
+client_connected_cbÏ
+6Union[TypeAlias[CallableType[builtins.function]],None]•
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"(asyncio.streams._ClientConnectedCallback
+None *ç
+loopÄ
+,Union[asyncio.events.AbstractEventLoop,None]D
+ asyncio.events.AbstractEventLoop" asyncio.events.AbstractEventLoop
+None Õ
+StreamWriterasyncio.streams.StreamWriter"builtins.object*˝
+__init__%asyncio.streams.StreamWriter.__init__"
+None*F
+self<
+asyncio.streams.StreamWriter"asyncio.streams.StreamWriter*U
+	transportF
+!asyncio.transports.WriteTransport"!asyncio.transports.WriteTransport*N
+protocol@
+asyncio.protocols.BaseProtocol"asyncio.protocols.BaseProtocol*Ä
+readert
+(Union[asyncio.streams.StreamReader,None]<
+asyncio.streams.StreamReader"asyncio.streams.StreamReader
+None*N
+loopD
+ asyncio.events.AbstractEventLoop" asyncio.events.AbstractEventLoop*⁄
+	transport&asyncio.streams.StreamWriter.transport"F
+!asyncio.transports.WriteTransport"!asyncio.transports.WriteTransport*F
+self<
+asyncio.streams.StreamWriter"asyncio.streams.StreamWriter0:builtins.property`*√
+write"asyncio.streams.StreamWriter.write"
+None*F
+self<
+asyncio.streams.StreamWriter"asyncio.streams.StreamWriter*√
+data∏
+<Union[builtins.bytes,builtins.bytearray,builtins.memoryview] 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview*∞
+
+writelines'asyncio.streams.StreamWriter.writelines"
+None*F
+self<
+asyncio.streams.StreamWriter"asyncio.streams.StreamWriter*¶
+dataõ
+Mtyping.Iterable[Union[builtins.bytes,builtins.bytearray,builtins.memoryview]]∏
+<Union[builtins.bytes,builtins.bytearray,builtins.memoryview] 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview"typing.Iterable*Ö
+	write_eof&asyncio.streams.StreamWriter.write_eof"
+None*F
+self<
+asyncio.streams.StreamWriter"asyncio.streams.StreamWriter*£
+can_write_eof*asyncio.streams.StreamWriter.can_write_eof"
+builtins.bool"builtins.bool*F
+self<
+asyncio.streams.StreamWriter"asyncio.streams.StreamWriter*}
+close"asyncio.streams.StreamWriter.close"
+None*F
+self<
+asyncio.streams.StreamWriter"asyncio.streams.StreamWriter*ù
+
+is_closing'asyncio.streams.StreamWriter.is_closing"
+builtins.bool"builtins.bool*F
+self<
+asyncio.streams.StreamWriter"asyncio.streams.StreamWriter*—
+wait_closed(asyncio.streams.StreamWriter.wait_closed"N
+typing.Coroutine[Any,Any,None]
+Any
+Any
+None"typing.Coroutine*F
+self<
+asyncio.streams.StreamWriter"asyncio.streams.StreamWriterH*Œ
+get_extra_info+asyncio.streams.StreamWriter.get_extra_info"
+Any*F
+self<
+asyncio.streams.StreamWriter"asyncio.streams.StreamWriter*&
+name
+builtins.str"builtins.str*
+default
+Any *≈
+drain"asyncio.streams.StreamWriter.drain"N
+typing.Coroutine[Any,Any,None]
+Any
+Any
+None"typing.Coroutine*F
+self<
+asyncio.streams.StreamWriter"asyncio.streams.StreamWriterH¢
+StreamReaderasyncio.streams.StreamReader"typing.AsyncIterator*æ
+__init__%asyncio.streams.StreamReader.__init__"
+None*F
+self<
+asyncio.streams.StreamReader"asyncio.streams.StreamReader*)
+limit
+builtins.int"builtins.int *ç
+loopÄ
+,Union[asyncio.events.AbstractEventLoop,None]D
+ asyncio.events.AbstractEventLoop" asyncio.events.AbstractEventLoop
+None *•
+	exception&asyncio.streams.StreamReader.exception"(
+builtins.Exception"builtins.Exception*F
+self<
+asyncio.streams.StreamReader"asyncio.streams.StreamReader*¿
+set_exception*asyncio.streams.StreamReader.set_exception"
+None*F
+self<
+asyncio.streams.StreamReader"asyncio.streams.StreamReader*1
+exc(
+builtins.Exception"builtins.Exception*‚
+set_transport*asyncio.streams.StreamReader.set_transport"
+None*F
+self<
+asyncio.streams.StreamReader"asyncio.streams.StreamReader*S
+	transportD
+ asyncio.transports.BaseTransport" asyncio.transports.BaseTransport*É
+feed_eof%asyncio.streams.StreamReader.feed_eof"
+None*F
+self<
+asyncio.streams.StreamReader"asyncio.streams.StreamReader*ï
+at_eof#asyncio.streams.StreamReader.at_eof"
+builtins.bool"builtins.bool*F
+self<
+asyncio.streams.StreamReader"asyncio.streams.StreamReader*ö
+	feed_data&asyncio.streams.StreamReader.feed_data"
+None*F
+self<
+asyncio.streams.StreamReader"asyncio.streams.StreamReader*í
+dataá
+0typing.Iterable[typing_extensions.SupportsIndex]B
+typing_extensions.SupportsIndex"typing_extensions.SupportsIndex"typing.Iterable*Ì
+readline%asyncio.streams.StreamReader.readline"p
+(typing.Coroutine[Any,Any,builtins.bytes]
+Any
+Any 
+builtins.bytes"builtins.bytes"typing.Coroutine*F
+self<
+asyncio.streams.StreamReader"asyncio.streams.StreamReaderH*º
+	readuntil&asyncio.streams.StreamReader.readuntil"p
+(typing.Coroutine[Any,Any,builtins.bytes]
+Any
+Any 
+builtins.bytes"builtins.bytes"typing.Coroutine*F
+self<
+asyncio.streams.StreamReader"asyncio.streams.StreamReader* 
+	separator∏
+<Union[builtins.bytes,builtins.bytearray,builtins.memoryview] 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview H*å
+read!asyncio.streams.StreamReader.read"p
+(typing.Coroutine[Any,Any,builtins.bytes]
+Any
+Any 
+builtins.bytes"builtins.bytes"typing.Coroutine*F
+self<
+asyncio.streams.StreamReader"asyncio.streams.StreamReader*%
+n
+builtins.int"builtins.int H*ò
+readexactly(asyncio.streams.StreamReader.readexactly"p
+(typing.Coroutine[Any,Any,builtins.bytes]
+Any
+Any 
+builtins.bytes"builtins.bytes"typing.Coroutine*F
+self<
+asyncio.streams.StreamReader"asyncio.streams.StreamReader*#
+n
+builtins.int"builtins.intH*∆
+	__aiter__&asyncio.streams.StreamReader.__aiter__"Å
+!asyncio.streams.StreamReader.Self<
+asyncio.streams.StreamReader"asyncio.streams.StreamReader"asyncio.streams.StreamReader*å
+selfÅ
+!asyncio.streams.StreamReader.Self<
+asyncio.streams.StreamReader"asyncio.streams.StreamReader"asyncio.streams.StreamReader*Ô
+	__anext__&asyncio.streams.StreamReader.__anext__"p
+(typing.Coroutine[Any,Any,builtins.bytes]
+Any
+Any 
+builtins.bytes"builtins.bytes"typing.Coroutine*F
+self<
+asyncio.streams.StreamReader"asyncio.streams.StreamReaderHÄ
+open_connectionasyncio.streams.open_connection"√
+Ztyping.Coroutine[Any,Any,Tuple[asyncio.streams.StreamReader,asyncio.streams.StreamWriter]]
+Any
+Any¿
+@Tuple[asyncio.streams.StreamReader,asyncio.streams.StreamWriter]<
+asyncio.streams.StreamReader"asyncio.streams.StreamReader<
+asyncio.streams.StreamWriter"asyncio.streams.StreamWriter"typing.Coroutine*P
+hostD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *{
+porto
+%Union[builtins.int,builtins.str,None]
+builtins.int"builtins.int
+builtins.str"builtins.str
+None *ç
+loopÄ
+,Union[asyncio.events.AbstractEventLoop,None]D
+ asyncio.events.AbstractEventLoop" asyncio.events.AbstractEventLoop
+None *)
+limit
+builtins.int"builtins.int *g
+ssl_handshake_timeoutJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None *
+kwds
+AnyHç
+start_serverasyncio.streams.start_server"î
+4typing.Coroutine[Any,Any,asyncio.base_events.Server]
+Any
+Any8
+asyncio.base_events.Server"asyncio.base_events.Server"typing.Coroutine*ø
+client_connected_cb•
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"(asyncio.streams._ClientConnectedCallback*P
+hostD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *{
+porto
+%Union[builtins.int,builtins.str,None]
+builtins.int"builtins.int
+builtins.str"builtins.str
+None *ç
+loopÄ
+,Union[asyncio.events.AbstractEventLoop,None]D
+ asyncio.events.AbstractEventLoop" asyncio.events.AbstractEventLoop
+None *)
+limit
+builtins.int"builtins.int *g
+ssl_handshake_timeoutJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None *
+kwds
+AnyH†
+open_unix_connection$asyncio.streams.open_unix_connection"√
+Ztyping.Coroutine[Any,Any,Tuple[asyncio.streams.StreamReader,asyncio.streams.StreamWriter]]
+Any
+Any¿
+@Tuple[asyncio.streams.StreamReader,asyncio.streams.StreamWriter]<
+asyncio.streams.StreamReader"asyncio.streams.StreamReader<
+asyncio.streams.StreamWriter"asyncio.streams.StreamWriter"typing.Coroutine*À
+pathæ
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]È
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]ó
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None *ç
+loopÄ
+,Union[asyncio.events.AbstractEventLoop,None]D
+ asyncio.events.AbstractEventLoop" asyncio.events.AbstractEventLoop
+None *)
+limit
+builtins.int"builtins.int *
+kwds
+AnyH≠
+start_unix_server!asyncio.streams.start_unix_server"î
+4typing.Coroutine[Any,Any,asyncio.base_events.Server]
+Any
+Any8
+asyncio.base_events.Server"asyncio.base_events.Server"typing.Coroutine*ø
+client_connected_cb•
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"(asyncio.streams._ClientConnectedCallback*À
+pathæ
+DUnion[TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]],None]È
+8TypeAlias[Union[builtins.str,os.PathLike[builtins.str]]]ó
+-Union[builtins.str,os.PathLike[builtins.str]]
+builtins.str"builtins.strF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLike"_typeshed.StrPath
+None *ç
+loopÄ
+,Union[asyncio.events.AbstractEventLoop,None]D
+ asyncio.events.AbstractEventLoop" asyncio.events.AbstractEventLoop
+None *)
+limit
+builtins.int"builtins.int *
+kwds
+AnyH*ã
+__annotations__asyncio.streams.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*‹
+__all__asyncio.streams.__all__∑
+aTuple[builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str
+builtins.str"builtins.str

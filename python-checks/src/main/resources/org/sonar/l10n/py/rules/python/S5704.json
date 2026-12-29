@@ -1,0 +1,25 @@
+{
+  "title": "Bare \"raise\" statements should not be used in \"finally\" blocks",
+  "type": "CODE_SMELL",
+  "code": {
+    "impacts": {
+      "MAINTAINABILITY": "HIGH"
+    },
+    "attribute": "LOGICAL"
+  },
+  "status": "ready",
+  "remediation": {
+    "func": "Constant\/Issue",
+    "constantCost": "30min"
+  },
+  "tags": [
+    "error-handling",
+    "unpredictable",
+    "confusing"
+  ],
+  "defaultSeverity": "Critical",
+  "ruleSpecification": "RSPEC-5704",
+  "sqKey": "S5704",
+  "scope": "All",
+  "quickfix": "unknown"
+}

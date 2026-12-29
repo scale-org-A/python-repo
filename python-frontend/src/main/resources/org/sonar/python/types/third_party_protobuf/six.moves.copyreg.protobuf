@@ -1,0 +1,44 @@
+
+six.moves.copyregÆ
+picklecopyreg.pickle"
+None*l
+ob_type_
+Type[copyreg._T]C
+
+copyreg._T"
+builtins.object"builtins.object"builtins.object"type*`
+pickle_functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function*ù
+constructor_obÜ
++Union[CallableType[builtins.function],None]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+None z38z39z310z311z312z313°
+constructorcopyreg.constructor"
+None*W
+objectK
+CallableType[builtins.function]&
+builtins.function"builtins.functionz38z39z310z311z312z313ﬁ
+add_extensioncopyreg.add_extension"
+None*.
+module"
+typing.Hashable"typing.Hashable*,
+name"
+typing.Hashable"typing.Hashable*2
+code(
+typing.SupportsInt"typing.SupportsIntz38z39z310z311z312z313ÿ
+remove_extensioncopyreg.remove_extension"
+None*.
+module"
+typing.Hashable"typing.Hashable*,
+name"
+typing.Hashable"typing.Hashable*&
+code
+builtins.int"builtins.intz38z39z310z311z312z313\
+clear_extension_cachecopyreg.clear_extension_cache"
+Nonez38z39z310z311z312z313*©
+__annotations__!six.moves.copyreg.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

@@ -1,0 +1,185 @@
+
+vobjectµ,
+	Componentvobject.base.Component"vobject.base.VBase*œ
+__init__vobject.base.Component.__init__"
+None*:
+self0
+vobject.base.Component"vobject.base.Component*g
+name[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *
+args
+Any*
+kwds
+Anyz38z39z310z311z312z313*x
+	duplicate vobject.base.Component.duplicate*
+cls*
+
+copyit0:builtins.classmethodpz38z39z310z311z312z313*š
+copyvobject.base.Component.copy"
+None*:
+self0
+vobject.base.Component"vobject.base.Component*
+copyit
+Anyz38z39z310z311z312z313*¤
+
+setProfile!vobject.base.Component.setProfile"
+None*:
+self0
+vobject.base.Component"vobject.base.Component*
+name
+Anyz38z39z310z311z312z313*ª
+__getattr__"vobject.base.Component.__getattr__"
+Any*20
+vobject.base.Component"vobject.base.Component*
+builtins.str"builtins.strz38z39z310z311z312z313*Ï
+__setattr__"vobject.base.Component.__setattr__"
+None*:
+self0
+vobject.base.Component"vobject.base.Component*&
+name
+builtins.str"builtins.str*
+value
+Anyz38z39z310z311z312z313*«
+__delattr__"vobject.base.Component.__delattr__"
+None*20
+vobject.base.Component"vobject.base.Component*
+builtins.str"builtins.strz38z39z310z311z312z313*Ë
+getChildValue$vobject.base.Component.getChildValue"
+Any*:
+self0
+vobject.base.Component"vobject.base.Component*
+	childName
+Any*j
+default[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None */
+childNumber
+builtins.int"builtins.int z38z39z310z311z312z313*›
+removevobject.base.Component.remove"
+None*:
+self0
+vobject.base.Component"vobject.base.Component*
+obj
+Anyz38z39z310z311z312z313*·
+getChildren"vobject.base.Component.getChildren",
+builtins.list[Any]
+Any"builtins.list*:
+self0
+vobject.base.Component"vobject.base.Componentz38z39z310z311z312z313*õ
+
+components!vobject.base.Component.components"l
+'typing.Iterable[vobject.base.Component]0
+vobject.base.Component"vobject.base.Component"typing.Iterable*:
+self0
+vobject.base.Component"vobject.base.Componentz38z39z310z311z312z313*K
+linesvobject.base.Component.lines*
+selfz38z39z310z311z312z313*[
+sortChildKeys$vobject.base.Component.sortChildKeys*
+selfz38z39z310z311z312z313*c
+getSortedChildren(vobject.base.Component.getSortedChildren*
+selfz38z39z310z311z312z313*Ë
+setBehaviorFromVersionLine1vobject.base.Component.setBehaviorFromVersionLine"
+None*:
+self0
+vobject.base.Component"vobject.base.Component*
+versionLine
+Anyz38z39z310z311z312z313*¯
+transformChildrenToNative0vobject.base.Component.transformChildrenToNative"
+None*:
+self0
+vobject.base.Component"vobject.base.Componentz38z39z310z311z312z313*è
+transformChildrenFromNative2vobject.base.Component.transformChildrenFromNative"
+None*:
+self0
+vobject.base.Component"vobject.base.Component*3
+clearBehavior
+builtins.bool"builtins.bool z38z39z310z311z312z313*ì
+prettyPrint"vobject.base.Component.prettyPrint"
+None*:
+self0
+vobject.base.Component"vobject.base.Component*)
+level
+builtins.int"builtins.int *,
+tabwidth
+builtins.int"builtins.int z38z39z310z311z312z3132 
+addvobject.base.Component.addú
+addvobject.base.Component.add"Q
+vobject.base._V(
+vobject.base.VBase"vobject.base.VBase"vobject.base.VBase*:
+self0
+vobject.base.Component"vobject.base.Component*`
+	objOrNameQ
+vobject.base._V(
+vobject.base.VBase"vobject.base.VBase"vobject.base.VBase*Q
+groupD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadX¿
+addvobject.base.Component.add"0
+vobject.base.Component"vobject.base.Component*:
+self0
+vobject.base.Component"vobject.base.Component*F
+	objOrName7
+Literal[builtins.str]	
+builtins.str"builtins.str*Q
+groupD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadX£
+addvobject.base.Component.add"4
+vobject.base.ContentLine"vobject.base.ContentLine*:
+self0
+vobject.base.Component"vobject.base.Component*¥
+	objOrName•
+tUnion[Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str],Literal[builtins.str]]7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str7
+Literal[builtins.str]	
+builtins.str"builtins.str*Q
+groupD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadXû
+addvobject.base.Component.add"
+Any*:
+self0
+vobject.base.Component"vobject.base.Component*+
+	objOrName
+builtins.str"builtins.str*Q
+groupD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:typing.overloadX"38"39"310"311"312"313j38j39j310j311j312j313r”
+contentsvobject.base.Component.contentsÊ
+=builtins.dict[builtins.str,builtins.list[vobject.base.VBase]]
+builtins.str"builtins.str\
+!builtins.list[vobject.base.VBase](
+vobject.base.VBase"vobject.base.VBase"builtins.list"builtins.dict*38*39*310*311*312*313rH
+namevobject.base.Component.name
+Any*38*39*310*311*312*313rg
+useBeginvobject.base.Component.useBegin
+builtins.bool"builtins.bool*38*39*310*311*312*313rb
+normal_attributes(vobject.base.Component.normal_attributes
+Any*38*39*310*311*312*313l
+	iCalendarvobject.iCalendar"0
+vobject.base.Component"vobject.base.Componentz38z39z310z311z312z313d
+vCardvobject.vCard"0
+vobject.base.Component"vobject.base.Componentz38z39z310z311z312z313*„
+__path__vobject.__path__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313*Ÿ
+__annotations__vobject.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

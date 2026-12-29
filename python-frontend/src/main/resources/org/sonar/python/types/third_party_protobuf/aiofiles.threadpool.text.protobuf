@@ -1,0 +1,175 @@
+
+aiofiles.threadpool.text¾?
+_UnknownAsyncTextIO,aiofiles.threadpool.text._UnknownAsyncTextIO"aiofiles.base.AsyncBase*‘
+close2aiofiles.threadpool.text._UnknownAsyncTextIO.close"N
+typing.Coroutine[Any,Any,None]
+Any
+Any
+None"typing.Coroutine*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIOHz38z39z310z311z312z313*‘
+flush2aiofiles.threadpool.text._UnknownAsyncTextIO.flush"N
+typing.Coroutine[Any,Any,None]
+Any
+Any
+None"typing.Coroutine*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIOHz38z39z310z311z312z313*²
+isatty3aiofiles.threadpool.text._UnknownAsyncTextIO.isatty"m
+'typing.Coroutine[Any,Any,builtins.bool]
+Any
+Any
+builtins.bool"builtins.bool"typing.Coroutine*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIOHz38z39z310z311z312z313*õ
+read1aiofiles.threadpool.text._UnknownAsyncTextIO.read"j
+&typing.Coroutine[Any,Any,builtins.str]
+Any
+Any
+builtins.str"builtins.str"typing.Coroutine*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIO*HD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None Hz38z39z310z311z312z313*Õ
+readline5aiofiles.threadpool.text._UnknownAsyncTextIO.readline"j
+&typing.Coroutine[Any,Any,builtins.str]
+Any
+Any
+builtins.str"builtins.str"typing.Coroutine*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIO* 
+builtins.int"builtins.int Hz38z39z310z311z312z313*•
+	readlines6aiofiles.threadpool.text._UnknownAsyncTextIO.readlines"§
+5typing.Coroutine[Any,Any,builtins.list[builtins.str]]
+Any
+AnyJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list"typing.Coroutine*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIO* 
+builtins.int"builtins.int Hz38z39z310z311z312z313*í
+seek1aiofiles.threadpool.text._UnknownAsyncTextIO.seek"j
+&typing.Coroutine[Any,Any,builtins.int]
+Any
+Any
+builtins.int"builtins.int"typing.Coroutine*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIO*
+builtins.int"builtins.int* 
+builtins.int"builtins.int Hz38z39z310z311z312z313*¶
+seekable5aiofiles.threadpool.text._UnknownAsyncTextIO.seekable"m
+'typing.Coroutine[Any,Any,builtins.bool]
+Any
+Any
+builtins.bool"builtins.bool"typing.Coroutine*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIOHz38z39z310z311z312z313*«
+tell1aiofiles.threadpool.text._UnknownAsyncTextIO.tell"j
+&typing.Coroutine[Any,Any,builtins.int]
+Any
+Any
+builtins.int"builtins.int"typing.Coroutine*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIOHz38z39z310z311z312z313*ý
+truncate5aiofiles.threadpool.text._UnknownAsyncTextIO.truncate"j
+&typing.Coroutine[Any,Any,builtins.int]
+Any
+Any
+builtins.int"builtins.int"typing.Coroutine*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIO*HD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None Hz38z39z310z311z312z313*¶
+writable5aiofiles.threadpool.text._UnknownAsyncTextIO.writable"m
+'typing.Coroutine[Any,Any,builtins.bool]
+Any
+Any
+builtins.bool"builtins.bool"typing.Coroutine*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIOHz38z39z310z311z312z313*Í
+write2aiofiles.threadpool.text._UnknownAsyncTextIO.write"j
+&typing.Coroutine[Any,Any,builtins.int]
+Any
+Any
+builtins.int"builtins.int"typing.Coroutine*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIO*
+builtins.str"builtins.strHz38z39z310z311z312z313*í
+
+writelines7aiofiles.threadpool.text._UnknownAsyncTextIO.writelines"N
+typing.Coroutine[Any,Any,None]
+Any
+Any
+None"typing.Coroutine*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIO*PN
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.IterableHz38z39z310z311z312z313*å
+detach3aiofiles.threadpool.text._UnknownAsyncTextIO.detach""
+typing.BinaryIO"typing.BinaryIO*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIOz38z39z310z311z312z313*ß
+fileno3aiofiles.threadpool.text._UnknownAsyncTextIO.fileno"
+builtins.int"builtins.int*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIOz38z39z310z311z312z313*å
+readable5aiofiles.threadpool.text._UnknownAsyncTextIO.readable"
+builtins.bool"builtins.bool*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIOz38z39z310z311z312z313*ü
+buffer3aiofiles.threadpool.text._UnknownAsyncTextIO.buffer""
+typing.BinaryIO"typing.BinaryIO*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIO0:builtins.property`z38z39z310z311z312z313*ø
+closed3aiofiles.threadpool.text._UnknownAsyncTextIO.closed"
+builtins.bool"builtins.bool*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIO0:builtins.property`z38z39z310z311z312z313*ú
+encoding5aiofiles.threadpool.text._UnknownAsyncTextIO.encoding"
+builtins.str"builtins.str*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIO0:builtins.property`z38z39z310z311z312z313*ž
+errors3aiofiles.threadpool.text._UnknownAsyncTextIO.errors"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIO0:builtins.property`z38z39z310z311z312z313*ˆ
+line_buffering;aiofiles.threadpool.text._UnknownAsyncTextIO.line_buffering"
+builtins.bool"builtins.bool*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIO0:builtins.property`z38z39z310z311z312z313*Ž
+newlines5aiofiles.threadpool.text._UnknownAsyncTextIO.newlines"¯
+5Union[builtins.str,builtins.tuple[builtins.str],None]
+builtins.str"builtins.strL
+builtins.tuple[builtins.str]
+builtins.str"builtins.str"builtins.tuple
+None*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIO0:builtins.property`z38z39z310z311z312z313*Ó
+name1aiofiles.threadpool.text._UnknownAsyncTextIO.name"ü
+‚TypeAlias[Union[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]]Ò
+wUnion[builtins.int,TypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]]
+builtins.int"builtins.int¶
+cTypeAlias[Union[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]]²
+XUnion[builtins.str,builtins.bytes,os.PathLike[builtins.str],os.PathLike[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytesF
+os.PathLike[builtins.str]
+builtins.str"builtins.str"os.PathLikeL
+os.PathLike[builtins.bytes] 
+builtins.bytes"builtins.bytes"os.PathLike"_typeshed.StrOrBytesPath"_typeshed.FileDescriptorOrPath*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIO0:builtins.property`z38z39z310z311z312z313*ò
+mode1aiofiles.threadpool.text._UnknownAsyncTextIO.mode"
+builtins.str"builtins.str*f
+self\
+,aiofiles.threadpool.text._UnknownAsyncTextIO",aiofiles.threadpool.text._UnknownAsyncTextIO0:builtins.property`z38z39z310z311z312z313j38j39j310j311j312j313‹
+AsyncTextIOWrapper+aiofiles.threadpool.text.AsyncTextIOWrapper",aiofiles.threadpool.text._UnknownAsyncTextIOj38j39j310j311j312j313¼
+AsyncTextIndirectIOWrapper3aiofiles.threadpool.text.AsyncTextIndirectIOWrapper"aiofiles.base.AsyncIndirectBase",aiofiles.threadpool.text._UnknownAsyncTextIOj38j39j310j311j312j313*°
+__annotations__(aiofiles.threadpool.text.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

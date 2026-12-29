@@ -1,0 +1,29 @@
+
+)influxdb_client.service.resources_serviceà
+ResourcesService:influxdb_client.service.resources_service.ResourcesService"2influxdb_client.service._base_service._BaseService*é
+__init__Cinfluxdb_client.service.resources_service.ResourcesService.__init__"
+None*‚
+selfx
+:influxdb_client.service.resources_service.ResourcesService":influxdb_client.service.resources_service.ResourcesService*m
+
+api_client[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*‹
+get_resourcesHinfluxdb_client.service.resources_service.ResourcesService.get_resources*
+self*
+
+kwargsz38z39z310z311z312z313*©
+get_resources_with_http_infoWinfluxdb_client.service.resources_service.ResourcesService.get_resources_with_http_info*
+self*
+
+kwargsz38z39z310z311z312z313*™
+get_resources_asyncNinfluxdb_client.service.resources_service.ResourcesService.get_resources_async*
+self*
+
+kwargsHz38z39z310z311z312z313j38j39j310j311j312j313*Á
+__annotations__9influxdb_client.service.resources_service.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

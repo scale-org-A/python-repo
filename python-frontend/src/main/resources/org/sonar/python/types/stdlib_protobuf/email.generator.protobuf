@@ -1,0 +1,123 @@
+
+email.generator­
+	Generatoremail.generator.Generator"builtins.object*¦
+cloneemail.generator.Generator.clone"6
+email.generator.Generator"email.generator.Generator*@
+self6
+email.generator.Generator"email.generator.Generator*f
+fp^
+%_typeshed.SupportsWrite[builtins.str]
+builtins.str"builtins.str"_typeshed.SupportsWritez38z39z310z311z312z313*µ
+writeemail.generator.Generator.write"
+None*@
+self6
+email.generator.Generator"email.generator.Generator*#
+s
+builtins.str"builtins.strz38z39z310z311z312z313*¡
+__init__"email.generator.Generator.__init__"
+None*@
+self6
+email.generator.Generator"email.generator.Generator*i
+outfp^
+%_typeshed.SupportsWrite[builtins.str]
+builtins.str"builtins.str"_typeshed.SupportsWrite*[
+mangle_from_G
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *X
+maxheaderlenD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *g
+policyY
+Union[email.policy.Policy,None]*
+email.policy.Policy"email.policy.Policy
+None z38z39z310z311z312z313*Ò
+flatten!email.generator.Generator.flatten"
+None*@
+self6
+email.generator.Generator"email.generator.Generator*7
+msg.
+email.message.Message"email.message.Message*.
+unixfrom
+builtins.bool"builtins.bool *S
+linesepD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None z38z39z310z311z312z313j38j39j310j311j312j313‰
+BytesGeneratoremail.generator.BytesGenerator"builtins.object*Å
+clone$email.generator.BytesGenerator.clone"@
+email.generator.BytesGenerator"email.generator.BytesGenerator*J
+self@
+email.generator.BytesGenerator"email.generator.BytesGenerator*l
+fpd
+'_typeshed.SupportsWrite[builtins.bytes] 
+builtins.bytes"builtins.bytes"_typeshed.SupportsWritez38z39z310z311z312z313*Ä
+write$email.generator.BytesGenerator.write"
+None*J
+self@
+email.generator.BytesGenerator"email.generator.BytesGenerator*#
+s
+builtins.str"builtins.strz38z39z310z311z312z313*¶
+__init__'email.generator.BytesGenerator.__init__"
+None*J
+self@
+email.generator.BytesGenerator"email.generator.BytesGenerator*o
+outfpd
+'_typeshed.SupportsWrite[builtins.bytes] 
+builtins.bytes"builtins.bytes"_typeshed.SupportsWrite*[
+mangle_from_G
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *X
+maxheaderlenD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *g
+policyY
+Union[email.policy.Policy,None]*
+email.policy.Policy"email.policy.Policy
+None z38z39z310z311z312z313*á
+flatten&email.generator.BytesGenerator.flatten"
+None*J
+self@
+email.generator.BytesGenerator"email.generator.BytesGenerator*7
+msg.
+email.message.Message"email.message.Message*.
+unixfrom
+builtins.bool"builtins.bool *S
+linesepD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None z38z39z310z311z312z313j38j39j310j311j312j313õ
+DecodedGenerator email.generator.DecodedGenerator"email.generator.Generator*‡
+__init__)email.generator.DecodedGenerator.__init__"
+None*N
+selfD
+ email.generator.DecodedGenerator" email.generator.DecodedGenerator*i
+outfp^
+%_typeshed.SupportsWrite[builtins.str]
+builtins.str"builtins.str"_typeshed.SupportsWrite*[
+mangle_from_G
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *X
+maxheaderlenD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *O
+fmtD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *g
+policyY
+Union[email.policy.Policy,None]*
+email.policy.Policy"email.policy.Policy
+None z38z39z310z311z312z313j38j39j310j311j312j313*§
+__annotations__email.generator.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*Š
+__all__email.generator.__all__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313

@@ -1,0 +1,24 @@
+{
+  "title": "Return values from functions without side effects should not be ignored",
+  "type": "BUG",
+  "code": {
+    "impacts": {
+      "RELIABILITY": "MEDIUM"
+    },
+    "attribute": "LOGICAL"
+  },
+  "status": "ready",
+  "remediation": {
+    "func": "Constant\/Issue",
+    "constantCost": "5min"
+  },
+  "tags": [
+    "suspicious",
+    "confusing"
+  ],
+  "defaultSeverity": "Major",
+  "ruleSpecification": "RSPEC-2201",
+  "sqKey": "S2201",
+  "scope": "Main",
+  "quickfix": "unknown"
+}

@@ -1,0 +1,2484 @@
+
+bs4π
+ParserRejectedMarkup bs4.builder.ParserRejectedMarkup"builtins.Exception*Œ
+__init__)bs4.builder.ParserRejectedMarkup.__init__"
+None*N
+selfD
+ bs4.builder.ParserRejectedMarkup" bs4.builder.ParserRejectedMarkup*!
+message_or_exception
+Anyz38z39z310z311z312z313j38j39j310j311j312j313â
+TreeBuilderbs4.builder.TreeBuilder"builtins.object*¶
+__init__ bs4.builder.TreeBuilder.__init__"
+None*<
+self2
+bs4.builder.TreeBuilder"bs4.builder.TreeBuilder*&
+multi_valued_attributes
+Any *'
+preserve_whitespace_tags
+Any *!
+store_line_numbers
+Any * 
+string_containers
+Any z38z39z310z311z312z313*±
+initialize_soup'bs4.builder.TreeBuilder.initialize_soup"
+None*<
+self2
+bs4.builder.TreeBuilder"bs4.builder.TreeBuilder*
+soup
+Anyz38z39z310z311z312z313*ä
+resetbs4.builder.TreeBuilder.reset"
+None*<
+self2
+bs4.builder.TreeBuilder"bs4.builder.TreeBuilderz38z39z310z311z312z313*x
+can_be_empty_element,bs4.builder.TreeBuilder.can_be_empty_element*
+self*
+tag_namez38z39z310z311z312z313*ù
+feedbs4.builder.TreeBuilder.feed"
+None*<
+self2
+bs4.builder.TreeBuilder"bs4.builder.TreeBuilder*
+markup
+Anyz38z39z310z311z312z313*¢
+prepare_markup&bs4.builder.TreeBuilder.prepare_markup"
+None*<
+self2
+bs4.builder.TreeBuilder"bs4.builder.TreeBuilder*
+markup
+Any*z
+user_specified_encoding[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *}
+document_declared_encoding[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *t
+exclude_encodings[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*Ç
+test_fragment_to_document1bs4.builder.TreeBuilder.test_fragment_to_document*
+self*
+fragmentz38z39z310z311z312z313*s
+set_up_substitutions,bs4.builder.TreeBuilder.set_up_substitutions*
+self*
+tagz38z39z310z311z312z313j38j39j310j311j312j313r^
+NAMEbs4.builder.TreeBuilder.NAME
+builtins.str"builtins.str*38*39*310*311*312*313r_
+ALTERNATE_NAMES'bs4.builder.TreeBuilder.ALTERNATE_NAMES
+Any*38*39*310*311*312*313rQ
+features bs4.builder.TreeBuilder.features
+Any*38*39*310*311*312*313rd
+is_xmlbs4.builder.TreeBuilder.is_xml
+builtins.bool"builtins.bool*38*39*310*311*312*313rj
+	picklable!bs4.builder.TreeBuilder.picklable
+builtins.bool"builtins.bool*38*39*310*311*312*313re
+empty_element_tags*bs4.builder.TreeBuilder.empty_element_tags
+Any*38*39*310*311*312*313r{
+DEFAULT_CDATA_LIST_ATTRIBUTES5bs4.builder.TreeBuilder.DEFAULT_CDATA_LIST_ATTRIBUTES
+Any*38*39*310*311*312*313rÅ
+ DEFAULT_PRESERVE_WHITESPACE_TAGS8bs4.builder.TreeBuilder.DEFAULT_PRESERVE_WHITESPACE_TAGS
+Any*38*39*310*311*312*313rs
+DEFAULT_STRING_CONTAINERS1bs4.builder.TreeBuilder.DEFAULT_STRING_CONTAINERS
+Any*38*39*310*311*312*313rW
+USE_DEFAULT#bs4.builder.TreeBuilder.USE_DEFAULT
+Any*38*39*310*311*312*313r~
+TRACKS_LINE_NUMBERS+bs4.builder.TreeBuilder.TRACKS_LINE_NUMBERS
+builtins.bool"builtins.bool*38*39*310*311*312*313rI
+soupbs4.builder.TreeBuilder.soup
+Any*38*39*310*311*312*313rk
+cdata_list_attributes-bs4.builder.TreeBuilder.cdata_list_attributes
+Any*38*39*310*311*312*313rq
+preserve_whitespace_tags0bs4.builder.TreeBuilder.preserve_whitespace_tags
+Any*38*39*310*311*312*313re
+store_line_numbers*bs4.builder.TreeBuilder.store_line_numbers
+Any*38*39*310*311*312*313rc
+string_containers)bs4.builder.TreeBuilder.string_containers
+Any*38*39*310*311*312*313n
+XMLParsedAsHTMLWarning"bs4.builder.XMLParsedAsHTMLWarning"builtins.UserWarningj38j39j310j311j312j313í
+CDatabs4.element.CData"bs4.element.PreformattedStringj38j39j310j311j312j313r\
+PREFIXbs4.element.CData.PREFIX
+builtins.str"builtins.str*38*39*310*311*312*313r\
+SUFFIXbs4.element.CData.SUFFIX
+builtins.str"builtins.str*38*39*310*311*312*313ö
+Commentbs4.element.Comment"bs4.element.PreformattedStringj38j39j310j311j312j313r^
+PREFIXbs4.element.Comment.PREFIX
+builtins.str"builtins.str*38*39*310*311*312*313r^
+SUFFIXbs4.element.Comment.SUFFIX
+builtins.str"builtins.str*38*39*310*311*312*313™
+Declarationbs4.element.Declaration"bs4.element.PreformattedStringj38j39j310j311j312j313rb
+PREFIXbs4.element.Declaration.PREFIX
+builtins.str"builtins.str*38*39*310*311*312*313rb
+SUFFIXbs4.element.Declaration.SUFFIX
+builtins.str"builtins.str*38*39*310*311*312*313∏
+Doctypebs4.element.Doctype"bs4.element.PreformattedString*õ
+for_name_and_ids$bs4.element.Doctype.for_name_and_ids"*
+bs4.element.Doctype"bs4.element.Doctype*X
+clsO
+Type[bs4.element.Doctype]*
+bs4.element.Doctype"bs4.element.Doctype"type*N
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*(
+pub_id
+builtins.str"builtins.str*+
+	system_id
+builtins.str"builtins.str0:builtins.classmethodpz38z39z310z311z312z313j38j39j310j311j312j313r^
+PREFIXbs4.element.Doctype.PREFIX
+builtins.str"builtins.str*38*39*310*311*312*313r^
+SUFFIXbs4.element.Doctype.SUFFIX
+builtins.str"builtins.str*38*39*310*311*312*313–
+NavigableStringbs4.element.NavigableString"builtins.str"bs4.element.PageElement*∫
+__new__#bs4.element.NavigableString.__new__"}
+ bs4.element.NavigableString.Self:
+bs4.element.NavigableString"bs4.element.NavigableString"bs4.element.NavigableString*π
+clsØ
+&Type[bs4.element.NavigableString.Self]}
+ bs4.element.NavigableString.Self:
+bs4.element.NavigableString"bs4.element.NavigableString"bs4.element.NavigableString"type*≤
+value¶
+™Union[builtins.str,TypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]]
+builtins.str"builtins.str÷
+ñTypeAlias[Union[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]]]û
+ãUnion[builtins.bytes,TypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]] 
+builtins.bytes"builtins.bytesÈ
+uTypeAlias[Union[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer]]“
+jUnion[builtins.bytearray,builtins.memoryview,array.array[Any],mmap.mmap,ctypes._CData,pickle.PickleBuffer](
+builtins.bytearray"builtins.bytearray*
+builtins.memoryview"builtins.memoryview(
+array.array[Any]
+Any"array.array
+	mmap.mmap"	mmap.mmap
+ctypes._CData"ctypes._CData*
+pickle.PickleBuffer"pickle.PickleBuffer"_typeshed.WriteableBuffer"_typeshed.ReadableBufferz38z39z310z311z312z313*’
+__copy__$bs4.element.NavigableString.__copy__"}
+ bs4.element.NavigableString.Self:
+bs4.element.NavigableString"bs4.element.NavigableString"bs4.element.NavigableString*á
+self}
+ bs4.element.NavigableString.Self:
+bs4.element.NavigableString"bs4.element.NavigableString"bs4.element.NavigableStringz38z39z310z311z312z313*’
+__getnewargs__*bs4.element.NavigableString.__getnewargs__"5
+Tuple[builtins.str]
+builtins.str"builtins.str*D
+self:
+bs4.element.NavigableString"bs4.element.NavigableStringz38z39z310z311z312z313*›
+output_ready(bs4.element.NavigableString.output_ready"
+builtins.str"builtins.str*D
+self:
+bs4.element.NavigableString"bs4.element.NavigableString*¢
+	formatterê
+0Union[bs4.formatter.Formatter,builtins.str,None]2
+bs4.formatter.Formatter"bs4.formatter.Formatter
+builtins.str"builtins.str
+None z38z39z310z311z312z313*´
+name bs4.element.NavigableString.name"
+None*D
+self:
+bs4.element.NavigableString"bs4.element.NavigableString0:builtins.property`z38z39z310z311z312z313*˜
+strings#bs4.element.NavigableString.strings"N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable*D
+self:
+bs4.element.NavigableString"bs4.element.NavigableString0:builtins.property`z38z39z310z311z312z313j38j39j310j311j312j313rf
+PREFIX"bs4.element.NavigableString.PREFIX
+builtins.str"builtins.str*38*39*310*311*312*313rf
+SUFFIX"bs4.element.NavigableString.SUFFIX
+builtins.str"builtins.str*38*39*310*311*312*313ró
+	known_xml%bs4.element.NavigableString.known_xmlG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None*38*39*310*311*312*313ı®
+PageElementbs4.element.PageElement"builtins.object*€
+setupbs4.element.PageElement.setup"
+None*<
+self2
+bs4.element.PageElement"bs4.element.PageElement*[
+parentM
+Union[bs4.element.Tag,None]"
+bs4.element.Tag"bs4.element.Tag
+None *}
+previous_elemente
+#Union[bs4.element.PageElement,None]2
+bs4.element.PageElement"bs4.element.PageElement
+None *y
+next_elemente
+#Union[bs4.element.PageElement,None]2
+bs4.element.PageElement"bs4.element.PageElement
+None *}
+previous_siblinge
+#Union[bs4.element.PageElement,None]2
+bs4.element.PageElement"bs4.element.PageElement
+None *y
+next_siblinge
+#Union[bs4.element.PageElement,None]2
+bs4.element.PageElement"bs4.element.PageElement
+None z38z39z310z311z312z313*ˆ
+format_string%bs4.element.PageElement.format_string"
+builtins.str"builtins.str*<
+self2
+bs4.element.PageElement"bs4.element.PageElement*#
+s
+builtins.str"builtins.str*†
+	formatterê
+0Union[bs4.formatter.Formatter,builtins.str,None]2
+bs4.formatter.Formatter"bs4.formatter.Formatter
+builtins.str"builtins.str
+Nonez38z39z310z311z312z313*É
+formatter_for_name*bs4.element.PageElement.formatter_for_name"
+Any*<
+self2
+bs4.element.PageElement"bs4.element.PageElement*›
+	formatterÕ
+VUnion[bs4.formatter.Formatter,builtins.str,TypeAlias[CallableType[builtins.function]]]2
+bs4.formatter.Formatter"bs4.formatter.Formatter
+builtins.str"builtins.strû
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"!bs4.formatter._EntitySubstitutionz38z39z310z311z312z313*˝
+stripped_strings(bs4.element.PageElement.stripped_strings"N
+typing.Iterator[builtins.str]
+builtins.str"builtins.str"typing.Iterator*<
+self2
+bs4.element.PageElement"bs4.element.PageElement0:builtins.property`z38z39z310z311z312z313*Ω
+get_text bs4.element.PageElement.get_text"
+builtins.str"builtins.str*<
+self2
+bs4.element.PageElement"bs4.element.PageElement*-
+	separator
+builtins.str"builtins.str *+
+strip
+builtins.bool"builtins.bool *∫
+types¨
+1builtins.tuple[Type[bs4.element.NavigableString]]g
+!Type[bs4.element.NavigableString]:
+bs4.element.NavigableString"bs4.element.NavigableString"type"builtins.tuple z38z39z310z311z312z313*≥
+textbs4.element.PageElement.text"
+builtins.str"builtins.str*<
+self2
+bs4.element.PageElement"bs4.element.PageElement0:builtins.property`z38z39z310z311z312z313*«
+replace_with$bs4.element.PageElement.replace_with"m
+bs4.element.PageElement.Self2
+bs4.element.PageElement"bs4.element.PageElement"bs4.element.PageElement*w
+selfm
+bs4.element.PageElement.Self2
+bs4.element.PageElement"bs4.element.PageElement"bs4.element.PageElement*å
+argsÅ
++Union[bs4.element.PageElement,builtins.str]2
+bs4.element.PageElement"bs4.element.PageElement
+builtins.str"builtins.strz38z39z310z311z312z313*¨
+unwrapbs4.element.PageElement.unwrap"m
+bs4.element.PageElement.Self2
+bs4.element.PageElement"bs4.element.PageElement"bs4.element.PageElement*w
+selfm
+bs4.element.PageElement.Self2
+bs4.element.PageElement"bs4.element.PageElement"bs4.element.PageElementz38z39z310z311z312z313*Á
+wrapbs4.element.PageElement.wrap"j
+bs4.element._PageElementT2
+bs4.element.PageElement"bs4.element.PageElement"bs4.element.PageElement*<
+self2
+bs4.element.PageElement"bs4.element.PageElement*{
+wrap_insidej
+bs4.element._PageElementT2
+bs4.element.PageElement"bs4.element.PageElement"bs4.element.PageElementz38z39z310z311z312z313*á
+extractbs4.element.PageElement.extract"m
+bs4.element.PageElement.Self2
+bs4.element.PageElement"bs4.element.PageElement"bs4.element.PageElement*w
+selfm
+bs4.element.PageElement.Self2
+bs4.element.PageElement"bs4.element.PageElement"bs4.element.PageElement*W
+_self_indexD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None z38z39z310z311z312z313*Ã
+insertbs4.element.PageElement.insert"
+None*<
+self2
+bs4.element.PageElement"bs4.element.PageElement**
+position
+builtins.int"builtins.int*ë
+	new_childÅ
++Union[bs4.element.PageElement,builtins.str]2
+bs4.element.PageElement"bs4.element.PageElement
+builtins.str"builtins.strz38z39z310z311z312z313*ö
+appendbs4.element.PageElement.append"
+None*<
+self2
+bs4.element.PageElement"bs4.element.PageElement*ã
+tagÅ
++Union[bs4.element.PageElement,builtins.str]2
+bs4.element.PageElement"bs4.element.PageElement
+builtins.str"builtins.strz38z39z310z311z312z313*Ì
+extendbs4.element.PageElement.extend"
+None*<
+self2
+bs4.element.PageElement"bs4.element.PageElement*ﬁ
+tags”
+<typing.Iterable[Union[bs4.element.PageElement,builtins.str]]Å
++Union[bs4.element.PageElement,builtins.str]2
+bs4.element.PageElement"bs4.element.PageElement
+builtins.str"builtins.str"typing.Iterablez38z39z310z311z312z313*©
+insert_before%bs4.element.PageElement.insert_before"
+None*<
+self2
+bs4.element.PageElement"bs4.element.PageElement*å
+argsÅ
++Union[bs4.element.PageElement,builtins.str]2
+bs4.element.PageElement"bs4.element.PageElement
+builtins.str"builtins.strz38z39z310z311z312z313*ß
+insert_after$bs4.element.PageElement.insert_after"
+None*<
+self2
+bs4.element.PageElement"bs4.element.PageElement*å
+argsÅ
++Union[bs4.element.PageElement,builtins.str]2
+bs4.element.PageElement"bs4.element.PageElement
+builtins.str"builtins.strz38z39z310z311z312z313*⁄.
+	find_next!bs4.element.PageElement.find_next"•
+7Union[bs4.element.Tag,bs4.element.NavigableString,None]"
+bs4.element.Tag"bs4.element.Tag:
+bs4.element.NavigableString"bs4.element.NavigableString
+None*<
+self2
+bs4.element.PageElement"bs4.element.PageElement*∞
+name£
+ÈUnion[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],bs4.element.SoupStrainer,None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable4
+bs4.element.SoupStrainer"bs4.element.SoupStrainer
+None *å
+attrs˛
+ÔUnion[builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]],Unknown]Ö
+‡builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]]
+builtins.str"builtins.strÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable"builtins.dict  *„
+
+string‘
+
+–Union[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable
+None *ˇ
+kwargsÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainablez38z39z310z311z312z313*ä/
+find_all_next%bs4.element.PageElement.find_all_next"{
+.bs4.element.ResultSet[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"bs4.element.ResultSet*<
+self2
+bs4.element.PageElement"bs4.element.PageElement*∞
+name£
+ÈUnion[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],bs4.element.SoupStrainer,None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable4
+bs4.element.SoupStrainer"bs4.element.SoupStrainer
+None *å
+attrs˛
+ÔUnion[builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]],Unknown]Ö
+‡builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]]
+builtins.str"builtins.strÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable"builtins.dict  *„
+
+string‘
+
+–Union[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable
+None *Q
+limitD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *ˇ
+kwargsÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainablez38z39z310z311z312z313*Í.
+find_next_sibling)bs4.element.PageElement.find_next_sibling"•
+7Union[bs4.element.Tag,bs4.element.NavigableString,None]"
+bs4.element.Tag"bs4.element.Tag:
+bs4.element.NavigableString"bs4.element.NavigableString
+None*<
+self2
+bs4.element.PageElement"bs4.element.PageElement*∞
+name£
+ÈUnion[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],bs4.element.SoupStrainer,None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable4
+bs4.element.SoupStrainer"bs4.element.SoupStrainer
+None *å
+attrs˛
+ÔUnion[builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]],Unknown]Ö
+‡builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]]
+builtins.str"builtins.strÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable"builtins.dict  *„
+
+string‘
+
+–Union[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable
+None *ˇ
+kwargsÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainablez38z39z310z311z312z313*î/
+find_next_siblings*bs4.element.PageElement.find_next_siblings"{
+.bs4.element.ResultSet[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"bs4.element.ResultSet*<
+self2
+bs4.element.PageElement"bs4.element.PageElement*∞
+name£
+ÈUnion[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],bs4.element.SoupStrainer,None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable4
+bs4.element.SoupStrainer"bs4.element.SoupStrainer
+None *å
+attrs˛
+ÔUnion[builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]],Unknown]Ö
+‡builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]]
+builtins.str"builtins.strÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable"builtins.dict  *„
+
+string‘
+
+–Union[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable
+None *Q
+limitD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *ˇ
+kwargsÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainablez38z39z310z311z312z313*‚.
+find_previous%bs4.element.PageElement.find_previous"•
+7Union[bs4.element.Tag,bs4.element.NavigableString,None]"
+bs4.element.Tag"bs4.element.Tag:
+bs4.element.NavigableString"bs4.element.NavigableString
+None*<
+self2
+bs4.element.PageElement"bs4.element.PageElement*∞
+name£
+ÈUnion[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],bs4.element.SoupStrainer,None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable4
+bs4.element.SoupStrainer"bs4.element.SoupStrainer
+None *å
+attrs˛
+ÔUnion[builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]],Unknown]Ö
+‡builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]]
+builtins.str"builtins.strÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable"builtins.dict  *„
+
+string‘
+
+–Union[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable
+None *ˇ
+kwargsÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainablez38z39z310z311z312z313*í/
+find_all_previous)bs4.element.PageElement.find_all_previous"{
+.bs4.element.ResultSet[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"bs4.element.ResultSet*<
+self2
+bs4.element.PageElement"bs4.element.PageElement*∞
+name£
+ÈUnion[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],bs4.element.SoupStrainer,None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable4
+bs4.element.SoupStrainer"bs4.element.SoupStrainer
+None *å
+attrs˛
+ÔUnion[builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]],Unknown]Ö
+‡builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]]
+builtins.str"builtins.strÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable"builtins.dict  *„
+
+string‘
+
+–Union[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable
+None *Q
+limitD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *ˇ
+kwargsÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainablez38z39z310z311z312z313*Ú.
+find_previous_sibling-bs4.element.PageElement.find_previous_sibling"•
+7Union[bs4.element.Tag,bs4.element.NavigableString,None]"
+bs4.element.Tag"bs4.element.Tag:
+bs4.element.NavigableString"bs4.element.NavigableString
+None*<
+self2
+bs4.element.PageElement"bs4.element.PageElement*∞
+name£
+ÈUnion[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],bs4.element.SoupStrainer,None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable4
+bs4.element.SoupStrainer"bs4.element.SoupStrainer
+None *å
+attrs˛
+ÔUnion[builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]],Unknown]Ö
+‡builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]]
+builtins.str"builtins.strÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable"builtins.dict  *„
+
+string‘
+
+–Union[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable
+None *ˇ
+kwargsÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainablez38z39z310z311z312z313*ú/
+find_previous_siblings.bs4.element.PageElement.find_previous_siblings"{
+.bs4.element.ResultSet[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"bs4.element.ResultSet*<
+self2
+bs4.element.PageElement"bs4.element.PageElement*∞
+name£
+ÈUnion[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],bs4.element.SoupStrainer,None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable4
+bs4.element.SoupStrainer"bs4.element.SoupStrainer
+None *å
+attrs˛
+ÔUnion[builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]],Unknown]Ö
+‡builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]]
+builtins.str"builtins.strÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable"builtins.dict  *„
+
+string‘
+
+–Union[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable
+None *Q
+limitD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *ˇ
+kwargsÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainablez38z39z310z311z312z313*ü#
+find_parent#bs4.element.PageElement.find_parent"M
+Union[bs4.element.Tag,None]"
+bs4.element.Tag"bs4.element.Tag
+None*<
+self2
+bs4.element.PageElement"bs4.element.PageElement*∞
+name£
+ÈUnion[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],bs4.element.SoupStrainer,None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable4
+bs4.element.SoupStrainer"bs4.element.SoupStrainer
+None *å
+attrs˛
+ÔUnion[builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]],Unknown]Ö
+‡builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]]
+builtins.str"builtins.strÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable"builtins.dict  *ˇ
+kwargsÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainablez38z39z310z311z312z313*ä$
+find_parents$bs4.element.PageElement.find_parents"c
+&bs4.element.ResultSet[bs4.element.Tag]"
+bs4.element.Tag"bs4.element.Tag"bs4.element.ResultSet*<
+self2
+bs4.element.PageElement"bs4.element.PageElement*∞
+name£
+ÈUnion[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],bs4.element.SoupStrainer,None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable4
+bs4.element.SoupStrainer"bs4.element.SoupStrainer
+None *å
+attrs˛
+ÔUnion[builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]],Unknown]Ö
+‡builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]]
+builtins.str"builtins.strÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable"builtins.dict  *Q
+limitD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *ˇ
+kwargsÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainablez38z39z310z311z312z313*Ω
+nextbs4.element.PageElement.next"•
+7Union[bs4.element.Tag,bs4.element.NavigableString,None]"
+bs4.element.Tag"bs4.element.Tag:
+bs4.element.NavigableString"bs4.element.NavigableString
+None*<
+self2
+bs4.element.PageElement"bs4.element.PageElement0:builtins.property`z38z39z310z311z312z313*≈
+previous bs4.element.PageElement.previous"•
+7Union[bs4.element.Tag,bs4.element.NavigableString,None]"
+bs4.element.Tag"bs4.element.Tag:
+bs4.element.NavigableString"bs4.element.NavigableString
+None*<
+self2
+bs4.element.PageElement"bs4.element.PageElement0:builtins.property`z38z39z310z311z312z313*ò
+next_elements%bs4.element.PageElement.next_elements"o
+(typing.Iterable[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"typing.Iterable*<
+self2
+bs4.element.PageElement"bs4.element.PageElement0:builtins.property`z38z39z310z311z312z313*ò
+next_siblings%bs4.element.PageElement.next_siblings"o
+(typing.Iterable[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"typing.Iterable*<
+self2
+bs4.element.PageElement"bs4.element.PageElement0:builtins.property`z38z39z310z311z312z313*†
+previous_elements)bs4.element.PageElement.previous_elements"o
+(typing.Iterable[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"typing.Iterable*<
+self2
+bs4.element.PageElement"bs4.element.PageElement0:builtins.property`z38z39z310z311z312z313*†
+previous_siblings)bs4.element.PageElement.previous_siblings"o
+(typing.Iterable[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"typing.Iterable*<
+self2
+bs4.element.PageElement"bs4.element.PageElement0:builtins.property`z38z39z310z311z312z313*Ù
+parentsbs4.element.PageElement.parents"W
+ typing.Iterable[bs4.element.Tag]"
+bs4.element.Tag"bs4.element.Tag"typing.Iterable*<
+self2
+bs4.element.PageElement"bs4.element.PageElement0:builtins.property`z38z39z310z311z312z313*¡
+
+decomposed"bs4.element.PageElement.decomposed"
+builtins.bool"builtins.bool*<
+self2
+bs4.element.PageElement"bs4.element.PageElement0:builtins.property`z38z39z310z311z312z313*Å
+nextGenerator%bs4.element.PageElement.nextGenerator"o
+(typing.Iterable[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"typing.Iterable*<
+self2
+bs4.element.PageElement"bs4.element.PageElementz38z39z310z311z312z313*è
+nextSiblingGenerator,bs4.element.PageElement.nextSiblingGenerator"o
+(typing.Iterable[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"typing.Iterable*<
+self2
+bs4.element.PageElement"bs4.element.PageElementz38z39z310z311z312z313*â
+previousGenerator)bs4.element.PageElement.previousGenerator"o
+(typing.Iterable[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"typing.Iterable*<
+self2
+bs4.element.PageElement"bs4.element.PageElementz38z39z310z311z312z313*ó
+previousSiblingGenerator0bs4.element.PageElement.previousSiblingGenerator"o
+(typing.Iterable[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"typing.Iterable*<
+self2
+bs4.element.PageElement"bs4.element.PageElementz38z39z310z311z312z313*Ì
+parentGenerator'bs4.element.PageElement.parentGenerator"W
+ typing.Iterable[bs4.element.Tag]"
+bs4.element.Tag"bs4.element.Tag"typing.Iterable*<
+self2
+bs4.element.PageElement"bs4.element.PageElementz38z39z310z311z312z313j38j39j310j311j312j313rì
+parentbs4.element.PageElement.parentM
+Union[bs4.element.Tag,None]"
+bs4.element.Tag"bs4.element.Tag
+None*38*39*310*311*312*313rø
+previous_element(bs4.element.PageElement.previous_elemente
+#Union[bs4.element.PageElement,None]2
+bs4.element.PageElement"bs4.element.PageElement
+None*38*39*310*311*312*313r∑
+next_element$bs4.element.PageElement.next_elemente
+#Union[bs4.element.PageElement,None]2
+bs4.element.PageElement"bs4.element.PageElement
+None*38*39*310*311*312*313r∑
+next_sibling$bs4.element.PageElement.next_siblinge
+#Union[bs4.element.PageElement,None]2
+bs4.element.PageElement"bs4.element.PageElement
+None*38*39*310*311*312*313rø
+previous_sibling(bs4.element.PageElement.previous_siblinge
+#Union[bs4.element.PageElement,None]2
+bs4.element.PageElement"bs4.element.PageElement
+None*38*39*310*311*312*313rµ
+nextSibling#bs4.element.PageElement.nextSiblinge
+#Union[bs4.element.PageElement,None]2
+bs4.element.PageElement"bs4.element.PageElement
+None*38*39*310*311*312*313rΩ
+previousSibling'bs4.element.PageElement.previousSiblinge
+#Union[bs4.element.PageElement,None]2
+bs4.element.PageElement"bs4.element.PageElement
+None*38*39*310*311*312*313rì
+getTextbs4.element.PageElement.getTextK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313rõ
+replaceWith#bs4.element.PageElement.replaceWithK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313rØ
+replace_with_children-bs4.element.PageElement.replace_with_childrenK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313r´
+replaceWithChildren+bs4.element.PageElement.replaceWithChildrenK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313rï
+findNext bs4.element.PageElement.findNextK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313rõ
+findAllNext#bs4.element.PageElement.findAllNextK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313r£
+findNextSibling'bs4.element.PageElement.findNextSiblingK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313r•
+findNextSiblings(bs4.element.PageElement.findNextSiblingsK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313rß
+fetchNextSiblings)bs4.element.PageElement.fetchNextSiblingsK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313rù
+findPrevious$bs4.element.PageElement.findPreviousK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313r£
+findAllPrevious'bs4.element.PageElement.findAllPreviousK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313rü
+fetchPrevious%bs4.element.PageElement.fetchPreviousK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313r´
+findPreviousSibling+bs4.element.PageElement.findPreviousSiblingK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313r≠
+findPreviousSiblings,bs4.element.PageElement.findPreviousSiblingsK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313rØ
+fetchPreviousSiblings-bs4.element.PageElement.fetchPreviousSiblingsK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313rô
+
+findParent"bs4.element.PageElement.findParentK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313rõ
+findParents#bs4.element.PageElement.findParentsK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313rù
+fetchParents$bs4.element.PageElement.fetchParentsK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313“
+ProcessingInstruction!bs4.element.ProcessingInstruction"bs4.element.PreformattedStringj38j39j310j311j312j313rl
+PREFIX(bs4.element.ProcessingInstruction.PREFIX
+builtins.str"builtins.str*38*39*310*311*312*313rl
+SUFFIX(bs4.element.ProcessingInstruction.SUFFIX
+builtins.str"builtins.str*38*39*310*311*312*313Ì
+	ResultSetbs4.element.ResultSet"builtins.list2°
+__init__bs4.element.ResultSet.__init__Œ
+__init__bs4.element.ResultSet.__init__"
+None*¿
+selfµ
+0bs4.element.ResultSet[bs4.element._PageElementT]j
+bs4.element._PageElementT2
+bs4.element.PageElement"bs4.element.PageElement"bs4.element.PageElement"bs4.element.ResultSet*@
+source4
+bs4.element.SoupStrainer"bs4.element.SoupStrainer0:typing.overloadXá
+__init__bs4.element.ResultSet.__init__"
+None*¿
+selfµ
+0bs4.element.ResultSet[bs4.element._PageElementT]j
+bs4.element._PageElementT2
+bs4.element.PageElement"bs4.element.PageElement"bs4.element.PageElement"bs4.element.ResultSet*@
+source4
+bs4.element.SoupStrainer"bs4.element.SoupStrainer*∂
+result©
+*typing.Iterable[bs4.element._PageElementT]j
+bs4.element._PageElementT2
+bs4.element.PageElement"bs4.element.PageElement"bs4.element.PageElement"typing.Iterable0:typing.overloadX"38"39"310"311"312"313Pj38j39j310j311j312j313rx
+sourcebs4.element.ResultSet.source4
+bs4.element.SoupStrainer"bs4.element.SoupStrainer*38*39*310*311*312*313U
+Scriptbs4.element.Script"bs4.element.NavigableStringj38j39j310j311j312j313äQ
+SoupStrainerbs4.element.SoupStrainer"builtins.object*Ó,
+__init__!bs4.element.SoupStrainer.__init__"
+None*>
+self4
+bs4.element.SoupStrainer"bs4.element.SoupStrainer*·
+
+name‘
+
+–Union[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable
+None *å
+attrs˛
+ÔUnion[builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]],Unknown]Ö
+‡builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]]
+builtins.str"builtins.strÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable"builtins.dict  *„
+
+string‘
+
+–Union[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable
+None *ˇ
+kwargsÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainablez38z39z310z311z312z313*¡
+
+search_tag#bs4.element.SoupStrainer.search_tag"
+Any*>
+self4
+bs4.element.SoupStrainer"bs4.element.SoupStrainer*ã
+markup_namex
+(Union[bs4.element.Tag,builtins.str,None]"
+bs4.element.Tag"bs4.element.Tag
+builtins.str"builtins.str
+None *
+markup_attrs
+Any z38z39z310z311z312z313*é
+searchbs4.element.SoupStrainer.search"
+Any*>
+self4
+bs4.element.SoupStrainer"bs4.element.SoupStrainer*˝
+markup
+GUnion[bs4.element.PageElement,typing.Iterable[bs4.element.PageElement]]2
+bs4.element.PageElement"bs4.element.PageElemento
+(typing.Iterable[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"typing.Iterablez38z39z310z311z312z313j38j39j310j311j312j313rÎ
+namebs4.element.SoupStrainer.nameß
+µTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]«
+™Union[TypeAlias[Union[builtins.str,builtins.bool,None,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]Ê
+äTypeAlias[Union[builtins.str,builtins.bool,None,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]´
+Union[builtins.str,builtins.bool,None,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+NoneD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"'bs4.element._SimpleNormalizedStrainable-
+typing.Iterable[Unknown] "typing.Iterable"!bs4.element._NormalizedStrainable*38*39*310*311*312*313rÒ
+
+attrsbs4.element.SoupStrainer.attrs´
+
+—builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]]
+builtins.str"builtins.strß
+µTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]«
+™Union[TypeAlias[Union[builtins.str,builtins.bool,None,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]Ê
+äTypeAlias[Union[builtins.str,builtins.bool,None,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]´
+Union[builtins.str,builtins.bool,None,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+NoneD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"'bs4.element._SimpleNormalizedStrainable-
+typing.Iterable[Unknown] "typing.Iterable"!bs4.element._NormalizedStrainable"builtins.dict*38*39*310*311*312*313rÔ
+stringbs4.element.SoupStrainer.stringß
+µTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]«
+™Union[TypeAlias[Union[builtins.str,builtins.bool,None,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]Ê
+äTypeAlias[Union[builtins.str,builtins.bool,None,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]´
+Union[builtins.str,builtins.bool,None,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+NoneD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"'bs4.element._SimpleNormalizedStrainable-
+typing.Iterable[Unknown] "typing.Iterable"!bs4.element._NormalizedStrainable*38*39*310*311*312*313rò
+	searchTag"bs4.element.SoupStrainer.searchTagK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313]
+
+Stylesheetbs4.element.Stylesheet"bs4.element.NavigableStringj38j39j310j311j312j313µ€
+Tagbs4.element.Tag"bs4.element.PageElement*ñ
+__init__bs4.element.Tag.__init__"
+None*,
+self"
+bs4.element.Tag"bs4.element.Tag*a
+parserS
+Union[bs4.BeautifulSoup,None]&
+bs4.BeautifulSoup"bs4.BeautifulSoup
+None *t
+buildere
+#Union[bs4.builder.TreeBuilder,None]2
+bs4.builder.TreeBuilder"bs4.builder.TreeBuilder
+None *P
+nameD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *U
+	namespaceD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *R
+prefixD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *«
+attrsπ
+4Union[builtins.dict[builtins.str,builtins.str],None]u
+(builtins.dict[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"builtins.dict
+None *[
+parentM
+Union[bs4.element.Tag,None]"
+bs4.element.Tag"bs4.element.Tag
+None *u
+previouse
+#Union[bs4.element.PageElement,None]2
+bs4.element.PageElement"bs4.element.PageElement
+None *U
+is_xmlG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *V
+
+sourcelineD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *U
+	sourceposD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *c
+can_be_empty_elementG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *ü
+cdata_list_attributesÅ
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None *¢
+preserve_whitespace_tagsÅ
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None *¶
+interesting_string_typesÖ
+_Union[Type[bs4.element.NavigableString],builtins.tuple[Type[bs4.element.NavigableString]],None]g
+!Type[bs4.element.NavigableString]:
+bs4.element.NavigableString"bs4.element.NavigableString"type¨
+1builtins.tuple[Type[bs4.element.NavigableString]]g
+!Type[bs4.element.NavigableString]:
+bs4.element.NavigableString"bs4.element.NavigableString"type"builtins.tuple
+None *Ã
+
+namespacesπ
+4Union[builtins.dict[builtins.str,builtins.str],None]u
+(builtins.dict[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"builtins.dict
+None z38z39z310z311z312z313*Ë
+__copy__bs4.element.Tag.__copy__"M
+bs4.element.Tag.Self"
+bs4.element.Tag"bs4.element.Tag"bs4.element.Tag*W
+selfM
+bs4.element.Tag.Self"
+bs4.element.Tag"bs4.element.Tag"bs4.element.Tagz38z39z310z311z312z313*µ
+is_empty_element bs4.element.Tag.is_empty_element"
+builtins.bool"builtins.bool*,
+self"
+bs4.element.Tag"bs4.element.Tag0:builtins.property`z38z39z310z311z312z313*Ø
+isSelfClosingbs4.element.Tag.isSelfClosing"
+builtins.bool"builtins.bool*,
+self"
+bs4.element.Tag"bs4.element.Tag0:builtins.property`z38z39z310z311z312z313*”
+stringsbs4.element.Tag.strings"N
+typing.Iterable[builtins.str]
+builtins.str"builtins.str"typing.Iterable*,
+self"
+bs4.element.Tag"bs4.element.Tag0:builtins.property`z38z39z310z311z312z313*z
+	decomposebs4.element.Tag.decompose"
+None*,
+self"
+bs4.element.Tag"bs4.element.Tagz38z39z310z311z312z313*£
+clearbs4.element.Tag.clear"
+None*,
+self"
+bs4.element.Tag"bs4.element.Tag*/
+	decompose
+builtins.bool"builtins.bool z38z39z310z311z312z313*t
+smoothbs4.element.Tag.smooth"
+None*,
+self"
+bs4.element.Tag"bs4.element.Tagz38z39z310z311z312z313*«
+indexbs4.element.Tag.index"
+builtins.int"builtins.int*,
+self"
+bs4.element.Tag"bs4.element.Tag*?
+element2
+bs4.element.PageElement"bs4.element.PageElementz38z39z310z311z312z313*˘
+getbs4.element.Tag.get"¨
+4Union[builtins.str,builtins.list[builtins.str],None]
+builtins.str"builtins.strJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None*,
+self"
+bs4.element.Tag"bs4.element.Tag*%
+key
+builtins.str"builtins.str*º
+default¨
+4Union[builtins.str,builtins.list[builtins.str],None]
+builtins.str"builtins.strJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None z38z39z310z311z312z313*¥
+get_attribute_list"bs4.element.Tag.get_attribute_list"J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*,
+self"
+bs4.element.Tag"bs4.element.Tag*%
+key
+builtins.str"builtins.str*º
+default¨
+4Union[builtins.str,builtins.list[builtins.str],None]
+builtins.str"builtins.strJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None z38z39z310z311z312z313*µ
+has_attrbs4.element.Tag.has_attr"
+builtins.bool"builtins.bool*,
+self"
+bs4.element.Tag"bs4.element.Tag*%
+key
+builtins.str"builtins.strz38z39z310z311z312z313*å
+__hash__bs4.element.Tag.__hash__"
+builtins.int"builtins.int*,
+self"
+bs4.element.Tag"bs4.element.Tagz38z39z310z311z312z313*¨
+__getitem__bs4.element.Tag.__getitem__"ù
+/Union[builtins.str,builtins.list[builtins.str]]
+builtins.str"builtins.strJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*$"
+bs4.element.Tag"bs4.element.Tag*
+builtins.str"builtins.strz38z39z310z311z312z313*◊
+__iter__bs4.element.Tag.__iter__"o
+(typing.Iterator[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"typing.Iterator*$"
+bs4.element.Tag"bs4.element.Tagz38z39z310z311z312z313*Ç
+__len__bs4.element.Tag.__len__"
+builtins.int"builtins.int*$"
+bs4.element.Tag"bs4.element.Tagz38z39z310z311z312z313*¥
+__contains__bs4.element.Tag.__contains__"
+builtins.bool"builtins.bool*$"
+bs4.element.Tag"bs4.element.Tag*$"
+builtins.object"builtins.objectz38z39z310z311z312z313*é
+__bool__bs4.element.Tag.__bool__"
+builtins.bool"builtins.bool*,
+self"
+bs4.element.Tag"bs4.element.Tagz38z39z310z311z312z313*π
+__setitem__bs4.element.Tag.__setitem__"
+None*$"
+bs4.element.Tag"bs4.element.Tag*
+builtins.str"builtins.str*†ù
+/Union[builtins.str,builtins.list[builtins.str]]
+builtins.str"builtins.strJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.listz38z39z310z311z312z313*ñ
+__delitem__bs4.element.Tag.__delitem__"
+None*$"
+bs4.element.Tag"bs4.element.Tag*
+builtins.str"builtins.strz38z39z310z311z312z313*€
+__getattr__bs4.element.Tag.__getattr__"M
+Union[bs4.element.Tag,None]"
+bs4.element.Tag"bs4.element.Tag
+None*$"
+bs4.element.Tag"bs4.element.Tag*
+builtins.str"builtins.strz38z39z310z311z312z313*®
+__eq__bs4.element.Tag.__eq__"
+builtins.bool"builtins.bool*$"
+bs4.element.Tag"bs4.element.Tag*$"
+builtins.object"builtins.objectz38z39z310z311z312z313*®
+__ne__bs4.element.Tag.__ne__"
+builtins.bool"builtins.bool*$"
+bs4.element.Tag"bs4.element.Tag*$"
+builtins.object"builtins.objectz38z39z310z311z312z313*í
+__unicode__bs4.element.Tag.__unicode__"
+builtins.str"builtins.str*,
+self"
+bs4.element.Tag"bs4.element.Tagz38z39z310z311z312z313*÷
+encodebs4.element.Tag.encode" 
+builtins.bytes"builtins.bytes*,
+self"
+bs4.element.Tag"bs4.element.Tag*,
+encoding
+builtins.str"builtins.str *X
+indent_levelD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *ì
+	formatterÅ
++Union[builtins.str,bs4.formatter.Formatter]
+builtins.str"builtins.str2
+bs4.formatter.Formatter"bs4.formatter.Formatter **
+errors
+builtins.str"builtins.str z38z39z310z311z312z313*ˆ
+decodebs4.element.Tag.decode"
+builtins.str"builtins.str*,
+self"
+bs4.element.Tag"bs4.element.Tag*X
+indent_levelD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *5
+eventual_encoding
+builtins.str"builtins.str *ì
+	formatterÅ
++Union[builtins.str,bs4.formatter.Formatter]
+builtins.str"builtins.str2
+bs4.formatter.Formatter"bs4.formatter.Formatter *ƒ
+iterator≥
+4Union[typing.Iterator[bs4.element.PageElement],None]o
+(typing.Iterator[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"typing.Iterator
+None z38z39z310z311z312z313*¡
+decode_contentsbs4.element.Tag.decode_contents"
+builtins.str"builtins.str*,
+self"
+bs4.element.Tag"bs4.element.Tag*X
+indent_levelD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *5
+eventual_encoding
+builtins.str"builtins.str *ì
+	formatterÅ
++Union[builtins.str,bs4.formatter.Formatter]
+builtins.str"builtins.str2
+bs4.formatter.Formatter"bs4.formatter.Formatter z38z39z310z311z312z313*º
+encode_contentsbs4.element.Tag.encode_contents" 
+builtins.bytes"builtins.bytes*,
+self"
+bs4.element.Tag"bs4.element.Tag*X
+indent_levelD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *,
+encoding
+builtins.str"builtins.str *ì
+	formatterÅ
++Union[builtins.str,bs4.formatter.Formatter]
+builtins.str"builtins.str2
+bs4.formatter.Formatter"bs4.formatter.Formatter z38z39z310z311z312z313*Æ
+renderContentsbs4.element.Tag.renderContents" 
+builtins.bytes"builtins.bytes*,
+self"
+bs4.element.Tag"bs4.element.Tag*,
+encoding
+builtins.str"builtins.str *1
+prettyPrint
+builtins.bool"builtins.bool */
+indentLevel
+builtins.int"builtins.int z38z39z310z311z312z313*ö.
+findbs4.element.Tag.find"•
+7Union[bs4.element.Tag,bs4.element.NavigableString,None]"
+bs4.element.Tag"bs4.element.Tag:
+bs4.element.NavigableString"bs4.element.NavigableString
+None*,
+self"
+bs4.element.Tag"bs4.element.Tag*·
+
+name‘
+
+–Union[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable
+None *å
+attrs˛
+ÔUnion[builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]],Unknown]Ö
+‡builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]]
+builtins.str"builtins.strÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable"builtins.dict  */
+	recursive
+builtins.bool"builtins.bool *„
+
+string‘
+
+–Union[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable
+None *ˇ
+kwargsÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainablez38z39z310z311z312z313*ã.
+find_allbs4.element.Tag.find_all"<
+bs4.element.ResultSet[Any]
+Any"bs4.element.ResultSet*,
+self"
+bs4.element.Tag"bs4.element.Tag*·
+
+name‘
+
+–Union[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable
+None *å
+attrs˛
+ÔUnion[builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]],Unknown]Ö
+‡builtins.dict[builtins.str,TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]]
+builtins.str"builtins.strÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable"builtins.dict  */
+	recursive
+builtins.bool"builtins.bool *„
+
+string‘
+
+–Union[TypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]],None]Ú
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainable
+None *Q
+limitD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *ˇ
+kwargsÚ
+ƒTypeAlias[Union[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]]ç
+πUnion[TypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]],typing.Iterable[Unknown]]ù
+ôTypeAlias[Union[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]]›
+éUnion[builtins.str,builtins.bool,None,builtins.bytes,re.Pattern[builtins.str],CallableType[builtins.function],CallableType[builtins.function]]
+builtins.str"builtins.str
+builtins.bool"builtins.bool
+None 
+builtins.bytes"builtins.bytesD
+re.Pattern[builtins.str]
+builtins.str"builtins.str"
+re.PatternK
+CallableType[builtins.function]&
+builtins.function"builtins.functionK
+CallableType[builtins.function]&
+builtins.function"builtins.function"bs4.element._SimpleStrainable-
+typing.Iterable[Unknown] "typing.Iterable"bs4.element._Strainablez38z39z310z311z312z313*ˆ
+childrenbs4.element.Tag.children"o
+(typing.Iterable[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"typing.Iterable*,
+self"
+bs4.element.Tag"bs4.element.Tag0:builtins.property`z38z39z310z311z312z313*¸
+descendantsbs4.element.Tag.descendants"o
+(typing.Iterable[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"typing.Iterable*,
+self"
+bs4.element.Tag"bs4.element.Tag0:builtins.property`z38z39z310z311z312z313*“
+
+select_onebs4.element.Tag.select_one"M
+Union[bs4.element.Tag,None]"
+bs4.element.Tag"bs4.element.Tag
+None*,
+self"
+bs4.element.Tag"bs4.element.Tag**
+selector
+builtins.str"builtins.str*m
+
+namespaces[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *)
+flags
+builtins.int"builtins.int *»
+customπ
+4Union[builtins.dict[builtins.str,builtins.str],None]u
+(builtins.dict[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"builtins.dict
+None z38z39z310z311z312z313*≥
+selectbs4.element.Tag.select"c
+&bs4.element.ResultSet[bs4.element.Tag]"
+bs4.element.Tag"bs4.element.Tag"bs4.element.ResultSet*,
+self"
+bs4.element.Tag"bs4.element.Tag**
+selector
+builtins.str"builtins.str*m
+
+namespaces[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *Q
+limitD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None *)
+flags
+builtins.int"builtins.int *»
+customπ
+4Union[builtins.dict[builtins.str,builtins.str],None]u
+(builtins.dict[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"builtins.dict
+None z38z39z310z311z312z313*Î
+childGeneratorbs4.element.Tag.childGenerator"o
+(typing.Iterable[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"typing.Iterable*,
+self"
+bs4.element.Tag"bs4.element.Tagz38z39z310z311z312z313*˝
+recursiveChildGenerator'bs4.element.Tag.recursiveChildGenerator"o
+(typing.Iterable[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"typing.Iterable*,
+self"
+bs4.element.Tag"bs4.element.Tagz38z39z310z311z312z313*≥
+has_keybs4.element.Tag.has_key"
+builtins.bool"builtins.bool*,
+self"
+bs4.element.Tag"bs4.element.Tag*%
+key
+builtins.str"builtins.strz38z39z310z311z312z3132¸
+stringbs4.element.Tag.string≠
+stringbs4.element.Tag.string"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*,
+self"
+bs4.element.Tag"bs4.element.Tag0:builtins.propertyX`ç
+stringbs4.element.Tag.string"
+None*,
+self"
+bs4.element.Tag"bs4.element.Tag*(
+string
+builtins.str"builtins.str0:.setter"38"39"310"311"312"3132∆
+prettifybs4.element.Tag.prettifyÀ
+prettifybs4.element.Tag.prettify" 
+builtins.bytes"builtins.bytes*,
+self"
+bs4.element.Tag"bs4.element.Tag**
+encoding
+builtins.str"builtins.str*ì
+	formatterÅ
++Union[builtins.str,bs4.formatter.Formatter]
+builtins.str"builtins.str2
+bs4.formatter.Formatter"bs4.formatter.Formatter 0:typing.overloadXµ
+prettifybs4.element.Tag.prettify"
+builtins.str"builtins.str*,
+self"
+bs4.element.Tag"bs4.element.Tag*
+encoding
+None *ì
+	formatterÅ
++Union[builtins.str,bs4.formatter.Formatter]
+builtins.str"builtins.str2
+bs4.formatter.Formatter"bs4.formatter.Formatter 0:typing.overloadX"38"39"310"311"312"313j38j39j310j311j312j313r∆
+parser_classbs4.element.Tag.parser_class|
+#Union[Type[bs4.BeautifulSoup],None]I
+Type[bs4.BeautifulSoup]&
+bs4.BeautifulSoup"bs4.BeautifulSoup"type
+None*38*39*310*311*312*313rV
+namebs4.element.Tag.name
+builtins.str"builtins.str*38*39*310*311*312*313rà
+	namespacebs4.element.Tag.namespaceD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*38*39*310*311*312*313rÇ
+prefixbs4.element.Tag.prefixD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*38*39*310*311*312*313rä
+
+sourcelinebs4.element.Tag.sourcelineD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None*38*39*310*311*312*313rà
+	sourceposbs4.element.Tag.sourceposD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None*38*39*310*311*312*313rã
+	known_xmlbs4.element.Tag.known_xmlG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None*38*39*310*311*312*313r±
+attrsbs4.element.Tag.attrsu
+(builtins.dict[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"builtins.dict*38*39*310*311*312*313r≠
+contentsbs4.element.Tag.contentsk
+&builtins.list[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"builtins.list*38*39*310*311*312*313r\
+hiddenbs4.element.Tag.hidden
+builtins.bool"builtins.bool*38*39*310*311*312*313r°
+can_be_empty_element$bs4.element.Tag.can_be_empty_elementG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None*38*39*310*311*312*313rﬁ
+cdata_list_attributes%bs4.element.Tag.cdata_list_attributesÅ
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None*38*39*310*311*312*313r‰
+preserve_whitespace_tags(bs4.element.Tag.preserve_whitespace_tagsÅ
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None*38*39*310*311*312*313rƒ
+parserClassbs4.element.Tag.parserClass|
+#Union[Type[bs4.BeautifulSoup],None]I
+Type[bs4.BeautifulSoup]&
+bs4.BeautifulSoup"bs4.BeautifulSoup"type
+None*38*39*310*311*312*313rü
+ DEFAULT_INTERESTING_STRING_TYPES0bs4.element.Tag.DEFAULT_INTERESTING_STRING_TYPES¨
+1builtins.tuple[Type[bs4.element.NavigableString]]g
+!Type[bs4.element.NavigableString]:
+bs4.element.NavigableString"bs4.element.NavigableString"type"builtins.tuple*38*39*310*311*312*313rè
+	findChildbs4.element.Tag.findChildK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313rç
+__call__bs4.element.Tag.__call__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313rã
+findAllbs4.element.Tag.findAllK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313rï
+findChildrenbs4.element.Tag.findChildrenK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313e
+TemplateStringbs4.element.TemplateString"bs4.element.NavigableStringj38j39j310j311j312j313◊
+	Formatterbs4.formatter.Formatter"bs4.dammit.EntitySubstitution*º
+__init__ bs4.formatter.Formatter.__init__"
+None*<
+self2
+bs4.formatter.Formatter"bs4.formatter.Formatter*T
+languageD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *Å
+entity_substitutionÂ
+6Union[TypeAlias[CallableType[builtins.function]],None]û
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"!bs4.formatter._EntitySubstitution
+None *=
+void_element_close_prefix
+builtins.str"builtins.str *ü
+cdata_containing_tagsÅ
+'Union[builtins.list[builtins.str],None]J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list
+None *C
+empty_attributes_are_booleans
+builtins.bool"builtins.bool **
+indent
+builtins.int"builtins.int z38z39z310z311z312z313*Œ
+
+substitute"bs4.formatter.Formatter.substitute"
+builtins.str"builtins.str*<
+self2
+bs4.formatter.Formatter"bs4.formatter.Formatter*$
+ns
+builtins.str"builtins.strz38z39z310z311z312z313*€
+attribute_value'bs4.formatter.Formatter.attribute_value"
+builtins.str"builtins.str*<
+self2
+bs4.formatter.Formatter"bs4.formatter.Formatter*'
+value
+builtins.str"builtins.strz38z39z310z311z312z313*_
+
+attributes"bs4.formatter.Formatter.attributes*
+self*
+tagz38z39z310z311z312z313j38j39j310j311j312j313r^
+HTMLbs4.formatter.Formatter.HTML
+builtins.str"builtins.str*38*39*310*311*312*313r\
+XMLbs4.formatter.Formatter.XML
+builtins.str"builtins.str*38*39*310*311*312*313rÑ
+HTML_DEFAULTS%bs4.formatter.Formatter.HTML_DEFAULTSØ
+6builtins.dict[builtins.str,builtins.set[builtins.str]]
+builtins.str"builtins.strH
+builtins.set[builtins.str]
+builtins.str"builtins.str"builtins.set"builtins.dict*38*39*310*311*312*313ré
+language bs4.formatter.Formatter.languageD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*38*39*310*311*312*313rˇ
+entity_substitution+bs4.formatter.Formatter.entity_substitutionû
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"!bs4.formatter._EntitySubstitution*38*39*310*311*312*313rà
+void_element_close_prefix1bs4.formatter.Formatter.void_element_close_prefix
+builtins.str"builtins.str*38*39*310*311*312*313rÆ
+cdata_containing_tags-bs4.formatter.Formatter.cdata_containing_tagsJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313rí
+empty_attributes_are_booleans5bs4.formatter.Formatter.empty_attributes_are_booleans
+builtins.bool"builtins.bool*38*39*310*311*312*313f
+GuessedAtParserWarningbs4.GuessedAtParserWarning"builtins.UserWarningj38j39j310j311j312j313t
+MarkupResemblesLocatorWarning!bs4.MarkupResemblesLocatorWarning"builtins.UserWarningj38j39j310j311j312j313Œ>
+BeautifulSoupbs4.BeautifulSoup"bs4.element.Tag*˝
+__init__bs4.BeautifulSoup.__init__"
+None*0
+self&
+bs4.BeautifulSoup"bs4.BeautifulSoup*É
+markupÙ
+nUnion[builtins.str,builtins.bytes,_typeshed.SupportsRead[builtins.str],_typeshed.SupportsRead[builtins.bytes]]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes\
+$_typeshed.SupportsRead[builtins.str]
+builtins.str"builtins.str"_typeshed.SupportsReadb
+&_typeshed.SupportsRead[builtins.bytes] 
+builtins.bytes"builtins.bytes"_typeshed.SupportsRead *√
+features≤
+6Union[builtins.str,typing.Sequence[builtins.str],None]
+builtins.str"builtins.strN
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *
+builder‡
+AUnion[bs4.builder.TreeBuilder,Type[bs4.builder.TreeBuilder],None]2
+bs4.builder.TreeBuilder"bs4.builder.TreeBuilder[
+Type[bs4.builder.TreeBuilder]2
+bs4.builder.TreeBuilder"bs4.builder.TreeBuilder"type
+None *z
+
+parse_onlyh
+$Union[bs4.element.SoupStrainer,None]4
+bs4.element.SoupStrainer"bs4.element.SoupStrainer
+None *Y
+from_encodingD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *°
+exclude_encodingsá
+)Union[typing.Sequence[builtins.str],None]N
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence
+None *≠
+element_classesï
+BUnion[builtins.dict[Type[bs4.element.PageElement],Type[Any]],None]¬
+6builtins.dict[Type[bs4.element.PageElement],Type[Any]][
+Type[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"type
+	Type[Any]
+Any"type"builtins.dict
+None *
+kwargs
+Anyz38z39z310z311z312z313*˙
+__copy__bs4.BeautifulSoup.__copy__"U
+bs4.BeautifulSoup.Self&
+bs4.BeautifulSoup"bs4.BeautifulSoup"bs4.BeautifulSoup*_
+selfU
+bs4.BeautifulSoup.Self&
+bs4.BeautifulSoup"bs4.BeautifulSoup"bs4.BeautifulSoupz38z39z310z311z312z313*x
+resetbs4.BeautifulSoup.reset"
+None*0
+self&
+bs4.BeautifulSoup"bs4.BeautifulSoupz38z39z310z311z312z313*ç
+new_tagbs4.BeautifulSoup.new_tag""
+bs4.element.Tag"bs4.element.Tag*0
+self&
+bs4.BeautifulSoup"bs4.BeautifulSoup*
+name
+Any*l
+	namespace[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *k
+nsprefix[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *
+attrs
+Any *m
+
+sourceline[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *l
+	sourcepos[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *
+kwattrs
+Anyz38z39z310z311z312z313*¸
+string_container"bs4.BeautifulSoup.string_container"
+Any*0
+self&
+bs4.BeautifulSoup"bs4.BeautifulSoup*m
+
+base_class[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*˛
+
+new_stringbs4.BeautifulSoup.new_string"
+Any*0
+self&
+bs4.BeautifulSoup"bs4.BeautifulSoup*
+s
+Any*k
+subclass[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*õ
+insert_beforebs4.BeautifulSoup.insert_before"
+None*0
+self&
+bs4.BeautifulSoup"bs4.BeautifulSoup*
+args
+Anyz38z39z310z311z312z313*ô
+insert_afterbs4.BeautifulSoup.insert_after"
+None*0
+self&
+bs4.BeautifulSoup"bs4.BeautifulSoup*
+args
+Anyz38z39z310z311z312z313*H
+popTagbs4.BeautifulSoup.popTag*
+selfz38z39z310z311z312z313*é
+pushTagbs4.BeautifulSoup.pushTag"
+None*0
+self&
+bs4.BeautifulSoup"bs4.BeautifulSoup*
+tag
+Anyz38z39z310z311z312z313*Ô
+endDatabs4.BeautifulSoup.endData"
+None*0
+self&
+bs4.BeautifulSoup"bs4.BeautifulSoup*q
+containerClass[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*É
+object_was_parsed#bs4.BeautifulSoup.object_was_parsed"
+None*0
+self&
+bs4.BeautifulSoup"bs4.BeautifulSoup*
+o
+Any*i
+parent[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *v
+most_recent_element[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*ç
+handle_starttag!bs4.BeautifulSoup.handle_starttag"
+Any*0
+self&
+bs4.BeautifulSoup"bs4.BeautifulSoup*
+name
+Any*
+	namespace
+Any*
+nsprefix
+Any*
+attrs
+Any*m
+
+sourceline[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *l
+	sourcepos[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *Ã
+
+namespacesπ
+4Union[builtins.dict[builtins.str,builtins.str],None]u
+(builtins.dict[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"builtins.dict
+None z38z39z310z311z312z313*à
+handle_endtagbs4.BeautifulSoup.handle_endtag"
+None*0
+self&
+bs4.BeautifulSoup"bs4.BeautifulSoup*
+name
+Any*k
+nsprefix[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*ó
+handle_databs4.BeautifulSoup.handle_data"
+None*0
+self&
+bs4.BeautifulSoup"bs4.BeautifulSoup*
+data
+Anyz38z39z310z311z312z313*¡
+decodebs4.BeautifulSoup.decode"
+Any*0
+self&
+bs4.BeautifulSoup"bs4.BeautifulSoup*2
+pretty_print
+builtins.bool"builtins.bool *5
+eventual_encoding
+builtins.str"builtins.str *ì
+	formatterÅ
++Union[builtins.str,bs4.formatter.Formatter]
+builtins.str"builtins.str2
+bs4.formatter.Formatter"bs4.formatter.Formatter *ƒ
+iterator≥
+4Union[typing.Iterator[bs4.element.PageElement],None]o
+(typing.Iterator[bs4.element.PageElement]2
+bs4.element.PageElement"bs4.element.PageElement"typing.Iterator
+None z38z39z310z311z312z313j38j39j310j311j312j313rj
+ROOT_TAG_NAMEbs4.BeautifulSoup.ROOT_TAG_NAME
+builtins.str"builtins.str*38*39*310*311*312*313rÆ
+DEFAULT_BUILDER_FEATURES*bs4.BeautifulSoup.DEFAULT_BUILDER_FEATURESJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313rh
+ASCII_SPACESbs4.BeautifulSoup.ASCII_SPACES
+builtins.str"builtins.str*38*39*310*311*312*313rÜ
+NO_PARSER_SPECIFIED_WARNING-bs4.BeautifulSoup.NO_PARSER_SPECIFIED_WARNING
+builtins.str"builtins.str*38*39*310*311*312*313rY
+element_classes!bs4.BeautifulSoup.element_classes
+Any*38*39*310*311*312*313rt
+builderbs4.BeautifulSoup.builder2
+bs4.builder.TreeBuilder"bs4.builder.TreeBuilder*38*39*310*311*312*313r^
+is_xmlbs4.BeautifulSoup.is_xml
+builtins.bool"builtins.bool*38*39*310*311*312*313rç
+	known_xmlbs4.BeautifulSoup.known_xmlG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None*38*39*310*311*312*313r∞
+
+parse_onlybs4.BeautifulSoup.parse_onlyh
+$Union[bs4.element.SoupStrainer,None]4
+bs4.element.SoupStrainer"bs4.element.SoupStrainer
+None*38*39*310*311*312*313r\
+markupbs4.BeautifulSoup.markup
+builtins.str"builtins.str*38*39*310*311*312*313r^
+hiddenbs4.BeautifulSoup.hidden
+builtins.bool"builtins.bool*38*39*310*311*312*313rS
+current_databs4.BeautifulSoup.current_data
+Any*38*39*310*311*312*313rO
+
+currentTagbs4.BeautifulSoup.currentTag
+Any*38*39*310*311*312*313rK
+tagStackbs4.BeautifulSoup.tagStack
+Any*38*39*310*311*312*313r[
+open_tag_counter"bs4.BeautifulSoup.open_tag_counter
+Any*38*39*310*311*312*313ru
+preserve_whitespace_tag_stack/bs4.BeautifulSoup.preserve_whitespace_tag_stack
+Any*38*39*310*311*312*313rg
+string_container_stack(bs4.BeautifulSoup.string_container_stack
+Any*38*39*310*311*312*313[
+BeautifulStoneSoupbs4.BeautifulStoneSoup"bs4.BeautifulSoupj38j39j310j311j312j313N
+StopParsingbs4.StopParsing"builtins.Exceptionj38j39j310j311j312j313W
+FeatureNotFoundbs4.FeatureNotFound"builtins.ValueErrorj38j39j310j311j312j313*Ä
+__path__bs4.__path__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313*õ
+__annotations__bs4.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

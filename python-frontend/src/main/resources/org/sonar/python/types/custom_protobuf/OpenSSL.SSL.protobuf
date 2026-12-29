@@ -1,0 +1,18 @@
+
+OpenSSL.SSLá
+ContextOpenSSL.SSL.Context"*SonarPythonAnalyzerFakeStub.CustomStubBase*”
+
+set_verifyOpenSSL.SSL.Context.set_verify"
+None*4
+self*
+OpenSSL.SSL.Context"OpenSSL.SSL.Context*
+args
+Any*
+kwargs
+Any*‡
+__annotations__OpenSSL.SSL.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*D
+VERIFY_NONEOpenSSL.SSL.VERIFY_NONE
+builtins.int"builtins.int

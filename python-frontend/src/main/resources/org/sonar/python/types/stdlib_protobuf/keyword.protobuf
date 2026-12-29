@@ -1,0 +1,24 @@
+
+keyword
+	iskeywordkeyword.iskeyword"
+builtins.bool"builtins.bool*#
+s
+builtins.str"builtins.strz38z39z310z311z312z313ƒ
+issoftkeywordkeyword.issoftkeyword"
+builtins.bool"builtins.bool*#
+s
+builtins.str"builtins.strz39z310z311z312z313*Ÿ
+__annotations__keyword.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*‚
+__all__keyword.__all__J
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313*„
+kwlistkeyword.kwlistN
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence*38*39*310*311*312*313*ˆ
+
+softkwlistkeyword.softkwlistN
+typing.Sequence[builtins.str]
+builtins.str"builtins.str"typing.Sequence*39*310*311*312*313

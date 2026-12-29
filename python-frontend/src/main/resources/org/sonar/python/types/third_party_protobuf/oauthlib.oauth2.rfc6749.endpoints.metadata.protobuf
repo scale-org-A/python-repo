@@ -1,0 +1,124 @@
+
+*oauthlib.oauth2.rfc6749.endpoints.metadata™
+BaseEndpoint3oauthlib.oauth2.rfc6749.endpoints.base.BaseEndpoint"builtins.object*ä
+__init__<oauthlib.oauth2.rfc6749.endpoints.base.BaseEndpoint.__init__"
+None*t
+selfj
+3oauthlib.oauth2.rfc6749.endpoints.base.BaseEndpoint"3oauthlib.oauth2.rfc6749.endpoints.base.BaseEndpointz38z39z310z311z312z3132š
+valid_request_methodsIoauthlib.oauth2.rfc6749.endpoints.base.BaseEndpoint.valid_request_methods…
+valid_request_methodsIoauthlib.oauth2.rfc6749.endpoints.base.BaseEndpoint.valid_request_methods*
+self0:builtins.propertyX`‘
+valid_request_methodsIoauthlib.oauth2.rfc6749.endpoints.base.BaseEndpoint.valid_request_methods"
+None*t
+selfj
+3oauthlib.oauth2.rfc6749.endpoints.base.BaseEndpoint"3oauthlib.oauth2.rfc6749.endpoints.base.BaseEndpoint*"
+valid_request_methods
+Any0:.setter"38"39"310"311"312"3132Å
+	available=oauthlib.oauth2.rfc6749.endpoints.base.BaseEndpoint.availablem
+	available=oauthlib.oauth2.rfc6749.endpoints.base.BaseEndpoint.available*
+self0:builtins.propertyX`í
+	available=oauthlib.oauth2.rfc6749.endpoints.base.BaseEndpoint.available"
+None*t
+selfj
+3oauthlib.oauth2.rfc6749.endpoints.base.BaseEndpoint"3oauthlib.oauth2.rfc6749.endpoints.base.BaseEndpoint*
+	available
+Any0:.setter"38"39"310"311"312"3132Ú
+catch_errors@oauthlib.oauth2.rfc6749.endpoints.base.BaseEndpoint.catch_errorss
+catch_errors@oauthlib.oauth2.rfc6749.endpoints.base.BaseEndpoint.catch_errors*
+self0:builtins.propertyX`ö
+catch_errors@oauthlib.oauth2.rfc6749.endpoints.base.BaseEndpoint.catch_errors"
+None*t
+selfj
+3oauthlib.oauth2.rfc6749.endpoints.base.BaseEndpoint"3oauthlib.oauth2.rfc6749.endpoints.base.BaseEndpoint*
+catch_errors
+Any0:.setter"38"39"310"311"312"313j38j39j310j311j312j313ô
+MetadataEndpoint;oauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint"3oauthlib.oauth2.rfc6749.endpoints.base.BaseEndpoint*à
+__init__Doauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint.__init__"
+None*„
+selfz
+;oauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint";oauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint*
+	endpoints
+Any*
+claims
+Any *2
+raise_errors
+builtins.bool"builtins.bool z38z39z310z311z312z313*´
+create_metadata_responseToauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint.create_metadata_response"
+Any*„
+selfz
+;oauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint";oauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint*
+uri
+Any*/
+http_method
+builtins.str"builtins.str *g
+body[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *j
+headers[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None z38z39z310z311z312z313*ö
+validate_metadataMoauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint.validate_metadata"
+None*„
+selfz
+;oauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint";oauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint*
+array
+Any*
+key
+Any*1
+is_required
+builtins.bool"builtins.bool *-
+is_list
+builtins.bool"builtins.bool *,
+is_url
+builtins.bool"builtins.bool */
+	is_issuer
+builtins.bool"builtins.bool z38z39z310z311z312z313*Ç
+validate_metadata_tokenSoauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint.validate_metadata_token"
+None*„
+selfz
+;oauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint";oauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint*
+claims
+Any*
+endpoint
+Anyz38z39z310z311z312z313*¾
+validate_metadata_authorization[oauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint.validate_metadata_authorization*
+self*
+
+claims*
+endpointz38z39z310z311z312z313*Ñ
+validate_metadata_revocationXoauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint.validate_metadata_revocation"
+None*„
+selfz
+;oauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint";oauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint*
+claims
+Any*
+endpoint
+Anyz38z39z310z311z312z313*×
+validate_metadata_introspection[oauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint.validate_metadata_introspection"
+None*„
+selfz
+;oauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint";oauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint*
+claims
+Any*
+endpoint
+Anyz38z39z310z311z312z313*–
+validate_metadata_serverToauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint.validate_metadata_server*
+selfz38z39z310z311z312z313j38j39j310j311j312j313r}
+raise_errorsHoauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint.raise_errors
+Any*38*39*310*311*312*313rw
+	endpointsEoauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint.endpoints
+Any*38*39*310*311*312*313r
+initial_claimsJoauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint.initial_claims
+Any*38*39*310*311*312*313rq
+claimsBoauthlib.oauth2.rfc6749.endpoints.metadata.MetadataEndpoint.claims
+Any*38*39*310*311*312*313*Â
+__annotations__:oauthlib.oauth2.rfc6749.endpoints.metadata.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*Z
+log.oauthlib.oauth2.rfc6749.endpoints.metadata.log
+Any*38*39*310*311*312*313

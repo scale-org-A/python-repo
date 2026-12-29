@@ -1,0 +1,1405 @@
+
+paho.mqtt.clientλ
+MQTTMatcherpaho.mqtt.matcher.MQTTMatcher"builtins.object*Ά
+__init__&paho.mqtt.matcher.MQTTMatcher.__init__"
+None*H
+self>
+paho.mqtt.matcher.MQTTMatcher"paho.mqtt.matcher.MQTTMatcherz38z39z310z311z312z313*Λ
+__setitem__)paho.mqtt.matcher.MQTTMatcher.__setitem__"
+None*@>
+paho.mqtt.matcher.MQTTMatcher"paho.mqtt.matcher.MQTTMatcher*
+builtins.str"builtins.str*	
+Anyz38z39z310z311z312z313*Ώ
+__getitem__)paho.mqtt.matcher.MQTTMatcher.__getitem__"
+Any*@>
+paho.mqtt.matcher.MQTTMatcher"paho.mqtt.matcher.MQTTMatcher*
+builtins.str"builtins.strz38z39z310z311z312z313*ΐ
+__delitem__)paho.mqtt.matcher.MQTTMatcher.__delitem__"
+None*@>
+paho.mqtt.matcher.MQTTMatcher"paho.mqtt.matcher.MQTTMatcher*
+builtins.str"builtins.strz38z39z310z311z312z313*—
+
+iter_match(paho.mqtt.matcher.MQTTMatcher.iter_match"P
+typing.Generator[Any,None,None]
+Any
+None
+None"typing.Generator*H
+self>
+paho.mqtt.matcher.MQTTMatcher"paho.mqtt.matcher.MQTTMatcher*'
+topic
+builtins.str"builtins.strz38z39z310z311z312z313j38j39j310j311j312j313ν
+
+Propertiespaho.mqtt.properties.Properties"builtins.object*Φ
+__init__(paho.mqtt.properties.Properties.__init__"
+None*L
+selfB
+paho.mqtt.properties.Properties"paho.mqtt.properties.Properties*,
+
+packetType
+builtins.int"builtins.intz38z39z310z311z312z313*ό
+allowsMultiple.paho.mqtt.properties.Properties.allowsMultiple"
+builtins.bool"builtins.bool*L
+selfB
+paho.mqtt.properties.Properties"paho.mqtt.properties.Properties*0
+compressedName
+builtins.str"builtins.strz38z39z310z311z312z313*ώ
+getIdentFromName0paho.mqtt.properties.Properties.getIdentFromName"
+builtins.int"builtins.int*L
+selfB
+paho.mqtt.properties.Properties"paho.mqtt.properties.Properties*0
+compressedName
+builtins.str"builtins.strz38z39z310z311z312z313*κ
+__setattr__+paho.mqtt.properties.Properties.__setattr__"
+None*L
+selfB
+paho.mqtt.properties.Properties"paho.mqtt.properties.Properties*&
+name
+builtins.str"builtins.str*
+value
+Anyz38z39z310z311z312z313*ο
+json$paho.mqtt.properties.Properties.json"W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*L
+selfB
+paho.mqtt.properties.Properties"paho.mqtt.properties.Propertiesz38z39z310z311z312z313*Ό
+isEmpty'paho.mqtt.properties.Properties.isEmpty"
+builtins.bool"builtins.bool*L
+selfB
+paho.mqtt.properties.Properties"paho.mqtt.properties.Propertiesz38z39z310z311z312z313*Ά
+clear%paho.mqtt.properties.Properties.clear"
+None*L
+selfB
+paho.mqtt.properties.Properties"paho.mqtt.properties.Propertiesz38z39z310z311z312z313*΄
+writeProperty-paho.mqtt.properties.Properties.writeProperty" 
+builtins.bytes"builtins.bytes*L
+selfB
+paho.mqtt.properties.Properties"paho.mqtt.properties.Properties*,
+
+identifier
+builtins.int"builtins.int*&
+type
+builtins.int"builtins.int*
+value
+Anyz38z39z310z311z312z313*Έ
+pack$paho.mqtt.properties.Properties.pack" 
+builtins.bytes"builtins.bytes*L
+selfB
+paho.mqtt.properties.Properties"paho.mqtt.properties.Propertiesz38z39z310z311z312z313*±
+readProperty,paho.mqtt.properties.Properties.readProperty"
+Any*L
+selfB
+paho.mqtt.properties.Properties"paho.mqtt.properties.Properties*,
+buffer 
+builtins.bytes"builtins.bytes*&
+type
+builtins.int"builtins.int**
+propslen
+builtins.int"builtins.intz38z39z310z311z312z313*Ά
+getNameFromIdent0paho.mqtt.properties.Properties.getNameFromIdent"D
+Union[builtins.str,None]
+builtins.str"builtins.str
+None*L
+selfB
+paho.mqtt.properties.Properties"paho.mqtt.properties.Properties*,
+
+identifier
+builtins.int"builtins.intz38z39z310z311z312z313*δ
+unpack&paho.mqtt.properties.Properties.unpack"™
+3Tuple[paho.mqtt.properties.Properties,builtins.int]B
+paho.mqtt.properties.Properties"paho.mqtt.properties.Properties
+builtins.int"builtins.int*L
+selfB
+paho.mqtt.properties.Properties"paho.mqtt.properties.Properties*,
+buffer 
+builtins.bytes"builtins.bytesz38z39z310z311z312z313j38j39j310j311j312j313rr
+
+packetType*paho.mqtt.properties.Properties.packetType
+builtins.int"builtins.int*38*39*310*311*312*313r–
+types%paho.mqtt.properties.Properties.typesJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313rΑ
+names%paho.mqtt.properties.Properties.namesu
+(builtins.dict[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int"builtins.dict*38*39*310*311*312*313rρ
+
+properties*paho.mqtt.properties.Properties.properties
+Kbuiltins.dict[builtins.int,Tuple[builtins.int,builtins.list[builtins.int]]]
+builtins.int"builtins.int
+/Tuple[builtins.int,builtins.list[builtins.int]]
+builtins.int"builtins.intJ
+builtins.list[builtins.int]
+builtins.int"builtins.int"builtins.list"builtins.dict*38*39*310*311*312*313€
+ReasonCodes!paho.mqtt.reasoncodes.ReasonCodes"builtins.object*·
+__init__*paho.mqtt.reasoncodes.ReasonCodes.__init__"
+None*P
+selfF
+!paho.mqtt.reasoncodes.ReasonCodes"!paho.mqtt.reasoncodes.ReasonCodes*,
+
+packetType
+builtins.int"builtins.int*)
+aName
+builtins.str"builtins.str *.
+
+identifier
+builtins.int"builtins.int z38z39z310z311z312z313*¤
+__getName__-paho.mqtt.reasoncodes.ReasonCodes.__getName__"
+builtins.str"builtins.str*P
+selfF
+!paho.mqtt.reasoncodes.ReasonCodes"!paho.mqtt.reasoncodes.ReasonCodes*,
+
+packetType
+builtins.int"builtins.int*,
+
+identifier
+builtins.int"builtins.intz38z39z310z311z312z313*δ
+getId'paho.mqtt.reasoncodes.ReasonCodes.getId"
+builtins.int"builtins.int*P
+selfF
+!paho.mqtt.reasoncodes.ReasonCodes"!paho.mqtt.reasoncodes.ReasonCodes*&
+name
+builtins.str"builtins.strz38z39z310z311z312z313*Μ
+set%paho.mqtt.reasoncodes.ReasonCodes.set"
+None*P
+selfF
+!paho.mqtt.reasoncodes.ReasonCodes"!paho.mqtt.reasoncodes.ReasonCodes*&
+name
+builtins.str"builtins.strz38z39z310z311z312z313*τ
+unpack(paho.mqtt.reasoncodes.ReasonCodes.unpack"
+builtins.int"builtins.int*P
+selfF
+!paho.mqtt.reasoncodes.ReasonCodes"!paho.mqtt.reasoncodes.ReasonCodes*4
+buffer(
+builtins.bytearray"builtins.bytearrayz38z39z310z311z312z313*ΐ
+getName)paho.mqtt.reasoncodes.ReasonCodes.getName"
+builtins.str"builtins.str*P
+selfF
+!paho.mqtt.reasoncodes.ReasonCodes"!paho.mqtt.reasoncodes.ReasonCodesz38z39z310z311z312z313*ή
+__eq__(paho.mqtt.reasoncodes.ReasonCodes.__eq__"
+builtins.bool"builtins.bool*HF
+!paho.mqtt.reasoncodes.ReasonCodes"!paho.mqtt.reasoncodes.ReasonCodes*$"
+builtins.object"builtins.objectz38z39z310z311z312z313*Ί
+json&paho.mqtt.reasoncodes.ReasonCodes.json"
+builtins.str"builtins.str*P
+selfF
+!paho.mqtt.reasoncodes.ReasonCodes"!paho.mqtt.reasoncodes.ReasonCodesz38z39z310z311z312z313*Ζ
+pack&paho.mqtt.reasoncodes.ReasonCodes.pack"(
+builtins.bytearray"builtins.bytearray*P
+selfF
+!paho.mqtt.reasoncodes.ReasonCodes"!paho.mqtt.reasoncodes.ReasonCodesz38z39z310z311z312z313j38j39j310j311j312j313rt
+
+packetType,paho.mqtt.reasoncodes.ReasonCodes.packetType
+builtins.int"builtins.int*38*39*310*311*312*313r†
+names'paho.mqtt.reasoncodes.ReasonCodes.names·
+Sbuiltins.dict[builtins.int,builtins.dict[builtins.str,builtins.list[builtins.int]]]
+builtins.int"builtins.int²
+7builtins.dict[builtins.str,builtins.list[builtins.int]]
+builtins.str"builtins.strJ
+builtins.list[builtins.int]
+builtins.int"builtins.int"builtins.list"builtins.dict"builtins.dict*38*39*310*311*312*313rj
+value'paho.mqtt.reasoncodes.ReasonCodes.value
+builtins.int"builtins.int*38*39*310*311*312*313β
+SubscribeOptions+paho.mqtt.subscribeoptions.SubscribeOptions"builtins.object*‘
+__init__4paho.mqtt.subscribeoptions.SubscribeOptions.__init__"
+None*d
+selfZ
++paho.mqtt.subscribeoptions.SubscribeOptions"+paho.mqtt.subscribeoptions.SubscribeOptions*'
+qos
+builtins.int"builtins.int *-
+noLocal
+builtins.bool"builtins.bool *7
+retainAsPublished
+builtins.bool"builtins.bool *2
+retainHandling
+builtins.int"builtins.int z38z39z310z311z312z313*
+__setattr__7paho.mqtt.subscribeoptions.SubscribeOptions.__setattr__"
+None*d
+selfZ
++paho.mqtt.subscribeoptions.SubscribeOptions"+paho.mqtt.subscribeoptions.SubscribeOptions*&
+name
+builtins.str"builtins.str*
+value
+Anyz38z39z310z311z312z313*ά
+pack0paho.mqtt.subscribeoptions.SubscribeOptions.pack" 
+builtins.bytes"builtins.bytes*d
+selfZ
++paho.mqtt.subscribeoptions.SubscribeOptions"+paho.mqtt.subscribeoptions.SubscribeOptionsz38z39z310z311z312z313*γ
+unpack2paho.mqtt.subscribeoptions.SubscribeOptions.unpack"
+builtins.int"builtins.int*d
+selfZ
++paho.mqtt.subscribeoptions.SubscribeOptions"+paho.mqtt.subscribeoptions.SubscribeOptions*„
+bufferx
+(Union[builtins.bytes,builtins.bytearray] 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearrayz38z39z310z311z312z313*•
+json0paho.mqtt.subscribeoptions.SubscribeOptions.json"Y
+TypeAlias[TypedDict]
+	TypedDict"0paho.mqtt.subscribeoptions._SubscribeOptionsJson*d
+selfZ
++paho.mqtt.subscribeoptions.SubscribeOptions"+paho.mqtt.subscribeoptions.SubscribeOptionsz38z39z310z311z312z313j38j39j310j311j312j313r
+RETAIN_SEND_ON_SUBSCRIBEDpaho.mqtt.subscribeoptions.SubscribeOptions.RETAIN_SEND_ON_SUBSCRIBE
+builtins.int"builtins.int*38*39*310*311*312*313r–
+RETAIN_SEND_IF_NEW_SUBBpaho.mqtt.subscribeoptions.SubscribeOptions.RETAIN_SEND_IF_NEW_SUB
+builtins.int"builtins.int*38*39*310*311*312*313r
+RETAIN_DO_NOT_SEND>paho.mqtt.subscribeoptions.SubscribeOptions.RETAIN_DO_NOT_SEND
+builtins.int"builtins.int*38*39*310*311*312*313rΆ
+names1paho.mqtt.subscribeoptions.SubscribeOptions.namesJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*38*39*310*311*312*313rp
+Qos/paho.mqtt.subscribeoptions.SubscribeOptions.Qos
+builtins.int"builtins.int*38*39*310*311*312*313rz
+noLocal3paho.mqtt.subscribeoptions.SubscribeOptions.noLocal
+builtins.bool"builtins.bool*38*39*310*311*312*313r
+retainAsPublished=paho.mqtt.subscribeoptions.SubscribeOptions.retainAsPublished
+builtins.bool"builtins.bool*38*39*310*311*312*313r†
+retainHandling:paho.mqtt.subscribeoptions.SubscribeOptions.retainHandling
+builtins.int"builtins.int*38*39*310*311*312*313v
+WebsocketConnectionError)paho.mqtt.client.WebsocketConnectionError"builtins.ValueErrorj38j39j310j311j312j313¤
+MQTTMessageInfo paho.mqtt.client.MQTTMessageInfo"builtins.object*Ò
+__init__)paho.mqtt.client.MQTTMessageInfo.__init__"
+None*N
+selfD
+ paho.mqtt.client.MQTTMessageInfo" paho.mqtt.client.MQTTMessageInfo*%
+mid
+builtins.int"builtins.intz38z39z310z311z312z313*ί
+__iter__)paho.mqtt.client.MQTTMessageInfo.__iter__"D
+ paho.mqtt.client.MQTTMessageInfo" paho.mqtt.client.MQTTMessageInfo*FD
+ paho.mqtt.client.MQTTMessageInfo" paho.mqtt.client.MQTTMessageInfoz38z39z310z311z312z313*Ώ
+__next__)paho.mqtt.client.MQTTMessageInfo.__next__"
+builtins.int"builtins.int*N
+selfD
+ paho.mqtt.client.MQTTMessageInfo" paho.mqtt.client.MQTTMessageInfoz38z39z310z311z312z313*·
+next%paho.mqtt.client.MQTTMessageInfo.next"
+builtins.int"builtins.int*N
+selfD
+ paho.mqtt.client.MQTTMessageInfo" paho.mqtt.client.MQTTMessageInfoz38z39z310z311z312z313*έ
+__getitem__,paho.mqtt.client.MQTTMessageInfo.__getitem__"
+builtins.int"builtins.int*FD
+ paho.mqtt.client.MQTTMessageInfo" paho.mqtt.client.MQTTMessageInfo*
+builtins.int"builtins.intz38z39z310z311z312z313*–
+wait_for_publish1paho.mqtt.client.MQTTMessageInfo.wait_for_publish"
+None*N
+selfD
+ paho.mqtt.client.MQTTMessageInfo" paho.mqtt.client.MQTTMessageInfo*Y
+timeoutJ
+Union[builtins.float,None] 
+builtins.float"builtins.float
+None z38z39z310z311z312z313*Ι
+is_published-paho.mqtt.client.MQTTMessageInfo.is_published"
+builtins.bool"builtins.bool*N
+selfD
+ paho.mqtt.client.MQTTMessageInfo" paho.mqtt.client.MQTTMessageInfoz38z39z310z311z312z313j38j39j310j311j312j313re
+mid$paho.mqtt.client.MQTTMessageInfo.mid
+builtins.int"builtins.int*38*39*310*311*312*313rc
+rc#paho.mqtt.client.MQTTMessageInfo.rc
+builtins.int"builtins.int*38*39*310*311*312*313μ
+MQTTMessagepaho.mqtt.client.MQTTMessage"builtins.object*Π
+__init__%paho.mqtt.client.MQTTMessage.__init__"
+None*F
+self<
+paho.mqtt.client.MQTTMessage"paho.mqtt.client.MQTTMessage*'
+mid
+builtins.int"builtins.int *…
+topicx
+(Union[builtins.bytes,builtins.bytearray] 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray z38z39z310z311z312z313*Ο
+__eq__#paho.mqtt.client.MQTTMessage.__eq__"
+builtins.bool"builtins.bool*><
+paho.mqtt.client.MQTTMessage"paho.mqtt.client.MQTTMessage*$"
+builtins.object"builtins.objectz38z39z310z311z312z313*Ο
+__ne__#paho.mqtt.client.MQTTMessage.__ne__"
+builtins.bool"builtins.bool*><
+paho.mqtt.client.MQTTMessage"paho.mqtt.client.MQTTMessage*$"
+builtins.object"builtins.objectz38z39z310z311z312z3132…
+topic"paho.mqtt.client.MQTTMessage.topicª
+topic"paho.mqtt.client.MQTTMessage.topic"
+builtins.str"builtins.str*F
+self<
+paho.mqtt.client.MQTTMessage"paho.mqtt.client.MQTTMessage0:builtins.propertyX`
+topic"paho.mqtt.client.MQTTMessage.topic"
+None*F
+self<
+paho.mqtt.client.MQTTMessage"paho.mqtt.client.MQTTMessage*ƒ
+valuex
+(Union[builtins.bytes,builtins.bytearray] 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray0:.setter"38"39"310"311"312"313j38j39j310j311j312j313rm
+	timestamp&paho.mqtt.client.MQTTMessage.timestamp
+builtins.int"builtins.int*38*39*310*311*312*313re
+state"paho.mqtt.client.MQTTMessage.state
+builtins.int"builtins.int*38*39*310*311*312*313rc
+dup paho.mqtt.client.MQTTMessage.dup
+builtins.bool"builtins.bool*38*39*310*311*312*313ra
+mid paho.mqtt.client.MQTTMessage.mid
+builtins.int"builtins.int*38*39*310*311*312*313rΕ
+payload$paho.mqtt.client.MQTTMessage.payloadx
+(Union[builtins.bytes,builtins.bytearray] 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray*38*39*310*311*312*313ra
+qos paho.mqtt.client.MQTTMessage.qos
+builtins.int"builtins.int*38*39*310*311*312*313ri
+retain#paho.mqtt.client.MQTTMessage.retain
+builtins.bool"builtins.bool*38*39*310*311*312*313r‹
+info!paho.mqtt.client.MQTTMessage.infoD
+ paho.mqtt.client.MQTTMessageInfo" paho.mqtt.client.MQTTMessageInfo*38*39*310*311*312*313rΠ
+
+properties'paho.mqtt.client.MQTTMessage.properties}
++Union[paho.mqtt.properties.Properties,None]B
+paho.mqtt.properties.Properties"paho.mqtt.properties.Properties
+None*38*39*310*311*312*313χν
+Clientpaho.mqtt.client.Client"builtins.object*Ρ
+__init__ paho.mqtt.client.Client.__init__"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*U
+	client_idD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *\
+clean_sessionG
+Union[builtins.bool,None]
+builtins.bool"builtins.bool
+None *q
+userdataa
+Union[TypeAlias[Any],None]7
+TypeAlias[Any]
+Any"paho.mqtt.client._UserData
+None *,
+protocol
+builtins.int"builtins.int *-
+	transport
+builtins.str"builtins.str *:
+reconnect_on_failure
+builtins.bool"builtins.bool z38z39z310z311z312z313*†
+__del__paho.mqtt.client.Client.__del__"
+None*42
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*ο
+reinitialise$paho.mqtt.client.Client.reinitialise"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*-
+	client_id
+builtins.str"builtins.str *3
+clean_session
+builtins.bool"builtins.bool *q
+userdataa
+Union[TypeAlias[Any],None]7
+TypeAlias[Any]
+Any"paho.mqtt.client._UserData
+None z38z39z310z311z312z313*η
+ws_set_options&paho.mqtt.client.Client.ws_set_options"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*(
+path
+builtins.str"builtins.str *
+headers
+fUnion[TypeAlias[Union[builtins.dict[builtins.str,builtins.str],CallableType[builtins.function]]],None]—
+ZTypeAlias[Union[builtins.dict[builtins.str,builtins.str],CallableType[builtins.function]]]—
+OUnion[builtins.dict[builtins.str,builtins.str],CallableType[builtins.function]]u
+(builtins.dict[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"builtins.dictK
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._ExtraHeader
+None z38z39z310z311z312z313*ω
+tls_set_context'paho.mqtt.client.Client.tls_set_context"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*Y
+contextJ
+Union[ssl.SSLContext,None] 
+ssl.SSLContext"ssl.SSLContext
+None z38z39z310z311z312z313*Γ	
+tls_setpaho.mqtt.client.Client.tls_set"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*T
+ca_certsD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *T
+certfileD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *S
+keyfileD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *[
+	cert_reqsJ
+Union[ssl.VerifyMode,None] 
+ssl.VerifyMode"ssl.VerifyMode
+None *]
+tls_versionJ
+Union[ssl._SSLMethod,None] 
+ssl._SSLMethod"ssl._SSLMethod
+None *S
+ciphersD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None * 
+keyfile_password‡
+lUnion[TypeAlias[Union[CallableType[builtins.function],builtins.str,builtins.bytes,builtins.bytearray]],None]
+`TypeAlias[Union[CallableType[builtins.function],builtins.str,builtins.bytes,builtins.bytearray]]
+UUnion[CallableType[builtins.function],builtins.str,builtins.bytes,builtins.bytearray]K
+CallableType[builtins.function]&
+builtins.function"builtins.function
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray"ssl._PasswordType
+None z38z39z310z311z312z313*Λ
+tls_insecure_set(paho.mqtt.client.Client.tls_insecure_set"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*)
+value
+builtins.bool"builtins.boolz38z39z310z311z312z313*«
+	proxy_set!paho.mqtt.client.Client.proxy_set"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*
+
+proxy_args
+Anyz38z39z310z311z312z313*τ
+enable_logger%paho.mqtt.client.Client.enable_logger"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*X
+loggerJ
+Union[logging.Logger,None] 
+logging.Logger"logging.Logger
+None z38z39z310z311z312z313*
+disable_logger&paho.mqtt.client.Client.disable_logger"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*Η
+connectpaho.mqtt.client.Client.connect"
+builtins.int"builtins.int*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*&
+host
+builtins.str"builtins.str*(
+port
+builtins.int"builtins.int *-
+	keepalive
+builtins.int"builtins.int *0
+bind_address
+builtins.str"builtins.str *-
+	bind_port
+builtins.int"builtins.int */
+clean_start
+builtins.int"builtins.int *
+
+properties}
++Union[paho.mqtt.properties.Properties,None]B
+paho.mqtt.properties.Properties"paho.mqtt.properties.Properties
+None z38z39z310z311z312z313*Ά
+connect_srv#paho.mqtt.client.Client.connect_srv"
+builtins.int"builtins.int*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*R
+domainD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None *-
+	keepalive
+builtins.int"builtins.int *0
+bind_address
+builtins.str"builtins.str */
+clean_start
+builtins.int"builtins.int *
+
+properties}
++Union[paho.mqtt.properties.Properties,None]B
+paho.mqtt.properties.Properties"paho.mqtt.properties.Properties
+None z38z39z310z311z312z313*Ώ
+connect_async%paho.mqtt.client.Client.connect_async"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*&
+host
+builtins.str"builtins.str*(
+port
+builtins.int"builtins.int *-
+	keepalive
+builtins.int"builtins.int *0
+bind_address
+builtins.str"builtins.str *-
+	bind_port
+builtins.int"builtins.int */
+clean_start
+builtins.int"builtins.int *
+
+properties}
++Union[paho.mqtt.properties.Properties,None]B
+paho.mqtt.properties.Properties"paho.mqtt.properties.Properties
+None z38z39z310z311z312z313*„
+reconnect_delay_set+paho.mqtt.client.Client.reconnect_delay_set"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*-
+	min_delay
+builtins.int"builtins.int *-
+	max_delay
+builtins.int"builtins.int z38z39z310z311z312z313*¦
+	reconnect!paho.mqtt.client.Client.reconnect"
+builtins.int"builtins.int*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*ώ
+looppaho.mqtt.client.Client.loop"
+builtins.int"builtins.int*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*/
+timeout 
+builtins.float"builtins.float */
+max_packets
+builtins.int"builtins.int z38z39z310z311z312z313* 
+publishpaho.mqtt.client.Client.publish"D
+ paho.mqtt.client.MQTTMessageInfo" paho.mqtt.client.MQTTMessageInfo*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*'
+topic
+builtins.str"builtins.str*Α
+payload±
+[Union[TypeAlias[Union[builtins.str,builtins.bytes,builtins.bytearray,builtins.float]],None]Ε
+OTypeAlias[Union[builtins.str,builtins.bytes,builtins.bytearray,builtins.float]]Τ
+DUnion[builtins.str,builtins.bytes,builtins.bytearray,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray 
+builtins.float"builtins.float"paho.mqtt.client._Payload
+None *'
+qos
+builtins.int"builtins.int *,
+retain
+builtins.bool"builtins.bool *
+
+properties}
++Union[paho.mqtt.properties.Properties,None]B
+paho.mqtt.properties.Properties"paho.mqtt.properties.Properties
+None z38z39z310z311z312z313*
+username_pw_set'paho.mqtt.client.Client.username_pw_set"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client**
+username
+builtins.str"builtins.str*Γ
+password²
+:Union[builtins.str,builtins.bytes,builtins.bytearray,None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray
+None z38z39z310z311z312z313*¤
+enable_bridge_mode*paho.mqtt.client.Client.enable_bridge_mode"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*®
+is_connected$paho.mqtt.client.Client.is_connected"
+builtins.bool"builtins.bool*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*Σ
+
+disconnect"paho.mqtt.client.Client.disconnect"
+builtins.int"builtins.int*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*–
+
+reasoncodeƒ
+-Union[paho.mqtt.reasoncodes.ReasonCodes,None]F
+!paho.mqtt.reasoncodes.ReasonCodes"!paho.mqtt.reasoncodes.ReasonCodes
+None *
+
+properties}
++Union[paho.mqtt.properties.Properties,None]B
+paho.mqtt.properties.Properties"paho.mqtt.properties.Properties
+None z38z39z310z311z312z313*δ
+	subscribe!paho.mqtt.client.Client.subscribe"`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*
+topicό
+ÒUnion[builtins.str,Tuple[builtins.str,paho.mqtt.subscribeoptions.SubscribeOptions],builtins.list[Tuple[builtins.str,paho.mqtt.subscribeoptions.SubscribeOptions]],builtins.list[Tuple[builtins.str,builtins.int]]]
+builtins.str"builtins.str½
+?Tuple[builtins.str,paho.mqtt.subscribeoptions.SubscribeOptions]
+builtins.str"builtins.strZ
++paho.mqtt.subscribeoptions.SubscribeOptions"+paho.mqtt.subscribeoptions.SubscribeOptions
+Nbuiltins.list[Tuple[builtins.str,paho.mqtt.subscribeoptions.SubscribeOptions]]½
+?Tuple[builtins.str,paho.mqtt.subscribeoptions.SubscribeOptions]
+builtins.str"builtins.strZ
++paho.mqtt.subscribeoptions.SubscribeOptions"+paho.mqtt.subscribeoptions.SubscribeOptions"builtins.listΆ
+/builtins.list[Tuple[builtins.str,builtins.int]]`
+ Tuple[builtins.str,builtins.int]
+builtins.str"builtins.str
+builtins.int"builtins.int"builtins.list*'
+qos
+builtins.int"builtins.int *±
+options΅
+7Union[paho.mqtt.subscribeoptions.SubscribeOptions,None]Z
++paho.mqtt.subscribeoptions.SubscribeOptions"+paho.mqtt.subscribeoptions.SubscribeOptions
+None *
+
+properties}
++Union[paho.mqtt.properties.Properties,None]B
+paho.mqtt.properties.Properties"paho.mqtt.properties.Properties
+None z38z39z310z311z312z313*¬
+unsubscribe#paho.mqtt.client.Client.unsubscribe"`
+ Tuple[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*©
+topic
+/Union[builtins.str,builtins.list[builtins.str]]
+builtins.str"builtins.strJ
+builtins.list[builtins.str]
+builtins.str"builtins.str"builtins.list*
+
+properties}
++Union[paho.mqtt.properties.Properties,None]B
+paho.mqtt.properties.Properties"paho.mqtt.properties.Properties
+None z38z39z310z311z312z313*Χ
+	loop_read!paho.mqtt.client.Client.loop_read"
+builtins.int"builtins.int*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*/
+max_packets
+builtins.int"builtins.int z38z39z310z311z312z313*Ω
+
+loop_write"paho.mqtt.client.Client.loop_write"
+builtins.int"builtins.int*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*/
+max_packets
+builtins.int"builtins.int z38z39z310z311z312z313*ª
+
+want_write"paho.mqtt.client.Client.want_write"
+builtins.bool"builtins.bool*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*¦
+	loop_misc!paho.mqtt.client.Client.loop_misc"
+builtins.int"builtins.int*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*ή
+max_inflight_messages_set1paho.mqtt.client.Client.max_inflight_messages_set"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client**
+inflight
+builtins.int"builtins.intz38z39z310z311z312z313*†
+max_queued_messages_set/paho.mqtt.client.Client.max_queued_messages_set"2
+paho.mqtt.client.Client"paho.mqtt.client.Client*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*,
+
+queue_size
+builtins.int"builtins.intz38z39z310z311z312z313*Ρ
+message_retry_set)paho.mqtt.client.Client.message_retry_set"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*-
+retry"
+builtins.object"builtins.objectz38z39z310z311z312z313*α
+user_data_set%paho.mqtt.client.Client.user_data_set"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*E
+userdata7
+TypeAlias[Any]
+Any"paho.mqtt.client._UserDataz38z39z310z311z312z313*ζ
+will_set paho.mqtt.client.Client.will_set"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*'
+topic
+builtins.str"builtins.str*Α
+payload±
+[Union[TypeAlias[Union[builtins.str,builtins.bytes,builtins.bytearray,builtins.float]],None]Ε
+OTypeAlias[Union[builtins.str,builtins.bytes,builtins.bytearray,builtins.float]]Τ
+DUnion[builtins.str,builtins.bytes,builtins.bytearray,builtins.float]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray 
+builtins.float"builtins.float"paho.mqtt.client._Payload
+None *'
+qos
+builtins.int"builtins.int *,
+retain
+builtins.bool"builtins.bool *
+
+properties}
++Union[paho.mqtt.properties.Properties,None]B
+paho.mqtt.properties.Properties"paho.mqtt.properties.Properties
+None z38z39z310z311z312z313*”
+
+will_clear"paho.mqtt.client.Client.will_clear"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*Ύ
+socketpaho.mqtt.client.Client.socket"Ή
+eUnion[TypeAlias[Union[socket.socket,ssl.SSLSocket,TypeAlias[Any]]],paho.mqtt.client.WebsocketWrapper]…
+<TypeAlias[Union[socket.socket,ssl.SSLSocket,TypeAlias[Any]]]¨
+1Union[socket.socket,ssl.SSLSocket,TypeAlias[Any]]
+socket.socket"socket.socket
+ssl.SSLSocket"ssl.SSLSocket1
+TypeAlias[Any]
+Any"_typeshed.Incomplete"paho.mqtt.client._SocketF
+!paho.mqtt.client.WebsocketWrapper"!paho.mqtt.client.WebsocketWrapper*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*Μ
+loop_forever$paho.mqtt.client.Client.loop_forever"
+builtins.int"builtins.int*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*/
+timeout 
+builtins.float"builtins.float */
+max_packets
+builtins.int"builtins.int *<
+retry_first_connection
+builtins.bool"builtins.bool z38z39z310z311z312z313*Π
+
+loop_start"paho.mqtt.client.Client.loop_start"D
+Union[builtins.int,None]
+builtins.int"builtins.int
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*ϋ
+	loop_stop!paho.mqtt.client.Client.loop_stop"D
+Union[builtins.int,None]
+builtins.int"builtins.int
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*+
+force
+builtins.bool"builtins.bool z38z39z310z311z312z313*Ϋ
+log_callback$paho.mqtt.client.Client.log_callback"K
+CallableType[builtins.function]&
+builtins.function"builtins.function*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*γ
+connect_callback(paho.mqtt.client.Client.connect_callback"K
+CallableType[builtins.function]&
+builtins.function"builtins.function*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*ν
+connect_fail_callback-paho.mqtt.client.Client.connect_fail_callback"K
+CallableType[builtins.function]&
+builtins.function"builtins.function*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*η
+subscribe_callback*paho.mqtt.client.Client.subscribe_callback"K
+CallableType[builtins.function]&
+builtins.function"builtins.function*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*γ
+message_callback(paho.mqtt.client.Client.message_callback"K
+CallableType[builtins.function]&
+builtins.function"builtins.function*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*γ
+publish_callback(paho.mqtt.client.Client.publish_callback"K
+CallableType[builtins.function]&
+builtins.function"builtins.function*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*λ
+unsubscribe_callback,paho.mqtt.client.Client.unsubscribe_callback"K
+CallableType[builtins.function]&
+builtins.function"builtins.function*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*ι
+disconnect_callback+paho.mqtt.client.Client.disconnect_callback"K
+CallableType[builtins.function]&
+builtins.function"builtins.function*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*λ
+socket_open_callback,paho.mqtt.client.Client.socket_open_callback"K
+CallableType[builtins.function]&
+builtins.function"builtins.function*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*ν
+socket_close_callback-paho.mqtt.client.Client.socket_close_callback"K
+CallableType[builtins.function]&
+builtins.function"builtins.function*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*ÿ
+socket_register_write_callback6paho.mqtt.client.Client.socket_register_write_callback"K
+CallableType[builtins.function]&
+builtins.function"builtins.function*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*ƒ
+ socket_unregister_write_callback8paho.mqtt.client.Client.socket_unregister_write_callback"K
+CallableType[builtins.function]&
+builtins.function"builtins.function*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Clientz38z39z310z311z312z313*ω
+message_callback_add,paho.mqtt.client.Client.message_callback_add"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*%
+sub
+builtins.str"builtins.str*§
+callback
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnMessagez38z39z310z311z312z313*†
+topic_callback&paho.mqtt.client.Client.topic_callback"K
+CallableType[builtins.function]&
+builtins.function"builtins.function*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*%
+sub
+builtins.str"builtins.strz38z39z310z311z312z313*Υ
+message_callback_remove/paho.mqtt.client.Client.message_callback_remove"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*%
+sub
+builtins.str"builtins.strz38z39z310z311z312z3132‹
+on_logpaho.mqtt.client.Client.on_logέ
+on_logpaho.mqtt.client.Client.on_log"Ϋ
+6Union[TypeAlias[CallableType[builtins.function]],None]”
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnLog
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client0:builtins.propertyX`δ
+on_logpaho.mqtt.client.Client.on_log"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*ζ
+funcΫ
+6Union[TypeAlias[CallableType[builtins.function]],None]”
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnLog
+None0:.setter"38"39"310"311"312"3132»	
+
+on_connect"paho.mqtt.client.Client.on_connect±
+
+on_connect"paho.mqtt.client.Client.on_connect"§
+aUnion[TypeAlias[CallableType[builtins.function]],TypeAlias[CallableType[builtins.function]],None]
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnConnect
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnConnectV5
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client0:builtins.propertyX`Έ
+
+on_connect"paho.mqtt.client.Client.on_connect"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*²
+func§
+aUnion[TypeAlias[CallableType[builtins.function]],TypeAlias[CallableType[builtins.function]],None]
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnConnect
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnConnectV5
+None0:.setter"38"39"310"311"312"3132Ρ
+on_connect_fail'paho.mqtt.client.Client.on_connect_failχ
+on_connect_fail'paho.mqtt.client.Client.on_connect_fail"γ
+6Union[TypeAlias[CallableType[builtins.function]],None]
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnConnectFail
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client0:builtins.propertyX`ώ
+on_connect_fail'paho.mqtt.client.Client.on_connect_fail"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*ξ
+funcγ
+6Union[TypeAlias[CallableType[builtins.function]],None]
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnConnectFail
+None0:.setter"38"39"310"311"312"3132Ο	
+on_subscribe$paho.mqtt.client.Client.on_subscribeΉ
+on_subscribe$paho.mqtt.client.Client.on_subscribe"«
+aUnion[TypeAlias[CallableType[builtins.function]],TypeAlias[CallableType[builtins.function]],None]
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnSubscribe
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnSubscribeV5
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client0:builtins.propertyX`ΐ
+on_subscribe$paho.mqtt.client.Client.on_subscribe"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*¶
+func«
+aUnion[TypeAlias[CallableType[builtins.function]],TypeAlias[CallableType[builtins.function]],None]
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnSubscribe
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnSubscribeV5
+None0:.setter"38"39"310"311"312"3132«
+
+on_message"paho.mqtt.client.Client.on_messageι
+
+on_message"paho.mqtt.client.Client.on_message"ί
+6Union[TypeAlias[CallableType[builtins.function]],None]
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnMessage
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client0:builtins.propertyX`π
+
+on_message"paho.mqtt.client.Client.on_message"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*κ
+funcί
+6Union[TypeAlias[CallableType[builtins.function]],None]
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnMessage
+None0:.setter"38"39"310"311"312"3132«
+
+on_publish"paho.mqtt.client.Client.on_publishι
+
+on_publish"paho.mqtt.client.Client.on_publish"ί
+6Union[TypeAlias[CallableType[builtins.function]],None]
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnPublish
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client0:builtins.propertyX`π
+
+on_publish"paho.mqtt.client.Client.on_publish"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*κ
+funcί
+6Union[TypeAlias[CallableType[builtins.function]],None]
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnPublish
+None0:.setter"38"39"310"311"312"3132γ	
+on_unsubscribe&paho.mqtt.client.Client.on_unsubscribeΑ
+on_unsubscribe&paho.mqtt.client.Client.on_unsubscribe"―
+aUnion[TypeAlias[CallableType[builtins.function]],TypeAlias[CallableType[builtins.function]],None]
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnUnsubscribe
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"!paho.mqtt.client._OnUnsubscribeV5
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client0:builtins.propertyX`Θ
+on_unsubscribe&paho.mqtt.client.Client.on_unsubscribe"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*Ί
+func―
+aUnion[TypeAlias[CallableType[builtins.function]],TypeAlias[CallableType[builtins.function]],None]
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnUnsubscribe
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"!paho.mqtt.client._OnUnsubscribeV5
+None0:.setter"38"39"310"311"312"3132Ω	
+on_disconnect%paho.mqtt.client.Client.on_disconnect½
+on_disconnect%paho.mqtt.client.Client.on_disconnect"­
+aUnion[TypeAlias[CallableType[builtins.function]],TypeAlias[CallableType[builtins.function]],None]›
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnDisconnect
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function" paho.mqtt.client._OnDisconnectV5
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client0:builtins.propertyX`Δ
+on_disconnect%paho.mqtt.client.Client.on_disconnect"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*Έ
+func­
+aUnion[TypeAlias[CallableType[builtins.function]],TypeAlias[CallableType[builtins.function]],None]›
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnDisconnect
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function" paho.mqtt.client._OnDisconnectV5
+None0:.setter"38"39"310"311"312"3132Α
+on_socket_open&paho.mqtt.client.Client.on_socket_openπ
+on_socket_open&paho.mqtt.client.Client.on_socket_open"ή
+6Union[TypeAlias[CallableType[builtins.function]],None]—
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnSocket
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client0:builtins.propertyX`χ
+on_socket_open&paho.mqtt.client.Client.on_socket_open"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*ι
+funcή
+6Union[TypeAlias[CallableType[builtins.function]],None]—
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnSocket
+None0:.setter"38"39"310"311"312"3132Η
+on_socket_close'paho.mqtt.client.Client.on_socket_closeς
+on_socket_close'paho.mqtt.client.Client.on_socket_close"ή
+6Union[TypeAlias[CallableType[builtins.function]],None]—
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnSocket
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client0:builtins.propertyX`ω
+on_socket_close'paho.mqtt.client.Client.on_socket_close"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*ι
+funcή
+6Union[TypeAlias[CallableType[builtins.function]],None]—
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnSocket
+None0:.setter"38"39"310"311"312"3132ύ
+on_socket_register_write0paho.mqtt.client.Client.on_socket_register_write„
+on_socket_register_write0paho.mqtt.client.Client.on_socket_register_write"ή
+6Union[TypeAlias[CallableType[builtins.function]],None]—
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnSocket
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client0:builtins.propertyX`‹
+on_socket_register_write0paho.mqtt.client.Client.on_socket_register_write"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*ι
+funcή
+6Union[TypeAlias[CallableType[builtins.function]],None]—
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnSocket
+None0:.setter"38"39"310"311"312"3132‰
+on_socket_unregister_write2paho.mqtt.client.Client.on_socket_unregister_write
+on_socket_unregister_write2paho.mqtt.client.Client.on_socket_unregister_write"ή
+6Union[TypeAlias[CallableType[builtins.function]],None]—
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnSocket
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client0:builtins.propertyX`
+on_socket_unregister_write2paho.mqtt.client.Client.on_socket_unregister_write"
+None*<
+self2
+paho.mqtt.client.Client"paho.mqtt.client.Client*ι
+funcή
+6Union[TypeAlias[CallableType[builtins.function]],None]—
+*TypeAlias[CallableType[builtins.function]]K
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._OnSocket
+None0:.setter"38"39"310"311"312"313j38j39j310j311j312j313r~
+suppress_exceptions+paho.mqtt.client.Client.suppress_exceptions
+builtins.bool"builtins.bool*38*39*310*311*312*313Ί"
+WebsocketWrapper!paho.mqtt.client.WebsocketWrapper"builtins.object*	
+__init__*paho.mqtt.client.WebsocketWrapper.__init__"
+None*P
+selfF
+!paho.mqtt.client.WebsocketWrapper"!paho.mqtt.client.WebsocketWrapper*’
+socket…
+<TypeAlias[Union[socket.socket,ssl.SSLSocket,TypeAlias[Any]]]¨
+1Union[socket.socket,ssl.SSLSocket,TypeAlias[Any]]
+socket.socket"socket.socket
+ssl.SSLSocket"ssl.SSLSocket1
+TypeAlias[Any]
+Any"_typeshed.Incomplete"paho.mqtt.client._Socket*&
+host
+builtins.str"builtins.str*&
+port
+builtins.int"builtins.int**
+is_ssl
+builtins.bool"builtins.bool*&
+path
+builtins.str"builtins.str*Ά
+extra_headers
+fUnion[TypeAlias[Union[builtins.dict[builtins.str,builtins.str],CallableType[builtins.function]]],None]—
+ZTypeAlias[Union[builtins.dict[builtins.str,builtins.str],CallableType[builtins.function]]]—
+OUnion[builtins.dict[builtins.str,builtins.str],CallableType[builtins.function]]u
+(builtins.dict[builtins.str,builtins.str]
+builtins.str"builtins.str
+builtins.str"builtins.str"builtins.dictK
+CallableType[builtins.function]&
+builtins.function"builtins.function"paho.mqtt.client._ExtraHeader
+Nonez38z39z310z311z312z313*¤
+__del__)paho.mqtt.client.WebsocketWrapper.__del__"
+None*HF
+!paho.mqtt.client.WebsocketWrapper"!paho.mqtt.client.WebsocketWrapperz38z39z310z311z312z313*Π
+recv&paho.mqtt.client.WebsocketWrapper.recv"‡
+-Union[builtins.bytes,builtins.bytearray,None] 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray
+None*P
+selfF
+!paho.mqtt.client.WebsocketWrapper"!paho.mqtt.client.WebsocketWrapper*(
+length
+builtins.int"builtins.intz38z39z310z311z312z313*Π
+read&paho.mqtt.client.WebsocketWrapper.read"‡
+-Union[builtins.bytes,builtins.bytearray,None] 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearray
+None*P
+selfF
+!paho.mqtt.client.WebsocketWrapper"!paho.mqtt.client.WebsocketWrapper*(
+length
+builtins.int"builtins.intz38z39z310z311z312z313*Ώ
+send&paho.mqtt.client.WebsocketWrapper.send"
+builtins.int"builtins.int*P
+selfF
+!paho.mqtt.client.WebsocketWrapper"!paho.mqtt.client.WebsocketWrapper*‚
+datax
+(Union[builtins.bytes,builtins.bytearray] 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearrayz38z39z310z311z312z313*Α
+write'paho.mqtt.client.WebsocketWrapper.write"
+builtins.int"builtins.int*P
+selfF
+!paho.mqtt.client.WebsocketWrapper"!paho.mqtt.client.WebsocketWrapper*‚
+datax
+(Union[builtins.bytes,builtins.bytearray] 
+builtins.bytes"builtins.bytes(
+builtins.bytearray"builtins.bytearrayz38z39z310z311z312z313*¨
+close'paho.mqtt.client.WebsocketWrapper.close"
+None*P
+selfF
+!paho.mqtt.client.WebsocketWrapper"!paho.mqtt.client.WebsocketWrapperz38z39z310z311z312z313*Ύ
+fileno(paho.mqtt.client.WebsocketWrapper.fileno"
+builtins.int"builtins.int*P
+selfF
+!paho.mqtt.client.WebsocketWrapper"!paho.mqtt.client.WebsocketWrapperz38z39z310z311z312z313*ΐ
+pending)paho.mqtt.client.WebsocketWrapper.pending"
+builtins.int"builtins.int*P
+selfF
+!paho.mqtt.client.WebsocketWrapper"!paho.mqtt.client.WebsocketWrapperz38z39z310z311z312z313*ή
+setblocking-paho.mqtt.client.WebsocketWrapper.setblocking"
+None*P
+selfF
+!paho.mqtt.client.WebsocketWrapper"!paho.mqtt.client.WebsocketWrapper*(
+flag
+builtins.bool"builtins.boolz38z39z310z311z312z313j38j39j310j311j312j313r†
+OPCODE_CONTINUATION5paho.mqtt.client.WebsocketWrapper.OPCODE_CONTINUATION
+builtins.int"builtins.int*38*39*310*311*312*313rv
+OPCODE_TEXT-paho.mqtt.client.WebsocketWrapper.OPCODE_TEXT
+builtins.int"builtins.int*38*39*310*311*312*313rz
+OPCODE_BINARY/paho.mqtt.client.WebsocketWrapper.OPCODE_BINARY
+builtins.int"builtins.int*38*39*310*311*312*313r€
+OPCODE_CONNCLOSE2paho.mqtt.client.WebsocketWrapper.OPCODE_CONNCLOSE
+builtins.int"builtins.int*38*39*310*311*312*313rv
+OPCODE_PING-paho.mqtt.client.WebsocketWrapper.OPCODE_PING
+builtins.int"builtins.int*38*39*310*311*312*313rv
+OPCODE_PONG-paho.mqtt.client.WebsocketWrapper.OPCODE_PONG
+builtins.int"builtins.int*38*39*310*311*312*313rt
+	connected+paho.mqtt.client.WebsocketWrapper.connected
+builtins.bool"builtins.bool*38*39*310*311*312*313•
+error_stringpaho.mqtt.client.error_string"
+builtins.str"builtins.str*,
+
+mqtt_errno
+builtins.int"builtins.intz38z39z310z311z312z313›
+connack_stringpaho.mqtt.client.connack_string"
+builtins.str"builtins.str*.
+connack_code
+builtins.int"builtins.intz38z39z310z311z312z313Ω
+base62paho.mqtt.client.base62"
+builtins.str"builtins.str*%
+num
+builtins.int"builtins.int*(
+base
+builtins.str"builtins.str *+
+padding
+builtins.int"builtins.int z38z39z310z311z312z313Γ
+topic_matches_sub"paho.mqtt.client.topic_matches_sub"
+builtins.bool"builtins.bool*%
+sub
+builtins.str"builtins.str*'
+topic
+builtins.str"builtins.strz38z39z310z311z312z313*¨
+__annotations__ paho.mqtt.client.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*/
+_socketsocket *38*39*310*311*312*313*)
+_sslssl *38*39*310*311*312*313*‰
+sslpaho.mqtt.client.sslP
+Union[types.ModuleType,None]$
+types.ModuleType"types.ModuleType
+None*38*39*310*311*312*313*
+sockspaho.mqtt.client.socksP
+Union[types.ModuleType,None]$
+types.ModuleType"types.ModuleType
+None*38*39*310*311*312*313*
+	time_funcpaho.mqtt.client.time_funcK
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313*a
+HAVE_DNSpaho.mqtt.client.HAVE_DNS
+builtins.bool"builtins.bool*38*39*310*311*312*313*¶
+EAGAINpaho.mqtt.client.EAGAINw
+"Union[builtins.int,TypeAlias[Any]]
+builtins.int"builtins.int1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313*]
+MQTTv31paho.mqtt.client.MQTTv31
+builtins.int"builtins.int*38*39*310*311*312*313*_
+MQTTv311paho.mqtt.client.MQTTv311
+builtins.int"builtins.int*38*39*310*311*312*313*[
+MQTTv5paho.mqtt.client.MQTTv5
+builtins.int"builtins.int*38*39*310*311*312*313*]
+CONNECTpaho.mqtt.client.CONNECT
+builtins.int"builtins.int*38*39*310*311*312*313*]
+CONNACKpaho.mqtt.client.CONNACK
+builtins.int"builtins.int*38*39*310*311*312*313*]
+PUBLISHpaho.mqtt.client.PUBLISH
+builtins.int"builtins.int*38*39*310*311*312*313*[
+PUBACKpaho.mqtt.client.PUBACK
+builtins.int"builtins.int*38*39*310*311*312*313*[
+PUBRECpaho.mqtt.client.PUBREC
+builtins.int"builtins.int*38*39*310*311*312*313*[
+PUBRELpaho.mqtt.client.PUBREL
+builtins.int"builtins.int*38*39*310*311*312*313*]
+PUBCOMPpaho.mqtt.client.PUBCOMP
+builtins.int"builtins.int*38*39*310*311*312*313*a
+	SUBSCRIBEpaho.mqtt.client.SUBSCRIBE
+builtins.int"builtins.int*38*39*310*311*312*313*[
+SUBACKpaho.mqtt.client.SUBACK
+builtins.int"builtins.int*38*39*310*311*312*313*e
+UNSUBSCRIBEpaho.mqtt.client.UNSUBSCRIBE
+builtins.int"builtins.int*38*39*310*311*312*313*_
+UNSUBACKpaho.mqtt.client.UNSUBACK
+builtins.int"builtins.int*38*39*310*311*312*313*]
+PINGREQpaho.mqtt.client.PINGREQ
+builtins.int"builtins.int*38*39*310*311*312*313*_
+PINGRESPpaho.mqtt.client.PINGRESP
+builtins.int"builtins.int*38*39*310*311*312*313*c
+
+DISCONNECTpaho.mqtt.client.DISCONNECT
+builtins.int"builtins.int*38*39*310*311*312*313*W
+AUTHpaho.mqtt.client.AUTH
+builtins.int"builtins.int*38*39*310*311*312*313*i
+MQTT_LOG_INFOpaho.mqtt.client.MQTT_LOG_INFO
+builtins.int"builtins.int*38*39*310*311*312*313*m
+MQTT_LOG_NOTICE paho.mqtt.client.MQTT_LOG_NOTICE
+builtins.int"builtins.int*38*39*310*311*312*313*o
+MQTT_LOG_WARNING!paho.mqtt.client.MQTT_LOG_WARNING
+builtins.int"builtins.int*38*39*310*311*312*313*g
+MQTT_LOG_ERRpaho.mqtt.client.MQTT_LOG_ERR
+builtins.int"builtins.int*38*39*310*311*312*313*k
+MQTT_LOG_DEBUGpaho.mqtt.client.MQTT_LOG_DEBUG
+builtins.int"builtins.int*38*39*310*311*312*313*Β
+LOGGING_LEVELpaho.mqtt.client.LOGGING_LEVELu
+(builtins.dict[builtins.int,builtins.int]
+builtins.int"builtins.int
+builtins.int"builtins.int"builtins.dict*38*39*310*311*312*313*o
+CONNACK_ACCEPTED!paho.mqtt.client.CONNACK_ACCEPTED
+builtins.int"builtins.int*38*39*310*311*312*313*
+ CONNACK_REFUSED_PROTOCOL_VERSION1paho.mqtt.client.CONNACK_REFUSED_PROTOCOL_VERSION
+builtins.int"builtins.int*38*39*310*311*312*313*•
+#CONNACK_REFUSED_IDENTIFIER_REJECTED4paho.mqtt.client.CONNACK_REFUSED_IDENTIFIER_REJECTED
+builtins.int"builtins.int*38*39*310*311*312*313*“
+"CONNACK_REFUSED_SERVER_UNAVAILABLE3paho.mqtt.client.CONNACK_REFUSED_SERVER_UNAVAILABLE
+builtins.int"builtins.int*38*39*310*311*312*313*™
+%CONNACK_REFUSED_BAD_USERNAME_PASSWORD6paho.mqtt.client.CONNACK_REFUSED_BAD_USERNAME_PASSWORD
+builtins.int"builtins.int*38*39*310*311*312*313*‹
+CONNACK_REFUSED_NOT_AUTHORIZED/paho.mqtt.client.CONNACK_REFUSED_NOT_AUTHORIZED
+builtins.int"builtins.int*38*39*310*311*312*313*e
+mqtt_cs_newpaho.mqtt.client.mqtt_cs_new
+builtins.int"builtins.int*38*39*310*311*312*313*q
+mqtt_cs_connected"paho.mqtt.client.mqtt_cs_connected
+builtins.int"builtins.int*38*39*310*311*312*313*y
+mqtt_cs_disconnecting&paho.mqtt.client.mqtt_cs_disconnecting
+builtins.int"builtins.int*38*39*310*311*312*313*y
+mqtt_cs_connect_async&paho.mqtt.client.mqtt_cs_connect_async
+builtins.int"builtins.int*38*39*310*311*312*313*m
+mqtt_ms_invalid paho.mqtt.client.mqtt_ms_invalid
+builtins.int"builtins.int*38*39*310*311*312*313*m
+mqtt_ms_publish paho.mqtt.client.mqtt_ms_publish
+builtins.int"builtins.int*38*39*310*311*312*313*}
+mqtt_ms_wait_for_puback(paho.mqtt.client.mqtt_ms_wait_for_puback
+builtins.int"builtins.int*38*39*310*311*312*313*}
+mqtt_ms_wait_for_pubrec(paho.mqtt.client.mqtt_ms_wait_for_pubrec
+builtins.int"builtins.int*38*39*310*311*312*313*y
+mqtt_ms_resend_pubrel&paho.mqtt.client.mqtt_ms_resend_pubrel
+builtins.int"builtins.int*38*39*310*311*312*313*}
+mqtt_ms_wait_for_pubrel(paho.mqtt.client.mqtt_ms_wait_for_pubrel
+builtins.int"builtins.int*38*39*310*311*312*313*{
+mqtt_ms_resend_pubcomp'paho.mqtt.client.mqtt_ms_resend_pubcomp
+builtins.int"builtins.int*38*39*310*311*312*313*
+mqtt_ms_wait_for_pubcomp)paho.mqtt.client.mqtt_ms_wait_for_pubcomp
+builtins.int"builtins.int*38*39*310*311*312*313*u
+mqtt_ms_send_pubrec$paho.mqtt.client.mqtt_ms_send_pubrec
+builtins.int"builtins.int*38*39*310*311*312*313*k
+mqtt_ms_queuedpaho.mqtt.client.mqtt_ms_queued
+builtins.int"builtins.int*38*39*310*311*312*313*k
+MQTT_ERR_AGAINpaho.mqtt.client.MQTT_ERR_AGAIN
+builtins.int"builtins.int*38*39*310*311*312*313*o
+MQTT_ERR_SUCCESS!paho.mqtt.client.MQTT_ERR_SUCCESS
+builtins.int"builtins.int*38*39*310*311*312*313*k
+MQTT_ERR_NOMEMpaho.mqtt.client.MQTT_ERR_NOMEM
+builtins.int"builtins.int*38*39*310*311*312*313*q
+MQTT_ERR_PROTOCOL"paho.mqtt.client.MQTT_ERR_PROTOCOL
+builtins.int"builtins.int*38*39*310*311*312*313*k
+MQTT_ERR_INVALpaho.mqtt.client.MQTT_ERR_INVAL
+builtins.int"builtins.int*38*39*310*311*312*313*o
+MQTT_ERR_NO_CONN!paho.mqtt.client.MQTT_ERR_NO_CONN
+builtins.int"builtins.int*38*39*310*311*312*313*y
+MQTT_ERR_CONN_REFUSED&paho.mqtt.client.MQTT_ERR_CONN_REFUSED
+builtins.int"builtins.int*38*39*310*311*312*313*s
+MQTT_ERR_NOT_FOUND#paho.mqtt.client.MQTT_ERR_NOT_FOUND
+builtins.int"builtins.int*38*39*310*311*312*313*s
+MQTT_ERR_CONN_LOST#paho.mqtt.client.MQTT_ERR_CONN_LOST
+builtins.int"builtins.int*38*39*310*311*312*313*g
+MQTT_ERR_TLSpaho.mqtt.client.MQTT_ERR_TLS
+builtins.int"builtins.int*38*39*310*311*312*313*y
+MQTT_ERR_PAYLOAD_SIZE&paho.mqtt.client.MQTT_ERR_PAYLOAD_SIZE
+builtins.int"builtins.int*38*39*310*311*312*313*{
+MQTT_ERR_NOT_SUPPORTED'paho.mqtt.client.MQTT_ERR_NOT_SUPPORTED
+builtins.int"builtins.int*38*39*310*311*312*313*i
+MQTT_ERR_AUTHpaho.mqtt.client.MQTT_ERR_AUTH
+builtins.int"builtins.int*38*39*310*311*312*313*u
+MQTT_ERR_ACL_DENIED$paho.mqtt.client.MQTT_ERR_ACL_DENIED
+builtins.int"builtins.int*38*39*310*311*312*313*o
+MQTT_ERR_UNKNOWN!paho.mqtt.client.MQTT_ERR_UNKNOWN
+builtins.int"builtins.int*38*39*310*311*312*313*k
+MQTT_ERR_ERRNOpaho.mqtt.client.MQTT_ERR_ERRNO
+builtins.int"builtins.int*38*39*310*311*312*313*u
+MQTT_ERR_QUEUE_SIZE$paho.mqtt.client.MQTT_ERR_QUEUE_SIZE
+builtins.int"builtins.int*38*39*310*311*312*313*s
+MQTT_ERR_KEEPALIVE#paho.mqtt.client.MQTT_ERR_KEEPALIVE
+builtins.int"builtins.int*38*39*310*311*312*313*e
+MQTT_CLIENTpaho.mqtt.client.MQTT_CLIENT
+builtins.int"builtins.int*38*39*310*311*312*313*e
+MQTT_BRIDGEpaho.mqtt.client.MQTT_BRIDGE
+builtins.int"builtins.int*38*39*310*311*312*313*…
+MQTT_CLEAN_START_FIRST_ONLY,paho.mqtt.client.MQTT_CLEAN_START_FIRST_ONLY
+builtins.int"builtins.int*38*39*310*311*312*313*m
+sockpair_datapaho.mqtt.client.sockpair_data 
+builtins.bytes"builtins.bytes*38*39*310*311*312*313

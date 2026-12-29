@@ -1,0 +1,36 @@
+
+whatthepatch.exceptionsv
+WhatThePatchException-whatthepatch.exceptions.WhatThePatchException"builtins.Exceptionj38j39j310j311j312j313Œ
+HunkException%whatthepatch.exceptions.HunkException"-whatthepatch.exceptions.WhatThePatchException*≥
+__init__.whatthepatch.exceptions.HunkException.__init__"
+None*X
+selfN
+%whatthepatch.exceptions.HunkException"%whatthepatch.exceptions.HunkException*%
+msg
+builtins.str"builtins.str*P
+hunkD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None z38z39z310z311z312z313j38j39j310j311j312j313rî
+hunk*whatthepatch.exceptions.HunkException.hunkD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None*38*39*310*311*312*313É
+ApplyException&whatthepatch.exceptions.ApplyException"-whatthepatch.exceptions.WhatThePatchExceptionj38j39j310j311j312j313ò
+SubprocessException+whatthepatch.exceptions.SubprocessException"&whatthepatch.exceptions.ApplyException*õ
+__init__4whatthepatch.exceptions.SubprocessException.__init__"
+None*d
+selfZ
++whatthepatch.exceptions.SubprocessException"+whatthepatch.exceptions.SubprocessException*%
+msg
+builtins.str"builtins.str*&
+code
+builtins.int"builtins.intz38z39z310z311z312z313j38j39j310j311j312j313rr
+code0whatthepatch.exceptions.SubprocessException.code
+builtins.int"builtins.int*38*39*310*311*312*313¿
+HunkApplyException*whatthepatch.exceptions.HunkApplyException"%whatthepatch.exceptions.HunkException"&whatthepatch.exceptions.ApplyException"builtins.ValueErrorj38j39j310j311j312j313ê
+ParseException&whatthepatch.exceptions.ParseException"%whatthepatch.exceptions.HunkException"builtins.ValueErrorj38j39j310j311j312j313*Ø
+__annotations__'whatthepatch.exceptions.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

@@ -1,0 +1,93 @@
+
+pika.exceptionsV
+	AMQPErrorpika.exceptions.AMQPError"builtins.Exceptionj38j39j310j311j312j313q
+AMQPConnectionError#pika.exceptions.AMQPConnectionError"pika.exceptions.AMQPErrorj38j39j310j311j312j313
+ConnectionOpenAborted%pika.exceptions.ConnectionOpenAborted"#pika.exceptions.AMQPConnectionErrorj38j39j310j311j312j313s
+StreamLostErrorpika.exceptions.StreamLostError"#pika.exceptions.AMQPConnectionErrorj38j39j310j311j312j313á
+IncompatibleProtocolError)pika.exceptions.IncompatibleProtocolError"#pika.exceptions.AMQPConnectionErrorj38j39j310j311j312j313{
+AuthenticationError#pika.exceptions.AuthenticationError"#pika.exceptions.AMQPConnectionErrorj38j39j310j311j312j313ã
+ProbableAuthenticationError+pika.exceptions.ProbableAuthenticationError"#pika.exceptions.AMQPConnectionErrorj38j39j310j311j312j313á
+ProbableAccessDeniedError)pika.exceptions.ProbableAccessDeniedError"#pika.exceptions.AMQPConnectionErrorj38j39j310j311j312j313q
+NoFreeChannelspika.exceptions.NoFreeChannels"#pika.exceptions.AMQPConnectionErrorj38j39j310j311j312j313á
+ConnectionWrongStateError)pika.exceptions.ConnectionWrongStateError"#pika.exceptions.AMQPConnectionErrorj38j39j310j311j312j313≈
+ConnectionClosed pika.exceptions.ConnectionClosed"#pika.exceptions.AMQPConnectionError*›
+__init__)pika.exceptions.ConnectionClosed.__init__"
+None*N
+selfD
+ pika.exceptions.ConnectionClosed" pika.exceptions.ConnectionClosed*
+
+reply_code
+Any*
+
+reply_text
+Anyz38z39z310z311z312z313*v
+
+reply_code+pika.exceptions.ConnectionClosed.reply_code*
+self0:builtins.property`z38z39z310z311z312z313*v
+
+reply_text+pika.exceptions.ConnectionClosed.reply_text*
+self0:builtins.property`z38z39z310z311z312z313j38j39j310j311j312j313Ç
+ConnectionClosedByBroker(pika.exceptions.ConnectionClosedByBroker" pika.exceptions.ConnectionClosedj38j39j310j311j312j313Ç
+ConnectionClosedByClient(pika.exceptions.ConnectionClosedByClient" pika.exceptions.ConnectionClosedj38j39j310j311j312j313Ö
+ConnectionBlockedTimeout(pika.exceptions.ConnectionBlockedTimeout"#pika.exceptions.AMQPConnectionErrorj38j39j310j311j312j313}
+AMQPHeartbeatTimeout$pika.exceptions.AMQPHeartbeatTimeout"#pika.exceptions.AMQPConnectionErrorj38j39j310j311j312j313k
+AMQPChannelError pika.exceptions.AMQPChannelError"pika.exceptions.AMQPErrorj38j39j310j311j312j313~
+ChannelWrongStateError&pika.exceptions.ChannelWrongStateError" pika.exceptions.AMQPChannelErrorj38j39j310j311j312j313≠
+ChannelClosedpika.exceptions.ChannelClosed" pika.exceptions.AMQPChannelError*‘
+__init__&pika.exceptions.ChannelClosed.__init__"
+None*H
+self>
+pika.exceptions.ChannelClosed"pika.exceptions.ChannelClosed*
+
+reply_code
+Any*
+
+reply_text
+Anyz38z39z310z311z312z313*s
+
+reply_code(pika.exceptions.ChannelClosed.reply_code*
+self0:builtins.property`z38z39z310z311z312z313*s
+
+reply_text(pika.exceptions.ChannelClosed.reply_text*
+self0:builtins.property`z38z39z310z311z312z313j38j39j310j311j312j313y
+ChannelClosedByBroker%pika.exceptions.ChannelClosedByBroker"pika.exceptions.ChannelClosedj38j39j310j311j312j313y
+ChannelClosedByClient%pika.exceptions.ChannelClosedByClient"pika.exceptions.ChannelClosedj38j39j310j311j312j313z
+DuplicateConsumerTag$pika.exceptions.DuplicateConsumerTag" pika.exceptions.AMQPChannelErrorj38j39j310j311j312j313t
+ConsumerCancelled!pika.exceptions.ConsumerCancelled" pika.exceptions.AMQPChannelErrorj38j39j310j311j312j313∏
+UnroutableErrorpika.exceptions.UnroutableError" pika.exceptions.AMQPChannelError*ø
+__init__(pika.exceptions.UnroutableError.__init__"
+None*L
+selfB
+pika.exceptions.UnroutableError"pika.exceptions.UnroutableError*
+messages
+Anyz38z39z310z311z312z313j38j39j310j311j312j313rÉ
+messages(pika.exceptions.UnroutableError.messages1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313ì
+	NackErrorpika.exceptions.NackError" pika.exceptions.AMQPChannelError*≠
+__init__"pika.exceptions.NackError.__init__"
+None*@
+self6
+pika.exceptions.NackError"pika.exceptions.NackError*
+messages
+Anyz38z39z310z311z312z313j38j39j310j311j312j313r}
+messages"pika.exceptions.NackError.messages1
+TypeAlias[Any]
+Any"_typeshed.Incomplete*38*39*310*311*312*313s
+InvalidChannelNumber$pika.exceptions.InvalidChannelNumber"pika.exceptions.AMQPErrorj38j39j310j311j312j313q
+ProtocolSyntaxError#pika.exceptions.ProtocolSyntaxError"pika.exceptions.AMQPErrorj38j39j310j311j312j313}
+UnexpectedFrameError$pika.exceptions.UnexpectedFrameError"#pika.exceptions.ProtocolSyntaxErrorj38j39j310j311j312j313É
+ProtocolVersionMismatch'pika.exceptions.ProtocolVersionMismatch"#pika.exceptions.ProtocolSyntaxErrorj38j39j310j311j312j313u
+BodyTooLongError pika.exceptions.BodyTooLongError"#pika.exceptions.ProtocolSyntaxErrorj38j39j310j311j312j313w
+InvalidFrameError!pika.exceptions.InvalidFrameError"#pika.exceptions.ProtocolSyntaxErrorj38j39j310j311j312j313á
+InvalidFieldTypeException)pika.exceptions.InvalidFieldTypeException"#pika.exceptions.ProtocolSyntaxErrorj38j39j310j311j312j313è
+UnsupportedAMQPFieldException-pika.exceptions.UnsupportedAMQPFieldException"#pika.exceptions.ProtocolSyntaxErrorj38j39j310j311j312j313s
+MethodNotImplemented$pika.exceptions.MethodNotImplemented"pika.exceptions.AMQPErrorj38j39j310j311j312j313\
+ChannelErrorpika.exceptions.ChannelError"builtins.Exceptionj38j39j310j311j312j313b
+ReentrancyErrorpika.exceptions.ReentrancyError"builtins.Exceptionj38j39j310j311j312j313o
+ShortStringTooLong"pika.exceptions.ShortStringTooLong"pika.exceptions.AMQPErrorj38j39j310j311j312j313z
+DuplicateGetOkCallback&pika.exceptions.DuplicateGetOkCallback"pika.exceptions.ChannelErrorj38j39j310j311j312j313*ß
+__annotations__pika.exceptions.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

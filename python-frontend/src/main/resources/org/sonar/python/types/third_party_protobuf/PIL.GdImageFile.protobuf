@@ -1,0 +1,18 @@
+
+PIL.GdImageFile„
+GdImageFilePIL.GdImageFile.GdImageFile"PIL.ImageFile.ImageFilej38j39j310j311j312j313rÅ
+format"PIL.GdImageFile.GdImageFile.format7
+Literal[builtins.str]	
+builtins.str"builtins.str*38*39*310*311*312*313r~
+format_description.PIL.GdImageFile.GdImageFile.format_description
+builtins.str"builtins.str*38*39*310*311*312*313|
+openPIL.GdImageFile.open"
+Any*
+fp
+Any*(
+mode
+builtins.str"builtins.str z38z39z310z311z312z313*ß
+__annotations__PIL.GdImageFile.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

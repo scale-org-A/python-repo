@@ -1,0 +1,238 @@
+
+waitress.buffers²
+FileBasedBuffer waitress.buffers.FileBasedBuffer"builtins.object*¢
+__init__)waitress.buffers.FileBasedBuffer.__init__"
+None*N
+selfD
+ waitress.buffers.FileBasedBuffer" waitress.buffers.FileBasedBuffer*"
+file
+
+io.BytesIO"
+io.BytesIO*Q
+from_buffer>
+Union[io.BytesIO,None]
+
+io.BytesIO"
+io.BytesIO
+None z38z39z310z311z312z313*µ
+__len__(waitress.buffers.FileBasedBuffer.__len__"
+builtins.int"builtins.int*FD
+ waitress.buffers.FileBasedBuffer" waitress.buffers.FileBasedBufferz38z39z310z311z312z313*Ç
+__nonzero__,waitress.buffers.FileBasedBuffer.__nonzero__"
+builtins.bool"builtins.bool*N
+selfD
+ waitress.buffers.FileBasedBuffer" waitress.buffers.FileBasedBufferz38z39z310z311z312z313*Ý
+__bool__)waitress.buffers.FileBasedBuffer.__bool__":
+Literal[builtins.bool]	
+builtins.bool"builtins.bool*N
+selfD
+ waitress.buffers.FileBasedBuffer" waitress.buffers.FileBasedBufferz38z39z310z311z312z313*·
+append'waitress.buffers.FileBasedBuffer.append"
+None*N
+selfD
+ waitress.buffers.FileBasedBuffer" waitress.buffers.FileBasedBuffer*
+s
+Anyz38z39z310z311z312z313*“
+get$waitress.buffers.FileBasedBuffer.get" 
+builtins.bytes"builtins.bytes*N
+selfD
+ waitress.buffers.FileBasedBuffer" waitress.buffers.FileBasedBuffer*,
+numbytes
+builtins.int"builtins.int **
+skip
+builtins.bool"builtins.bool z38z39z310z311z312z313*€
+skip%waitress.buffers.FileBasedBuffer.skip"
+None*N
+selfD
+ waitress.buffers.FileBasedBuffer" waitress.buffers.FileBasedBuffer**
+numbytes
+builtins.int"builtins.int*/
+allow_prune
+builtins.int"builtins.int z38z39z310z311z312z313*¨
+newfile(waitress.buffers.FileBasedBuffer.newfile"
+Any*N
+selfD
+ waitress.buffers.FileBasedBuffer" waitress.buffers.FileBasedBufferz38z39z310z311z312z313*¥
+prune&waitress.buffers.FileBasedBuffer.prune"
+None*N
+selfD
+ waitress.buffers.FileBasedBuffer" waitress.buffers.FileBasedBufferz38z39z310z311z312z313*¨
+getfile(waitress.buffers.FileBasedBuffer.getfile"
+Any*N
+selfD
+ waitress.buffers.FileBasedBuffer" waitress.buffers.FileBasedBufferz38z39z310z311z312z313*¥
+close&waitress.buffers.FileBasedBuffer.close"
+None*N
+selfD
+ waitress.buffers.FileBasedBuffer" waitress.buffers.FileBasedBufferz38z39z310z311z312z313j38j39j310j311j312j313rk
+remain'waitress.buffers.FileBasedBuffer.remain
+builtins.int"builtins.int*38*39*310*311*312*313rc
+file%waitress.buffers.FileBasedBuffer.file
+
+io.BytesIO"
+io.BytesIO*38*39*310*311*312*313Ü
+TempfileBasedBuffer$waitress.buffers.TempfileBasedBuffer" waitress.buffers.FileBasedBuffer*Š
+__init__-waitress.buffers.TempfileBasedBuffer.__init__"
+None*V
+selfL
+$waitress.buffers.TempfileBasedBuffer"$waitress.buffers.TempfileBasedBuffer*Q
+from_buffer>
+Union[io.BytesIO,None]
+
+io.BytesIO"
+io.BytesIO
+None z38z39z310z311z312z313*Ó
+newfile,waitress.buffers.TempfileBasedBuffer.newfile"&
+io.BufferedRandom"io.BufferedRandom*V
+selfL
+$waitress.buffers.TempfileBasedBuffer"$waitress.buffers.TempfileBasedBufferz38z39z310z311z312z313j38j39j310j311j312j313®
+BytesIOBasedBuffer#waitress.buffers.BytesIOBasedBuffer" waitress.buffers.FileBasedBuffer*‡
+__init__,waitress.buffers.BytesIOBasedBuffer.__init__"
+None*T
+selfJ
+#waitress.buffers.BytesIOBasedBuffer"#waitress.buffers.BytesIOBasedBuffer*Q
+from_buffer>
+Union[io.BytesIO,None]
+
+io.BytesIO"
+io.BytesIO
+None z38z39z310z311z312z313*Â
+newfile+waitress.buffers.BytesIOBasedBuffer.newfile"
+
+io.BytesIO"
+io.BytesIO*T
+selfJ
+#waitress.buffers.BytesIOBasedBuffer"#waitress.buffers.BytesIOBasedBufferz38z39z310z311z312z313j38j39j310j311j312j313rf
+file(waitress.buffers.BytesIOBasedBuffer.file
+
+io.BytesIO"
+io.BytesIO*38*39*310*311*312*313×
+ReadOnlyFileBasedBuffer(waitress.buffers.ReadOnlyFileBasedBuffer" waitress.buffers.FileBasedBuffer*—
+__init__1waitress.buffers.ReadOnlyFileBasedBuffer.__init__"
+None*^
+selfT
+(waitress.buffers.ReadOnlyFileBasedBuffer"(waitress.buffers.ReadOnlyFileBasedBuffer*"
+file
+
+io.BytesIO"
+io.BytesIO*.
+
+block_size
+builtins.int"builtins.int z38z39z310z311z312z313*§
+prepare0waitress.buffers.ReadOnlyFileBasedBuffer.prepare"
+builtins.int"builtins.int*^
+selfT
+(waitress.buffers.ReadOnlyFileBasedBuffer"(waitress.buffers.ReadOnlyFileBasedBuffer*P
+sizeD
+Union[builtins.int,None]
+builtins.int"builtins.int
+None z38z39z310z311z312z313*«
+get,waitress.buffers.ReadOnlyFileBasedBuffer.get" 
+builtins.bytes"builtins.bytes*^
+selfT
+(waitress.buffers.ReadOnlyFileBasedBuffer"(waitress.buffers.ReadOnlyFileBasedBuffer*,
+numbytes
+builtins.int"builtins.int **
+skip
+builtins.bool"builtins.bool z38z39z310z311z312z313*‡
+__iter__1waitress.buffers.ReadOnlyFileBasedBuffer.__iter__"T
+(waitress.buffers.ReadOnlyFileBasedBuffer"(waitress.buffers.ReadOnlyFileBasedBuffer*VT
+(waitress.buffers.ReadOnlyFileBasedBuffer"(waitress.buffers.ReadOnlyFileBasedBufferz38z39z310z311z312z313*ý
+next-waitress.buffers.ReadOnlyFileBasedBuffer.next"J
+Union[builtins.bytes,None] 
+builtins.bytes"builtins.bytes
+None*^
+selfT
+(waitress.buffers.ReadOnlyFileBasedBuffer"(waitress.buffers.ReadOnlyFileBasedBufferz38z39z310z311z312z313*Ï
+append/waitress.buffers.ReadOnlyFileBasedBuffer.append"
+None*^
+selfT
+(waitress.buffers.ReadOnlyFileBasedBuffer"(waitress.buffers.ReadOnlyFileBasedBuffer*
+s
+Anyz38z39z310z311z312z313j38j39j310j311j312j313rk
+file-waitress.buffers.ReadOnlyFileBasedBuffer.file
+
+io.BytesIO"
+io.BytesIO*38*39*310*311*312*313r{
+
+block_size3waitress.buffers.ReadOnlyFileBasedBuffer.block_size
+builtins.int"builtins.int*38*39*310*311*312*313rs
+remain/waitress.buffers.ReadOnlyFileBasedBuffer.remain
+builtins.int"builtins.int*38*39*310*311*312*313r¦
+__next__1waitress.buffers.ReadOnlyFileBasedBuffer.__next__K
+CallableType[builtins.function]&
+builtins.function"builtins.function*38*39*310*311*312*313Þ
+OverflowableBuffer#waitress.buffers.OverflowableBuffer"builtins.object*à
+__init__,waitress.buffers.OverflowableBuffer.__init__"
+None*T
+selfJ
+#waitress.buffers.OverflowableBuffer"#waitress.buffers.OverflowableBuffer**
+overflow
+builtins.int"builtins.intz38z39z310z311z312z313*¾
+__len__+waitress.buffers.OverflowableBuffer.__len__"
+builtins.int"builtins.int*LJ
+#waitress.buffers.OverflowableBuffer"#waitress.buffers.OverflowableBufferz38z39z310z311z312z313*Ð
+__nonzero__/waitress.buffers.OverflowableBuffer.__nonzero__"
+builtins.bool"builtins.bool*T
+selfJ
+#waitress.buffers.OverflowableBuffer"#waitress.buffers.OverflowableBufferz38z39z310z311z312z313*Ê
+__bool__,waitress.buffers.OverflowableBuffer.__bool__"
+builtins.bool"builtins.bool*T
+selfJ
+#waitress.buffers.OverflowableBuffer"#waitress.buffers.OverflowableBufferz38z39z310z311z312z313*Ù
+append*waitress.buffers.OverflowableBuffer.append"
+None*T
+selfJ
+#waitress.buffers.OverflowableBuffer"#waitress.buffers.OverflowableBuffer*'
+s 
+builtins.bytes"builtins.bytesz38z39z310z311z312z313*œ
+get'waitress.buffers.OverflowableBuffer.get" 
+builtins.bytes"builtins.bytes*T
+selfJ
+#waitress.buffers.OverflowableBuffer"#waitress.buffers.OverflowableBuffer*,
+numbytes
+builtins.int"builtins.int **
+skip
+builtins.bool"builtins.bool z38z39z310z311z312z313*‹
+skip(waitress.buffers.OverflowableBuffer.skip"
+None*T
+selfJ
+#waitress.buffers.OverflowableBuffer"#waitress.buffers.OverflowableBuffer**
+numbytes
+builtins.int"builtins.int*1
+allow_prune
+builtins.bool"builtins.bool z38z39z310z311z312z313*®
+prune)waitress.buffers.OverflowableBuffer.prune"
+None*T
+selfJ
+#waitress.buffers.OverflowableBuffer"#waitress.buffers.OverflowableBufferz38z39z310z311z312z313*Â
+getfile+waitress.buffers.OverflowableBuffer.getfile"
+
+io.BytesIO"
+io.BytesIO*T
+selfJ
+#waitress.buffers.OverflowableBuffer"#waitress.buffers.OverflowableBufferz38z39z310z311z312z313*®
+close)waitress.buffers.OverflowableBuffer.close"
+None*T
+selfJ
+#waitress.buffers.OverflowableBuffer"#waitress.buffers.OverflowableBufferz38z39z310z311z312z313j38j39j310j311j312j313rx
+
+overflowed.waitress.buffers.OverflowableBuffer.overflowed
+builtins.bool"builtins.bool*38*39*310*311*312*313rŸ
+buf'waitress.buffers.OverflowableBuffer.bufS
+Union[io.BufferedIOBase,None]&
+io.BufferedIOBase"io.BufferedIOBase
+None*38*39*310*311*312*313rr
+strbuf*waitress.buffers.OverflowableBuffer.strbuf 
+builtins.bytes"builtins.bytes*38*39*310*311*312*313rr
+overflow,waitress.buffers.OverflowableBuffer.overflow
+builtins.int"builtins.int*38*39*310*311*312*313*¨
+__annotations__ waitress.buffers.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*c
+
+COPY_BYTESwaitress.buffers.COPY_BYTES
+builtins.int"builtins.int*38*39*310*311*312*313*g
+STRBUF_LIMITwaitress.buffers.STRBUF_LIMIT
+builtins.int"builtins.int*38*39*310*311*312*313

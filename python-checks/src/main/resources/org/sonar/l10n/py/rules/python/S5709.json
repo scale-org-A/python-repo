@@ -1,0 +1,24 @@
+{
+  "title": "Custom Exception classes should inherit from \"Exception\" or one of its subclasses",
+  "type": "CODE_SMELL",
+  "code": {
+    "impacts": {
+      "MAINTAINABILITY": "HIGH"
+    },
+    "attribute": "CONVENTIONAL"
+  },
+  "status": "ready",
+  "remediation": {
+    "func": "Constant\/Issue",
+    "constantCost": "10min"
+  },
+  "tags": [
+    "convention",
+    "bad-practice"
+  ],
+  "defaultSeverity": "Critical",
+  "ruleSpecification": "RSPEC-5709",
+  "sqKey": "S5709",
+  "scope": "All",
+  "quickfix": "unknown"
+}

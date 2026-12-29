@@ -1,0 +1,20 @@
+
+pymysql.timesS
+DateFromTickspymysql.times.DateFromTicks*	
+ticksz38z39z310z311z312z313S
+TimeFromTickspymysql.times.TimeFromTicks*	
+ticksz38z39z310z311z312z313]
+TimestampFromTicks pymysql.times.TimestampFromTicks*	
+ticksz38z39z310z311z312z313*¥
+__annotations__pymysql.times.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*?
+Datepymysql.times.Date
+Any*38*39*310*311*312*313*?
+Timepymysql.times.Time
+Any*38*39*310*311*312*313*I
+	TimeDeltapymysql.times.TimeDelta
+Any*38*39*310*311*312*313*I
+	Timestamppymysql.times.Timestamp
+Any*38*39*310*311*312*313

@@ -1,0 +1,30 @@
+
+ldap3.core.timezoneí
+OffsetTzInfo ldap3.core.timezone.OffsetTzInfo"datetime.tzinfo*Ó
+__init__)ldap3.core.timezone.OffsetTzInfo.__init__"
+None*N
+selfD
+ ldap3.core.timezone.OffsetTzInfo" ldap3.core.timezone.OffsetTzInfo*
+offset
+Any*
+name
+Anyz38z39z310z311z312z313*e
+	utcoffset*ldap3.core.timezone.OffsetTzInfo.utcoffset*
+self*
+dtz38z39z310z311z312z313*_
+tzname'ldap3.core.timezone.OffsetTzInfo.tzname*
+self*
+dtz38z39z310z311z312z313*Y
+dst$ldap3.core.timezone.OffsetTzInfo.dst*
+self*
+dtz38z39z310z311z312z313*i
+__getinitargs__0ldap3.core.timezone.OffsetTzInfo.__getinitargs__*
+selfz38z39z310z311z312z313j38j39j310j311j312j313rV
+offset'ldap3.core.timezone.OffsetTzInfo.offset
+Any*38*39*310*311*312*313rR
+name%ldap3.core.timezone.OffsetTzInfo.name
+Any*38*39*310*311*312*313*«
+__annotations__#ldap3.core.timezone.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

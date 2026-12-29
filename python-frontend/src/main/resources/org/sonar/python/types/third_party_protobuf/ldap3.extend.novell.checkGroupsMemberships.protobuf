@@ -1,0 +1,14 @@
+
+*ldap3.extend.novell.checkGroupsMembershipsÎ
+edir_check_groups_membershipsHldap3.extend.novell.checkGroupsMemberships.edir_check_groups_memberships*
+
+connection*
+
+members_dn*
+	groups_dn*
+fix*
+transactionz38z39z310z311z312z313*Â
+__annotations__:ldap3.extend.novell.checkGroupsMemberships.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313

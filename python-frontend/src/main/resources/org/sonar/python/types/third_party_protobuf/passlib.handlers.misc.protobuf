@@ -1,0 +1,201 @@
+
+passlib.handlers.misc–
+unix_fallback#passlib.handlers.misc.unix_fallback"passlib.ifc.DisabledHash"$passlib.utils.handlers.StaticHandler*‹
+identify,passlib.handlers.misc.unix_fallback.identify"
+builtins.bool"builtins.bool*ˆ
+cls
+)Type[passlib.handlers.misc.unix_fallback]J
+#passlib.handlers.misc.unix_fallback"#passlib.handlers.misc.unix_fallback"type*p
+hashf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes0:builtins.classmethodpz38z39z310z311z312z313*ş
+__init__,passlib.handlers.misc.unix_fallback.__init__"
+None*T
+selfJ
+#passlib.handlers.misc.unix_fallback"#passlib.handlers.misc.unix_fallback*5
+enable_wildcard
+builtins.bool"builtins.bool *
+kwds
+Anyz38z39z310z311z312z313*›
+verify*passlib.handlers.misc.unix_fallback.verify"
+Any*ˆ
+cls
+)Type[passlib.handlers.misc.unix_fallback]J
+#passlib.handlers.misc.unix_fallback"#passlib.handlers.misc.unix_fallback"type*r
+secretf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*p
+hashf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*5
+enable_wildcard
+builtins.bool"builtins.bool 0:builtins.classmethodpz38z39z310z311z312z313j38j39j310j311j312j313rj
+name(passlib.handlers.misc.unix_fallback.name
+builtins.str"builtins.str*38*39*310*311*312*313rk
+enable_wildcard3passlib.handlers.misc.unix_fallback.enable_wildcard
+Any*38*39*310*311*312*313”
+unix_disabled#passlib.handlers.misc.unix_disabled"passlib.ifc.DisabledHash"%passlib.utils.handlers.MinimalHandler*ú
+using)passlib.handlers.misc.unix_disabled.using"
+Any*ˆ
+cls
+)Type[passlib.handlers.misc.unix_disabled]J
+#passlib.handlers.misc.unix_disabled"#passlib.handlers.misc.unix_disabled"type*i
+marker[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None *
+kwds
+Any0:builtins.classmethodpz38z39z310z311z312z313*‹
+identify,passlib.handlers.misc.unix_disabled.identify"
+builtins.bool"builtins.bool*ˆ
+cls
+)Type[passlib.handlers.misc.unix_disabled]J
+#passlib.handlers.misc.unix_disabled"#passlib.handlers.misc.unix_disabled"type*p
+hashf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes0:builtins.classmethodpz38z39z310z311z312z313*û
+verify*passlib.handlers.misc.unix_disabled.verify"
+builtins.bool"builtins.bool*ˆ
+cls
+)Type[passlib.handlers.misc.unix_disabled]J
+#passlib.handlers.misc.unix_disabled"#passlib.handlers.misc.unix_disabled"type*r
+secretf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*p
+hashf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes0:builtins.classmethodpz38z39z310z311z312z313*–
+hash(passlib.handlers.misc.unix_disabled.hash"
+builtins.str"builtins.str*ˆ
+cls
+)Type[passlib.handlers.misc.unix_disabled]J
+#passlib.handlers.misc.unix_disabled"#passlib.handlers.misc.unix_disabled"type*r
+secretf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*
+kwds
+Any0:builtins.classmethodpz38z39z310z311z312z313*ô
+genhash+passlib.handlers.misc.unix_disabled.genhash"
+Any*ˆ
+cls
+)Type[passlib.handlers.misc.unix_disabled]J
+#passlib.handlers.misc.unix_disabled"#passlib.handlers.misc.unix_disabled"type*r
+secretf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*
+config
+Any*i
+marker[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None 0:builtins.classmethodpz38z39z310z311z312z313*™
+disable+passlib.handlers.misc.unix_disabled.disable"
+builtins.str"builtins.str*ˆ
+cls
+)Type[passlib.handlers.misc.unix_disabled]J
+#passlib.handlers.misc.unix_disabled"#passlib.handlers.misc.unix_disabled"type*
+hashu
+'Union[builtins.str,builtins.bytes,None]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes
+None 0:builtins.classmethodpz38z39z310z311z312z313*…
+enable*passlib.handlers.misc.unix_disabled.enable"
+builtins.str"builtins.str*ˆ
+cls
+)Type[passlib.handlers.misc.unix_disabled]J
+#passlib.handlers.misc.unix_disabled"#passlib.handlers.misc.unix_disabled"type*p
+hashf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes0:builtins.classmethodpz38z39z310z311z312z313j38j39j310j311j312j313rj
+name(passlib.handlers.misc.unix_disabled.name
+builtins.str"builtins.str*38*39*310*311*312*313r~
+default_marker2passlib.handlers.misc.unix_disabled.default_marker
+builtins.str"builtins.str*38*39*310*311*312*313rª
+setting_kwds0passlib.handlers.misc.unix_disabled.setting_kwdsL
+builtins.tuple[builtins.str]
+builtins.str"builtins.str"builtins.tuple*38*39*310*311*312*313rª
+context_kwds0passlib.handlers.misc.unix_disabled.context_kwdsL
+builtins.tuple[builtins.str]
+builtins.str"builtins.str"builtins.tuple*38*39*310*311*312*313ñ
+	plaintextpasslib.handlers.misc.plaintext"%passlib.utils.handlers.MinimalHandler*ã
+identify(passlib.handlers.misc.plaintext.identify"
+Any*|
+clss
+%Type[passlib.handlers.misc.plaintext]B
+passlib.handlers.misc.plaintext"passlib.handlers.misc.plaintext"type*p
+hashf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes0:builtins.classmethodpz38z39z310z311z312z313*Ê
+hash$passlib.handlers.misc.plaintext.hash"
+Any*|
+clss
+%Type[passlib.handlers.misc.plaintext]B
+passlib.handlers.misc.plaintext"passlib.handlers.misc.plaintext"type*r
+secretf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*k
+encoding[
+Union[TypeAlias[Any],None]1
+TypeAlias[Any]
+Any"_typeshed.Incomplete
+None 0:builtins.classmethodpz38z39z310z311z312z313*©
+verify&passlib.handlers.misc.plaintext.verify"
+Any*|
+clss
+%Type[passlib.handlers.misc.plaintext]B
+passlib.handlers.misc.plaintext"passlib.handlers.misc.plaintext"type*r
+secretf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*p
+hashf
+"Union[builtins.str,builtins.bytes]
+builtins.str"builtins.str 
+builtins.bytes"builtins.bytes*T
+encodingD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:builtins.classmethodpz38z39z310z311z312z313*u
+	genconfig)passlib.handlers.misc.plaintext.genconfig*
+cls0:builtins.classmethodpz38z39z310z311z312z313*ï
+genhash'passlib.handlers.misc.plaintext.genhash"
+Any*|
+clss
+%Type[passlib.handlers.misc.plaintext]B
+passlib.handlers.misc.plaintext"passlib.handlers.misc.plaintext"type*
+secret
+Any*
+config
+Any*T
+encodingD
+Union[builtins.str,None]
+builtins.str"builtins.str
+None 0:builtins.classmethodpz38z39z310z311z312z313j38j39j310j311j312j313rf
+name$passlib.handlers.misc.plaintext.name
+builtins.str"builtins.str*38*39*310*311*312*313r~
+default_encoding0passlib.handlers.misc.plaintext.default_encoding
+builtins.str"builtins.str*38*39*310*311*312*313r¦
+setting_kwds,passlib.handlers.misc.plaintext.setting_kwdsL
+builtins.tuple[builtins.str]
+builtins.str"builtins.str"builtins.tuple*38*39*310*311*312*313r¦
+context_kwds,passlib.handlers.misc.plaintext.context_kwdsL
+builtins.tuple[builtins.str]
+builtins.str"builtins.str"builtins.tuple*38*39*310*311*312*313*­
+__annotations__%passlib.handlers.misc.__annotations__W
+builtins.dict[builtins.str,Any]
+builtins.str"builtins.str
+Any"builtins.dict*38*39*310*311*312*313*:
+uhpasslib.utils.handlers *38*39*310*311*312*313
